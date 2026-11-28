@@ -21,8 +21,10 @@ def canonical(snap,counts):
     updates={}
     if menu.get("rewards"):
         updates["rewards"]=[dict(r,potion=item(r["potion"])) if r["reward_type"]=="POTION" else r for r in menu["rewards"]]
-    return dict(snap,raw=dict(snap["raw"],game_state=dict(game,potions=[item(p) for p in game["potions"]],
-                                                          screen_state=dict(menu,**updates))))
+    canonical_game=dict(game,potions=[item(p) for p in game["potions"]],screen_state=dict(menu,**updates))
+    if game["screen_type"]=="SHOP_SCREEN" and "choice_list" not in game and "choose" not in snap["raw"]["available_commands"]:
+        canonical_game["choice_list"]=[]
+    return dict(snap,raw=dict(snap["raw"],game_state=canonical_game))
 
 
 def compare(folder,edition):

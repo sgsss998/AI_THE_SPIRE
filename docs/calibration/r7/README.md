@@ -166,3 +166,7 @@ R6 和 v19 使用相同的 10,000 个开发种子和逐局预先分配的打法�
 v43 增加选牌期间 11 种药水的使用，逐项核对 40 组喝药与丢药后的效果。六个事件结算页原先将活人编码成零血、第零层，现已恢复当时的血量、楼层、金币、牌组和遗物。另有一局模拟器从开局自行拿齐三把钥匙，取得顺序为第 6 层、9 层、12 层。[药水分支](selection_inventory/queued_drinks/RESULT.json) · [事件修复](event_results/HOLDINGS.json) · [三钥操作记录](deep_state/endgame_search/early_keys/ZERO_PREFIX_ALL_KEYS.json)
 
 在使用强策略的旧版 v36 开发样本中，1,000 局里 927 局自然结束，691 局全部检查通过，7 局进入第二幕。所有 1,000 局都重复运行并逐步核对。[分项结果](discovery-strong-1000-v36/TRIAGE.json)
+
+**第二局新种子已完整复现到第 25 层阵亡。** 原版实打 395 步，v45 用同一份操作走完 395 步，最终同为 0 血、9 金。核对 7,061 组字段，包括 76 个 Boss 战操作、16 次洗牌和 38 次多敌选目标。四处退出确认前后的资源和可用丢药槽已逐一核对。另保留 6 个观察时点的数值差异，涉及已死亡敌人身上效果消失的时机。两端可行动敌人的数值、这局结局均一致。[完整对照和每一步](background_native/development/random02/replays/v45/COMPARISON.json) · [六处差异与四处确认](background_native/development/random02/replays/v45/REVIEW.json)
+
+第 25 层的「通晓骷髅」揭出了会改变胜负的错误。真机第一次点「继续」只显示报价，旧版却当成买药扣掉 6 血，导致提前一步阵亡。现在模型能看见四项报价，重复买药的价格从 6 血涨到 7、8 血，跟原版一致。额外复测了拿金币、拿牌、丢药和付血离开。[真机选项和五条测试路径](knowing_skull/RESULT.json)

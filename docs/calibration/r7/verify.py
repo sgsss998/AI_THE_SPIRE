@@ -365,3 +365,16 @@ keys=read("deep_state/endgame_search/early_keys/ZERO_PREFIX_ALL_KEYS.json")
 assert keys["independent_replay"] and keys["old_prefix"]==0 and keys["seed"]==5257878323317610457
 assert len(read("selection_inventory/queued_drinks/RESULT.json")["physical_use_vs_drop"])==40
 print("Verified the second blank-seed original, its first missing action, six event receipts, the key run and 40 potion branches.")
+
+again=read("background_native/development/random02/replays/v45/REVIEW.json")
+assert again["natural"] and (again["original_inputs"],again["paired"],again["field_groups"])==(395,395,7061)
+assert [x["index"] for x in again["acknowledgements"]]==[71,193,245,381]
+assert len(again["exact_numeric_differences"])==6 and not again["all_exact_values_match"]
+assert again["remaining_findings"]==[] and again["mechanisms"]["boss"]==76
+full=read("background_native/development/random02/replays/v45/COMPARISON.json")
+assert full["rows"][-1]["after"]=={} and full["original_inputs"]==full["checked_original_inputs"]==395
+knowing=read("knowing_skull/RESULT.json")
+assert knowing["seed"]==again["seed"] and knowing["original_hp"]==[15,9,2,0]
+assert {z["action"] for z in knowing["branches"]}=={105,110,111,112,113}
+assert read("oracles/V45.json")["candidate_issues"]==0
+print("Verified the 395-input retail replay to floor 25, all four skull options, the separate UI confirmations and six exact field differences.")

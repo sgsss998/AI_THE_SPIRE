@@ -1,0 +1,6 @@
+{
+  "parent": "../card_potions/schema.json",
+  "observation_dimension": 3323,
+  "action_dimension": 193,
+  "targeted_powers": "Weak Potion and Fear Potion share the original 50 physical pending queue positions. Code 6 * potion wire id + physical target row + 1. The current target row is 0..4. A193 action is 75 + 5 * target row + physical potion slot. No untargeted action is emitted for these potions."
+}
