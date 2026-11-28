@@ -1,0 +1,258 @@
+{
+  "edition": "experiments.sa_calibration_round7.physical_city_choices",
+  "routes": [
+    {
+      "seed": 3535945554764495046,
+      "steps": 274,
+      "page": "MATCH_BOARD",
+      "pairs": [
+        {
+          "card": 121,
+          "positions": [
+            0,
+            11
+          ],
+          "actions": [
+            110,
+            120
+          ],
+          "blocked": true
+        },
+        {
+          "card": 7,
+          "positions": [
+            1,
+            2
+          ],
+          "actions": [
+            111,
+            111
+          ],
+          "blocked": false
+        },
+        {
+          "card": 19,
+          "positions": [
+            3,
+            7
+          ],
+          "actions": [
+            113,
+            116
+          ],
+          "blocked": false
+        },
+        {
+          "card": 71,
+          "positions": [
+            4,
+            9
+          ],
+          "actions": [
+            114,
+            118
+          ],
+          "blocked": true
+        },
+        {
+          "card": 230,
+          "positions": [
+            5,
+            6
+          ],
+          "actions": [
+            115,
+            115
+          ],
+          "blocked": false
+        },
+        {
+          "card": 115,
+          "positions": [
+            8,
+            10
+          ],
+          "actions": [
+            118,
+            119
+          ],
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "seed": 4803115612943998049,
+      "steps": 10,
+      "page": "R7_SECRET_WEAPON_GRID",
+      "branches": [
+        {
+          "action": 110,
+          "from_draw": 5,
+          "card": [
+            320,
+            3,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "after": "DELEGATED"
+        },
+        {
+          "action": 111,
+          "from_draw": 1,
+          "card": [
+            320,
+            4,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 8450987929254395035,
+      "steps": 8,
+      "page": "R7_SECRET_WEAPON_GRID",
+      "branches": [
+        {
+          "action": 110,
+          "from_draw": 7,
+          "card": [
+            320,
+            4,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "after": "DELEGATED"
+        },
+        {
+          "action": 111,
+          "from_draw": 5,
+          "card": [
+            320,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "after": "DELEGATED"
+        },
+        {
+          "action": 112,
+          "from_draw": 1,
+          "card": [
+            230,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 1689701197901510265,
+      "steps": 31,
+      "page": "DELEGATED",
+      "remaining": [
+        "unresolved_choice_boundary:Env.matchSeen.public_grid",
+        "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92"
+      ]
+    },
+    {
+      "seed": 5513390962372721200,
+      "steps": 113,
+      "page": "DELEGATED",
+      "remaining": [
+        "unresolved_choice_boundary:Env.matchSeen.public_grid",
+        "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92"
+      ]
+    },
+    {
+      "seed": 5540357406927885573,
+      "steps": 25,
+      "page": "DELEGATED",
+      "remaining": [
+        "unresolved_choice_boundary:Env.matchSeen.public_grid",
+        "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92"
+      ]
+    },
+    {
+      "seed": 8574395068396678552,
+      "steps": 16,
+      "page": "R7_SECRET_WEAPON_GRID",
+      "branches": [
+        {
+          "action": 110,
+          "from_draw": 6,
+          "card": [
+            230,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "after": "DELEGATED"
+        },
+        {
+          "action": 111,
+          "from_draw": 4,
+          "card": [
+            320,
+            4,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "after": "DELEGATED"
+        },
+        {
+          "action": 112,
+          "from_draw": 0,
+          "card": [
+            320,
+            3,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "MATCH_BOARD": 1,
+    "R7_SECRET_WEAPON_GRID": 3,
+    "DELEGATED": 3
+  },
+  "original": {
+    "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "methods": {
+      "cards.colorless.SecretWeapon#use": "e42ff72aefd10708d75da6b615214f39dc63eddb9a27aa67849d80ee3d226dce",
+      "actions.unique.AttackFromDeckToHandAction#update": "eee2f65aa6ff429f6251b82a292cea6f4f52dad51b5f9b0449231c2648af8512",
+      "relics.Omamori#use": "a5580640778222407d57e1846eb92766ef875cfc736e66b69e361236d3b5f919",
+      "relics.OrnamentalFan#onUseCard": "2f402b317b270edbd81719fe50012d6fe9b8a13cd601b32074628406fcf831ce"
+    }
+  }
+}

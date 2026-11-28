@@ -331,3 +331,22 @@ keys=read("deep_state/endgame_search/KEYS_PORTFOLIO.json")
 assert (len(keys["actions"]),keys["peak"],keys["end"]["hp"],keys["independent_replay"])==(851,43,53,True)
 assert read("oracles/V39.json")["candidate_issues"]==0
 print("Verified the 10000-game development rerun, all 100 data shards, v38's paired 300 games and the floor 43 route.")
+
+blank=read("background_native/development/random01/DIFFERENCES.json")
+assert (blank["original_inputs"],blank["paired"],blank["field_group_checks"])==(187,187,3650)
+assert blank["presentation_ack_indices"]==[43,95] and blank["first_field_or_action_difference"]["index"]==187
+assert blank["naturally_replayed"] and not blank["passed"]
+with __import__("tarfile").open(root/"background_native/development/random01/random01-portable.tar.gz","r:gz") as pack:
+    get=lambda n:json.loads(pack.extractfile(n).read())
+    assert get("AUTOSAVE_SEED.json")["seed_set"] is False and get("SEED.json")["seed"]==blank["seed"]
+    assert sha256(pack.extractfile("COMPARISON.json").read()).hexdigest()==blank["comparison_digest"]
+collision=read("selection_inventory/COLLISION_V39.json")["branches"]
+drink,drop=collision["drink"],collision["discard"]
+assert [drink["hp_after_confirm"],drop["hp_after_confirm"]]==[8,18]
+assert all(drink["hashes"][k]==drop["hashes"][k] for k in ("v39_S3173","v39_supported_A193","v39_complete_A193"))
+assert drink["hashes"]["new_S3323"]!=drop["hashes"]["new_S3323"]
+h=read("selection_inventory/BELT.json")
+assert (h["old_observations"],h["false_complete_before"],h["affected_cases"],h["complete_after"])==(9268,459,466,193)
+assert read("oracles/V42.json")["candidate_issues"]==0
+assert read("event_inventory/RESULT.json")["physical_card_branches"]==82
+print("Verified a new original game, the first differing fields, the potion collision and the upgraded hand tests.")

@@ -1,0 +1,95 @@
+{
+  "original": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "ascension13_boss_purse": [
+    "620: BIPUSH 100",
+    "625: BIPUSH -5",
+    "627: ICONST_5",
+    "644: LDC 0.75",
+    "647: INVOKESTATIC com.badlogic.gdx.math.MathUtils.round(F)I"
+  ],
+  "idol": [
+    "58: LDC Golden Idol",
+    "73: LDC 0.25",
+    "76: INVOKESTATIC com.badlogic.gdx.math.MathUtils.round(F)I",
+    "100: INVOKESTATIC com.badlogic.gdx.math.MathUtils.round(F)I",
+    "125: INVOKESTATIC com.badlogic.gdx.math.MathUtils.round(F)I"
+  ],
+  "darkstone": [
+    "4: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardColor.CURSE:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardColor;",
+    "21: BIPUSH 6",
+    "24: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+    "30: BIPUSH 6",
+    "33: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+    "39: BIPUSH 6",
+    "42: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V"
+  ],
+  "abacus": [
+    "<init>()V",
+    "getUpdatedDescription()Ljava/lang/String;",
+    "makeCopy()Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+    "onShuffle()V"
+  ],
+  "ectoplasm": [
+    "0: ALOAD_0",
+    "1: LDC_W Ectoplasm",
+    "4: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.hasRelic(Ljava/lang/String;)Z",
+    "7: IFEQ ->21",
+    "10: ALOAD_0",
+    "11: LDC_W Ectoplasm",
+    "14: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.getRelic(Ljava/lang/String;)Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+    "17: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.flash()V",
+    "20: RETURN"
+  ],
+  "two_bundles": [
+    "114: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>()V",
+    "144: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>()V",
+    "179: LDC Prayer Wheel",
+    "209: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>()V"
+  ],
+  "dead_adventurer": [
+    "139: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "158: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "280: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "301: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addRelicToRewards(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)V",
+    "308: INVOKEVIRTUAL com.megacrit.cardcrawl.events.exordium.DeadAdventurer.enterCombat()V"
+  ],
+  "elite": [
+    "38: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.MonsterRoomElite.addRelicToRewards(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)V"
+  ],
+  "question_card": [
+    "0: ILOAD_1",
+    "1: ICONST_1",
+    "2: IADD",
+    "3: IRETURN"
+  ],
+  "whetstone": [
+    "41: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+    "51: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.ATTACK:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+    "74: INVOKEVIRTUAL com.megacrit.cardcrawl.random.Random.randomLong()J",
+    "80: INVOKESTATIC java.util.Collections.shuffle(Ljava/util/List;Ljava/util/Random;)V",
+    "109: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+    "188: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+    "199: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V"
+  ],
+  "pear": [
+    "3: BIPUSH 10",
+    "6: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V"
+  ],
+  "matryoshka": [
+    "5: GETFIELD com.megacrit.cardcrawl.relics.Matryoshka.counter:I",
+    "13: GETFIELD com.megacrit.cardcrawl.relics.Matryoshka.counter:I",
+    "17: ISUB",
+    "18: PUTFIELD com.megacrit.cardcrawl.relics.Matryoshka.counter:I",
+    "57: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addRelicToRewards(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)V",
+    "69: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addRelicToRewards(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)V",
+    "73: GETFIELD com.megacrit.cardcrawl.relics.Matryoshka.counter:I"
+  ],
+  "original_key_link": [
+    "45: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.onChestOpen(Z)V",
+    "198: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addRelicToRewards(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)V",
+    "210: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addRelicToRewards(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)V",
+    "222: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addRelicToRewards(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)V",
+    "288: INVOKEVIRTUAL java.util.ArrayList.size()I",
+    "299: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addSapphireKey(Lcom/megacrit/cardcrawl/rewards/RewardItem;)V"
+  ]
+}
