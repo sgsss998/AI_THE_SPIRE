@@ -17,14 +17,14 @@ def physical_swap(f,legal):
         return next((a for a in legal if (row:=option_row(f.state.vector,a)) and row[:2]==(9,19)),None)
 
 
-def game(seed,edition=DEFAULT,width=90,verify=True):
+def game(seed,edition=DEFAULT,width=90,verify=True,cap=1800,priority=None):
     ed=import_module(edition) if isinstance(edition,str) else edition
     rooms=choose_rooms('early_fights')
     def select(f,legal):
         a=physical_swap(f,legal)
         return rooms(f,legal) if a is None else a
-    q=follow(seed,-width,0,cap=1800,edition=ed,flavor=62,explicit_actions=[],opening_record={'receipts':[]},
-             planned_rooms=select,commit_choices=True,defensive=True,boss_style=6)
+    q=follow(seed,-width,0,cap=cap,edition=ed,flavor=62,explicit_actions=[],opening_record={'receipts':[]},
+             planned_rooms=priority(select) if priority is not None else select,commit_choices=True,defensive=True,boss_style=6)
     q['policy']='take_boss_swap';q['source']='Full game from Neow, no archived actions or seed-specific advice.'
     if verify:q['independent_replay']=replay(q)
     return q

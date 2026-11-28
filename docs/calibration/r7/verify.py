@@ -302,3 +302,16 @@ assert rerun["strict_wire"]["matched_prefix"]==9 and rerun["strict_wire"]["first
 effects=rerun["effect_replay"]
 assert (effects["historical_requests"],effects["private_inputs"],effects["field_group_checks"],effects["raw_after_observations_without_differences"],effects["substantive_after_observations_matching"])==(339,341,6106,337,339)
 print("Verified the hidden enemy move counterexample, 100 original rolls, 25 restored combat actions and the 339-input original-game replay.")
+
+cohort=read("discovery-300-v34/TRIAGE.json")
+assert (cohort["counts"]["natural"],cohort["counts"]["natural_clean"],cohort["counts"]["unfinished"])==(291,215,9)
+assert cohort["deterministic_matches"]==300
+deep=read("deep_state/endgame_search/ZERO_PREFIX.json")
+directed=read("deep_state/endgame_search/route-7311000000000000003.json")
+assert deep["trace"]==directed["trace"] and deep["actions"]==directed["actions"] and len(deep["actions"])==678
+assert deep["independent_replay"] and deep["peak"]==37 and deep["end"]["hp"]==50
+combat=read("dome/FOLLOWUP.json")
+assert len(combat["cases"])==6 and sum(len(row["actual_branches"]) for row in combat["cases"])==29
+pick=read("optional_transform_match/RESULT.json")
+assert (pick["games"],pick["decisions"],pick["all_transform_choices"],pick["board_flip_branches"],pick["potion_discard_branches"])==(17,80,156,48,16)
+print("Verified the complete stage-three development route, six combat reproductions and 156 physical transformation samples.")
