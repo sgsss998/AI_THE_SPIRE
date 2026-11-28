@@ -33,12 +33,25 @@ def environment(edition):
     if edition == EDITION:
         assert signature == read(R6/"INTERFACE.json")
     sources = [Path(__file__), HERE/"episode.py", HERE/"oracles/step_checks.py"]
+    if signature["observation_dimension"] == 3127:
+        sources.append(HERE/"oracles/extended.py")
     return {"entry": edition, "interface": signature, "parent": PUBLIC_COMMIT,
             "runner_sources": {str(p.relative_to(HERE)): sha(p) for p in sources if p.is_file()}}
 
-def new_manifest(folder, count, cap, env):
+def new_manifest(folder, count, cap, env, purpose="discovery", replay=None):
+    if replay:
+        source = RUNS/replay/"manifest.json"
+        old = read(source)
+        if purpose != "development-replay" or count > len(old["jobs"]):
+            raise ValueError("A development replay must use a registered cohort with enough seeds")
+        data = dict(created=datetime.now(timezone.utc).isoformat(), cap=cap, purpose=purpose,
+                    replay_cohort=replay, source_manifest_sha256=sha(source), environment=env,
+                    jobs=old["jobs"][:count], verification="same seeds and assigned strategies; compare independently repeated traces")
+        write(folder/"manifest.json",data)
+        return data
     prior = set(read(R6/"fresh/SEEDS_BEFORE.json")["seeds_u64"])
     prior.add(int(read(R6/"fresh/SEED.json")["unsigned"]))
+    prior.update(r["seed"] for r in read(R6/"regression/RESULT.json")["records"])
     for path in RUNS.glob("*/manifest.json"):
         prior.update(row["seed"] for row in read(path)["jobs"])
     salt = secrets.token_hex(16)
@@ -48,12 +61,12 @@ def new_manifest(folder, count, cap, env):
     rng.shuffle(names)
     jobs = []
     for index, name in enumerate(names):
-        seed = rng.getrandbits(63)
+        seed = rng.getrandbits(64)
         while seed in prior:
-            seed = rng.getrandbits(63)
+            seed = rng.getrandbits(64)
         prior.add(seed)
         jobs.append(dict(index=index, seed=seed, strategy=name))
-    data = dict(created=datetime.now(timezone.utc).isoformat(),salt=salt, cap=cap,
+    data = dict(created=datetime.now(timezone.utc).isoformat(),salt=salt, cap=cap, purpose=purpose,
                 environment=env,jobs=jobs,verification="same seed, same actions, deterministic trace")
     write(folder/"manifest.json",data)
     return data
@@ -107,8 +120,10 @@ def execute(args):
     with (folder/"lock").open("a") as lock, closing(sqlite3.connect(folder/"progress.sqlite3")) as db:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         env=environment(args.edition)
-        manifest=read(folder/"manifest.json") if (folder/"manifest.json").exists() else new_manifest(folder,args.count,args.cap,env)
+        manifest=read(folder/"manifest.json") if (folder/"manifest.json").exists() else new_manifest(
+            folder,args.count,args.cap,env,args.purpose,args.replay_cohort)
         jobs=manifest["jobs"]
+        assert manifest.get("purpose","discovery")==args.purpose and manifest.get("replay_cohort")==args.replay_cohort
         assert len(jobs)==args.count and env==manifest["environment"] and manifest["cap"]==args.cap
         db.execute("create table if not exists episodes(idx integer primary key,data text not null)")
         db.execute("create table if not exists timing(active real not null)")
@@ -166,6 +181,10 @@ if __name__=="__main__":
     parser.add_argument("--workers",type=int,choices=range(1,17),default=4)
     parser.add_argument("--cap",type=int,default=2000)
     parser.add_argument("--edition",default=EDITION)
+    parser.add_argument("--replay-cohort")
+    parser.add_argument("--purpose",choices=("discovery","development-replay","acceptance"),default="discovery")
     args=parser.parse_args()
     if not args.name.replace("-","").isalnum() or args.count<=0 or args.cap<=0:parser.error("invalid batch")
+    if (args.purpose=="development-replay") != bool(args.replay_cohort):parser.error("development replays require a source cohort")
+    if args.replay_cohort and (args.replay_cohort==args.name or not args.replay_cohort.replace("-","").isalnum()):parser.error("invalid source cohort")
     execute(args)

@@ -26,6 +26,9 @@ def rows(folder):
 
 
 def signatures(row):
+    first_partial = row.get("first_partial")
+    if first_partial and not first_partial["after"]["complete"] and not first_partial["after"]["gaps"]:
+        yield ("incomplete_without_reason", first_partial["after"]["page"]), first_partial["step"]
     if row["reason"] not in TERMINAL:
         stop = row["stop"] or {}
         frame = stop.get("after") or stop.get("before") or {}
@@ -55,7 +58,8 @@ def run(name):
     steps, paired = 0, 0
     for shard, row in rows(folder):
         terminal = row["reason"] in TERMINAL
-        flagged = bool(row["action_gap_counts"] or row["semantic_counts"] or not row["determinism"]["matched"])
+        flagged = bool(row.get("first_issue") or row["incomplete_action_sets"] or row["action_gap_counts"]
+                       or row["semantic_counts"] or not row["determinism"]["matched"])
         steps += len(row["actions"])
         paired += int(row["determinism"]["checked"] and row["determinism"]["matched"])
         flags["natural" if terminal else "unfinished"] += 1

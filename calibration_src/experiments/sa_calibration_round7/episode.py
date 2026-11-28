@@ -126,8 +126,8 @@ def snapshot(frame, detailed=False):
     return data
 
 
-def _run(seed, strategy, cap, runtime):
-    from .oracles.step_checks import audit_frame, audit_transition
+def _run(seed, strategy, cap, runtime, checks):
+    audit_frame, audit_transition = checks.audit_frame, checks.audit_transition
     engine = runtime.make_engine()
     session = runtime.make_session(engine)
     frame = session.reset(seed, ascension=20, final_act=True)
@@ -138,7 +138,7 @@ def _run(seed, strategy, cap, runtime):
     actions, trace = [], []
     partial = ui_only = 0
     first_semantic = first_partial = first_issue = terminal = None
-    previous = attempted = None
+    previous = attempted = exception = None
     act3 = heart = False
     summary_floor = None
     while True:
@@ -164,6 +164,7 @@ def _run(seed, strategy, cap, runtime):
             reason = endpoint(prefix, core, cap_reached=len(actions) >= cap)
         except (AssertionError, ValueError) as exc:
             reason = 'endpoint_error'
+            exception = f'{type(exc).__name__}: {exc}'
             gaps[str(exc)] += 1
         if reason:
             if reason == 'terminal':
@@ -183,7 +184,8 @@ def _run(seed, strategy, cap, runtime):
             check(after.frame_id != frame.frame_id and core.steps >= prior_steps, 'Action did not consume its decision')
         except (AssertionError, ValueError, RuntimeError, IndexError, KeyError) as exc:
             reason = 'step_error'
-            gaps[f'{type(exc).__name__}: {exc}'] += 1
+            exception = f'{type(exc).__name__}: {exc}'
+            gaps[exception] += 1
             break
         previous, frame = frame, after
         actions.append(attempted)
@@ -205,8 +207,15 @@ def _run(seed, strategy, cap, runtime):
                   cause=list(frame.action_gaps) if reason == 'unsupported' else list(gaps) if reason.endswith('_error') else [],
                   action_gap_counts=dict(gaps), scene_counts=dict(scenes), semantic_counts=dict(semantic),
                   first_issue=first_issue, first_partial=first_partial, first_semantic=first_semantic,
-                  stop=stop, trace_sha256=sha256(b''.join(trace)).hexdigest())
+                  stop=stop, exception=exception, trace_sha256=sha256(b''.join(trace)).hexdigest())
     return result, trace
+
+
+@lru_cache(maxsize=16)
+def edition_checks(runtime):
+    from .oracles import extended, step_checks
+    width = runtime.interface_signature().metadata()['observation_dimension']
+    return {3122: step_checks, 3127: extended}[width]
 
 
 def trial(seed, strategy, cap=2000, *, runtime=None, verify_repeat=True):
@@ -214,10 +223,12 @@ def trial(seed, strategy, cap=2000, *, runtime=None, verify_repeat=True):
     if type(seed) is not int or seed < 0 or type(cap) is not int or cap < 0 or strategy not in STRATEGIES:
         raise ValueError('Expected nonnegative integer seed/cap and a declared strategy')
     runtime = release if runtime is None else runtime
-    result, trace = _run(seed, strategy, cap, runtime)
+    from .oracles import step_checks
+    checks = edition_checks(runtime) if hasattr(runtime, 'interface_signature') else step_checks
+    result, trace = _run(seed, strategy, cap, runtime, checks)
     result['determinism'] = {'checked': False, 'matched': None}
     if verify_repeat:
-        repeat, second = _run(seed, strategy, cap, runtime)
+        repeat, second = _run(seed, strategy, cap, runtime, checks)
         mismatch = next((i for i, (a, b) in enumerate(zip_longest(trace, second)) if a != b), None)
         action_diff = next((i for i, (a, b) in enumerate(zip_longest(result['actions'], repeat['actions'])) if a != b), None)
         equal = mismatch is None and action_diff is None and all(result[k] == repeat[k] for k in ('reason','engine_floor','cause','semantic_counts','summary_floor','act3_cleared','heart_killed'))

@@ -103,3 +103,41 @@ for witness in [*(r["r7"] for r in registry["previous"] if r["r7"]),*registry["n
 ink=read("ink_bottle/RESULT.json")
 assert len(ink["cases"])==14 and ink["top_predictions"]==12 and ink["reshuffle_triggers"]==1
 print("Verified releases five through seven, paired pilot paths, the S/A register and the original Ink Bottle observations.")
+
+discovery = root / "discovery-r6"
+result = read("discovery-r6/RESULT.json")
+triage = read("discovery-r6/TRIAGE.json")
+manifest = read("discovery-r6/manifest.json")
+assert sha256((discovery/"manifest.json").read_bytes()).hexdigest() == result["manifest_sha256"] == read("discovery.json")["manifest_sha256"]
+for name, digest in manifest["environment"]["runner_sources"].items():
+    assert sha256((discovery/"runner"/name).read_bytes()).hexdigest() == digest
+jobs = manifest["jobs"]
+assert len(jobs) == len({j["seed"] for j in jobs}) == 10000
+assert {j["seed"] for j in jobs}.isdisjoint(j["seed"] for j in read("pilot/manifest.json")["jobs"])
+outcomes, strategies, stages = Counter(), Counter(), Counter()
+index = clean = decisions = 0
+for name, digest in sorted(result["shards"].items()):
+    payload = (discovery/name).read_bytes()
+    assert sha256(payload).hexdigest() == digest
+    lines = gzip.decompress(payload).splitlines()
+    assert len(lines) == 100
+    for line in lines:
+        row = json.loads(line)
+        job = jobs[index]
+        assert (job["index"], job["seed"], job["strategy"]) == (index, row["seed"], row["strategy"])
+        assert row["determinism"]["checked"] and row["determinism"]["matched"]
+        assert row["determinism"]["repeat_trace_sha256"] == row["trace_sha256"]
+        outcomes[row["reason"]] += 1
+        strategies[row["strategy"]] += 1
+        stages.update({x.split("/")[0] for x in row["scene_counts"]} & {"act1","act2","act3","act4"})
+        decisions += len(row["actions"])
+        if row["reason"] == "loss" and not (row["first_issue"] or row["incomplete_action_sets"] or row["action_gap_counts"] or row["semantic_counts"]):
+            clean += 1
+        index += 1
+assert index == result["completed"] == triage["deterministic_matches"] == 10000
+assert outcomes == result["outcomes"] == {"loss":3693,"unsupported":6299,"endpoint_error":7,"step_error":1}
+assert strategies == result["strategies"] == {"fixed":4000,"survival":4000,"explore":2000}
+assert clean == triage["counts"]["natural_clean"] == 351
+assert decisions == triage["decisions"] == result["actions"] == 802939
+assert stages == triage["reached_by_act"] == {"act1":10000}
+print("Verified all 10,000 R6 discovery games, both traces per seed, 802,939 decisions and 351 clean natural endings.")

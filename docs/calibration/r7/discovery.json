@@ -8,6 +8,17 @@
   },
   "created": "2026-11-28T16:51:11.667236+00:00",
   "edition": "experiments.sa_calibration_round6.release",
-  "status": "discovery in progress",
-  "frozen_acceptance_started": false
+  "status": "development discovery complete",
+  "frozen_acceptance_started": false,
+  "requested": 10000,
+  "completed": 10000,
+  "outcomes": {
+    "unsupported": 6299,
+    "loss": 3693,
+    "endpoint_error": 7,
+    "step_error": 1
+  },
+  "decisions": 802939,
+  "verified_result": "discovery-r6/RESULT.json",
+  "checked_against_shards": "discovery-r6/TRIAGE.json"
 }
