@@ -447,3 +447,27 @@ loot=read("conditional_loot/RESULT.json")["cases"]
 assert [len(r["branches"]) for r in loot]==[7,16] and all(b["map_choices"] for r in loot for b in r["branches"])
 assert read("bonfire_colorless/purity_empty/RESULT.json")["end"]["floor"]==13
 print("Verified 13 potion alternatives, 49 smith targets, the empty-hand Purity run and 23 reward alternatives.")
+
+import tarfile
+fourth="background_native/development/random04/"
+recording=read(fourth+"REPORT.json")
+assert (recording["seed"],recording["original_seed_set"],recording["floor"],recording["hp"])==(16289822888592037007,False,16,0)
+with tarfile.open(root/fourth/"random04-portable.tar.gz") as bundle:
+    journal=bundle.extractfile("ACTIONS.jsonl").read()
+assert len(journal.splitlines())==318 and sha256(journal).hexdigest()==recording["trace_sha256"]
+proofs=[read(fourth+"replays/"+v+"/COMPARISON.json") for v in ("timed-v60","offer-v60","typed-v61","terminal-v62")]
+assert [r["checked_original_inputs"] for r in proofs]==[138,288,318,318]
+assert all(r["journal_sha256"]==recording["trace_sha256"] for r in proofs)
+assert [r["first_problem"]["index"] for r in proofs[:-1]]==[44,44,139]
+done=proofs[-1]
+assert done["passing_in_measured_scope"] and done["naturally_replayed"] and done["first_problem"] is None and not done["unbound_or_different"]
+assert (done["field_group_checks"],done["distinct_checked_native_states"],done["rows"][-1]["after"])==(5994,319,{})
+casts=read("nested_offers/PAIRED.json")
+assert not casts["issues"] and len(read("nested_offers/SIMULATOR.json"))==16
+assert [[s["original_rng"][-1] for s in c["states"]] for c in casts["cases"]]==[[3,3,54,103],[3,3,49]]
+assert len(read("split_objects/TERMINAL.json")["mutations"])==4 and len(read("original_offers/WRAITH.json")["native_states"])==5
+assert read("timed-v59-regression/RESULT.json")["summary"]["outcomes"]=={"loss":692,"unsupported":1,"cap":11}
+continued=read("timed-v59-regression/CONTINUED_CAPS.json")["cases"]
+assert len(continued)==11 and all(r["outcome"]=="loss" for r in continued)
+assert read("oracles/V62.json")["candidate_issues"]==0
+print("Verified the fourth retail death at floor 16, 318 actual commands, both potion branches and all five final enemy positions.")
