@@ -74,12 +74,17 @@ def run(edition, cohort):
             for i,value in enumerate(frame.state.vector[3122:3127]):
                 if value and (i >= len(monsters) or monsters[i]["id"] not in ("Mugger","Looter")):
                     diffs[f"purse_in_non_thief_slot_{i}"] = dict(model=value,original=0)
-            if sig["observation_dimension"] == 3152:
+            if sig["observation_dimension"] >= 3152:
                 event=(game.get("screen_state") or {}).get("event_id")
                 if event!="Match and Keep!" and any(frame.state.vector[3127:3151]):
                     diffs["matching_table_outside_event"]=dict(model=frame.state.vector[3127:3151],original=None)
                 if game["act"]!=4 and frame.state.vector[3151]:
                     diffs["facing_outside_fourth_act"]=dict(model=frame.state.vector[3151],original=0)
+            if sig["observation_dimension"] >= 3168:
+                for j,offset in ((0,3152),(2,3160)):
+                    row=frame.state.vector[offset:offset+8]
+                    if any(row) and (j>=len(monsters) or monsters[j]["id"]!="BronzeOrb"):
+                        diffs[f"stasis_outside_orb_{j}"]=dict(model=row,original=None)
         if diffs.get("next_x")=={"model":[0],"original":[]} and shop.boss_entry(frame,engine,snap):
             del diffs["next_x"]
         cards = shop.combat_card_offer(frame,engine,snap)

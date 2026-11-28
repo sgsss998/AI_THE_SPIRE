@@ -1,0 +1,116 @@
+{
+  "seed": 54072728,
+  "normal_source": "route80.json",
+  "real_actions_into_source": 623,
+  "pair_setup": "Both actual Bronze Orbs already hold different cards. Set the right one to 9 HP in both calibration fixtures. Reverse the two card ownerships in the second fixture.",
+  "equal_full_old_s": 3152,
+  "equal_old_mask": true,
+  "one_public_action": 36,
+  "left_right_a": [
+    [
+      114,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      24
+    ],
+    [
+      18,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      18
+    ]
+  ],
+  "left_right_b": [
+    [
+      18,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      18
+    ],
+    [
+      114,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      24
+    ]
+  ],
+  "returned_cards": [
+    [
+      "A Thousand Cuts",
+      0
+    ],
+    [
+      "Discovery",
+      0
+    ]
+  ],
+  "real_remaining_hand": [
+    [
+      "Cloak And Dagger",
+      0
+    ],
+    [
+      "Strike_G",
+      1
+    ],
+    [
+      "Defend_G",
+      1
+    ],
+    [
+      "Flying Knee",
+      0
+    ],
+    [
+      "Defend_G",
+      1
+    ],
+    [
+      "Strike_G",
+      1
+    ]
+  ],
+  "real_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "on_death": [
+    "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+    "3: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.hand:Lcom/megacrit/cardcrawl/cards/CardGroup;",
+    "6: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.size()I",
+    "9: BIPUSH 10",
+    "11: IF_ICMPEQ ->34",
+    "14: ALOAD_0",
+    "15: NEW com.megacrit.cardcrawl.actions.common.MakeTempCardInHandAction",
+    "18: DUP",
+    "19: ALOAD_0",
+    "20: GETFIELD com.megacrit.cardcrawl.powers.StasisPower.card:Lcom/megacrit/cardcrawl/cards/AbstractCard;",
+    "23: ICONST_0",
+    "24: ICONST_1",
+    "25: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.MakeTempCardInHandAction.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;ZZ)V",
+    "28: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.StasisPower.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+    "31: GOTO ->50",
+    "34: ALOAD_0",
+    "35: NEW com.megacrit.cardcrawl.actions.common.MakeTempCardInDiscardAction",
+    "38: DUP",
+    "39: ALOAD_0",
+    "40: GETFIELD com.megacrit.cardcrawl.powers.StasisPower.card:Lcom/megacrit/cardcrawl/cards/AbstractCard;",
+    "43: ICONST_1",
+    "44: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.MakeTempCardInDiscardAction.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;Z)V",
+    "47: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.StasisPower.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+    "50: RETURN"
+  ]
+}

@@ -15,11 +15,11 @@ static std::vector<int> signature(const BattleContext &b){
 }
 PYBIND11_MODULE(_r7_natural_search,m) {
     m.def("key",[](const env::Env &env){return signature(env.bc);});
-    m.def("plan",[](const env::Env &env,int budget){
+    m.def("plan",[](const env::Env &env,int budget,bool defensive,int bossStyle){
         if(!env.inBattle||env.done()||budget==0||budget>100000||budget < -512)throw std::invalid_argument("expected live combat");
         search::BattleScumSearcher2 searcher(env.bc);
         std::vector<search::Action> chosen;
-        if(budget<0)chosen=beam(env.bc,-budget);
+        if(budget<0)chosen=beam(env.bc,-budget,defensive,bossStyle);
         else{searcher.search(budget);chosen=searcher.bestActionSequence;}
         BattleContext copy=env.bc;
         py::list line;
@@ -41,5 +41,5 @@ PYBIND11_MODULE(_r7_natural_search,m) {
             a.execute(copy);
         }
         return py::make_tuple(copy.player.curHp,copy.outcome==Outcome::PLAYER_VICTORY,line);
-    });
+    },py::arg("env"),py::arg("budget"),py::arg("defensive")=false,py::arg("boss_style")=0);
 }

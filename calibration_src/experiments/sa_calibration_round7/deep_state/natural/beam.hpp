@@ -27,7 +27,7 @@ static std::uint64_t position(const sts::BattleContext& b){
     for(auto &c:b.cards.discardPile)card(c);
     return h;
 }
-static double value(const sts::BattleContext &b){
+static double value(const sts::BattleContext &b,bool defensive=false,int bossStyle=0){
     int attack=0;double burden=0;
     for(int j=0;j<b.monsters.monsterCount;j++){
         const auto&m=b.monsters.arr[j];if(m.curHp<=0||!m.isTargetable())continue;
@@ -37,6 +37,35 @@ static double value(const sts::BattleContext &b){
         if(m.id==sts::MonsterId::SLIME_BOSS)hp+=2*std::min(hp,m.maxHp/2.0);
         if(m.id==sts::MonsterId::ACID_SLIME_L||m.id==sts::MonsterId::SPIKE_SLIME_L)hp+=std::min(hp,m.maxHp/2.0);
         burden+=hp+std::min(10,m.block)*.25+4+1.2*m.strength-.6*m.weak;
+    }
+    if(bossStyle && b.monsters.monsterCount==3 && b.monsters.arr[1].id==sts::MonsterId::BRONZE_AUTOMATON){
+        const auto &boss=b.monsters.arr[1];
+        double orbs=0;
+        for(int slot:{0,2}){
+            const auto &orb=b.monsters.arr[slot];
+            if(orb.id!=sts::MonsterId::BRONZE_ORB||!orb.isTargetable())continue;
+            orbs+=std::max(0.0,orb.curHp-4.0*orb.poison)+(bossStyle%3==1?24:4);
+        }
+        const int incoming=std::max(0,attack-b.player.block);
+        double hp=std::max(0.0,boss.curHp-(bossStyle%2?4.0:7.0)*boss.poison);
+        const double powers=8.0*b.player.getStatus<PlayerStatus::NOXIOUS_FUMES>()
+                +6.0*b.player.getStatus<PlayerStatus::THOUSAND_CUTS>()+6.0*b.player.dexterity;
+        const double orbWeight=bossStyle%3==1?1.4:bossStyle%3==2?.35:0.;
+        const double healthWeight=1.3+.65*((bossStyle-1)/3);
+        return healthWeight*b.player.curHp-.9*std::min(incoming,b.player.curHp)-(.65*hp+orbWeight*orbs)
+               +powers+2.*b.player.strength+7.*b.player.getStatus<PlayerStatus::INTANGIBLE>()
+               +.25*b.player.energy+.12*b.player.block;
+    }
+    if(defensive){
+        int intangible=b.player.getStatus<PlayerStatus::INTANGIBLE>();
+        int enemies=b.monsters.getTargetableCount();
+        int powers=b.player.getStatus<PlayerStatus::THOUSAND_CUTS>()*(1+enemies)
+                +b.player.getStatus<PlayerStatus::AFTER_IMAGE>()*3
+                +b.player.getStatus<PlayerStatus::NOXIOUS_FUMES>()*(2+enemies);
+        int expected=std::max(0,attack-b.player.block);
+        return b.player.curHp*2.1-std::min(b.player.curHp,expected)*.8-burden*.55
+               +std::min(2,intangible)*12+2.4*powers+2*b.player.strength+3*b.player.dexterity
+               +.3*b.player.energy+2.5*b.potionCount;
     }
     return b.player.curHp*1.4 + std::min(b.player.block,attack)*.85 - burden*.42
           + 1.4*b.player.strength+3*b.player.dexterity+3*b.potionCount
@@ -53,11 +82,11 @@ static void trim(std::vector<Branch>& group,int width){
     }
     group.erase(dst,group.end());
 }
-static std::vector<sts::search::Action> beam(const sts::BattleContext& initial,int width){
+static std::vector<sts::search::Action> beam(const sts::BattleContext& initial,int width,bool defensive=false,int bossStyle=0){
     using namespace sts;
     search::BattleScumSearcher2 enumerator(initial);
     std::vector<Branch> roots;roots.push_back({std::make_unique<BattleContext>(initial),{},0,0});
-    std::vector<search::Action> best,bestLoss;int bestHP=-1;double lossScore=-1e30;
+    std::vector<search::Action> best,bestLoss;int bestHP=-1;double lossScore=-1e30;int firstWin=-1;
     for(int turn=0;turn<30&&!roots.empty();turn++){
         std::vector<Branch> next;
         for(int depth=0;depth<20&&!roots.empty();depth++){
@@ -69,11 +98,11 @@ static std::vector<sts::search::Action> beam(const sts::BattleContext& initial,i
                     auto b=std::make_unique<BattleContext>(*root.bc);edge.action.execute(*b);
                     auto line=root.line;line.push_back(edge.action);
                     if(b->outcome!=Outcome::UNDECIDED){
-                        if(b->outcome==Outcome::PLAYER_VICTORY&&b->player.curHp>bestHP){bestHP=b->player.curHp;best=line;}
-                        else if(bestHP<0){auto score=value(*b);if(score>lossScore){bestLoss=line;lossScore=score;}}
+                        if(b->outcome==Outcome::PLAYER_VICTORY&&b->player.curHp>bestHP){bestHP=b->player.curHp;best=line;if(firstWin<0)firstWin=turn;}
+                        else if(bestHP<0){auto score=value(*b,defensive,bossStyle);if(score>lossScore){bestLoss=line;lossScore=score;}}
                         continue;
                     }
-                    auto h=position(*b);auto score=value(*b);
+                    auto h=position(*b);auto score=value(*b,defensive,bossStyle);
                     auto &dst=b->turn>root.bc->turn?next:work;
                     dst.push_back({std::move(b),std::move(line),score,h});
                     if(dst.size()>=std::size_t(width*3))trim(dst,width);
@@ -81,7 +110,7 @@ static std::vector<sts::search::Action> beam(const sts::BattleContext& initial,i
             }
             trim(work,width);roots=std::move(work);
         }
-        if(bestHP>=0)break;
+        if(bestHP>=0 && (!defensive || bestHP>=initial.player.curHp || turn>=firstWin+3))break;
         trim(next,width);roots=std::move(next);
     }
     return bestHP>=0?best:bestLoss;

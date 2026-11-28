@@ -222,3 +222,28 @@ for path, peak in (("deep_state/gremlin_summons/floor30.json",30),("deep_state/n
     route = read(path)
     assert route["peak"] == peak and route["reason"] == "loss" and route["end"]["hp"] == 0 and route["independent_replay"]
 print("Verified 703 natural endings, the remaining floor-12 stop, 107 physical draw choices, 19 shop branches and eight campfire outcomes.")
+
+v27=read("v27-regression/RESULT.json")
+archive=(root/"v27-regression/games.jsonl.gz").read_bytes()
+assert sha256(archive).hexdigest()==v27["archive_sha256"]
+games=[json.loads(line) for line in gzip.decompress(archive).splitlines()]
+assert len(games)==len({g["seed"] for g in games})==704
+assert Counter(g["reason"] for g in games)=={"loss":694,"cap":8,"unsupported":2}
+assert {(g["seed"],g["engine_floor"]) for g in games if g["reason"]=="unsupported"}=={(1000019,13),(6000014,9)}
+ext=read("v27-regression/CONTINUED_CAPS.json")
+assert ext["original_archive_sha256"]==v27["archive_sha256"]
+assert {c["seed"] for c in ext["cases"] if c["outcome"]=="loss"}=={g["seed"] for g in games if g["reason"]=="cap"}
+assert sum(g["reason"]=="loss" and bool(g["incomplete_action_sets"]) for g in games)==316
+triage=read("discovery-300-v25/TRIAGE.json")
+assert (triage["counts"]["natural"],triage["counts"]["natural_clean"],triage["deterministic_matches"])==(278,125,300)
+belts=read("reward_family/BELT_RECEIPTS.json")
+assert belts["physical_menus"]==129 and len(belts["cases"])==146 and all(c["exited"] for c in belts["cases"])
+grid=read("grid_controls/RESULT.json")
+assert grid["summary"]["previous"]==grid["summary"]["matched"]==170 and grid["summary"]["complete"]==145
+orb=read("deep_state/bronze_boss/PUBLIC_STASIS.json")
+assert orb["interface"]["observation_dimension"]==3168 and orb["interface"]["actions"]==193 and orb["prior_equal"] and orb["masks_equal"]
+assert orb["terminal"] and orb["route_length"]==626 and orb["action"]==36
+assert orb["returned_cards"]==[["A Thousand Cuts",0],["Discovery",0]] and min(orb["different_indices"])>=3152
+assert sha256((root/"deep_state/bronze_boss/RETAIL_STASIS.json").read_bytes()).hexdigest()==orb["native"]
+assert len(read("deep_state/bronze_boss/RETAIL_STASIS.json")["cases"])==4
+print("Verified v27 development, original selection screens, and a concrete S3168 observation collision through the floor-33 boss.")
