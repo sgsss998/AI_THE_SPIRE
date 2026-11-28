@@ -378,3 +378,17 @@ assert knowing["seed"]==again["seed"] and knowing["original_hp"]==[15,9,2,0]
 assert {z["action"] for z in knowing["branches"]}=={105,110,111,112,113}
 assert read("oracles/V45.json")["candidate_issues"]==0
 print("Verified the 395-input retail replay to floor 25, all four skull options, the separate UI confirmations and six exact field differences.")
+
+tail=read("relic_switches/RESULT.json")["evidence"]
+assert tail["old"]["different_fields"]==[] and tail["new"]["different_fields"]==[2771]
+assert all(r["same_legal_actions"] and r["state_width"]==3323 for r in tail.values())
+assert [r["resources"][0] for r in tail["new"]["after"]]==[33,0]
+events=read("event_balances/RESULT.json")["cases"]
+assert len({r["seed"] for r in events})==15 and all(110 in r["menu"] for r in events)
+assert [r["resources_after"] for r in events if r["seed"]==2274490074875691846]==[[33,66,190]]
+assert read("double_split/NATIVE_COMMANDS.json")["commands"][-1]==["6","play 1 6","potion use 0 6"]
+belt=read("selection_inventory/residual_potions/ALL_466.json")
+assert [belt[k] for k in ("games","old_inputs","cases","complete","still_partial")]==[72,12461,466,458,8]
+assert read("selection_inventory/residual_potions/ESCAPE_TIMING.json")["while_fleeing_max_hp"]==66
+assert read("oracles/V47.json")["candidate_issues"]==0
+print("Verified the lethal tail collision, 15 original-rule event settlements, seventh physical monster and 466 reviewed hand decisions.")

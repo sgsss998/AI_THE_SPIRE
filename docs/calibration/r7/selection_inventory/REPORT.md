@@ -20,3 +20,14 @@ v34 的 300 局里，有 296 局打开过手选界面。逐帧盘点了 9,268 �
 从项目根目录运行模块 `experiments.sa_calibration_round7.selection_inventory.belt_candidate` 的 `make_engine`、`make_session` 即可建一个独立会话。`verify_belt` 复核全批，`collision` 用 v39 重建两份旧状态，`native_probe` 在私有后台重放旧种子，`physical` 比对多选各物理行。`audit.py` 独立检查新增字段。所有材料使用开发种子。
 
 后续核验补入 11 种普通药水。在同一批 466 个决策里，完整动作从 193 处升至 305 处，还有 161 处保留部分覆盖。[普通药水验证](queued_drinks/REPORT.md)
+
+| 后续版本 | 本次新增完整菜单 | 同一批 466 处中的累计完整数 |
+|---|---:|---:|
+| [三选一与锻造](card_potions/REPORT.md) | 84 | 389 |
+| [虚弱与恐惧按敌人投掷](targeted_belt/REPORT.md) | 40 | 429 |
+| [迅捷、狡诈、仪式、火药、毒药](remaining_belt/REPORT.md) | 21 | 450 |
+| [果汁与液态记忆](residual_potions/REPORT.md) | 8 | 458 |
+
+最后 8 处都持有烟雾弹。原版证实发动逃跑后，选牌按钮会短暂保留，随后就算玩家不按确认也会自动进入空奖励页。[原版逐帧记录](residual_potions/NATIVE_FRUIT_SMOKE.json)
+
+第六版单独重走 72 局全部 12,461 步，458/466 复核成立。烟雾期间抢先喝果汁会改变后续最大生命，已经用原版逐帧证实。[466 处统一复核](residual_potions/ALL_466.json) · [烟雾期间操作的实质差异](residual_potions/ESCAPE_TIMING.json)
