@@ -436,3 +436,14 @@ extended = read("timed-v54-regression/CONTINUED_CAPS.json")["cases"]
 assert len(extended)==10 and all(row["outcome"]=="loss" and row["new_actions"]>row["old_actions"] for row in extended)
 assert read("oracles/V57.json")["candidate_issues"]==0
 print("Verified all 300 clean development runs and the 10 extended historical episodes.")
+
+choices=read("casualty_pickers/RESULT.json")["cases"]
+assert [len(r["branches"]) for r in choices]==[9,4]
+assert len({p["effect"]["instance"] for p in choices[0]["branches"]})==9
+assert len(choices[1]["original_faces"])==3
+smith=read("bonfire_colorless/smith/RESULT.json")["branches"]
+assert len(smith)==49 and all(r["upgraded_exactly_one"] and r["reached_map"] for r in smith)
+loot=read("conditional_loot/RESULT.json")["cases"]
+assert [len(r["branches"]) for r in loot]==[7,16] and all(b["map_choices"] for r in loot for b in r["branches"])
+assert read("bonfire_colorless/purity_empty/RESULT.json")["end"]["floor"]==13
+print("Verified 13 potion alternatives, 49 smith targets, the empty-hand Purity run and 23 reward alternatives.")
