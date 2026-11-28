@@ -1,0 +1,1541 @@
+{
+  "created": "2026-11-28T19:14:23.505360+00:00",
+  "cap": 2000,
+  "purpose": "development-replay",
+  "replay_cohort": "discovery-r6",
+  "source_manifest_sha256": "9722870c172d62e6b477d185ab9786019afdcf213c110a39d97077901ff76e94",
+  "environment": {
+    "entry": "experiments.sa_calibration_round7.linked_treasures",
+    "interface": {
+      "state_version": "silent-compact-neow-black-star-v7+settled-neow-curse-and-all-gold-purge-v1+candidate-chest-flex-discard-v1+golden-wing-instance-removal-v1+neow-potion-reward-v1+settled-ordinary-acid-slime-v1+ordinary-zero-power-death-v1+ordinary-death-settlement-and-discard-v1+spore-public-history-and-terminal-v1+ordinary-death-targets-v1+settled-poisoned-ordinary-target-v1+r3-spore-receipts-v1+neow-direct-results-v1+neow-transform-two-grid-v1+neow-free-maxhp-leave-v1+neow-common-relic-leave-v1+permanent-removals-v1+opening-map-visible-choice-count-v1+first-fight-public-turn-counters-v1+ordinary-reward-source-v1+shining-light-ordinary-survivable-v1+public-paid-event-receipts-v1+public-hand-cost-icons-v1+neow-checked-direct-rules-v1+ordinary-reward-inventory-v1+ordinary-map-route-count-v1+ordinary-shop-affordable-rows-v1+visible-map-exits-v1+targeted-gold-row-v1+ending-map-visible-route-v1+neow-paid-250-gold-v1+public-permanent-upgrade-v1+neow-paid-rare-cards-v1+visible-match-board-v1+resource-events-shining-and-passive-boss-swap-v1+boss-combat-loot-and-wrist-discard-v1+linked-treasure-rewards-v1+r2-event-quotes-v1+public-hand-cost-icons-v1+privileged-draw-top-v1+tea-pending-v1+silent-a20-round4-v1+silent-a20-round5-v1+silent-a20-round6-v1+silent-a20-round7-v1+r7-combat-events-rewards-v2+r7-opening-shop-potions-v3+r7-casualties-hand-pandora-v4+r7-opening-thief-rewards-v5+privileged-thief-purses-v1+event-defeat-v1+r7-events-and-grids-v6+r7-native-choices-v7+r7-opening-inventory-v8+r7-gifts-and-combat-v9+r7-shrine-choices-v10+r7-physical-rewards-v11+r7-board-and-campfire-v12+r7-physical-board-and-facing-v13+r7-guardian-and-slime-boss-v14+r7-reward-recovery-v15+r7-boss-passage-v16+r7-linked-treasures-v17",
+      "state_sha256": "c22765c2cd76918a6d293156196f9d94921bddc170458684115a466f198ba328",
+      "card_registry_sha256": "cc7dd2446135675ad273bbdc09914909f8ab1c0aca854a8c00dd3d8b6f91a26a",
+      "action_version": "silent-canonical-row-a193-v1",
+      "action_adapter_version": "canonical-row-choice64-v1+frontier-settled+compact-decisions-v2+public-transitions-v1+ordinary-events-rewards-v1+shop-reward-discard-gold-and-death-settlement-v1+ending-route-paid-neow-permanent-upgrade-cancel-and-complete-card-masks-v2+ordinary-targets-and-victory-loot-v1+match-poison-and-idol-v1+resource-events-shining-and-passive-boss-swap-v1+boss-combat-loot-and-wrist-discard-v1+settled-neow-and-linked-chest-rewards-v1+round1-flex-chest-v1+round2-v1+round3-calibration-v1+silent-a20-round4-v1+silent-a20-round5-v1+silent-a20-round6-v1+silent-a20-round7-v1+r7-combat-events-rewards-v2+r7-opening-shop-potions-v3+r7-casualties-hand-pandora-v4+r7-opening-thief-rewards-v5+r7-events-and-grids-v6+r7-native-choices-v7+r7-opening-inventory-v8+r7-gifts-and-combat-v9+r7-shrine-choices-v10+r7-physical-rewards-v11+r7-board-and-campfire-v12+r7-guardian-and-slime-boss-v14+r7-reward-recovery-v15+r7-boss-passage-v16+r7-linked-treasures-v17",
+      "action_contract_sha256": "0ae8ba53dfdde48ad0f4a4ae03cfd045fc2677ac50df3cae9a6ed7558962b78e",
+      "action_coordinates": "observation_monster_row",
+      "action_source_sha256": "9286a4e8918cc362a52da07f13bf4a15e0156a53d373ad084538ca09606507ab",
+      "state_decoder_sha256": "46bc88d44b6763046d35dfe8376b7c6c1d9f0403ae9bb43ec333da0af899fe49",
+      "backend_build_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "backend_commit": "482b3ef29c93746ada7d6fd0fd16885d7cc30b1f",
+      "backend_observation_version": 4,
+      "backend_observation_dimension": 1761,
+      "backend_actions": 146,
+      "observation_dimension": 3152,
+      "actions": 193
+    },
+    "parent": "4c2708709a58febd64072a7159309a193d89dbd8",
+    "policy_revision": "fixed-v1, survival-confirm-v2, explore-v1",
+    "runner_sources": {
+      "campaign.py": "838ffae96f460da9b1110071e498edfecccab0892ccc599fe835ce7213b75c34",
+      "episode.py": "7019ded2e46ea8ab7e4bcf0f795d79e206cabea241b02a0a76b2fa8a7efd9509",
+      "oracles/step_checks.py": "38ca51fce77773bb308a3301ba8fe57e993cf7f98e0a9e9bdfb36591b17cad04",
+      "policy_confirm.py": "60be66cf32cb7db560b25025c2ff5eec2fa1788c22fca620c574eec2ec664c40",
+      "oracles/extended.py": "9a73278b6082262893dee148583b89350e4a0d6ad5f1a87e9016f3f31a000766",
+      "oracles/physical.py": "3be9a5d4eb7f11b23959c6beeb23e075ae993f2ae0b97564dd8f6016639326b6"
+    }
+  },
+  "jobs": [
+    {
+      "index": 0,
+      "seed": 4535687614594349386,
+      "strategy": "fixed"
+    },
+    {
+      "index": 1,
+      "seed": 7190095831125284028,
+      "strategy": "survival"
+    },
+    {
+      "index": 2,
+      "seed": 6494578533077833401,
+      "strategy": "fixed"
+    },
+    {
+      "index": 3,
+      "seed": 4449700866713798429,
+      "strategy": "survival"
+    },
+    {
+      "index": 4,
+      "seed": 2935654862775328172,
+      "strategy": "fixed"
+    },
+    {
+      "index": 5,
+      "seed": 1432295454718034946,
+      "strategy": "survival"
+    },
+    {
+      "index": 6,
+      "seed": 9052047585755580131,
+      "strategy": "survival"
+    },
+    {
+      "index": 7,
+      "seed": 5638220642225577438,
+      "strategy": "survival"
+    },
+    {
+      "index": 8,
+      "seed": 4716676514715652453,
+      "strategy": "fixed"
+    },
+    {
+      "index": 9,
+      "seed": 8578854277796949092,
+      "strategy": "survival"
+    },
+    {
+      "index": 10,
+      "seed": 333509678583697805,
+      "strategy": "survival"
+    },
+    {
+      "index": 11,
+      "seed": 2185838190025345468,
+      "strategy": "survival"
+    },
+    {
+      "index": 12,
+      "seed": 1495232531364015022,
+      "strategy": "explore"
+    },
+    {
+      "index": 13,
+      "seed": 6015524606251546261,
+      "strategy": "survival"
+    },
+    {
+      "index": 14,
+      "seed": 534634065852185370,
+      "strategy": "fixed"
+    },
+    {
+      "index": 15,
+      "seed": 2301222713626024753,
+      "strategy": "explore"
+    },
+    {
+      "index": 16,
+      "seed": 8753285395462177984,
+      "strategy": "fixed"
+    },
+    {
+      "index": 17,
+      "seed": 4190414474806615709,
+      "strategy": "fixed"
+    },
+    {
+      "index": 18,
+      "seed": 7701612588646641355,
+      "strategy": "survival"
+    },
+    {
+      "index": 19,
+      "seed": 4520475250290958088,
+      "strategy": "survival"
+    },
+    {
+      "index": 20,
+      "seed": 6488398151462543668,
+      "strategy": "explore"
+    },
+    {
+      "index": 21,
+      "seed": 3510853406794377932,
+      "strategy": "fixed"
+    },
+    {
+      "index": 22,
+      "seed": 2586109805295261046,
+      "strategy": "fixed"
+    },
+    {
+      "index": 23,
+      "seed": 6071155815704783540,
+      "strategy": "survival"
+    },
+    {
+      "index": 24,
+      "seed": 910659118786683140,
+      "strategy": "fixed"
+    },
+    {
+      "index": 25,
+      "seed": 8364314038295134292,
+      "strategy": "survival"
+    },
+    {
+      "index": 26,
+      "seed": 7897415831262280877,
+      "strategy": "fixed"
+    },
+    {
+      "index": 27,
+      "seed": 1056591395715609970,
+      "strategy": "fixed"
+    },
+    {
+      "index": 28,
+      "seed": 7605277700756039606,
+      "strategy": "survival"
+    },
+    {
+      "index": 29,
+      "seed": 935305343503984702,
+      "strategy": "survival"
+    },
+    {
+      "index": 30,
+      "seed": 8965945927545812005,
+      "strategy": "explore"
+    },
+    {
+      "index": 31,
+      "seed": 7039228807353301453,
+      "strategy": "survival"
+    },
+    {
+      "index": 32,
+      "seed": 7135839762720251265,
+      "strategy": "fixed"
+    },
+    {
+      "index": 33,
+      "seed": 4786791318742411217,
+      "strategy": "survival"
+    },
+    {
+      "index": 34,
+      "seed": 4998489468077760495,
+      "strategy": "fixed"
+    },
+    {
+      "index": 35,
+      "seed": 8806143475835556890,
+      "strategy": "explore"
+    },
+    {
+      "index": 36,
+      "seed": 6409407564497937865,
+      "strategy": "fixed"
+    },
+    {
+      "index": 37,
+      "seed": 1779947905639916263,
+      "strategy": "survival"
+    },
+    {
+      "index": 38,
+      "seed": 7068607812990439413,
+      "strategy": "survival"
+    },
+    {
+      "index": 39,
+      "seed": 7221902571535242371,
+      "strategy": "survival"
+    },
+    {
+      "index": 40,
+      "seed": 8842358317831172478,
+      "strategy": "survival"
+    },
+    {
+      "index": 41,
+      "seed": 4421876317904026638,
+      "strategy": "survival"
+    },
+    {
+      "index": 42,
+      "seed": 4587489519555198470,
+      "strategy": "fixed"
+    },
+    {
+      "index": 43,
+      "seed": 1444035959810958837,
+      "strategy": "survival"
+    },
+    {
+      "index": 44,
+      "seed": 3665937048039557694,
+      "strategy": "fixed"
+    },
+    {
+      "index": 45,
+      "seed": 6252756528299475402,
+      "strategy": "fixed"
+    },
+    {
+      "index": 46,
+      "seed": 8494422800243342697,
+      "strategy": "survival"
+    },
+    {
+      "index": 47,
+      "seed": 966105317660879188,
+      "strategy": "survival"
+    },
+    {
+      "index": 48,
+      "seed": 6106168765203051949,
+      "strategy": "fixed"
+    },
+    {
+      "index": 49,
+      "seed": 5372379129910258014,
+      "strategy": "survival"
+    },
+    {
+      "index": 50,
+      "seed": 8985764539497619884,
+      "strategy": "survival"
+    },
+    {
+      "index": 51,
+      "seed": 5799416282532591700,
+      "strategy": "fixed"
+    },
+    {
+      "index": 52,
+      "seed": 4790239287397999150,
+      "strategy": "survival"
+    },
+    {
+      "index": 53,
+      "seed": 64039012000851148,
+      "strategy": "survival"
+    },
+    {
+      "index": 54,
+      "seed": 5336220280877056848,
+      "strategy": "explore"
+    },
+    {
+      "index": 55,
+      "seed": 5847537603341053633,
+      "strategy": "fixed"
+    },
+    {
+      "index": 56,
+      "seed": 4002978523692917893,
+      "strategy": "survival"
+    },
+    {
+      "index": 57,
+      "seed": 2856971783406888876,
+      "strategy": "fixed"
+    },
+    {
+      "index": 58,
+      "seed": 1789178691602940247,
+      "strategy": "explore"
+    },
+    {
+      "index": 59,
+      "seed": 791402339460016023,
+      "strategy": "fixed"
+    },
+    {
+      "index": 60,
+      "seed": 9184077853958469367,
+      "strategy": "survival"
+    },
+    {
+      "index": 61,
+      "seed": 3044286718119986802,
+      "strategy": "fixed"
+    },
+    {
+      "index": 62,
+      "seed": 3518247962900984985,
+      "strategy": "survival"
+    },
+    {
+      "index": 63,
+      "seed": 8604041051589352451,
+      "strategy": "fixed"
+    },
+    {
+      "index": 64,
+      "seed": 119895507821257456,
+      "strategy": "fixed"
+    },
+    {
+      "index": 65,
+      "seed": 6481631267808165865,
+      "strategy": "explore"
+    },
+    {
+      "index": 66,
+      "seed": 3455690390223518788,
+      "strategy": "fixed"
+    },
+    {
+      "index": 67,
+      "seed": 3267495700361137198,
+      "strategy": "fixed"
+    },
+    {
+      "index": 68,
+      "seed": 4963285894029671703,
+      "strategy": "fixed"
+    },
+    {
+      "index": 69,
+      "seed": 4675916665165972000,
+      "strategy": "explore"
+    },
+    {
+      "index": 70,
+      "seed": 9141165707459213672,
+      "strategy": "explore"
+    },
+    {
+      "index": 71,
+      "seed": 3922999511858409114,
+      "strategy": "fixed"
+    },
+    {
+      "index": 72,
+      "seed": 3326754625416354828,
+      "strategy": "fixed"
+    },
+    {
+      "index": 73,
+      "seed": 4803115612943998049,
+      "strategy": "fixed"
+    },
+    {
+      "index": 74,
+      "seed": 410299186149104573,
+      "strategy": "fixed"
+    },
+    {
+      "index": 75,
+      "seed": 7472734238651847018,
+      "strategy": "fixed"
+    },
+    {
+      "index": 76,
+      "seed": 8573003018007604242,
+      "strategy": "explore"
+    },
+    {
+      "index": 77,
+      "seed": 3617888795025537272,
+      "strategy": "fixed"
+    },
+    {
+      "index": 78,
+      "seed": 7488643973801867784,
+      "strategy": "survival"
+    },
+    {
+      "index": 79,
+      "seed": 737176917969872360,
+      "strategy": "fixed"
+    },
+    {
+      "index": 80,
+      "seed": 3955859118473073503,
+      "strategy": "survival"
+    },
+    {
+      "index": 81,
+      "seed": 947273524953067643,
+      "strategy": "survival"
+    },
+    {
+      "index": 82,
+      "seed": 5181561122606105778,
+      "strategy": "fixed"
+    },
+    {
+      "index": 83,
+      "seed": 1858623748623033300,
+      "strategy": "survival"
+    },
+    {
+      "index": 84,
+      "seed": 5278124960859666871,
+      "strategy": "survival"
+    },
+    {
+      "index": 85,
+      "seed": 4040746387462698126,
+      "strategy": "survival"
+    },
+    {
+      "index": 86,
+      "seed": 7490734655840558280,
+      "strategy": "fixed"
+    },
+    {
+      "index": 87,
+      "seed": 4535564510540005395,
+      "strategy": "survival"
+    },
+    {
+      "index": 88,
+      "seed": 4706257235951132141,
+      "strategy": "survival"
+    },
+    {
+      "index": 89,
+      "seed": 3534929343670291421,
+      "strategy": "fixed"
+    },
+    {
+      "index": 90,
+      "seed": 5670756324157864402,
+      "strategy": "survival"
+    },
+    {
+      "index": 91,
+      "seed": 7773363850536693537,
+      "strategy": "explore"
+    },
+    {
+      "index": 92,
+      "seed": 7585157208640538230,
+      "strategy": "survival"
+    },
+    {
+      "index": 93,
+      "seed": 6021528077329010527,
+      "strategy": "survival"
+    },
+    {
+      "index": 94,
+      "seed": 979432746342297132,
+      "strategy": "survival"
+    },
+    {
+      "index": 95,
+      "seed": 8073000914014537053,
+      "strategy": "survival"
+    },
+    {
+      "index": 96,
+      "seed": 7345972925813984662,
+      "strategy": "explore"
+    },
+    {
+      "index": 97,
+      "seed": 8461390836272981611,
+      "strategy": "fixed"
+    },
+    {
+      "index": 98,
+      "seed": 8011059893217155464,
+      "strategy": "survival"
+    },
+    {
+      "index": 99,
+      "seed": 7663438378536286903,
+      "strategy": "fixed"
+    },
+    {
+      "index": 100,
+      "seed": 6287572773565699541,
+      "strategy": "survival"
+    },
+    {
+      "index": 101,
+      "seed": 1268817559364883942,
+      "strategy": "explore"
+    },
+    {
+      "index": 102,
+      "seed": 5802025082932862932,
+      "strategy": "explore"
+    },
+    {
+      "index": 103,
+      "seed": 3700381951393215162,
+      "strategy": "fixed"
+    },
+    {
+      "index": 104,
+      "seed": 4590055604341836528,
+      "strategy": "explore"
+    },
+    {
+      "index": 105,
+      "seed": 8786035302659186389,
+      "strategy": "survival"
+    },
+    {
+      "index": 106,
+      "seed": 6143770325074605785,
+      "strategy": "fixed"
+    },
+    {
+      "index": 107,
+      "seed": 7497866347084327022,
+      "strategy": "fixed"
+    },
+    {
+      "index": 108,
+      "seed": 7159531077815251826,
+      "strategy": "survival"
+    },
+    {
+      "index": 109,
+      "seed": 8392398811663009425,
+      "strategy": "survival"
+    },
+    {
+      "index": 110,
+      "seed": 2197712853076183183,
+      "strategy": "survival"
+    },
+    {
+      "index": 111,
+      "seed": 4830889589320324096,
+      "strategy": "explore"
+    },
+    {
+      "index": 112,
+      "seed": 6813203758410623883,
+      "strategy": "fixed"
+    },
+    {
+      "index": 113,
+      "seed": 7123685791921464031,
+      "strategy": "fixed"
+    },
+    {
+      "index": 114,
+      "seed": 9135495785550517300,
+      "strategy": "survival"
+    },
+    {
+      "index": 115,
+      "seed": 8544336794417191278,
+      "strategy": "explore"
+    },
+    {
+      "index": 116,
+      "seed": 3183721338151951898,
+      "strategy": "fixed"
+    },
+    {
+      "index": 117,
+      "seed": 7973321792615107531,
+      "strategy": "survival"
+    },
+    {
+      "index": 118,
+      "seed": 8330634950964195975,
+      "strategy": "survival"
+    },
+    {
+      "index": 119,
+      "seed": 6351801222361683142,
+      "strategy": "fixed"
+    },
+    {
+      "index": 120,
+      "seed": 1424866556992652976,
+      "strategy": "fixed"
+    },
+    {
+      "index": 121,
+      "seed": 5737041029226202025,
+      "strategy": "explore"
+    },
+    {
+      "index": 122,
+      "seed": 5888745535292386022,
+      "strategy": "explore"
+    },
+    {
+      "index": 123,
+      "seed": 1958712026602180745,
+      "strategy": "fixed"
+    },
+    {
+      "index": 124,
+      "seed": 8226537648168354259,
+      "strategy": "fixed"
+    },
+    {
+      "index": 125,
+      "seed": 3507416876470747479,
+      "strategy": "fixed"
+    },
+    {
+      "index": 126,
+      "seed": 7774974806300617415,
+      "strategy": "fixed"
+    },
+    {
+      "index": 127,
+      "seed": 8635500920017073105,
+      "strategy": "explore"
+    },
+    {
+      "index": 128,
+      "seed": 6626824767373353716,
+      "strategy": "fixed"
+    },
+    {
+      "index": 129,
+      "seed": 3464823107139741588,
+      "strategy": "explore"
+    },
+    {
+      "index": 130,
+      "seed": 8156170346753916860,
+      "strategy": "fixed"
+    },
+    {
+      "index": 131,
+      "seed": 3216868323737746638,
+      "strategy": "explore"
+    },
+    {
+      "index": 132,
+      "seed": 7159685867139753620,
+      "strategy": "explore"
+    },
+    {
+      "index": 133,
+      "seed": 445391171960805481,
+      "strategy": "survival"
+    },
+    {
+      "index": 134,
+      "seed": 4943499724843862747,
+      "strategy": "survival"
+    },
+    {
+      "index": 135,
+      "seed": 8292781038578945733,
+      "strategy": "explore"
+    },
+    {
+      "index": 136,
+      "seed": 69561148248658707,
+      "strategy": "survival"
+    },
+    {
+      "index": 137,
+      "seed": 4695990764965921769,
+      "strategy": "fixed"
+    },
+    {
+      "index": 138,
+      "seed": 3535945554764495046,
+      "strategy": "survival"
+    },
+    {
+      "index": 139,
+      "seed": 6203414380998270825,
+      "strategy": "survival"
+    },
+    {
+      "index": 140,
+      "seed": 8648686325836024139,
+      "strategy": "explore"
+    },
+    {
+      "index": 141,
+      "seed": 1364688757722077088,
+      "strategy": "explore"
+    },
+    {
+      "index": 142,
+      "seed": 3463117289938666837,
+      "strategy": "fixed"
+    },
+    {
+      "index": 143,
+      "seed": 5630133150370938519,
+      "strategy": "fixed"
+    },
+    {
+      "index": 144,
+      "seed": 3595681681570121218,
+      "strategy": "fixed"
+    },
+    {
+      "index": 145,
+      "seed": 8778783356249457520,
+      "strategy": "fixed"
+    },
+    {
+      "index": 146,
+      "seed": 2997025683258633562,
+      "strategy": "explore"
+    },
+    {
+      "index": 147,
+      "seed": 2513273919975621073,
+      "strategy": "survival"
+    },
+    {
+      "index": 148,
+      "seed": 7975731627728515480,
+      "strategy": "survival"
+    },
+    {
+      "index": 149,
+      "seed": 5663850945332881782,
+      "strategy": "survival"
+    },
+    {
+      "index": 150,
+      "seed": 1513902205820336833,
+      "strategy": "survival"
+    },
+    {
+      "index": 151,
+      "seed": 8346305437446731385,
+      "strategy": "survival"
+    },
+    {
+      "index": 152,
+      "seed": 5848690020114068931,
+      "strategy": "fixed"
+    },
+    {
+      "index": 153,
+      "seed": 651233364104800296,
+      "strategy": "survival"
+    },
+    {
+      "index": 154,
+      "seed": 1653569327175769223,
+      "strategy": "fixed"
+    },
+    {
+      "index": 155,
+      "seed": 2949100429257035534,
+      "strategy": "survival"
+    },
+    {
+      "index": 156,
+      "seed": 4761033004604314337,
+      "strategy": "explore"
+    },
+    {
+      "index": 157,
+      "seed": 499846882695374667,
+      "strategy": "survival"
+    },
+    {
+      "index": 158,
+      "seed": 5995900071988884865,
+      "strategy": "fixed"
+    },
+    {
+      "index": 159,
+      "seed": 5369529422327208132,
+      "strategy": "survival"
+    },
+    {
+      "index": 160,
+      "seed": 4890851489272894219,
+      "strategy": "fixed"
+    },
+    {
+      "index": 161,
+      "seed": 1238357607548916100,
+      "strategy": "explore"
+    },
+    {
+      "index": 162,
+      "seed": 357311490947273633,
+      "strategy": "survival"
+    },
+    {
+      "index": 163,
+      "seed": 5946024831855165632,
+      "strategy": "survival"
+    },
+    {
+      "index": 164,
+      "seed": 4365528180154415575,
+      "strategy": "fixed"
+    },
+    {
+      "index": 165,
+      "seed": 3986994926147915421,
+      "strategy": "survival"
+    },
+    {
+      "index": 166,
+      "seed": 5075127767058040536,
+      "strategy": "fixed"
+    },
+    {
+      "index": 167,
+      "seed": 4152178781724387578,
+      "strategy": "fixed"
+    },
+    {
+      "index": 168,
+      "seed": 2680865360539990573,
+      "strategy": "explore"
+    },
+    {
+      "index": 169,
+      "seed": 3849813312740325410,
+      "strategy": "fixed"
+    },
+    {
+      "index": 170,
+      "seed": 721088762468176508,
+      "strategy": "survival"
+    },
+    {
+      "index": 171,
+      "seed": 6896808510988111531,
+      "strategy": "fixed"
+    },
+    {
+      "index": 172,
+      "seed": 2730160568601386960,
+      "strategy": "survival"
+    },
+    {
+      "index": 173,
+      "seed": 7710977530497093119,
+      "strategy": "fixed"
+    },
+    {
+      "index": 174,
+      "seed": 7782297502623660796,
+      "strategy": "fixed"
+    },
+    {
+      "index": 175,
+      "seed": 4580272425626150744,
+      "strategy": "fixed"
+    },
+    {
+      "index": 176,
+      "seed": 8446421834402957320,
+      "strategy": "survival"
+    },
+    {
+      "index": 177,
+      "seed": 7513754288619466874,
+      "strategy": "fixed"
+    },
+    {
+      "index": 178,
+      "seed": 6356892510162581920,
+      "strategy": "explore"
+    },
+    {
+      "index": 179,
+      "seed": 2512899484294512890,
+      "strategy": "fixed"
+    },
+    {
+      "index": 180,
+      "seed": 4229968304288526184,
+      "strategy": "fixed"
+    },
+    {
+      "index": 181,
+      "seed": 7927080562919908831,
+      "strategy": "survival"
+    },
+    {
+      "index": 182,
+      "seed": 1145604240731902414,
+      "strategy": "explore"
+    },
+    {
+      "index": 183,
+      "seed": 534676545093702853,
+      "strategy": "fixed"
+    },
+    {
+      "index": 184,
+      "seed": 7200920478373047171,
+      "strategy": "fixed"
+    },
+    {
+      "index": 185,
+      "seed": 8925576886206055435,
+      "strategy": "fixed"
+    },
+    {
+      "index": 186,
+      "seed": 2710528183698877394,
+      "strategy": "explore"
+    },
+    {
+      "index": 187,
+      "seed": 8287959706190014996,
+      "strategy": "survival"
+    },
+    {
+      "index": 188,
+      "seed": 8441868194248329047,
+      "strategy": "explore"
+    },
+    {
+      "index": 189,
+      "seed": 5186900250428908628,
+      "strategy": "survival"
+    },
+    {
+      "index": 190,
+      "seed": 4043047985939290092,
+      "strategy": "explore"
+    },
+    {
+      "index": 191,
+      "seed": 1267556336697407587,
+      "strategy": "survival"
+    },
+    {
+      "index": 192,
+      "seed": 7165791958130635764,
+      "strategy": "fixed"
+    },
+    {
+      "index": 193,
+      "seed": 8323056033720579327,
+      "strategy": "survival"
+    },
+    {
+      "index": 194,
+      "seed": 2742604816606335777,
+      "strategy": "fixed"
+    },
+    {
+      "index": 195,
+      "seed": 2296005143570689359,
+      "strategy": "fixed"
+    },
+    {
+      "index": 196,
+      "seed": 5693880986094249491,
+      "strategy": "fixed"
+    },
+    {
+      "index": 197,
+      "seed": 8017983553148262454,
+      "strategy": "fixed"
+    },
+    {
+      "index": 198,
+      "seed": 7892615884178840940,
+      "strategy": "fixed"
+    },
+    {
+      "index": 199,
+      "seed": 8587706814981782053,
+      "strategy": "survival"
+    },
+    {
+      "index": 200,
+      "seed": 7209810447124923926,
+      "strategy": "survival"
+    },
+    {
+      "index": 201,
+      "seed": 3193614457560873450,
+      "strategy": "survival"
+    },
+    {
+      "index": 202,
+      "seed": 1291450281685592284,
+      "strategy": "fixed"
+    },
+    {
+      "index": 203,
+      "seed": 7107764962907072032,
+      "strategy": "fixed"
+    },
+    {
+      "index": 204,
+      "seed": 3509021876486094485,
+      "strategy": "fixed"
+    },
+    {
+      "index": 205,
+      "seed": 3545842041647175706,
+      "strategy": "survival"
+    },
+    {
+      "index": 206,
+      "seed": 8807314866702872320,
+      "strategy": "explore"
+    },
+    {
+      "index": 207,
+      "seed": 2069709952299424344,
+      "strategy": "survival"
+    },
+    {
+      "index": 208,
+      "seed": 5083127170613405639,
+      "strategy": "fixed"
+    },
+    {
+      "index": 209,
+      "seed": 6225157274178509506,
+      "strategy": "survival"
+    },
+    {
+      "index": 210,
+      "seed": 5502315611204467158,
+      "strategy": "survival"
+    },
+    {
+      "index": 211,
+      "seed": 6706847158726869639,
+      "strategy": "fixed"
+    },
+    {
+      "index": 212,
+      "seed": 6865764266203531324,
+      "strategy": "survival"
+    },
+    {
+      "index": 213,
+      "seed": 7617971934671351714,
+      "strategy": "survival"
+    },
+    {
+      "index": 214,
+      "seed": 2951728604711252293,
+      "strategy": "survival"
+    },
+    {
+      "index": 215,
+      "seed": 6455610705564407834,
+      "strategy": "survival"
+    },
+    {
+      "index": 216,
+      "seed": 3300753022229847485,
+      "strategy": "explore"
+    },
+    {
+      "index": 217,
+      "seed": 6872845869093628002,
+      "strategy": "survival"
+    },
+    {
+      "index": 218,
+      "seed": 1932213969711069457,
+      "strategy": "survival"
+    },
+    {
+      "index": 219,
+      "seed": 3080919211516470217,
+      "strategy": "fixed"
+    },
+    {
+      "index": 220,
+      "seed": 5111627381306390621,
+      "strategy": "fixed"
+    },
+    {
+      "index": 221,
+      "seed": 1583785590486588731,
+      "strategy": "explore"
+    },
+    {
+      "index": 222,
+      "seed": 8563747669033768009,
+      "strategy": "survival"
+    },
+    {
+      "index": 223,
+      "seed": 5288389268349711874,
+      "strategy": "survival"
+    },
+    {
+      "index": 224,
+      "seed": 3553054678941219386,
+      "strategy": "explore"
+    },
+    {
+      "index": 225,
+      "seed": 983492775465905875,
+      "strategy": "fixed"
+    },
+    {
+      "index": 226,
+      "seed": 1086382730697835593,
+      "strategy": "explore"
+    },
+    {
+      "index": 227,
+      "seed": 8761247252186432633,
+      "strategy": "fixed"
+    },
+    {
+      "index": 228,
+      "seed": 5867567178137267596,
+      "strategy": "survival"
+    },
+    {
+      "index": 229,
+      "seed": 6003363635352479919,
+      "strategy": "fixed"
+    },
+    {
+      "index": 230,
+      "seed": 5862338016375390234,
+      "strategy": "survival"
+    },
+    {
+      "index": 231,
+      "seed": 464693887911628343,
+      "strategy": "explore"
+    },
+    {
+      "index": 232,
+      "seed": 5702769676937339510,
+      "strategy": "survival"
+    },
+    {
+      "index": 233,
+      "seed": 4797656802605380442,
+      "strategy": "survival"
+    },
+    {
+      "index": 234,
+      "seed": 143022263778751128,
+      "strategy": "survival"
+    },
+    {
+      "index": 235,
+      "seed": 5145830990910794758,
+      "strategy": "explore"
+    },
+    {
+      "index": 236,
+      "seed": 8552514248596426270,
+      "strategy": "fixed"
+    },
+    {
+      "index": 237,
+      "seed": 3155134962022763122,
+      "strategy": "fixed"
+    },
+    {
+      "index": 238,
+      "seed": 9208088131913143571,
+      "strategy": "survival"
+    },
+    {
+      "index": 239,
+      "seed": 3254858126322200499,
+      "strategy": "fixed"
+    },
+    {
+      "index": 240,
+      "seed": 3614879587528926264,
+      "strategy": "survival"
+    },
+    {
+      "index": 241,
+      "seed": 999034529368320068,
+      "strategy": "survival"
+    },
+    {
+      "index": 242,
+      "seed": 2505569984786622249,
+      "strategy": "fixed"
+    },
+    {
+      "index": 243,
+      "seed": 6745208199724153443,
+      "strategy": "fixed"
+    },
+    {
+      "index": 244,
+      "seed": 1851448118807991009,
+      "strategy": "fixed"
+    },
+    {
+      "index": 245,
+      "seed": 5487327273897296594,
+      "strategy": "fixed"
+    },
+    {
+      "index": 246,
+      "seed": 8760329091490349480,
+      "strategy": "fixed"
+    },
+    {
+      "index": 247,
+      "seed": 1002412059620037380,
+      "strategy": "survival"
+    },
+    {
+      "index": 248,
+      "seed": 1597964614991317999,
+      "strategy": "survival"
+    },
+    {
+      "index": 249,
+      "seed": 5106940414218747071,
+      "strategy": "survival"
+    },
+    {
+      "index": 250,
+      "seed": 6637227559380854210,
+      "strategy": "survival"
+    },
+    {
+      "index": 251,
+      "seed": 5350403734968580796,
+      "strategy": "explore"
+    },
+    {
+      "index": 252,
+      "seed": 7549790579080851523,
+      "strategy": "fixed"
+    },
+    {
+      "index": 253,
+      "seed": 5148787310191655521,
+      "strategy": "fixed"
+    },
+    {
+      "index": 254,
+      "seed": 5012333222302594762,
+      "strategy": "survival"
+    },
+    {
+      "index": 255,
+      "seed": 7399469693894584683,
+      "strategy": "survival"
+    },
+    {
+      "index": 256,
+      "seed": 7320606567230668575,
+      "strategy": "survival"
+    },
+    {
+      "index": 257,
+      "seed": 7505616876270368765,
+      "strategy": "fixed"
+    },
+    {
+      "index": 258,
+      "seed": 1337452544878898853,
+      "strategy": "survival"
+    },
+    {
+      "index": 259,
+      "seed": 9026790924800902058,
+      "strategy": "survival"
+    },
+    {
+      "index": 260,
+      "seed": 4966693258737889568,
+      "strategy": "survival"
+    },
+    {
+      "index": 261,
+      "seed": 8841099624474306013,
+      "strategy": "explore"
+    },
+    {
+      "index": 262,
+      "seed": 553508344873021236,
+      "strategy": "fixed"
+    },
+    {
+      "index": 263,
+      "seed": 8169083970168421373,
+      "strategy": "survival"
+    },
+    {
+      "index": 264,
+      "seed": 6259014446813540872,
+      "strategy": "fixed"
+    },
+    {
+      "index": 265,
+      "seed": 8447707635109887697,
+      "strategy": "explore"
+    },
+    {
+      "index": 266,
+      "seed": 6148463569106735908,
+      "strategy": "survival"
+    },
+    {
+      "index": 267,
+      "seed": 1820454408394271698,
+      "strategy": "fixed"
+    },
+    {
+      "index": 268,
+      "seed": 7117109999118355325,
+      "strategy": "explore"
+    },
+    {
+      "index": 269,
+      "seed": 9049714802038528653,
+      "strategy": "fixed"
+    },
+    {
+      "index": 270,
+      "seed": 9212526894613394180,
+      "strategy": "survival"
+    },
+    {
+      "index": 271,
+      "seed": 8677180329973499900,
+      "strategy": "survival"
+    },
+    {
+      "index": 272,
+      "seed": 1427416384908254061,
+      "strategy": "survival"
+    },
+    {
+      "index": 273,
+      "seed": 7179478882297113476,
+      "strategy": "explore"
+    },
+    {
+      "index": 274,
+      "seed": 8353760763631897362,
+      "strategy": "fixed"
+    },
+    {
+      "index": 275,
+      "seed": 7022650434474225702,
+      "strategy": "explore"
+    },
+    {
+      "index": 276,
+      "seed": 1436013814903844025,
+      "strategy": "explore"
+    },
+    {
+      "index": 277,
+      "seed": 3626469079226576811,
+      "strategy": "explore"
+    },
+    {
+      "index": 278,
+      "seed": 2000129258963480774,
+      "strategy": "survival"
+    },
+    {
+      "index": 279,
+      "seed": 6578624291208631880,
+      "strategy": "survival"
+    },
+    {
+      "index": 280,
+      "seed": 8037862184269626666,
+      "strategy": "fixed"
+    },
+    {
+      "index": 281,
+      "seed": 6052978645707300996,
+      "strategy": "fixed"
+    },
+    {
+      "index": 282,
+      "seed": 724605121213394257,
+      "strategy": "survival"
+    },
+    {
+      "index": 283,
+      "seed": 3181709894485909842,
+      "strategy": "survival"
+    },
+    {
+      "index": 284,
+      "seed": 5819577323579095035,
+      "strategy": "explore"
+    },
+    {
+      "index": 285,
+      "seed": 6333101335330905567,
+      "strategy": "fixed"
+    },
+    {
+      "index": 286,
+      "seed": 5093273096088004287,
+      "strategy": "survival"
+    },
+    {
+      "index": 287,
+      "seed": 4289364691783331288,
+      "strategy": "explore"
+    },
+    {
+      "index": 288,
+      "seed": 569593809639991074,
+      "strategy": "survival"
+    },
+    {
+      "index": 289,
+      "seed": 3517986785922689323,
+      "strategy": "survival"
+    },
+    {
+      "index": 290,
+      "seed": 2460366333075230309,
+      "strategy": "survival"
+    },
+    {
+      "index": 291,
+      "seed": 8923882282511814820,
+      "strategy": "fixed"
+    },
+    {
+      "index": 292,
+      "seed": 7095915667637627021,
+      "strategy": "fixed"
+    },
+    {
+      "index": 293,
+      "seed": 2626075379317705658,
+      "strategy": "fixed"
+    },
+    {
+      "index": 294,
+      "seed": 2110871244981845473,
+      "strategy": "explore"
+    },
+    {
+      "index": 295,
+      "seed": 6239591314022567352,
+      "strategy": "survival"
+    },
+    {
+      "index": 296,
+      "seed": 4337763809209475561,
+      "strategy": "fixed"
+    },
+    {
+      "index": 297,
+      "seed": 4373357082543699656,
+      "strategy": "fixed"
+    },
+    {
+      "index": 298,
+      "seed": 263912614919812764,
+      "strategy": "survival"
+    },
+    {
+      "index": 299,
+      "seed": 7797062743905431543,
+      "strategy": "survival"
+    }
+  ],
+  "verification": "same seeds and assigned strategies; compare independently repeated traces"
+}

@@ -197,3 +197,28 @@ assert len(gremlin["legal"])==17 and [r["damage"] for r in gremlin["target_branc
 natural = read("deep_state/gremlin_leader/NATURAL.json")
 assert natural["end"]["done"] and natural["peak"]==23 and natural["independent_replay"] and len(natural["actions"])==303
 print("Verified v15, 500 paired development episodes, Act II targets and the 35 directed Act IV fights.")
+
+newer = read("v23-regression/RESULT.json")
+archive = (root/"v23-regression/games.jsonl.gz").read_bytes()
+assert sha256(archive).hexdigest() == newer["archive_sha256"]
+games = [json.loads(line) for line in gzip.decompress(archive).splitlines()]
+assert len(games) == len({g["seed"] for g in games}) == 704
+assert Counter(g["reason"] for g in games) == {"loss":698, "cap":5, "unsupported":1}
+assert [(g["seed"],g["page"],g["engine_floor"]) for g in games if g["reason"]=="unsupported"] == [(3000044,"SETUP_HAND",12)]
+assert sum(g["reason"]=="loss" and bool(g["incomplete_action_sets"]) for g in games) == 462
+extended = read("v23-regression/CONTINUED_CAPS.json")
+assert extended["original_archive_sha256"] == newer["archive_sha256"]
+assert {g["seed"] for g in games if g["reason"]=="cap"} == {x["seed"] for x in extended["cases"] if x["outcome"]=="loss"}
+counts = read("discovery-300-v21/TRIAGE.json")["counts"]
+assert counts["natural"] == 272 and counts["natural_clean"] == 88
+draw = read("combat_edges/campaign_stops/skills/DRAW_LINKS.json")
+assert len(draw["rows"]) == 32 and sum(len(x["menu"]) for x in draw["rows"]) == 107
+assert draw["control"]["first"] == [12,11] and draw["control"]["swapped"] == [11,12]
+shop = read("shop_orrery/TRANSACTIONS.json")["branches"]
+assert len(shop) == 19 and all(x["gold_after_second_purchase"]==3 for x in shop)
+rest = read("reward_family/REST_RECEIPTS.json")["cases"]
+assert {(x["drop"],x["choice"]) for x in rest if x["hp"]==52 and x["map"]} == {(d,a) for d in (True,False) for a in (110,111,112,177)}
+for path, peak in (("deep_state/gremlin_summons/floor30.json",30),("deep_state/natural/development8/5049924155733480102-v23.json",21)):
+    route = read(path)
+    assert route["peak"] == peak and route["reason"] == "loss" and route["end"]["hp"] == 0 and route["independent_replay"]
+print("Verified 703 natural endings, the remaining floor-12 stop, 107 physical draw choices, 19 shop branches and eight campfire outcomes.")

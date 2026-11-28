@@ -34,9 +34,9 @@ def basis(seed,from_floor=16):
 def playable(e,s,raw):
     translate=getattr(s,'from_storage',lambda number:number)
     return [translate(b.policy_id) for b in e._source._current.bindings if b.simulator_id==raw]
-def follow(seed,budget,start,cap=2500,flavor=0,report=False,edition=runtime,from_record=None,explicit_actions=None):
+def follow(seed,budget,start,cap=2500,flavor=0,report=False,edition=runtime,from_record=None,explicit_actions=None,opening_record=None,commit_choices=False):
     began=monotonic();e=edition.make_engine();s=edition.make_session(e);f=s.reset(seed,ascension=20,final_act=True)
-    script=noncombat.archived_rows(known(seed));out_visits=Counter()
+    script=noncombat.archived_rows(opening_record if opening_record is not None else known(seed));out_visits=Counter()
     h=sha256();actions=[];decisions=[];stalls=Counter();variants=Counter();moves=[];visits=Counter()
     rng=Random(seed+flavor*397);prefix=explicit_actions if explicit_actions is not None else (basis(seed,start) if from_record is None else read(from_record)['actions']);searches=0;rolls=0;cached=[];pending=[];at=None;last_act=1
     def advance(f,action):
@@ -53,6 +53,12 @@ def follow(seed,budget,start,cap=2500,flavor=0,report=False,edition=runtime,from
         key=None;action=None;core=e._source._env
         if v[7] and v[6]==9:
             planned=search();key=planned.key(core)
+            # The kernel planner internally selects a multi-card set atomically.
+            # Public remapping requires one still-unselected card per input.
+            if commit_choices and v[26]==21 and v[28]>0:
+                if 172 in legal:action=172
+                else:action=next((a for a in legal if 110<=a<=119),None)
+                cached=[]
             if (at is not None and key==at and 172 in legal):
                 action=172
             if action is None:
@@ -71,7 +77,8 @@ def follow(seed,budget,start,cap=2500,flavor=0,report=False,edition=runtime,from
             cached=[];at=None
             sig=(floor,f.page,tuple(legal),sha256(bytes(str(tuple(v[:32])),'utf8')).digest())
             n=stalls[sig];stalls[sig]+=1
-            if n>5:
+            if commit_choices and f.page.endswith('PREVIEW') and 172 in legal:action=172
+            if n>5 and action is None:
                 action=next((z for z in (171,173,174,175,176,177) if z in legal),None)
             if action is None and flavor>=30:
                 action=noncombat.later_action(f,legal,flavor)

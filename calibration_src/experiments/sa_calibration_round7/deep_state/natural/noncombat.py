@@ -44,7 +44,7 @@ def later_action(frame,legal,flavor):
             for name in order:
                 if name in by_name:return by_name[name]
         if 171 in legal:return 171
-    if v[4]<2:return None
+    if v[4]<2 and flavor<40:return None
     when=PAGE.get(int(v[6]))
     if when=='MAP':
         weights={'ELITE':-80,'MONSTER':-12,'TREASURE':16,'REST':10,'EVENT':2,'SHOP':9}
@@ -56,11 +56,15 @@ def later_action(frame,legal,flavor):
             i=112+2*(y*7+x);room=ROOM.get(int(v[i]));edges=int(v[i+1])
             score=weights.get(room,0)
             return score+.95*max((route(x+k-1,y+1) for k in range(3) if edges&(1<<k)),default=0)
+        # S has one route row per physical column, whereas button A110 is the
+        # leftmost available node and subsequent buttons advance by candidate rank.
+        rows=[v[322+6*x:328+6*x] for x in range(7)]
+        columns=[r[1] for r in rows if r[0]==7 and r[5]]
+        buttons=sorted(a for a in legal if 110<=a<117)
         options=[]
-        for a in legal:
-            row=option_row(v,a)
-            if row and row[0]==7:
-                x=row[1];y=int(v[11])+1
+        if len(columns)==len(buttons):
+            for a,x in zip(buttons,columns):
+                x=int(x);y=int(v[11])+1
                 options.append((route(x,y),x if flavor%2 else -x,a))
         if options:return max(options)[2]
     if when=='REST' and v[0]*3<v[1]*2:
