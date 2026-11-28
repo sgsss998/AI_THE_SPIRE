@@ -8,7 +8,7 @@ from pathlib import Path
 from random import Random
 from tempfile import TemporaryDirectory
 from time import monotonic
-from . import noncombat
+from . import noncombat,supply_policy
 from .loop_guard import selection_action
 from ... import first_act_bosses as runtime
 from ...episode import scene,snapshot,option_row,survival_score,fingerprint,select
@@ -35,10 +35,10 @@ def basis(seed,from_floor=16):
 def playable(e,s,raw):
     translate=getattr(s,'from_storage',lambda number:number)
     return [translate(b.policy_id) for b in e._source._current.bindings if b.simulator_id==raw]
-def follow(seed,budget,start,cap=2500,flavor=0,report=False,edition=runtime,from_record=None,explicit_actions=None,opening_record=None,commit_choices=False,defensive=False,boss_style=0):
+def follow(seed,budget,start,cap=2500,flavor=0,report=False,edition=runtime,from_record=None,explicit_actions=None,opening_record=None,commit_choices=False,defensive=False,boss_style=0,planned_rooms=None):
     began=monotonic();e=edition.make_engine();s=edition.make_session(e);f=s.reset(seed,ascension=20,final_act=True)
     script=noncombat.archived_rows(opening_record if opening_record is not None else known(seed));out_visits=Counter()
-    h=sha256();actions=[];decisions=[];stalls=Counter();variants=Counter();moves=[];visits=Counter()
+    h=sha256();actions=[];decisions=[];shops=set();stalls=Counter();variants=Counter();moves=[];visits=Counter()
     rng=Random(seed+flavor*397);prefix=explicit_actions if explicit_actions is not None else (basis(seed,start) if from_record is None else read(from_record)['actions']);searches=0;rolls=0;cached=[];pending=[];at=None;last_act=1
     def advance(f,action):
         assert f.supported_actions[action];after=step(s,f,action);h.update(fingerprint(f));actions.append(action);return after
@@ -77,9 +77,12 @@ def follow(seed,budget,start,cap=2500,flavor=0,report=False,edition=runtime,from
             cached=[];at=None
             sig=(floor,f.page,tuple(legal),sha256(bytes(str(tuple(v[:32])),'utf8')).digest())
             n=stalls[sig];stalls[sig]+=1
-            if commit_choices:action=selection_action(f,legal)
+            if planned_rooms is not None:action=planned_rooms(f,legal)
+            if commit_choices and action is None:action=selection_action(f,legal)
             if n>5 and action is None:
                 action=next((z for z in (171,173,174,175,176,177) if z in legal),None)
+            if action is None and flavor>=50:
+                action=supply_policy.choose(f,legal,flavor,shops)
             if action is None and flavor>=30:
                 action=noncombat.later_action(f,legal,flavor)
             if action is None and flavor>=10:

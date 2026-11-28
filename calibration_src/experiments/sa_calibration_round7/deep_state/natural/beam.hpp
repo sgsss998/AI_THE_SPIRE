@@ -93,7 +93,13 @@ static std::vector<sts::search::Action> beam(const sts::BattleContext& initial,i
             std::vector<Branch> work;
             for(auto& root:roots){
                 search::BattleScumSearcher2::Node options;
-                enumerator.enumerateActionsForNode(options,*root.bc);
+                const auto task=root.bc->cardSelectInfo.cardSelectTask;
+                if(root.bc->inputState==InputState::CARD_SELECT &&
+                   (task==CardSelectTask::SECRET_WEAPON||task==CardSelectTask::SECRET_TECHNIQUE)){
+                    // These screens select a filtered grid position, which can differ from its draw-pile index.
+                    for(const auto &choice:search::Action::enumerateCardSelectActions(*root.bc))
+                        if(choice.isValidAction(*root.bc))options.edges.push_back({choice});
+                } else enumerator.enumerateActionsForNode(options,*root.bc);
                 for(auto&edge:options.edges){
                     auto b=std::make_unique<BattleContext>(*root.bc);edge.action.execute(*b);
                     auto line=root.line;line.push_back(edge.action);

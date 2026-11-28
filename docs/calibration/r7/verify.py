@@ -247,3 +247,21 @@ assert orb["returned_cards"]==[["A Thousand Cuts",0],["Discovery",0]] and min(or
 assert sha256((root/"deep_state/bronze_boss/RETAIL_STASIS.json").read_bytes()).hexdigest()==orb["native"]
 assert len(read("deep_state/bronze_boss/RETAIL_STASIS.json")["cases"])==4
 print("Verified v27 development, original selection screens, and a concrete S3168 observation collision through the floor-33 boss.")
+
+background=read("background_native/KNOWN_SUMMARY.json")
+assert background["status"]=="natural_end" and background["first_difference"]=={} and background["current"]["current_hp"]==0
+assert background["verified_steps"]==len(background["records"])==120
+assert sum(r["compared"] for r in background["records"])==background["total_compared_groups"]==2156
+first=read("background_native/INCIDENTAL.json")
+assert first["index"]==10 and first["states"]["observed"]["monster_hp"][0]-first["states"]["expected"]["monster_hp"][0]==6
+for name,clean,unfinished in (("discovery-300-v27-confirm",153,22),("discovery-300-v29",157,16)):
+    audit=read(name+"/TRIAGE.json")
+    assert audit["counts"]["natural_clean"]==clean and audit["counts"]["unfinished"]==unfinished
+    assert audit["deterministic_matches"]==audit["episodes"]==300
+fire=read("grid_controls/BONFIRE.json")
+assert len(fire["prior_menu"])==10 and len({r["permanent_position"] for r in fire["branches"]})==14
+assert {r["card"]:r["hp_after"][0] for r in fire["branches"] if r["card"] in ("Choke","Sucker Punch")}=={"Choke":66,"Sucker Punch":63}
+assert sum(len(row["routes"]) for row in read("reward_carry/RESULT.json"))==17
+assert sum(len(row["routes"]) for row in read("reward_carry/GREEN.json"))==12
+assert read("oracles/city-claims.json")["candidate_issues"]==0
+print("Verified the 120-step original game, the other game's first input discrepancy, development cohorts and individual Bonfire sacrifices.")
