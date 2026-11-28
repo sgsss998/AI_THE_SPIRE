@@ -350,3 +350,18 @@ assert (h["old_observations"],h["false_complete_before"],h["affected_cases"],h["
 assert read("oracles/V42.json")["candidate_issues"]==0
 assert read("event_inventory/RESULT.json")["physical_card_branches"]==82
 print("Verified a new original game, the first differing fields, the potion collision and the upgraded hand tests.")
+
+strong=read("discovery-strong-1000-v36/TRIAGE.json")
+assert (strong["episodes"],strong["decisions"],strong["counts"]["natural"],strong["counts"]["natural_clean"])==(1000,151660,927,691)
+second=read("background_native/development/random02/REPORT.json")
+assert (second["native_steps"],second["paired"],second["floor"],second["hp"],second["gold"])==(395,101,25,0,9)
+assert second["first_difference"]["index"]==48 and not second["original_seed_set"] and not second["official_holdout"]
+with __import__("tarfile").open(root/"background_native/development/random02/random02-portable.tar.gz","r:gz") as pack:
+    assert sha256(pack.extractfile("ACTIONS.jsonl").read()).hexdigest()==second["trace_sha256"]
+    assert sha256(pack.extractfile("COMPARISON.json").read()).hexdigest()==second["comparison_sha256"]
+holdings=read("event_results/HOLDINGS.json")["results"]
+assert len(holdings)==6 and all(not any(r["old_resources"]) and r["resources"][3]>0 for r in holdings)
+keys=read("deep_state/endgame_search/early_keys/ZERO_PREFIX_ALL_KEYS.json")
+assert keys["independent_replay"] and keys["old_prefix"]==0 and keys["seed"]==5257878323317610457
+assert len(read("selection_inventory/queued_drinks/RESULT.json")["physical_use_vs_drop"])==40
+print("Verified the second blank-seed original, its first missing action, six event receipts, the key run and 40 potion branches.")

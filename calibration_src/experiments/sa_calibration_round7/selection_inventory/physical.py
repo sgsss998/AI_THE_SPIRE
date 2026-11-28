@@ -9,7 +9,7 @@ from ..campaign import write
 from ..triage import rows
 from ..wall.verify import legal,step
 from . import verify_belt as check
-from . import audit,belt
+from . import audit_costs as audit,belt
 HERE=Path(__file__).resolve().parent
 
 def shape(e,f):
@@ -77,7 +77,7 @@ def chaos():
         assert not audit.audit_frame(f) and not audit.audit_transition(before,aid,f)
         effects=[(j,k) for j,k in enumerate(v[3173:3223]) if k]
         auto=[(j,v[3223+10*j:3233+10*j]) for j in range(10) if v[3223+10*j]]
-        if n<3:assert len(effects)==3 and all(k//6==audit.CHAOS for _,k in effects) and not auto
+        if n<3:assert len(effects)==3 and all(k//6==audit.parent.CHAOS for _,k in effects) and not auto
         else:assert f.page=='DELEGATED' and e._raw.choice_metadata['selection']['task_name']=='DISCARD' and len(auto)==1 and not effects
         records.append(dict(action=aid,page=f.page,queue_effects=effects,queued_cards=auto))
     for _ in range(25):
@@ -101,7 +101,12 @@ def main():
                     # Every physical selected slot, including the second and third, and all current remaining slots.
                     g[k][1].setdefault(f['selected'],f['index'])
     src={r['seed']:r for _,r in rows(check.survey.RUNS/'discovery-300-v34')}
-    tests={k:dict(seed=seed,rows=one(seed,src[seed]['actions'],sorted(index.values()))) for k,(seed,index) in g.items()}
+    from concurrent.futures import ProcessPoolExecutor
+    tests={k:dict(seed=seed,rows=[]) for k,(seed,index) in g.items()}
+    with ProcessPoolExecutor(3) as pool:
+        work=[(k,pool.submit(one,seed,src[seed]['actions'],[i])) for k,(seed,index) in g.items() for i in index.values()]
+        for k,w in work:tests[k]['rows'].extend(w.result())
+    write(HERE/'MULTI.json',tests)
     assert any(r['input']==181 for r in tests['DISCARD']['rows']) and any(r['input']==180 for r in tests['GAMBLE']['rows'])
     write(HERE/'PHYSICAL.json',dict(original_rules=original(),multi=tests,chaos=chaos()));print({k:len(v['rows']) for k,v in tests.items()})
 if __name__=='__main__':main()

@@ -160,3 +160,9 @@ R6 和 v19 使用相同的 10,000 个开发种子和逐局预先分配的打法�
 另一局在弃牌时投掷爆炸药水。原版先清空药瓶，按确认后颚虫才从 18 血掉到 8 血。若直接丢掉药瓶，确认后仍是 18 血。两条分支在 v39 原观察器上的 3,173 项 S 和 193 位动作掩码完全相同。这是一个会改变模型决策的信息遗漏。v42 用 150 项表示尚待结算的药水效果和自动出牌，S 共 3,323 项，A 仍为 193 种编号。[两条分支的原始向量](selection_inventory/COLLISION_V39.json) · [原版用药记录](selection_inventory/NATIVE_EXPLOSIVE.json)
 
 同一批 300 局的 9,268 次选牌中，发现 459 次旧接口误把持药菜单标为完整。72 局的 12,461 步原操作已重放。在 466 个受影响局面中，193 个能证实所有按钮，另 273 个仍有具体用药或目标待验。v40 同一批 300 局有 270 局全程通过当版检查。新检查会揭出以前漏报的问题，跨版本应连同检验口径阅读。[手选复核](selection_inventory/BELT.json) · [v40 逐局结果](discovery-300-v40/TRIAGE.json)
+
+第二局静默猎手 A20 由后台原版随机开局，种子为 `8130793661617264497`。原版打到第 25 层阵亡，共 395 次操作。v42 的首次实质差异在第 48 步：真机选牌期间可以喝肌肉药水，模型只能丢掉它。原版录像、全程操作及核对数据均已保存。[原始记录压缩包](background_native/development/random02/random02-portable.tar.gz) · [首次对照](background_native/development/random02/DIFFERENCES.json)
+
+v43 增加选牌期间 11 种药水的使用，逐项核对 40 组喝药与丢药后的效果。六个事件结算页原先将活人编码成零血、第零层，现已恢复当时的血量、楼层、金币、牌组和遗物。另有一局模拟器从开局自行拿齐三把钥匙，取得顺序为第 6 层、9 层、12 层。[药水分支](selection_inventory/queued_drinks/RESULT.json) · [事件修复](event_results/HOLDINGS.json) · [三钥操作记录](deep_state/endgame_search/early_keys/ZERO_PREFIX_ALL_KEYS.json)
+
+在使用强策略的旧版 v36 开发样本中，1,000 局里 927 局自然结束，691 局全部检查通过，7 局进入第二幕。所有 1,000 局都重复运行并逐步核对。[分项结果](discovery-strong-1000-v36/TRIAGE.json)

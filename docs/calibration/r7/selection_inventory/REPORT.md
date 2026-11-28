@@ -18,3 +18,5 @@ v34 的 300 局里，有 296 局打开过手选界面。逐帧盘点了 9,268 �
 [空槽回归](EMPTY.json) · [持药回归及分支明细](BELT.json)
 
 从项目根目录运行模块 `experiments.sa_calibration_round7.selection_inventory.belt_candidate` 的 `make_engine`、`make_session` 即可建一个独立会话。`verify_belt` 复核全批，`collision` 用 v39 重建两份旧状态，`native_probe` 在私有后台重放旧种子，`physical` 比对多选各物理行。`audit.py` 独立检查新增字段。所有材料使用开发种子。
+
+后续核验补入 11 种普通药水。在同一批 466 个决策里，完整动作从 193 处升至 305 处，还有 161 处保留部分覆盖。[普通药水验证](queued_drinks/REPORT.md)
