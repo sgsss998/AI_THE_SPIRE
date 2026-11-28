@@ -1,0 +1,89 @@
+{
+  "game_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "bridge_sha256": "12b99249eccfd5245ddb0b6b7575e1a1dfba0ce0ed6fad5bd5bbd4a303897ef5",
+  "verified": {
+    "wheel_second_card_reward": {
+      "java_class": "screens.CombatRewardScreen",
+      "method": "setupItemReward(",
+      "excerpt": [
+        "114: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>()V",
+        "133: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "144: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>()V",
+        "163: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "179: LDC Prayer Wheel",
+        "209: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>()V",
+        "228: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z"
+      ]
+    },
+    "card_page_bowl_relic_and_control": {
+      "java_class": "screens.CardRewardScreen",
+      "method": "open(Ljava/util/ArrayList;Lcom/megacrit/cardcrawl/rewards/RewardItem;Ljava/lang/String;)",
+      "excerpt": [
+        "52: LDC Singing Bowl",
+        "73: INVOKEVIRTUAL com.megacrit.cardcrawl.ui.buttons.SingingBowlButton.show(Lcom/megacrit/cardcrawl/rewards/RewardItem;)V"
+      ]
+    },
+    "only_this_bundle_is_removed": {
+      "java_class": "ui.buttons.SingingBowlButton",
+      "method": "onClick(",
+      "excerpt": [
+        "32: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+        "42: GETFIELD com.megacrit.cardcrawl.ui.buttons.SingingBowlButton.rItem:Lcom/megacrit/cardcrawl/rewards/RewardItem;",
+        "45: INVOKEVIRTUAL java.util.ArrayList.remove(Ljava/lang/Object;)Z"
+      ],
+      "gain_max_hp": [
+        "30: ICONST_2",
+        "31: ICONST_1",
+        "32: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V"
+      ]
+    },
+    "toxic_egg_only_upgrades_skills": {
+      "java_class": "relics.ToxicEgg2",
+      "method": "onObtainCard(",
+      "excerpt": [
+        "4: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.SKILL:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "11: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+        "18: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.upgraded:Z",
+        "25: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V"
+      ]
+    },
+    "marked_as_smoke": {
+      "java_class": "potions.SmokeBomb",
+      "method": "use(",
+      "excerpt": [
+        "10: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "20: PUTFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.smoked:Z"
+      ]
+    },
+    "smoke_opens_reward_screen": {
+      "java_class": "rooms.AbstractRoom",
+      "method": "update(",
+      "excerpt": [
+        "1108: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.smoked:Z",
+        "1123: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.CombatRewardScreen.openCombat(Ljava/lang/String;Z)V"
+      ]
+    },
+    "empty_smoke_reward_proceed": {
+      "java_class": "screens.CombatRewardScreen",
+      "method": "openCombat(Ljava/lang/String;Z)",
+      "excerpt": [
+        "27: PUTFIELD com.megacrit.cardcrawl.screens.CombatRewardScreen.smoke:Z",
+        "91: GETFIELD com.megacrit.cardcrawl.screens.CombatRewardScreen.smoke:Z",
+        "94: IFNE ->157",
+        "98: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.CombatRewardScreen.setupItemReward()V",
+        "163: INVOKEVIRTUAL com.megacrit.cardcrawl.ui.buttons.ProceedButton.show()V"
+      ]
+    },
+    "getCardRewardScreenChoices": [
+      "45: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+      "52: INVOKESTATIC communicationmod.ChoiceScreenUtils.isBowlAvailable()Z",
+      "59: LDC_W bowl",
+      "62: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z"
+    ],
+    "makeCardRewardChoice": [
+      "38: INVOKEVIRTUAL com.megacrit.cardcrawl.ui.buttons.SingingBowlButton.onClick()V",
+      "44: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.CardRewardScreen.closeFromBowlButton()V",
+      "80: PUTFIELD com.megacrit.cardcrawl.helpers.Hitbox.clicked:Z"
+    ]
+  }
+}

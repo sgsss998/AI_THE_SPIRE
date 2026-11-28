@@ -170,3 +170,30 @@ for boss,count,actions,frames,checks,raw_diffs,decoded_diffs in (
         assert sum(len(x["differences"]) for x in data["records"])==total
     assert summary["decoded_groups"]["pre-action"]["different"]=={"map_xy":1}
 print("Verified S3152, two prior observation collisions, two archived boss runs and 23 survival-policy loops.")
+
+for name, count, natural, clean in (("replay-pilot-v14",200,162,56),("discovery-300-v14",300,232,68)):
+    result = read(name+"/RESULT.json")
+    jobs = read(name+"/manifest.json")["jobs"]
+    replayed = []
+    for file, digest in sorted(result["shards"].items()):
+        archive = (root/name/file).read_bytes()
+        assert sha256(archive).hexdigest()==digest
+        replayed.extend(map(json.loads,gzip.decompress(archive).splitlines()))
+    assert len(jobs)==len(replayed)==count
+    assert [(j["seed"],j["strategy"]) for j in jobs]==[(j["seed"],j["strategy"]) for j in replayed]
+    assert sum(r["reason"]=="loss" for r in replayed)==natural
+    assert all(r["determinism"]["matched"] and r["determinism"]["repeat_trace_sha256"]==r["trace_sha256"] for r in replayed)
+    assert read(name+"/TRIAGE.json")["counts"]["natural_clean"]==clean
+
+result = read("v15-regression/RESULT.json")
+blob = (root/"v15-regression/games.jsonl.gz").read_bytes()
+assert sha256(blob).hexdigest()==result["archive_sha256"]
+assert Counter(json.loads(row)["reason"] for row in gzip.decompress(blob).splitlines())=={"loss":665,"unsupported":35,"cap":4}
+assert [r["outcome"] for r in read("v15-regression/CONTINUED_CAPS.json")["cases"]]==["loss"]*4
+fight = read("deep_state/fights/RESULT.json")
+assert fight["totals"]==dict(cases=35,endings=35,frames=213,field_groups=2769,differing_field_groups=0,differences={})
+gremlin = read("deep_state/gremlin_leader/RESULT.json")
+assert len(gremlin["legal"])==17 and [r["damage"] for r in gremlin["target_branches"]]==[9,9,9]
+natural = read("deep_state/gremlin_leader/NATURAL.json")
+assert natural["end"]["done"] and natural["peak"]==23 and natural["independent_replay"] and len(natural["actions"])==303
+print("Verified v15, 500 paired development episodes, Act II targets and the 35 directed Act IV fights.")

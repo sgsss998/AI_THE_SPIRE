@@ -1,0 +1,64 @@
+{
+  "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "elite_order": [
+    "614: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "650: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "658: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "913: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "930: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "998: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "1015: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "1061: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.dropReward()V",
+    "1065: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addPotionToRewards()V"
+  ],
+  "elite_relic_creation": [
+    "38: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.MonsterRoomElite.addRelicToRewards(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)V"
+  ],
+  "choose_card_after_room_drops": [
+    "18: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.rewards:Ljava/util/ArrayList;",
+    "114: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>()V"
+  ],
+  "whetstone_indexed_shuffle": [
+    "41: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+    "51: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.ATTACK:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+    "71: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.miscRng:Lcom/megacrit/cardcrawl/random/Random;",
+    "74: INVOKEVIRTUAL com.megacrit.cardcrawl.random.Random.randomLong()J",
+    "80: INVOKESTATIC java.util.Collections.shuffle(Ljava/util/List;Ljava/util/Random;)V",
+    "109: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+    "188: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+    "199: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V"
+  ],
+  "passive_pickup_methods": {
+    "relics.Pantograph": [
+      "<init>()V",
+      "getUpdatedDescription()Ljava/lang/String;",
+      "atBattleStart()V",
+      "makeCopy()Lcom/megacrit/cardcrawl/relics/AbstractRelic;"
+    ],
+    "relics.SmilingMask": [
+      "<init>()V",
+      "getUpdatedDescription()Ljava/lang/String;",
+      "onEnterRoom(Lcom/megacrit/cardcrawl/rooms/AbstractRoom;)V",
+      "canSpawn()Z",
+      "makeCopy()Lcom/megacrit/cardcrawl/relics/AbstractRelic;"
+    ],
+    "relics.AncientTeaSet": [
+      "<init>()V",
+      "getUpdatedDescription()Ljava/lang/String;",
+      "setDescription(Lcom/megacrit/cardcrawl/characters/AbstractPlayer$PlayerClass;)Ljava/lang/String;",
+      "updateDescription(Lcom/megacrit/cardcrawl/characters/AbstractPlayer$PlayerClass;)V",
+      "atTurnStart()V",
+      "atPreBattle()V",
+      "setCounter(I)V",
+      "onEnterRestRoom()V",
+      "canSpawn()Z",
+      "makeCopy()Lcom/megacrit/cardcrawl/relics/AbstractRelic;"
+    ],
+    "relics.RegalPillow": [
+      "<init>()V",
+      "getUpdatedDescription()Ljava/lang/String;",
+      "makeCopy()Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+      "canSpawn()Z"
+    ]
+  }
+}
