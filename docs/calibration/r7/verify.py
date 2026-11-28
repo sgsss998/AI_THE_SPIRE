@@ -426,3 +426,13 @@ assert scores["counts"]["natural"]==scores["deterministic_matches"]==300 and sco
 assert read("discovery-mix-1000-v46/TRIAGE.json")["counts"]["natural"]==958
 assert read("oracles/V54.json")["candidate_issues"]==0
 print("Verified 687 original inputs across three natural runs, 44 sleep flags, the complete 300-game cohort and the 1,000-game mixed baseline.")
+
+fixed = read("discovery-300-v56/TRIAGE.json")
+assert fixed["counts"] == {"natural":300,"natural_clean":300}
+assert (fixed["deterministic_matches"],fixed["decisions"],fixed["reached_by_act"]["act2"]) == (300,46260,1)
+early = read("timed-v54-regression/RESULT.json")["summary"]
+assert early["outcomes"] == {"loss":691,"unsupported":3,"cap":10}
+extended = read("timed-v54-regression/CONTINUED_CAPS.json")["cases"]
+assert len(extended)==10 and all(row["outcome"]=="loss" and row["new_actions"]>row["old_actions"] for row in extended)
+assert read("oracles/V57.json")["candidate_issues"]==0
+print("Verified all 300 clean development runs and the 10 extended historical episodes.")
