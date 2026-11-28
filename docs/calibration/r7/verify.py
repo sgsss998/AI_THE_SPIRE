@@ -411,3 +411,18 @@ scored=read("discovery-300-v46/TRIAGE.json")
 assert scored["episodes"]==scored["deterministic_matches"]==300
 assert (scored["counts"]["natural"],scored["counts"]["natural_clean"])==(299,258)
 print("Verified the exact 187-input replay, the third original shop counterexample, 151 original escape ticks and 466 hand menus.")
+
+checked=read("native_evidence/RESULT.json")
+assert (checked["inputs"],checked["field_groups"],checked["sleep_phase_samples"])==(687,12616,44)
+assert len(checked["tests_rejected"])==8
+for i,sample in enumerate(checked["samples"],1):
+    name=f"background_native/development/random0{i}/replays/timed-v54/COMPARISON.json"
+    proof=read(name)
+    assert sha256((Path(__file__).parent/name).read_bytes()).hexdigest()==sample["sha256"]
+    assert proof["passing_in_measured_scope"] and proof["naturally_replayed"] and not proof["unbound_or_different"]
+    assert proof["seed"]==sample["seed"] and proof["original_inputs"]==proof["checked_original_inputs"]==sample["inputs"]
+scores=read("discovery-300-timed-v52/TRIAGE.json")
+assert scores["counts"]["natural"]==scores["deterministic_matches"]==300 and scores["counts"]["natural_clean"]==293
+assert read("discovery-mix-1000-v46/TRIAGE.json")["counts"]["natural"]==958
+assert read("oracles/V54.json")["candidate_issues"]==0
+print("Verified 687 original inputs across three natural runs, 44 sleep flags, the complete 300-game cohort and the 1,000-game mixed baseline.")
