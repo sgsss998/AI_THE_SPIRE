@@ -79,6 +79,9 @@ def select(frame, legal, rng, strategy, visits):
         return choose(legal, rng)
     v = frame.state.vector
     if strategy == 'survival':
+        from .policy_confirm import committed_discard
+        if committed_discard(frame):
+            return 172
         scores = {action: survival_score(v, action) for action in legal}
         # A shop can close and reopen with identical holdings. Try an untried
         # alternative when the exact same public position returns on this floor.
@@ -213,9 +216,9 @@ def _run(seed, strategy, cap, runtime, checks):
 
 @lru_cache(maxsize=16)
 def edition_checks(runtime):
-    from .oracles import extended, step_checks
+    from .oracles import extended, physical, step_checks
     width = runtime.interface_signature().metadata()['observation_dimension']
-    return {3122: step_checks, 3127: extended}[width]
+    return {3122: step_checks, 3127: extended, 3152: physical}[width]
 
 
 def trial(seed, strategy, cap=2000, *, runtime=None, verify_repeat=True):

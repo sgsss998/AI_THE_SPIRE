@@ -315,3 +315,19 @@ assert len(combat["cases"])==6 and sum(len(row["actual_branches"]) for row in co
 pick=read("optional_transform_match/RESULT.json")
 assert (pick["games"],pick["decisions"],pick["all_transform_choices"],pick["board_flip_branches"],pick["potion_discard_branches"])==(17,80,156,48,16)
 print("Verified the complete stage-three development route, six combat reproductions and 156 physical transformation samples.")
+
+cohort=read("discovery-replay-v19/TRIAGE.json")
+assert (cohort["episodes"],cohort["decisions"],cohort["deterministic_matches"])==(10000,1378063,10000)
+assert (cohort["counts"]["natural"],cohort["counts"]["natural_clean"],cohort["counts"]["unfinished"])==(8381,2565,1619)
+baseline=read("discovery-replay-v19/RESULT.json")
+for shard,digest in baseline["shards"].items():
+    assert sha256((root/"discovery-replay-v19"/shard).read_bytes()).hexdigest()==digest
+old_jobs=read("discovery-replay-v19/manifest.json")["jobs"]
+assert len(old_jobs)==len({j["seed"] for j in old_jobs})==10000
+for v,n,c in ((37,296,240),(38,298,255)):
+    t=read(f"discovery-300-v{v}/TRIAGE.json")
+    assert (t["counts"]["natural"],t["counts"]["natural_clean"],t["deterministic_matches"])==(n,c,300)
+keys=read("deep_state/endgame_search/KEYS_PORTFOLIO.json")
+assert (len(keys["actions"]),keys["peak"],keys["end"]["hp"],keys["independent_replay"])==(851,43,53,True)
+assert read("oracles/V39.json")["candidate_issues"]==0
+print("Verified the 10000-game development rerun, all 100 data shards, v38's paired 300 games and the floor 43 route.")
