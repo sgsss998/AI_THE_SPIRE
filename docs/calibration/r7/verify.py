@@ -286,3 +286,19 @@ assert native["passing_in_measured_scope"] and native["paired_inputs"] == bundle
 assert native["field_group_checks"] == bundle["field_group_checks"] == 2242
 assert read("cursed_tome/RESULT.json")["retail_draw_cases"] == 240
 print("Verified the first 704/704 natural fixed routes, the newer policy-cohort stops, the portable native recording, and 240 original Cursed Tome draws.")
+
+dome = read("dome/RESULT.json")
+assert dome["interface"]["observation_dimension"]==3173 and dome["interface"]["actions"]==193
+assert dome["old_equal"] and dome["same_legal_actions"] and dome["moved_slots"]==[3169]
+assert dome["selected_action"]==170 and dome["hp_before"]==59 and dome["hp_after"]==[49,59]
+assert dome["source"]==sha256((root/"dome/ORIGINAL.json").read_bytes()).hexdigest()
+assert read("dome/ORIGINAL.json")["native_move_counts"]=={"1":30,"4":70}
+assert dome["zeroed_move_detected"] and read("oracles/hidden-enemy-moves.json")["candidate_issues"]==0
+powers=read("ordinary_followup/TARGETS.json")
+assert len(powers["battles"])==6 and sum(len(b["branches"]) for b in powers["battles"])==25
+assert len({r["seed"] for r in powers["opening_leave"]})==14
+rerun=read("background_native/R4_SUMMARY.json")
+assert rerun["strict_wire"]["matched_prefix"]==9 and rerun["strict_wire"]["first_substantive_difference_step"]==10
+effects=rerun["effect_replay"]
+assert (effects["historical_requests"],effects["private_inputs"],effects["field_group_checks"],effects["raw_after_observations_without_differences"],effects["substantive_after_observations_matching"])==(339,341,6106,337,339)
+print("Verified the hidden enemy move counterexample, 100 original rolls, 25 restored combat actions and the 339-input original-game replay.")

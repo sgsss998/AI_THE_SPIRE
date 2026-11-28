@@ -105,6 +105,8 @@ def rewards(candidate):
         from . import physical as checks
     elif width==3168:
         from . import stasis as checks
+    elif width==3173:
+        from . import dome as checks
     elif width!=3122:
         raise ValueError(f"No independent reward checks for a state of width {width}")
     audit_frame,audit_transition=checks.audit_frame,checks.audit_transition

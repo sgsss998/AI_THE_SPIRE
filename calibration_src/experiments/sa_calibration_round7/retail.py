@@ -76,6 +76,11 @@ def make_comparator(sig):
                     row=frame.state.vector[offset:offset+8]
                     if any(row) and (j>=len(monsters) or monsters[j]["id"]!="BronzeOrb"):
                         diffs[f"stasis_outside_orb_{j}"]=dict(model=row,original=None)
+            if sig["observation_dimension"] >= 3173:
+                dome = any(r["id"]=="Runic Dome" for r in game.get("relics",[]))
+                moves = frame.state.vector[3168:3173]
+                if (not dome or not game.get("combat_state")) and any(moves):
+                    diffs["pending_moves_outside_runic_dome_battle"]=dict(model=moves,original=[0]*5)
         if diffs.get("next_x")=={"model":[0],"original":[]} and shop.boss_entry(frame,engine,snap):
             del diffs["next_x"]
         cards = shop.combat_card_offer(frame,engine,snap)
