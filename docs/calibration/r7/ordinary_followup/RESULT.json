@@ -1,0 +1,4353 @@
+{
+  "development_games": 35,
+  "pages": 196,
+  "checked": 188,
+  "by_kind": {
+    "ordinary_death_other_actions_unverified": 162,
+    "poison_death_other_actions_unverified": 34
+  },
+  "new_inputs": {
+    "card": {
+      "seed": 333509678583697805,
+      "index": 160,
+      "action": 1,
+      "before": [
+        10.0,
+        66.0,
+        182.0,
+        8.0,
+        1.0,
+        20.0
+      ],
+      "after": [
+        10.0,
+        66.0,
+        182.0,
+        8.0,
+        1.0,
+        20.0
+      ],
+      "destination": "DELEGATED"
+    },
+    "targeted_card": {
+      "seed": 333509678583697805,
+      "index": 160,
+      "action": 13,
+      "before": [
+        10.0,
+        66.0,
+        182.0,
+        8.0,
+        1.0,
+        20.0
+      ],
+      "after": [
+        10.0,
+        66.0,
+        182.0,
+        8.0,
+        1.0,
+        20.0
+      ],
+      "destination": "DELEGATED"
+    },
+    "discard": {
+      "seed": 333509678583697805,
+      "index": 160,
+      "action": 105,
+      "before": [
+        10.0,
+        66.0,
+        182.0,
+        8.0,
+        1.0,
+        20.0
+      ],
+      "after": [
+        10.0,
+        66.0,
+        182.0,
+        8.0,
+        1.0,
+        20.0
+      ],
+      "destination": "DELEGATED"
+    },
+    "potion": {
+      "seed": 3326754625416354828,
+      "index": 119,
+      "action": 70,
+      "before": [
+        13.0,
+        66.0,
+        55.0,
+        5.0,
+        1.0,
+        20.0
+      ],
+      "after": [
+        13.0,
+        66.0,
+        55.0,
+        5.0,
+        1.0,
+        20.0
+      ],
+      "destination": "COMBAT_REWARD"
+    }
+  },
+  "original": [
+    {
+      "seed": 10,
+      "victim": 0,
+      "action": 20,
+      "command": "play 1 1",
+      "before": {
+        "sequence": 18,
+        "sha256": "54ae2324213a25dc7f5f2094bf713f7d07972066ff0f05c8373a34b6bdeef2ff",
+        "combatants": [
+          [
+            "fuzzylousedefensive",
+            0,
+            12,
+            0
+          ],
+          [
+            "fuzzylousenormal",
+            4,
+            13,
+            0
+          ]
+        ],
+        "offered": [
+          2,
+          3,
+          20,
+          21,
+          170
+        ],
+        "native_actions": [
+          2,
+          3,
+          20,
+          21,
+          170
+        ],
+        "complete_native_action_set": true,
+        "native_capture_sha256": "a9283001c277e42ac0e1472747a00ffce1ba163188ec8f07e42cf4e1d9e9c612"
+      },
+      "after": {
+        "sequence": 19,
+        "sha256": "805e18181baadaa62fe774487d73da94f46d35753bf89d26305aca017d8fa03e",
+        "page": "COMBAT_REWARD",
+        "player_hp": 50
+      },
+      "source_hashes": {
+        "native_runtime/compact_fixture_ordinary_green_001/native_oracle/native_1795028225890_19126174118708/native_oracle.jsonl": "1d078e7d194f65fddf6756feee27ead1b42ca514545a986bd2f84947becccfea",
+        "native_runtime/compact_fixture_ordinary_green_001/bridge/sessions/044a359a-83ac-4be5-b4a0-1ca6688caaed/attempts.jsonl": "db6fa83adc00b98a0828863b54ddf35c19131fa34f52869b4aa99619d46451fd",
+        "native_runtime/compact_fixture_ordinary_green_001/bridge/sessions/044a359a-83ac-4be5-b4a0-1ca6688caaed/raw.jsonl": "0858ee294ba9c2fa615155627dbf133cf7b22cbd4b63df778b51b8f01d5de0bd",
+        "native_runtime/compact_fixture_ordinary_green_001/fixture_control/header.json": "c812f7f3e2f659374baaa27523c1e54190f365b481479e53fe3b259c38b1bfd1",
+        "native_runtime/compact_fixture_ordinary_green_001/fixture_control/actions.jsonl": "16c1613bfa9b86817f0a5d8a52cdee8846634f17b6fd0817ba08c812cf1712c7",
+        "native_runtime/compact_fixture_ordinary_green_001/fixture_control/outcome.json": "dcd3793e8074b871a859c48513a2d806fab15980c6db607acbfe12bf329af64a",
+        "native_runtime/compact_fixture_ordinary_green_001/fixture_control/initial_death.json": "422954646e5c174963b9ebc56e0fb8831acbed11eee923f70d80d100e30b4b3b",
+        "native_runtime/compact_fixture_ordinary_green_001/fixture_control/follow.json": "03f7a2268164c111967e5fb1d5ba7e9ad48000a6007fb1d55b92c8bc1c437fda",
+        "native_runtime/compact_fixture_ordinary_green_001/process_exit.json": "1ca3cc56198db2352787eb82a99ff7fd92cf35de72fa15569c703b04d1183371",
+        "native_runtime/compact_fixture_ordinary_green_001/fixture_receipt.json": "af3b803fbf36cb0932baf35f1f6030837738f90e89f6582b044ff02681c7e552"
+      }
+    },
+    {
+      "seed": 18,
+      "victim": 0,
+      "action": 21,
+      "command": "play 2 1",
+      "before": {
+        "sequence": 22,
+        "sha256": "82737518bb23f16d0e1f7cf175df486b8bac94f9e4cb4df1b7363d55337e9687",
+        "combatants": [
+          [
+            "spikeslimes",
+            0,
+            15,
+            0
+          ],
+          [
+            "acidslimem",
+            20,
+            32,
+            0
+          ]
+        ],
+        "offered": [
+          0,
+          3,
+          21,
+          22,
+          170
+        ],
+        "native_actions": [
+          0,
+          3,
+          21,
+          22,
+          170
+        ],
+        "complete_native_action_set": true,
+        "native_capture_sha256": "0a4cdb91b3925de75909e252abd8a5d05af87f5572e74f127bf77a50bb7d8533"
+      },
+      "after": {
+        "sequence": 23,
+        "sha256": "773aaac8a73930359fd1b0833dec53fea506e0c7eb6307f36f58fed44c40cb9e",
+        "page": "DELEGATED",
+        "player_hp": 44
+      },
+      "source_hashes": {
+        "native_runtime/compact_fixture_ordinary_spike_002/native_oracle/native_1795028700950_19601230439000/native_oracle.jsonl": "f90caf81b77ef886c534bd61718272844069c67b38ac64dc7c84d859186822f5",
+        "native_runtime/compact_fixture_ordinary_spike_002/bridge/sessions/b4ed4abe-72f0-453a-9f48-b9fc781e75ce/attempts.jsonl": "1f95a30d6037a99b9dfc51b07ca13e3c9394cbbe45c48470de718f7344e4ebea",
+        "native_runtime/compact_fixture_ordinary_spike_002/bridge/sessions/b4ed4abe-72f0-453a-9f48-b9fc781e75ce/raw.jsonl": "208b185bb44d55345e83d4deeb472a84dfc7fc31304f93375809346f70d89872",
+        "native_runtime/compact_fixture_ordinary_spike_002/fixture_control/header.json": "f30c05a48e5e396d287a518905087bedd96729faafaaf7bddd07cf27db0e4951",
+        "native_runtime/compact_fixture_ordinary_spike_002/fixture_control/actions.jsonl": "32ad6365c777afc9488c535c52cc8afa0cf81b24df0341dd591d7f8ea133001f",
+        "native_runtime/compact_fixture_ordinary_spike_002/fixture_control/outcome.json": "8040207f91b8fd3011c6782923271fb37a10bd57ac25d3dec7a47b580057c764",
+        "native_runtime/compact_fixture_ordinary_spike_002/fixture_control/initial_death.json": "c09cb789c11fae148a43f092a4aa37a4d701f61806e38c7d9f9f4d8e1e83ea5a",
+        "native_runtime/compact_fixture_ordinary_spike_002/fixture_control/follow.json": "6c486491dc2d539f14b5c749a92037f3603c0b48e9975408ba890a2c71ac1773",
+        "native_runtime/compact_fixture_ordinary_spike_002/process_exit.json": "c66e892e47c8df7324cc2b778c85710ff40d05a9f1b8da8a26ebb4157d25098f",
+        "native_runtime/compact_fixture_ordinary_spike_002/fixture_receipt.json": "cc4a1f64cafd99b6f7d81eaaa94066774b4e97e67d9b2501f804d536a7870cba"
+      }
+    },
+    {
+      "seed": 19,
+      "victim": 1,
+      "action": 170,
+      "command": "end",
+      "before": {
+        "sequence": 17,
+        "sha256": "7697832a4e748b0c71564e7882ca6c816cd77e7e302386145c44cef1ffc29b04",
+        "combatants": [
+          [
+            "fuzzylousedefensive",
+            10,
+            16,
+            0
+          ],
+          [
+            "fuzzylousenormal",
+            0,
+            13,
+            0
+          ]
+        ],
+        "offered": [
+          11,
+          170
+        ],
+        "native_actions": [
+          11,
+          170
+        ],
+        "complete_native_action_set": true,
+        "native_capture_sha256": "f31266e94c98f8b8619c8aa455140fc505d1733f7d4fc8359f179c628e0263f8"
+      },
+      "after": {
+        "sequence": 18,
+        "sha256": "55a7c760035bdee758d98c6fc7031005ab9401dc2b210ec906a9249c54b677d4",
+        "page": "DELEGATED",
+        "player_hp": 44
+      },
+      "source_hashes": {
+        "native_runtime/compact_fixture_ordinary_spike_001/native_oracle/native_1795028587094_19487375107208/native_oracle.jsonl": "dccb94220bd6cd918a591d14bbee99ab30b8646eb401e26bb252181f6c930359",
+        "native_runtime/compact_fixture_ordinary_spike_001/bridge/sessions/0bc02c46-f635-4777-b6d6-a12e6b04586b/attempts.jsonl": "10b20c706a1b8572c79a355d575128cca209edd209cda6420cc14f257daf345f",
+        "native_runtime/compact_fixture_ordinary_spike_001/bridge/sessions/0bc02c46-f635-4777-b6d6-a12e6b04586b/raw.jsonl": "29c4dddec7287690cdeda1a0fd6cb0af990d9e776c7cc3ed3bf50bc34076f0c0",
+        "native_runtime/compact_fixture_ordinary_spike_001/fixture_control/header.json": "36c4ad759d3c24bf0a726574cd2a4c60a2bb39528d0a266b405e179a1d50c7f2",
+        "native_runtime/compact_fixture_ordinary_spike_001/fixture_control/actions.jsonl": "0aed2da35a88d1100f99737787529a3a972d382ac0ecac231606af6e51a20717",
+        "native_runtime/compact_fixture_ordinary_spike_001/fixture_control/outcome.json": "e279cac308fb28e025620bc43d48ecd4a227763eec9d5d552d575ba841d6badd",
+        "native_runtime/compact_fixture_ordinary_spike_001/fixture_control/initial_death.json": "7fda1a12a47018e2b29ee81b0623c1b13e08400958f9abe499bf6c0eeea5ff7e",
+        "native_runtime/compact_fixture_ordinary_spike_001/fixture_control/follow.json": "34ebb6aab86ab8e7694ed5acd9ab62c42bed76b765fa3c33085314ac03f7e733",
+        "native_runtime/compact_fixture_ordinary_spike_001/process_exit.json": "67e2e81bbf8ba4536602a2ffed0f895a4cace930fff88e7ab2bf49dc0238d3aa",
+        "native_runtime/compact_fixture_ordinary_spike_001/fixture_receipt.json": "86a65a017672405d8d784794a759e034965dfc65b16c4edbed5cd2f87484a3f3"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "seed": 333509678583697805,
+      "turns": [
+        {
+          "index": 160,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            10,
+            12,
+            20,
+            22,
+            170
+          ],
+          "now": [
+            1,
+            10,
+            12,
+            13,
+            20,
+            22,
+            23,
+            105,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 200
+    },
+    {
+      "seed": 7701612588646641355,
+      "turns": [
+        {
+          "index": 112,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 113,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            13,
+            14,
+            33,
+            34,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            13,
+            14,
+            33,
+            34,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 114,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            13,
+            33,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            13,
+            33,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 115,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 116,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            13,
+            14,
+            33,
+            34,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            11,
+            13,
+            14,
+            31,
+            33,
+            34,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 127
+    },
+    {
+      "seed": 8364314038295134292,
+      "turns": [
+        {
+          "index": 145,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            1,
+            2,
+            10,
+            20,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            3,
+            10,
+            20,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 146,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            1,
+            10,
+            20,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            10,
+            20,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 147,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 148,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            2,
+            3,
+            11,
+            14,
+            21,
+            24,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            3,
+            11,
+            14,
+            21,
+            24,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 149,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            1,
+            2,
+            13,
+            23,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            13,
+            23,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 150,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1,
+            2
+          ],
+          "earlier": [
+            1,
+            2,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            170
+          ],
+          "complete": false
+        },
+        {
+          "index": 151,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1,
+            2
+          ],
+          "earlier": [
+            1,
+            170
+          ],
+          "now": [
+            1,
+            170
+          ],
+          "complete": false
+        },
+        {
+          "index": 153,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1,
+            2
+          ],
+          "earlier": [
+            0,
+            4,
+            13,
+            170
+          ],
+          "now": [
+            0,
+            4,
+            13,
+            170
+          ],
+          "complete": false
+        },
+        {
+          "index": 154,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1,
+            2
+          ],
+          "earlier": [
+            0,
+            3,
+            170
+          ],
+          "now": [
+            0,
+            3,
+            170
+          ],
+          "complete": false
+        }
+      ],
+      "inputs_replayed": 233
+    },
+    {
+      "seed": 7605277700756039606,
+      "turns": [
+        {
+          "index": 147,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            13,
+            170
+          ],
+          "now": [
+            2,
+            10,
+            13,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 148,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            2,
+            10,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 149,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            10,
+            170
+          ],
+          "now": [
+            2,
+            3,
+            4,
+            10,
+            11,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 150,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            1,
+            2,
+            3,
+            10,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 151,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            10,
+            13,
+            170
+          ],
+          "now": [
+            2,
+            4,
+            10,
+            11,
+            13,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 152,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            12,
+            170
+          ],
+          "now": [
+            1,
+            3,
+            10,
+            12,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 153,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            1,
+            2,
+            10,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 154,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            14,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            3,
+            14,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 190,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            13,
+            23,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            13,
+            23,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 191,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 192,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            11,
+            21,
+            170
+          ],
+          "now": [
+            3,
+            4,
+            10,
+            11,
+            20,
+            21,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 304
+    },
+    {
+      "seed": 935305343503984702,
+      "turns": [
+        {
+          "index": 106,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 107,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            12,
+            13,
+            14,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            12,
+            13,
+            14,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 108,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            12,
+            13,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            12,
+            13,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 109,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            12,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            12,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 110,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 111,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            10,
+            170
+          ],
+          "now": [
+            1,
+            3,
+            4,
+            10,
+            12,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 112,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            2,
+            3,
+            11,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 113,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            12,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            3,
+            4,
+            12,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 114,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            3,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 115,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            11,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            3,
+            4,
+            11,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 116,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            3,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 117
+    },
+    {
+      "seed": 4786791318742411217,
+      "turns": [
+        {
+          "index": 202,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            3,
+            21,
+            24,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 203,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            23,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 204,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            3,
+            4,
+            22,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 205,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            22,
+            23,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            22,
+            23,
+            24,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 206,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            22,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            22,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 207,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 232
+    },
+    {
+      "seed": 8842358317831172478,
+      "turns": [
+        {
+          "index": 23,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            20,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 24,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 25,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            22,
+            170
+          ],
+          "now": [
+            1,
+            3,
+            4,
+            20,
+            22,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 26,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            3,
+            21,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 128
+    },
+    {
+      "seed": 3665937048039557694,
+      "turns": [
+        {
+          "index": 63,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            10,
+            12,
+            170
+          ],
+          "now": [
+            1,
+            3,
+            10,
+            12,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 64,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            10,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            10,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 101
+    },
+    {
+      "seed": 2856971783406888876,
+      "turns": [
+        {
+          "index": 105,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            2,
+            11,
+            21,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 148
+    },
+    {
+      "seed": 3922999511858409114,
+      "turns": [
+        {
+          "index": 92,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            4
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 93
+    },
+    {
+      "seed": 3326754625416354828,
+      "turns": [
+        {
+          "index": 119,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            70,
+            105,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 120,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            24,
+            30,
+            34,
+            170
+          ],
+          "now": [
+            2,
+            3,
+            20,
+            21,
+            24,
+            30,
+            31,
+            34,
+            70,
+            105,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 121,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            23,
+            33,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            20,
+            23,
+            30,
+            33,
+            70,
+            105,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 122,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            1,
+            2,
+            20,
+            30,
+            70,
+            105,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 123
+    },
+    {
+      "seed": 1858623748623033300,
+      "turns": [
+        {
+          "index": 107,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            2,
+            3,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 108,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            22,
+            23,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            4,
+            22,
+            23,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 109,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            22,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            3,
+            22,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 110,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 111,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            22,
+            170
+          ],
+          "now": [
+            3,
+            4,
+            20,
+            21,
+            22,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 112,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            170
+          ],
+          "now": [
+            2,
+            3,
+            20,
+            21,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 113,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            1,
+            2,
+            20,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 114,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            170
+          ],
+          "now": [
+            3,
+            20,
+            21,
+            22,
+            24,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 115,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            2,
+            20,
+            21,
+            23,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 176
+    },
+    {
+      "seed": 8330634950964195975,
+      "turns": [
+        {
+          "index": 102,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            12,
+            32,
+            42,
+            52,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            3,
+            12,
+            32,
+            42,
+            52,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 103,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 104,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            12,
+            13,
+            32,
+            33,
+            42,
+            43,
+            52,
+            53,
+            170
+          ],
+          "now": [
+            0,
+            11,
+            12,
+            13,
+            31,
+            32,
+            33,
+            41,
+            42,
+            43,
+            51,
+            52,
+            53,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 105,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            12,
+            32,
+            42,
+            52,
+            170
+          ],
+          "now": [
+            0,
+            11,
+            12,
+            31,
+            32,
+            41,
+            42,
+            51,
+            52,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 147,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            23,
+            30,
+            33,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            20,
+            23,
+            30,
+            33,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 148,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            30,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            20,
+            30,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 196
+    },
+    {
+      "seed": 5888745535292386022,
+      "turns": [
+        {
+          "index": 255,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 256,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            12,
+            13,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            4,
+            12,
+            13,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 257,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            12,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            3,
+            12,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 258,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 259
+    },
+    {
+      "seed": 8292781038578945733,
+      "turns": [
+        {
+          "index": 176,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            11,
+            21,
+            170
+          ],
+          "now": [
+            2,
+            3,
+            10,
+            11,
+            20,
+            21,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 177,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            1,
+            2,
+            10,
+            20,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 178,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            14,
+            24,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            13,
+            14,
+            23,
+            24,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 179,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            13,
+            23,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 180
+    },
+    {
+      "seed": 3535945554764495046,
+      "turns": [
+        {
+          "index": 109,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            2,
+            13,
+            33,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 110,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            11,
+            12,
+            31,
+            32,
+            170
+          ],
+          "now": [
+            0,
+            3,
+            4,
+            11,
+            12,
+            31,
+            32,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 111,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            11,
+            31,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            3,
+            11,
+            31,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 112,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 160
+    },
+    {
+      "seed": 2513273919975621073,
+      "turns": [
+        {
+          "index": 122,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            23,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            21,
+            23,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 123,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            2,
+            21,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 124,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            22,
+            170
+          ],
+          "now": [
+            1,
+            20,
+            22,
+            24,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 125,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            170
+          ],
+          "now": [
+            0,
+            21,
+            23,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 126,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            22,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 127,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            23,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            4,
+            23,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 128,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            3,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 129,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            23,
+            24,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            21,
+            23,
+            24,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 145
+    },
+    {
+      "seed": 5663850945332881782,
+      "turns": [
+        {
+          "index": 161,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            2,
+            23,
+            33,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            23,
+            33,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 162,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            22,
+            32,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            22,
+            32,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 163,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 164,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            2,
+            3,
+            4,
+            20,
+            21,
+            30,
+            31,
+            170
+          ],
+          "now": [
+            2,
+            3,
+            4,
+            20,
+            21,
+            30,
+            31,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 165,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            1,
+            2,
+            3,
+            20,
+            30,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            3,
+            20,
+            30,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 174,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0,
+            1
+          ],
+          "earlier": [
+            0,
+            1,
+            34,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            34,
+            170
+          ],
+          "complete": false
+        },
+        {
+          "index": 175,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0,
+            1
+          ],
+          "earlier": [
+            0,
+            1,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            170
+          ],
+          "complete": false
+        },
+        {
+          "index": 176,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0,
+            1
+          ],
+          "earlier": [
+            0,
+            170
+          ],
+          "now": [
+            0,
+            170
+          ],
+          "complete": false
+        }
+      ],
+      "inputs_replayed": 397
+    },
+    {
+      "seed": 5369529422327208132,
+      "turns": [
+        {
+          "index": 111,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 112,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            22,
+            23,
+            170
+          ],
+          "now": [
+            0,
+            21,
+            22,
+            23,
+            24,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 113,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            22,
+            170
+          ],
+          "now": [
+            0,
+            21,
+            22,
+            23,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 114,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            170
+          ],
+          "now": [
+            0,
+            21,
+            22,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 115,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            21,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 116,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            3,
+            24,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 117,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            24,
+            170
+          ],
+          "now": [
+            1,
+            3,
+            20,
+            22,
+            24,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 118,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            170
+          ],
+          "now": [
+            1,
+            3,
+            20,
+            22,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 119,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            2,
+            21,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 249
+    },
+    {
+      "seed": 4152178781724387578,
+      "turns": [
+        {
+          "index": 92,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            10,
+            20,
+            170
+          ],
+          "now": [
+            1,
+            10,
+            20,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 93,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 94,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            12,
+            22,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            4,
+            12,
+            13,
+            22,
+            23,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 95,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            3,
+            12,
+            22,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 96,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            2
+          ],
+          "earlier": [
+            10,
+            13,
+            14,
+            20,
+            23,
+            24,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            10,
+            13,
+            14,
+            20,
+            23,
+            24,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 131
+    },
+    {
+      "seed": 5186900250428908628,
+      "turns": [
+        {
+          "index": 155,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            10,
+            30,
+            170
+          ],
+          "now": [
+            10,
+            11,
+            12,
+            13,
+            30,
+            31,
+            32,
+            33,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 156,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            10,
+            11,
+            12,
+            30,
+            31,
+            32,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 157,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            11,
+            31,
+            170
+          ],
+          "now": [
+            2,
+            3,
+            10,
+            11,
+            30,
+            31,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 170
+    },
+    {
+      "seed": 5083127170613405639,
+      "turns": [
+        {
+          "index": 44,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            21,
+            23,
+            170
+          ],
+          "now": [
+            2,
+            4,
+            20,
+            21,
+            23,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 181
+    },
+    {
+      "seed": 7617971934671351714,
+      "turns": [
+        {
+          "index": 38,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            10,
+            11,
+            13,
+            170
+          ],
+          "now": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 39,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            10,
+            12,
+            170
+          ],
+          "now": [
+            10,
+            11,
+            12,
+            13,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 40,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            11,
+            170
+          ],
+          "now": [
+            10,
+            11,
+            12,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 41,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 42,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            14,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            12,
+            14,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 43,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            12,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 44,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            14,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            3,
+            14,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 45,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            3,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 46,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            13,
+            14,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            13,
+            14,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 107
+    },
+    {
+      "seed": 6455610705564407834,
+      "turns": [
+        {
+          "index": 123,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            1,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 124,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            11,
+            13,
+            14,
+            31,
+            33,
+            34,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            11,
+            13,
+            14,
+            31,
+            33,
+            34,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 125,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            11,
+            13,
+            31,
+            33,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            11,
+            13,
+            31,
+            33,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 126,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            11,
+            31,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            11,
+            31,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 127,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 128,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            12,
+            32,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            3,
+            4,
+            12,
+            32,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 129,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            3,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 130
+    },
+    {
+      "seed": 6872845869093628002,
+      "turns": [
+        {
+          "index": 112,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            2,
+            3,
+            20,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 113,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            2,
+            3,
+            21,
+            24,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 114,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            24,
+            170
+          ],
+          "now": [
+            3,
+            20,
+            21,
+            22,
+            24,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 115,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            23,
+            170
+          ],
+          "now": [
+            2,
+            20,
+            21,
+            23,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 116,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            2,
+            20,
+            21,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 117,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            1,
+            2,
+            3,
+            4,
+            20,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 118
+    },
+    {
+      "seed": 5288389268349711874,
+      "turns": [
+        {
+          "index": 116,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            2,
+            3,
+            11,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 117,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            12,
+            13,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            4,
+            12,
+            13,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 118,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            12,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            3,
+            12,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 119,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 120,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            11,
+            12,
+            170
+          ],
+          "now": [
+            0,
+            3,
+            4,
+            11,
+            12,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 121,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            11,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            3,
+            11,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 122,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 123,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            10,
+            12,
+            14,
+            170
+          ],
+          "now": [
+            1,
+            10,
+            12,
+            13,
+            14,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 124,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            10,
+            12,
+            170
+          ],
+          "now": [
+            1,
+            10,
+            12,
+            13,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 125,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            10,
+            170
+          ],
+          "now": [
+            1,
+            10,
+            12,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 126,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            11,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 127,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 128
+    },
+    {
+      "seed": 2505569984786622249,
+      "turns": [
+        {
+          "index": 98,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            12,
+            32,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            12,
+            32,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 169
+    },
+    {
+      "seed": 5487327273897296594,
+      "turns": [
+        {
+          "index": 123,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            170
+          ],
+          "now": [
+            20,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 124,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 125,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            23,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            21,
+            23,
+            24,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 126,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            21,
+            23,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 127,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            22,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 135
+    },
+    {
+      "seed": 9212526894613394180,
+      "turns": [
+        {
+          "index": 199,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            10,
+            11,
+            13,
+            30,
+            31,
+            33,
+            170
+          ],
+          "now": [
+            10,
+            11,
+            12,
+            13,
+            30,
+            31,
+            32,
+            33,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 200,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            1
+          ],
+          "earlier": [
+            10,
+            12,
+            30,
+            32,
+            170
+          ],
+          "now": [
+            10,
+            11,
+            12,
+            30,
+            31,
+            32,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 231
+    },
+    {
+      "seed": 1427416384908254061,
+      "turns": [
+        {
+          "index": 90,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            22,
+            32,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            22,
+            32,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 91,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 92,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            30,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            3,
+            4,
+            20,
+            30,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 93,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            3,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 94,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            24,
+            34,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            23,
+            24,
+            33,
+            34,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 132
+    },
+    {
+      "seed": 8037862184269626666,
+      "turns": [
+        {
+          "index": 84,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            2,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 85,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            5,
+            21,
+            22,
+            23,
+            24,
+            31,
+            32,
+            33,
+            34,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 86,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            3,
+            4,
+            21,
+            22,
+            31,
+            32,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 87
+    },
+    {
+      "seed": 3181709894485909842,
+      "turns": [
+        {
+          "index": 56,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            23,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            20,
+            23,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 57,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            170
+          ],
+          "now": [
+            1,
+            20,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 58,
+          "kind": "poison_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 59
+    },
+    {
+      "seed": 6333101335330905567,
+      "turns": [
+        {
+          "index": 133,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 134,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            2,
+            4,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            3,
+            4,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 135,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            2,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            3,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 136,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            1,
+            2,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 137,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            1,
+            20,
+            22,
+            23,
+            30,
+            32,
+            33,
+            170
+          ],
+          "now": [
+            1,
+            20,
+            22,
+            23,
+            24,
+            30,
+            32,
+            33,
+            34,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 138,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            21,
+            22,
+            30,
+            31,
+            32,
+            170
+          ],
+          "now": [
+            20,
+            21,
+            22,
+            23,
+            30,
+            31,
+            32,
+            33,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 139,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            21,
+            30,
+            31,
+            170
+          ],
+          "now": [
+            20,
+            21,
+            22,
+            30,
+            31,
+            32,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 140,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            30,
+            170
+          ],
+          "now": [
+            20,
+            21,
+            30,
+            31,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 141,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 142,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            0,
+            3,
+            4,
+            21,
+            22,
+            31,
+            32,
+            170
+          ],
+          "now": [
+            0,
+            3,
+            4,
+            21,
+            22,
+            31,
+            32,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 143,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            2,
+            3,
+            20,
+            21,
+            30,
+            31,
+            170
+          ],
+          "now": [
+            2,
+            3,
+            20,
+            21,
+            30,
+            31,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 144,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            1,
+            2,
+            20,
+            30,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            20,
+            30,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 145,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            0,
+            1,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 146,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 147,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            0,
+            23,
+            24,
+            33,
+            34,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            22,
+            23,
+            24,
+            32,
+            33,
+            34,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 148,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0,
+            2
+          ],
+          "earlier": [
+            0,
+            23,
+            170
+          ],
+          "now": [
+            0,
+            23,
+            170
+          ],
+          "complete": false
+        }
+      ],
+      "inputs_replayed": 160
+    },
+    {
+      "seed": 5093273096088004287,
+      "turns": [
+        {
+          "index": 144,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            3,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 145,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            20,
+            24,
+            170
+          ],
+          "now": [
+            1,
+            2,
+            3,
+            20,
+            24,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 146,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            23,
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            23,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 147,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 148,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            23,
+            170
+          ],
+          "now": [
+            2,
+            4,
+            20,
+            21,
+            23,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 149,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            170
+          ],
+          "now": [
+            2,
+            3,
+            20,
+            21,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 150,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            1,
+            2,
+            20,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 299
+    },
+    {
+      "seed": 7095915667637627021,
+      "turns": [
+        {
+          "index": 128,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            31,
+            170
+          ],
+          "now": [
+            0,
+            2,
+            3,
+            21,
+            31,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 129,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            170
+          ],
+          "now": [
+            0,
+            1,
+            2,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 130,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            22,
+            23,
+            31,
+            32,
+            33,
+            170
+          ],
+          "now": [
+            0,
+            4,
+            21,
+            22,
+            23,
+            31,
+            32,
+            33,
+            170
+          ],
+          "complete": true
+        },
+        {
+          "index": 131,
+          "kind": "ordinary_death_other_actions_unverified",
+          "dead": [
+            0
+          ],
+          "earlier": [
+            21,
+            22,
+            31,
+            32,
+            170
+          ],
+          "now": [
+            0,
+            3,
+            21,
+            22,
+            31,
+            32,
+            170
+          ],
+          "complete": true
+        }
+      ],
+      "inputs_replayed": 134
+    }
+  ]
+}

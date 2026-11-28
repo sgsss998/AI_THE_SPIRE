@@ -265,3 +265,24 @@ assert sum(len(row["routes"]) for row in read("reward_carry/RESULT.json"))==17
 assert sum(len(row["routes"]) for row in read("reward_carry/GREEN.json"))==12
 assert read("oracles/city-claims.json")["candidate_issues"]==0
 print("Verified the 120-step original game, the other game's first input discrepancy, development cohorts and individual Bonfire sacrifices.")
+
+v30 = read("v30-regression/RESULT.json")
+archive = (root/"v30-regression/games.jsonl.gz").read_bytes()
+assert sha256(archive).hexdigest() == v30["archive_sha256"]
+games = [json.loads(row) for row in gzip.decompress(archive).splitlines()]
+caps = read("v30-regression/CONTINUED_CAPS.json")
+assert caps["original_archive_sha256"] == v30["archive_sha256"]
+assert Counter(g["reason"] for g in games) == {"loss":696, "cap":8}
+assert {g["seed"] for g in games if g["reason"]=="cap"} == {c["seed"] for c in caps["cases"] if c["outcome"]=="loss"}
+assert len({g["seed"] for g in games}) == 704
+assert sum(bool(g["incomplete_action_sets"]) for g in games if g["reason"]=="loss") == 315
+assert read("v32-regression/RESULT.json")["summary"]["outcomes"] == {"loss":694,"cap":8,"unsupported":2}
+counts = read("discovery-300-v32/TRIAGE.json")["counts"]
+assert (counts["natural"],counts["natural_clean"],counts["unfinished"]) == (286,188,14)
+native = read("background_native/ROUNDTRIP_R6.json")
+bundle = read("background_native/PORTABLE_R6.json")
+assert sha256((root/"background_native"/bundle["portable_file"]).read_bytes()).hexdigest() == bundle["portable_sha256"]
+assert native["passing_in_measured_scope"] and native["paired_inputs"] == bundle["paired_inputs"] == 120
+assert native["field_group_checks"] == bundle["field_group_checks"] == 2242
+assert read("cursed_tome/RESULT.json")["retail_draw_cases"] == 240
+print("Verified the first 704/704 natural fixed routes, the newer policy-cohort stops, the portable native recording, and 240 original Cursed Tome draws.")

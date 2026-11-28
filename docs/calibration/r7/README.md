@@ -126,3 +126,9 @@
 固定 704 局，第十一版有 625 局自然结束，第十三版有 637 局自然结束、64 局中途无可用动作、3 局到 300 步；这 3 局继续后均自然阵亡。637 局中有 433 局经过选项完整性待核的界面。[第十一版](physical-rewards-regression/RESULT.json) · [第十三版](physical-board-and-facing-regression/RESULT.json) · [延长后的结局](physical-board-and-facing-regression/CONTINUED_CAPS.json)
 
 把旧 200 个试跑种子交给第十版，三种打法共得到 122 局自然阵亡，45 局全程通过现有检查，55 局无动作，23 局达到 2,000 步上限。后 23 局都有一张弃牌已经选好，求生策略不断换选，始终没点「确认」。逐局找到更早的同类决策，改点确认后 23 局全都退出选牌。这是测试打法的错误，修正后须复跑。[分批记录](development-replay-pilot-v10/TRIAGE.json) · [逐局复现](development-replay-pilot-v10/CONFIRM.json)
+
+### 固定 704 局首次全部自然结束
+
+v30 的 696 局在原测试步数内阵亡，另外 8 局从原路径继续，也全都阵亡。696 局里有 315 局曾遇到选项完整性待核的页面。v32 补齐了部分菜单，打法随之改变，原步数内有 694 局阵亡、8 局待延长，另外两局遇到新的事件和奖励停点。三种打法的开发 300 局中，v32 有 286 局阵亡，188 局全程通过现有检查，14 局被挡住。[v30 逐局数据](v30-regression/RESULT.json) · [8 局后续](v30-regression/CONTINUED_CAPS.json) · [v32 固定回归](v32-regression/RESULT.json) · [300 局开发复测](discovery-300-v32/TRIAGE.json)
+
+用此前记录过的种子重新启动原版，从开局录到第 6 层阵亡，再由模拟器独立重放。同样的 120 次输入覆盖 2,242 组逐步比较，所测字段全部一致。可下载录制包重新核验。另用原版单独检查诅咒之书的 240 组抽取，覆盖已持有不同书籍和不同随机数位置。[逐步结果](background_native/ROUNDTRIP_R6.json) · [真机录制包](background_native/roundtrip-r6-portable.tar.gz) · [诅咒之书](cursed_tome/RESULT.json)

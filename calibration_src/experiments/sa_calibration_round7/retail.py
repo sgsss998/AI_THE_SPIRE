@@ -52,16 +52,7 @@ def inspect(frame, engine, row):
                 declared_complete=frame.policy_mask is not None, selected_card_native_clicks=selected_clicks)
 
 
-def run(edition, cohort):
-    module = importlib.import_module(edition)
-    sig = module.interface_signature().metadata()
-    if cohort == "r6-natural":
-        journal, calls, _ = wall.loaded()
-        path = wall.R6/"fresh/ACTIONS.jsonl"
-    else:
-        journal, calls = original_inputs(), invocations.captures()
-        path = R4/"fresh/ACTIONS.jsonl"
-    seed = journal[0]["before"]["raw"]["game_state"]["seed"] % (1 << 64)
+def make_comparator(sig):
     inherited = read(wall.R6/"INTERFACE.json")["state_version"]
     def compare(engine, frame, snap):
         assert frame.state.state_version == sig["state_version"]
@@ -93,6 +84,20 @@ def run(edition, cohort):
             if diffs.get("page")=={"model":9,"original":10}:
                 del diffs["page"]
         return diffs
+    return compare
+
+
+def run(edition, cohort):
+    module = importlib.import_module(edition)
+    sig = module.interface_signature().metadata()
+    if cohort == "r6-natural":
+        journal, calls, _ = wall.loaded()
+        path = wall.R6/"fresh/ACTIONS.jsonl"
+    else:
+        journal, calls = original_inputs(), invocations.captures()
+        path = R4/"fresh/ACTIONS.jsonl"
+    seed = journal[0]["before"]["raw"]["game_state"]["seed"] % (1 << 64)
+    compare = make_comparator(sig)
     result, _ = wall.retail_replay(journal, calls, seed=seed, session_factory=module.make_session,
         engine_factory=module.make_engine, compare_frame=compare, inspect_before=inspect,map_input=original_action)
     counts = Counter()

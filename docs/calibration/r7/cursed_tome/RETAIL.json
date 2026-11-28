@@ -1,0 +1,2064 @@
+{
+  "jar_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "cases": 240,
+  "books": {
+    "Nilry's Codex": 74,
+    "Enchiridion": 72,
+    "Necronomicon": 64,
+    "Circlet": 30
+  },
+  "source": "Original CursedTome.randomBook and Java RNG; capture displayed reward instead of rendering it.",
+  "duplicate_circlet_original_counter": 2,
+  "source_draw": [
+    "0: NEW java.util.ArrayList",
+    "3: DUP",
+    "4: INVOKESPECIAL java.util.ArrayList.<init>()V",
+    "7: ASTORE_1",
+    "8: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+    "11: LDC Necronomicon",
+    "13: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.hasRelic(Ljava/lang/String;)Z",
+    "16: IFNE ->32",
+    "19: ALOAD_1",
+    "20: LDC Necronomicon",
+    "22: INVOKESTATIC com.megacrit.cardcrawl.helpers.RelicLibrary.getRelic(Ljava/lang/String;)Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+    "25: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.makeCopy()Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+    "28: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+    "31: POP",
+    "32: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+    "35: LDC Enchiridion",
+    "37: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.hasRelic(Ljava/lang/String;)Z",
+    "40: IFNE ->56",
+    "43: ALOAD_1",
+    "44: LDC Enchiridion",
+    "46: INVOKESTATIC com.megacrit.cardcrawl.helpers.RelicLibrary.getRelic(Ljava/lang/String;)Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+    "49: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.makeCopy()Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+    "52: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+    "55: POP",
+    "56: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+    "59: LDC Nilry's Codex",
+    "61: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.hasRelic(Ljava/lang/String;)Z",
+    "64: IFNE ->80",
+    "67: ALOAD_1",
+    "68: LDC Nilry's Codex",
+    "70: INVOKESTATIC com.megacrit.cardcrawl.helpers.RelicLibrary.getRelic(Ljava/lang/String;)Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+    "73: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.makeCopy()Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+    "76: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+    "79: POP",
+    "80: ALOAD_1",
+    "81: INVOKEVIRTUAL java.util.ArrayList.size()I",
+    "84: IFNE ->100",
+    "87: ALOAD_1",
+    "88: LDC Circlet",
+    "90: INVOKESTATIC com.megacrit.cardcrawl.helpers.RelicLibrary.getRelic(Ljava/lang/String;)Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+    "93: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.makeCopy()Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+    "96: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+    "99: POP",
+    "100: ALOAD_1",
+    "101: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.miscRng:Lcom/megacrit/cardcrawl/random/Random;",
+    "104: ALOAD_1",
+    "105: INVOKEVIRTUAL java.util.ArrayList.size()I",
+    "108: ICONST_1",
+    "109: ISUB",
+    "110: INVOKEVIRTUAL com.megacrit.cardcrawl.random.Random.random(I)I",
+    "113: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+    "116: CHECKCAST com.megacrit.cardcrawl.relics.AbstractRelic",
+    "119: ASTORE_2",
+    "120: LDC Cursed Tome",
+    "122: LDC Obtained Book",
+    "124: ALOAD_0",
+    "125: GETFIELD com.megacrit.cardcrawl.events.city.CursedTome.damageTaken:I",
+    "128: INVOKESTATIC com.megacrit.cardcrawl.events.city.CursedTome.logMetricTakeDamage(Ljava/lang/String;Ljava/lang/String;I)V",
+    "131: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+    "134: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.rewards:Ljava/util/ArrayList;",
+    "137: INVOKEVIRTUAL java.util.ArrayList.clear()V",
+    "140: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+    "143: ALOAD_2",
+    "144: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addRelicToRewards(Lcom/megacrit/cardcrawl/relics/AbstractRelic;)V",
+    "147: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+    "150: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMPLETE:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+    "153: PUTFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+    "156: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.combatRewardScreen:Lcom/megacrit/cardcrawl/screens/CombatRewardScreen;",
+    "159: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.CombatRewardScreen.open()V",
+    "162: ALOAD_0",
+    "163: GETSTATIC com.megacrit.cardcrawl.events.city.CursedTome$CurScreen.END:Lcom/megacrit/cardcrawl/events/city/CursedTome$CurScreen;",
+    "166: PUTFIELD com.megacrit.cardcrawl.events.city.CursedTome.screen:Lcom/megacrit/cardcrawl/events/city/CursedTome$CurScreen;",
+    "169: RETURN"
+  ],
+  "room_reward_constructor": [
+    "0: ALOAD_0",
+    "1: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.rewards:Ljava/util/ArrayList;",
+    "4: NEW com.megacrit.cardcrawl.rewards.RewardItem",
+    "7: DUP",
+    "8: ALOAD_1",
+    "9: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>(Lcom/megacrit/cardcrawl/relics/AbstractRelic;)V",
+    "12: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+    "15: POP",
+    "16: RETURN"
+  ],
+  "necronomicurse_obtain": [
+    "0: GETSTATIC com.megacrit.cardcrawl.core.CardCrawlGame.sound:Lcom/megacrit/cardcrawl/audio/SoundMaster;",
+    "3: LDC NECRONOMICON",
+    "5: INVOKEVIRTUAL com.megacrit.cardcrawl.audio.SoundMaster.play(Ljava/lang/String;)J",
+    "8: POP2",
+    "9: ALOAD_0",
+    "10: NEW java.lang.StringBuilder",
+    "13: DUP",
+    "14: INVOKESPECIAL java.lang.StringBuilder.<init>()V",
+    "17: ALOAD_0",
+    "18: GETFIELD com.megacrit.cardcrawl.relics.Necronomicon.DESCRIPTIONS:[Ljava/lang/String;",
+    "21: ICONST_0",
+    "22: AALOAD",
+    "23: INVOKEVIRTUAL java.lang.StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+    "26: ICONST_2",
+    "27: INVOKEVIRTUAL java.lang.StringBuilder.append(I)Ljava/lang/StringBuilder;",
+    "30: ALOAD_0",
+    "31: GETFIELD com.megacrit.cardcrawl.relics.Necronomicon.DESCRIPTIONS:[Ljava/lang/String;",
+    "34: ICONST_2",
+    "35: AALOAD",
+    "36: INVOKEVIRTUAL java.lang.StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+    "39: INVOKEVIRTUAL java.lang.StringBuilder.toString()Ljava/lang/String;",
+    "42: PUTFIELD com.megacrit.cardcrawl.relics.Necronomicon.description:Ljava/lang/String;",
+    "45: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.effectList:Ljava/util/ArrayList;",
+    "48: NEW com.megacrit.cardcrawl.vfx.cardManip.ShowCardAndObtainEffect",
+    "51: DUP",
+    "52: NEW com.megacrit.cardcrawl.cards.curses.Necronomicurse",
+    "55: DUP",
+    "56: INVOKESPECIAL com.megacrit.cardcrawl.cards.curses.Necronomicurse.<init>()V",
+    "59: GETSTATIC com.megacrit.cardcrawl.core.Settings.WIDTH:I",
+    "62: I2F",
+    "63: FCONST_2",
+    "64: FDIV",
+    "65: GETSTATIC com.megacrit.cardcrawl.core.Settings.HEIGHT:I",
+    "68: I2F",
+    "69: FCONST_2",
+    "70: FDIV",
+    "71: INVOKESPECIAL com.megacrit.cardcrawl.vfx.cardManip.ShowCardAndObtainEffect.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;FF)V",
+    "74: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+    "77: POP",
+    "78: LDC Necronomicurse",
+    "80: INVOKESTATIC com.megacrit.cardcrawl.unlock.UnlockTracker.markCardAsSeen(Ljava/lang/String;)V",
+    "83: RETURN"
+  ],
+  "rows": [
+    [
+      1,
+      0,
+      0,
+      "Nilry's Codex",
+      1,
+      605
+    ],
+    [
+      1,
+      0,
+      1,
+      "Nilry's Codex",
+      1,
+      605
+    ],
+    [
+      1,
+      0,
+      2,
+      "Nilry's Codex",
+      1,
+      605
+    ],
+    [
+      1,
+      0,
+      3,
+      "Nilry's Codex",
+      1,
+      605
+    ],
+    [
+      1,
+      0,
+      4,
+      "Enchiridion",
+      1,
+      605
+    ],
+    [
+      1,
+      0,
+      5,
+      "Enchiridion",
+      1,
+      605
+    ],
+    [
+      1,
+      0,
+      6,
+      "Necronomicon",
+      1,
+      605
+    ],
+    [
+      1,
+      0,
+      7,
+      "Circlet",
+      1,
+      605
+    ],
+    [
+      1,
+      2,
+      0,
+      "Enchiridion",
+      3,
+      32
+    ],
+    [
+      1,
+      2,
+      1,
+      "Enchiridion",
+      3,
+      32
+    ],
+    [
+      1,
+      2,
+      2,
+      "Necronomicon",
+      3,
+      32
+    ],
+    [
+      1,
+      2,
+      3,
+      "Nilry's Codex",
+      3,
+      32
+    ],
+    [
+      1,
+      2,
+      4,
+      "Necronomicon",
+      3,
+      32
+    ],
+    [
+      1,
+      2,
+      5,
+      "Enchiridion",
+      3,
+      32
+    ],
+    [
+      1,
+      2,
+      6,
+      "Necronomicon",
+      3,
+      32
+    ],
+    [
+      1,
+      2,
+      7,
+      "Circlet",
+      3,
+      32
+    ],
+    [
+      1,
+      7,
+      0,
+      "Enchiridion",
+      8,
+      380
+    ],
+    [
+      1,
+      7,
+      1,
+      "Enchiridion",
+      8,
+      380
+    ],
+    [
+      1,
+      7,
+      2,
+      "Necronomicon",
+      8,
+      380
+    ],
+    [
+      1,
+      7,
+      3,
+      "Nilry's Codex",
+      8,
+      380
+    ],
+    [
+      1,
+      7,
+      4,
+      "Necronomicon",
+      8,
+      380
+    ],
+    [
+      1,
+      7,
+      5,
+      "Enchiridion",
+      8,
+      380
+    ],
+    [
+      1,
+      7,
+      6,
+      "Necronomicon",
+      8,
+      380
+    ],
+    [
+      1,
+      7,
+      7,
+      "Circlet",
+      8,
+      380
+    ],
+    [
+      2,
+      0,
+      0,
+      "Enchiridion",
+      1,
+      45
+    ],
+    [
+      2,
+      0,
+      1,
+      "Nilry's Codex",
+      1,
+      45
+    ],
+    [
+      2,
+      0,
+      2,
+      "Nilry's Codex",
+      1,
+      45
+    ],
+    [
+      2,
+      0,
+      3,
+      "Nilry's Codex",
+      1,
+      45
+    ],
+    [
+      2,
+      0,
+      4,
+      "Enchiridion",
+      1,
+      45
+    ],
+    [
+      2,
+      0,
+      5,
+      "Enchiridion",
+      1,
+      45
+    ],
+    [
+      2,
+      0,
+      6,
+      "Necronomicon",
+      1,
+      45
+    ],
+    [
+      2,
+      0,
+      7,
+      "Circlet",
+      1,
+      45
+    ],
+    [
+      2,
+      2,
+      0,
+      "Enchiridion",
+      3,
+      559
+    ],
+    [
+      2,
+      2,
+      1,
+      "Enchiridion",
+      3,
+      559
+    ],
+    [
+      2,
+      2,
+      2,
+      "Necronomicon",
+      3,
+      559
+    ],
+    [
+      2,
+      2,
+      3,
+      "Nilry's Codex",
+      3,
+      559
+    ],
+    [
+      2,
+      2,
+      4,
+      "Necronomicon",
+      3,
+      559
+    ],
+    [
+      2,
+      2,
+      5,
+      "Enchiridion",
+      3,
+      559
+    ],
+    [
+      2,
+      2,
+      6,
+      "Necronomicon",
+      3,
+      559
+    ],
+    [
+      2,
+      2,
+      7,
+      "Circlet",
+      3,
+      559
+    ],
+    [
+      2,
+      7,
+      0,
+      "Necronomicon",
+      8,
+      397
+    ],
+    [
+      2,
+      7,
+      1,
+      "Enchiridion",
+      8,
+      397
+    ],
+    [
+      2,
+      7,
+      2,
+      "Necronomicon",
+      8,
+      397
+    ],
+    [
+      2,
+      7,
+      3,
+      "Nilry's Codex",
+      8,
+      397
+    ],
+    [
+      2,
+      7,
+      4,
+      "Necronomicon",
+      8,
+      397
+    ],
+    [
+      2,
+      7,
+      5,
+      "Enchiridion",
+      8,
+      397
+    ],
+    [
+      2,
+      7,
+      6,
+      "Necronomicon",
+      8,
+      397
+    ],
+    [
+      2,
+      7,
+      7,
+      "Circlet",
+      8,
+      397
+    ],
+    [
+      3,
+      0,
+      0,
+      "Necronomicon",
+      1,
+      489
+    ],
+    [
+      3,
+      0,
+      1,
+      "Enchiridion",
+      1,
+      489
+    ],
+    [
+      3,
+      0,
+      2,
+      "Necronomicon",
+      1,
+      489
+    ],
+    [
+      3,
+      0,
+      3,
+      "Nilry's Codex",
+      1,
+      489
+    ],
+    [
+      3,
+      0,
+      4,
+      "Necronomicon",
+      1,
+      489
+    ],
+    [
+      3,
+      0,
+      5,
+      "Enchiridion",
+      1,
+      489
+    ],
+    [
+      3,
+      0,
+      6,
+      "Necronomicon",
+      1,
+      489
+    ],
+    [
+      3,
+      0,
+      7,
+      "Circlet",
+      1,
+      489
+    ],
+    [
+      3,
+      2,
+      0,
+      "Enchiridion",
+      3,
+      617
+    ],
+    [
+      3,
+      2,
+      1,
+      "Nilry's Codex",
+      3,
+      617
+    ],
+    [
+      3,
+      2,
+      2,
+      "Nilry's Codex",
+      3,
+      617
+    ],
+    [
+      3,
+      2,
+      3,
+      "Nilry's Codex",
+      3,
+      617
+    ],
+    [
+      3,
+      2,
+      4,
+      "Enchiridion",
+      3,
+      617
+    ],
+    [
+      3,
+      2,
+      5,
+      "Enchiridion",
+      3,
+      617
+    ],
+    [
+      3,
+      2,
+      6,
+      "Necronomicon",
+      3,
+      617
+    ],
+    [
+      3,
+      2,
+      7,
+      "Circlet",
+      3,
+      617
+    ],
+    [
+      3,
+      7,
+      0,
+      "Necronomicon",
+      8,
+      972
+    ],
+    [
+      3,
+      7,
+      1,
+      "Nilry's Codex",
+      8,
+      972
+    ],
+    [
+      3,
+      7,
+      2,
+      "Nilry's Codex",
+      8,
+      972
+    ],
+    [
+      3,
+      7,
+      3,
+      "Nilry's Codex",
+      8,
+      972
+    ],
+    [
+      3,
+      7,
+      4,
+      "Enchiridion",
+      8,
+      972
+    ],
+    [
+      3,
+      7,
+      5,
+      "Enchiridion",
+      8,
+      972
+    ],
+    [
+      3,
+      7,
+      6,
+      "Necronomicon",
+      8,
+      972
+    ],
+    [
+      3,
+      7,
+      7,
+      "Circlet",
+      8,
+      972
+    ],
+    [
+      4,
+      0,
+      0,
+      "Necronomicon",
+      1,
+      633
+    ],
+    [
+      4,
+      0,
+      1,
+      "Nilry's Codex",
+      1,
+      633
+    ],
+    [
+      4,
+      0,
+      2,
+      "Nilry's Codex",
+      1,
+      633
+    ],
+    [
+      4,
+      0,
+      3,
+      "Nilry's Codex",
+      1,
+      633
+    ],
+    [
+      4,
+      0,
+      4,
+      "Enchiridion",
+      1,
+      633
+    ],
+    [
+      4,
+      0,
+      5,
+      "Enchiridion",
+      1,
+      633
+    ],
+    [
+      4,
+      0,
+      6,
+      "Necronomicon",
+      1,
+      633
+    ],
+    [
+      4,
+      0,
+      7,
+      "Circlet",
+      1,
+      633
+    ],
+    [
+      4,
+      2,
+      0,
+      "Enchiridion",
+      3,
+      6
+    ],
+    [
+      4,
+      2,
+      1,
+      "Nilry's Codex",
+      3,
+      6
+    ],
+    [
+      4,
+      2,
+      2,
+      "Nilry's Codex",
+      3,
+      6
+    ],
+    [
+      4,
+      2,
+      3,
+      "Nilry's Codex",
+      3,
+      6
+    ],
+    [
+      4,
+      2,
+      4,
+      "Enchiridion",
+      3,
+      6
+    ],
+    [
+      4,
+      2,
+      5,
+      "Enchiridion",
+      3,
+      6
+    ],
+    [
+      4,
+      2,
+      6,
+      "Necronomicon",
+      3,
+      6
+    ],
+    [
+      4,
+      2,
+      7,
+      "Circlet",
+      3,
+      6
+    ],
+    [
+      4,
+      7,
+      0,
+      "Enchiridion",
+      8,
+      466
+    ],
+    [
+      4,
+      7,
+      1,
+      "Nilry's Codex",
+      8,
+      466
+    ],
+    [
+      4,
+      7,
+      2,
+      "Nilry's Codex",
+      8,
+      466
+    ],
+    [
+      4,
+      7,
+      3,
+      "Nilry's Codex",
+      8,
+      466
+    ],
+    [
+      4,
+      7,
+      4,
+      "Enchiridion",
+      8,
+      466
+    ],
+    [
+      4,
+      7,
+      5,
+      "Enchiridion",
+      8,
+      466
+    ],
+    [
+      4,
+      7,
+      6,
+      "Necronomicon",
+      8,
+      466
+    ],
+    [
+      4,
+      7,
+      7,
+      "Circlet",
+      8,
+      466
+    ],
+    [
+      5,
+      0,
+      0,
+      "Necronomicon",
+      1,
+      227
+    ],
+    [
+      5,
+      0,
+      1,
+      "Enchiridion",
+      1,
+      227
+    ],
+    [
+      5,
+      0,
+      2,
+      "Necronomicon",
+      1,
+      227
+    ],
+    [
+      5,
+      0,
+      3,
+      "Nilry's Codex",
+      1,
+      227
+    ],
+    [
+      5,
+      0,
+      4,
+      "Necronomicon",
+      1,
+      227
+    ],
+    [
+      5,
+      0,
+      5,
+      "Enchiridion",
+      1,
+      227
+    ],
+    [
+      5,
+      0,
+      6,
+      "Necronomicon",
+      1,
+      227
+    ],
+    [
+      5,
+      0,
+      7,
+      "Circlet",
+      1,
+      227
+    ],
+    [
+      5,
+      2,
+      0,
+      "Enchiridion",
+      3,
+      811
+    ],
+    [
+      5,
+      2,
+      1,
+      "Nilry's Codex",
+      3,
+      811
+    ],
+    [
+      5,
+      2,
+      2,
+      "Nilry's Codex",
+      3,
+      811
+    ],
+    [
+      5,
+      2,
+      3,
+      "Nilry's Codex",
+      3,
+      811
+    ],
+    [
+      5,
+      2,
+      4,
+      "Enchiridion",
+      3,
+      811
+    ],
+    [
+      5,
+      2,
+      5,
+      "Enchiridion",
+      3,
+      811
+    ],
+    [
+      5,
+      2,
+      6,
+      "Necronomicon",
+      3,
+      811
+    ],
+    [
+      5,
+      2,
+      7,
+      "Circlet",
+      3,
+      811
+    ],
+    [
+      5,
+      7,
+      0,
+      "Nilry's Codex",
+      8,
+      584
+    ],
+    [
+      5,
+      7,
+      1,
+      "Enchiridion",
+      8,
+      584
+    ],
+    [
+      5,
+      7,
+      2,
+      "Necronomicon",
+      8,
+      584
+    ],
+    [
+      5,
+      7,
+      3,
+      "Nilry's Codex",
+      8,
+      584
+    ],
+    [
+      5,
+      7,
+      4,
+      "Necronomicon",
+      8,
+      584
+    ],
+    [
+      5,
+      7,
+      5,
+      "Enchiridion",
+      8,
+      584
+    ],
+    [
+      5,
+      7,
+      6,
+      "Necronomicon",
+      8,
+      584
+    ],
+    [
+      5,
+      7,
+      7,
+      "Circlet",
+      8,
+      584
+    ],
+    [
+      6,
+      0,
+      0,
+      "Necronomicon",
+      1,
+      317
+    ],
+    [
+      6,
+      0,
+      1,
+      "Enchiridion",
+      1,
+      317
+    ],
+    [
+      6,
+      0,
+      2,
+      "Necronomicon",
+      1,
+      317
+    ],
+    [
+      6,
+      0,
+      3,
+      "Nilry's Codex",
+      1,
+      317
+    ],
+    [
+      6,
+      0,
+      4,
+      "Necronomicon",
+      1,
+      317
+    ],
+    [
+      6,
+      0,
+      5,
+      "Enchiridion",
+      1,
+      317
+    ],
+    [
+      6,
+      0,
+      6,
+      "Necronomicon",
+      1,
+      317
+    ],
+    [
+      6,
+      0,
+      7,
+      "Circlet",
+      1,
+      317
+    ],
+    [
+      6,
+      2,
+      0,
+      "Nilry's Codex",
+      3,
+      623
+    ],
+    [
+      6,
+      2,
+      1,
+      "Nilry's Codex",
+      3,
+      623
+    ],
+    [
+      6,
+      2,
+      2,
+      "Nilry's Codex",
+      3,
+      623
+    ],
+    [
+      6,
+      2,
+      3,
+      "Nilry's Codex",
+      3,
+      623
+    ],
+    [
+      6,
+      2,
+      4,
+      "Enchiridion",
+      3,
+      623
+    ],
+    [
+      6,
+      2,
+      5,
+      "Enchiridion",
+      3,
+      623
+    ],
+    [
+      6,
+      2,
+      6,
+      "Necronomicon",
+      3,
+      623
+    ],
+    [
+      6,
+      2,
+      7,
+      "Circlet",
+      3,
+      623
+    ],
+    [
+      6,
+      7,
+      0,
+      "Necronomicon",
+      8,
+      8
+    ],
+    [
+      6,
+      7,
+      1,
+      "Nilry's Codex",
+      8,
+      8
+    ],
+    [
+      6,
+      7,
+      2,
+      "Nilry's Codex",
+      8,
+      8
+    ],
+    [
+      6,
+      7,
+      3,
+      "Nilry's Codex",
+      8,
+      8
+    ],
+    [
+      6,
+      7,
+      4,
+      "Enchiridion",
+      8,
+      8
+    ],
+    [
+      6,
+      7,
+      5,
+      "Enchiridion",
+      8,
+      8
+    ],
+    [
+      6,
+      7,
+      6,
+      "Necronomicon",
+      8,
+      8
+    ],
+    [
+      6,
+      7,
+      7,
+      "Circlet",
+      8,
+      8
+    ],
+    [
+      7,
+      0,
+      0,
+      "Necronomicon",
+      1,
+      933
+    ],
+    [
+      7,
+      0,
+      1,
+      "Nilry's Codex",
+      1,
+      933
+    ],
+    [
+      7,
+      0,
+      2,
+      "Nilry's Codex",
+      1,
+      933
+    ],
+    [
+      7,
+      0,
+      3,
+      "Nilry's Codex",
+      1,
+      933
+    ],
+    [
+      7,
+      0,
+      4,
+      "Enchiridion",
+      1,
+      933
+    ],
+    [
+      7,
+      0,
+      5,
+      "Enchiridion",
+      1,
+      933
+    ],
+    [
+      7,
+      0,
+      6,
+      "Necronomicon",
+      1,
+      933
+    ],
+    [
+      7,
+      0,
+      7,
+      "Circlet",
+      1,
+      933
+    ],
+    [
+      7,
+      2,
+      0,
+      "Nilry's Codex",
+      3,
+      664
+    ],
+    [
+      7,
+      2,
+      1,
+      "Nilry's Codex",
+      3,
+      664
+    ],
+    [
+      7,
+      2,
+      2,
+      "Nilry's Codex",
+      3,
+      664
+    ],
+    [
+      7,
+      2,
+      3,
+      "Nilry's Codex",
+      3,
+      664
+    ],
+    [
+      7,
+      2,
+      4,
+      "Enchiridion",
+      3,
+      664
+    ],
+    [
+      7,
+      2,
+      5,
+      "Enchiridion",
+      3,
+      664
+    ],
+    [
+      7,
+      2,
+      6,
+      "Necronomicon",
+      3,
+      664
+    ],
+    [
+      7,
+      2,
+      7,
+      "Circlet",
+      3,
+      664
+    ],
+    [
+      7,
+      7,
+      0,
+      "Nilry's Codex",
+      8,
+      995
+    ],
+    [
+      7,
+      7,
+      1,
+      "Nilry's Codex",
+      8,
+      995
+    ],
+    [
+      7,
+      7,
+      2,
+      "Nilry's Codex",
+      8,
+      995
+    ],
+    [
+      7,
+      7,
+      3,
+      "Nilry's Codex",
+      8,
+      995
+    ],
+    [
+      7,
+      7,
+      4,
+      "Enchiridion",
+      8,
+      995
+    ],
+    [
+      7,
+      7,
+      5,
+      "Enchiridion",
+      8,
+      995
+    ],
+    [
+      7,
+      7,
+      6,
+      "Necronomicon",
+      8,
+      995
+    ],
+    [
+      7,
+      7,
+      7,
+      "Circlet",
+      8,
+      995
+    ],
+    [
+      8,
+      0,
+      0,
+      "Nilry's Codex",
+      1,
+      885
+    ],
+    [
+      8,
+      0,
+      1,
+      "Nilry's Codex",
+      1,
+      885
+    ],
+    [
+      8,
+      0,
+      2,
+      "Nilry's Codex",
+      1,
+      885
+    ],
+    [
+      8,
+      0,
+      3,
+      "Nilry's Codex",
+      1,
+      885
+    ],
+    [
+      8,
+      0,
+      4,
+      "Enchiridion",
+      1,
+      885
+    ],
+    [
+      8,
+      0,
+      5,
+      "Enchiridion",
+      1,
+      885
+    ],
+    [
+      8,
+      0,
+      6,
+      "Necronomicon",
+      1,
+      885
+    ],
+    [
+      8,
+      0,
+      7,
+      "Circlet",
+      1,
+      885
+    ],
+    [
+      8,
+      2,
+      0,
+      "Nilry's Codex",
+      3,
+      857
+    ],
+    [
+      8,
+      2,
+      1,
+      "Nilry's Codex",
+      3,
+      857
+    ],
+    [
+      8,
+      2,
+      2,
+      "Nilry's Codex",
+      3,
+      857
+    ],
+    [
+      8,
+      2,
+      3,
+      "Nilry's Codex",
+      3,
+      857
+    ],
+    [
+      8,
+      2,
+      4,
+      "Enchiridion",
+      3,
+      857
+    ],
+    [
+      8,
+      2,
+      5,
+      "Enchiridion",
+      3,
+      857
+    ],
+    [
+      8,
+      2,
+      6,
+      "Necronomicon",
+      3,
+      857
+    ],
+    [
+      8,
+      2,
+      7,
+      "Circlet",
+      3,
+      857
+    ],
+    [
+      8,
+      7,
+      0,
+      "Nilry's Codex",
+      8,
+      222
+    ],
+    [
+      8,
+      7,
+      1,
+      "Enchiridion",
+      8,
+      222
+    ],
+    [
+      8,
+      7,
+      2,
+      "Necronomicon",
+      8,
+      222
+    ],
+    [
+      8,
+      7,
+      3,
+      "Nilry's Codex",
+      8,
+      222
+    ],
+    [
+      8,
+      7,
+      4,
+      "Necronomicon",
+      8,
+      222
+    ],
+    [
+      8,
+      7,
+      5,
+      "Enchiridion",
+      8,
+      222
+    ],
+    [
+      8,
+      7,
+      6,
+      "Necronomicon",
+      8,
+      222
+    ],
+    [
+      8,
+      7,
+      7,
+      "Circlet",
+      8,
+      222
+    ],
+    [
+      54072728,
+      0,
+      0,
+      "Necronomicon",
+      1,
+      463
+    ],
+    [
+      54072728,
+      0,
+      1,
+      "Nilry's Codex",
+      1,
+      463
+    ],
+    [
+      54072728,
+      0,
+      2,
+      "Nilry's Codex",
+      1,
+      463
+    ],
+    [
+      54072728,
+      0,
+      3,
+      "Nilry's Codex",
+      1,
+      463
+    ],
+    [
+      54072728,
+      0,
+      4,
+      "Enchiridion",
+      1,
+      463
+    ],
+    [
+      54072728,
+      0,
+      5,
+      "Enchiridion",
+      1,
+      463
+    ],
+    [
+      54072728,
+      0,
+      6,
+      "Necronomicon",
+      1,
+      463
+    ],
+    [
+      54072728,
+      0,
+      7,
+      "Circlet",
+      1,
+      463
+    ],
+    [
+      54072728,
+      2,
+      0,
+      "Enchiridion",
+      3,
+      22
+    ],
+    [
+      54072728,
+      2,
+      1,
+      "Enchiridion",
+      3,
+      22
+    ],
+    [
+      54072728,
+      2,
+      2,
+      "Necronomicon",
+      3,
+      22
+    ],
+    [
+      54072728,
+      2,
+      3,
+      "Nilry's Codex",
+      3,
+      22
+    ],
+    [
+      54072728,
+      2,
+      4,
+      "Necronomicon",
+      3,
+      22
+    ],
+    [
+      54072728,
+      2,
+      5,
+      "Enchiridion",
+      3,
+      22
+    ],
+    [
+      54072728,
+      2,
+      6,
+      "Necronomicon",
+      3,
+      22
+    ],
+    [
+      54072728,
+      2,
+      7,
+      "Circlet",
+      3,
+      22
+    ],
+    [
+      54072728,
+      7,
+      0,
+      "Necronomicon",
+      8,
+      551
+    ],
+    [
+      54072728,
+      7,
+      1,
+      "Nilry's Codex",
+      8,
+      551
+    ],
+    [
+      54072728,
+      7,
+      2,
+      "Nilry's Codex",
+      8,
+      551
+    ],
+    [
+      54072728,
+      7,
+      3,
+      "Nilry's Codex",
+      8,
+      551
+    ],
+    [
+      54072728,
+      7,
+      4,
+      "Enchiridion",
+      8,
+      551
+    ],
+    [
+      54072728,
+      7,
+      5,
+      "Enchiridion",
+      8,
+      551
+    ],
+    [
+      54072728,
+      7,
+      6,
+      "Necronomicon",
+      8,
+      551
+    ],
+    [
+      54072728,
+      7,
+      7,
+      "Circlet",
+      8,
+      551
+    ],
+    [
+      54072755,
+      0,
+      0,
+      "Enchiridion",
+      1,
+      328
+    ],
+    [
+      54072755,
+      0,
+      1,
+      "Nilry's Codex",
+      1,
+      328
+    ],
+    [
+      54072755,
+      0,
+      2,
+      "Nilry's Codex",
+      1,
+      328
+    ],
+    [
+      54072755,
+      0,
+      3,
+      "Nilry's Codex",
+      1,
+      328
+    ],
+    [
+      54072755,
+      0,
+      4,
+      "Enchiridion",
+      1,
+      328
+    ],
+    [
+      54072755,
+      0,
+      5,
+      "Enchiridion",
+      1,
+      328
+    ],
+    [
+      54072755,
+      0,
+      6,
+      "Necronomicon",
+      1,
+      328
+    ],
+    [
+      54072755,
+      0,
+      7,
+      "Circlet",
+      1,
+      328
+    ],
+    [
+      54072755,
+      2,
+      0,
+      "Enchiridion",
+      3,
+      464
+    ],
+    [
+      54072755,
+      2,
+      1,
+      "Enchiridion",
+      3,
+      464
+    ],
+    [
+      54072755,
+      2,
+      2,
+      "Necronomicon",
+      3,
+      464
+    ],
+    [
+      54072755,
+      2,
+      3,
+      "Nilry's Codex",
+      3,
+      464
+    ],
+    [
+      54072755,
+      2,
+      4,
+      "Necronomicon",
+      3,
+      464
+    ],
+    [
+      54072755,
+      2,
+      5,
+      "Enchiridion",
+      3,
+      464
+    ],
+    [
+      54072755,
+      2,
+      6,
+      "Necronomicon",
+      3,
+      464
+    ],
+    [
+      54072755,
+      2,
+      7,
+      "Circlet",
+      3,
+      464
+    ],
+    [
+      54072755,
+      7,
+      0,
+      "Enchiridion",
+      8,
+      796
+    ],
+    [
+      54072755,
+      7,
+      1,
+      "Enchiridion",
+      8,
+      796
+    ],
+    [
+      54072755,
+      7,
+      2,
+      "Necronomicon",
+      8,
+      796
+    ],
+    [
+      54072755,
+      7,
+      3,
+      "Nilry's Codex",
+      8,
+      796
+    ],
+    [
+      54072755,
+      7,
+      4,
+      "Necronomicon",
+      8,
+      796
+    ],
+    [
+      54072755,
+      7,
+      5,
+      "Enchiridion",
+      8,
+      796
+    ],
+    [
+      54072755,
+      7,
+      6,
+      "Necronomicon",
+      8,
+      796
+    ],
+    [
+      54072755,
+      7,
+      7,
+      "Circlet",
+      8,
+      796
+    ]
+  ]
+}
