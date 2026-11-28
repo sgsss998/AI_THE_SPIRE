@@ -141,3 +141,32 @@ assert clean == triage["counts"]["natural_clean"] == 351
 assert decisions == triage["decisions"] == result["actions"] == 802939
 assert stages == triage["reached_by_act"] == {"act1":10000}
 print("Verified all 10,000 R6 discovery games, both traces per seed, 802,939 decisions and 351 clean natural endings.")
+
+for folder,losses in (("physical-rewards-regression",625),("board-and-campfire-regression",637),("physical-board-and-facing-regression",637)):
+    rep=read(folder+"/RESULT.json")
+    archive=(root/folder/"games.jsonl.gz").read_bytes()
+    assert sha256(archive).hexdigest()==rep["archive_sha256"]
+    cases=[json.loads(line) for line in gzip.decompress(archive).splitlines()]
+    assert len(cases)==len({c["seed"] for c in cases})==704
+    assert Counter(c["reason"] for c in cases)==rep["summary"]["outcomes"] and rep["summary"]["outcomes"]["loss"]==losses
+collision=read("oracles/PHYSICAL_COLLISIONS.json")
+assert collision["interface"]["observation_dimension"]==3152 and collision["board_changes"]==[3127,3129]
+assert len(set(collision["first_flip"]))==2 and collision["pincer_endings"]==[{"hp":0,"done":True},{"hp":19,"done":False}]
+for path,key in (("match_board/RESULT.json","actual_board"),("deep_state/RESULT.json","original_game_damage")):
+    assert sha256((root/path).read_bytes()).hexdigest()==collision[key]
+assert len(read("match_board/RESULT.json")["actual_cells"])==12
+assert len(read("development-replay-pilot-v10/CONFIRM.json")["cases"])==23
+for boss,count,actions,frames,checks,raw_diffs,decoded_diffs in (
+        ("guardian",316,59,334,6306,23,23),("slime-boss",244,36,262,4776,60,22)):
+    base=root/"boss-replays"/boss
+    summary=json.loads((base/"RESULT.json").read_bytes())
+    route=json.loads(gzip.decompress((base/"ROUTE.json.gz").read_bytes()))
+    assert summary["matched_inputs"]==len(route["actions"])==count and len(route["boss_actions"])==actions
+    assert route["terminal"]["matched"] and route["stop"] is None
+    for report,total in (("AUDIT.json.gz",raw_diffs),("DECODED.json.gz",decoded_diffs)):
+        data=json.loads(gzip.decompress((base/report).read_bytes()))
+        assert data["signature"]==route["signature"]==summary["signature"]
+        assert len(data["records"])==frames and sum(len(x["compared"]) for x in data["records"])==checks
+        assert sum(len(x["differences"]) for x in data["records"])==total
+    assert summary["decoded_groups"]["pre-action"]["different"]=={"map_xy":1}
+print("Verified S3152, two prior observation collisions, two archived boss runs and 23 survival-policy loops.")

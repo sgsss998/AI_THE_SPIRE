@@ -98,8 +98,11 @@ def altered(frame, changes):
 
 def rewards(candidate):
     checks=step_checks
-    if candidate.interface_signature().observation_dimension==3127:
+    width=candidate.interface_signature().observation_dimension
+    if width==3127:
         from . import extended as checks
+    elif width==3152:
+        from . import physical as checks
     audit_frame,audit_transition=checks.audit_frame,checks.audit_transition
     journal = original_inputs()
     seed = journal[0]["before"]["raw"]["game_state"]["seed"] % (1 << 64)
