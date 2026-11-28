@@ -176,3 +176,11 @@ v43 增加选牌期间 11 种药水的使用，逐项核对 40 组喝药与丢�
 原版史莱姆老大二次分裂后，怪物栏可占七格，四只中型史莱姆还活着。第一版动作只支持前五格。七格分支逐个对照了原版出牌与火焰药水，四个活目标都打中了。[原版命令与实体](double_split/NATIVE_COMMANDS.json) · [新接口](double_split/REPORT.md)
 
 选牌时用药的 466 个旧问题局面，重跑 72 个种子、12,461 步，458 个局面已能核全。余下 8 个涉及烟雾弹。三个原版定向实验分别证明，喝烟雾后既能等到自动离场，也能赶在离场前确认弃牌或再喝果汁。后者把 66 点生命上限永久提高到 71 点。[466 个局面](selection_inventory/residual_potions/ALL_466.json) · [烟雾弹的三个原版分支](selection_inventory/residual_potions/ESCAPE_TIMING.json)
+
+### 三局真机随机开局
+
+第一局在第 8 层阵亡。修正哨卫在终场显示的意图后，187 次原版操作和 3,650 组字段逐步对齐，全部实测数值相符。两处离开确认前后的资源和可做的下一步均一致。第二局到第 25 层，395 次操作均能重放，保留 6 处死亡敌人图标消退时间的差异。[第一局逐项复核](background_native/development/random01/replays/v51/REVIEW.json) · [哨卫的原版出招实验](sentry_terminal/RESULT.json) · [第二局逐项复核](background_native/development/random02/replays/v45/REVIEW.json)
+
+第三局由原版随机生成种子 `16544079593803825481`，第 6 层阵亡。105 次操作都能走完，实质漏项在第 33 步就出现了。玩家有钱买标价 171 金的《孙子兵法》，模型拿不到这个购买选项。后面还出现了 158 金的古老茶具漏项。这局保留了原始操作、每步完整货架和全部差异。[真机记录](background_native/development/random03/random03-portable.tar.gz) · [逐项核对](background_native/development/random03/replays/v52/REVIEW.json)
+
+烟雾弹的最后 8 处现在均可走完。原版在第 4777 帧喝烟雾弹，第 4781 帧喝果汁，新版按两次操作实际相隔的 4 帧恢复到相同的血量和离场倒计时。72 局原有的 466 处手选药水菜单均已通过。同一批 300 个开发种子在 v46 有 299 局自然结束，258 局全程通过该版检查；新接口现有 3,430 个状态值、224 个动作，另行复测。[烟雾弹逐帧对照](selection_inventory/smoke_clock/TIMED_PAIRED.json) · [466 处复测](selection_inventory/smoke_clock/ALL_466.json) · [300 局分项结果](discovery-300-v46/TRIAGE.json)

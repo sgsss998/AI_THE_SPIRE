@@ -392,3 +392,22 @@ assert [belt[k] for k in ("games","old_inputs","cases","complete","still_partial
 assert read("selection_inventory/residual_potions/ESCAPE_TIMING.json")["while_fleeing_max_hp"]==66
 assert read("oracles/V47.json")["candidate_issues"]==0
 print("Verified the lethal tail collision, 15 original-rule event settlements, seventh physical monster and 466 reviewed hand decisions.")
+
+first=read("background_native/development/random01/replays/v51/REVIEW.json")
+assert first["all_exact_values_match"] and first["natural"] and first["exact_numeric_differences"]==first["remaining_findings"]==[]
+assert (first["original_inputs"],first["paired"],first["field_groups"])==(187,187,3650)
+assert [r["index"] for r in first["acknowledgements"]]==[43,95]
+assert read("sentry_terminal/RESULT.json")["whole_game"]==first
+third=read("background_native/development/random03/replays/v52/REVIEW.json")
+assert third["natural"] and (third["original_inputs"],third["paired"],third["field_groups"])==(105,105,1905)
+miss=third["remaining_findings"][0]
+assert (miss["index"],miss["kind"],miss["evidence"][0]["evidence"]["retail_id"])==(33,"missing","Art of War")
+clock=read("selection_inventory/smoke_clock/TIMED_PAIRED.json")
+assert clock["ticks_checked"]==151 and clock["observed_difference_in_frames"]==4
+assert clock["before_wait"]["ticks"]==147 and clock["after_wait"]["max_hp"]==71 and clock["after_wait"]["ticks"]==0
+complete=read("selection_inventory/smoke_clock/ALL_466.json")
+assert [complete[k] for k in ("games","steps","complete","additional")]==[72,12461,466,8]
+scored=read("discovery-300-v46/TRIAGE.json")
+assert scored["episodes"]==scored["deterministic_matches"]==300
+assert (scored["counts"]["natural"],scored["counts"]["natural_clean"])==(299,258)
+print("Verified the exact 187-input replay, the third original shop counterexample, 151 original escape ticks and 466 hand menus.")

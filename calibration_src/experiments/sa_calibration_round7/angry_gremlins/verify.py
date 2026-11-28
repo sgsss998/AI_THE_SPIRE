@@ -42,7 +42,7 @@ def run():
         cases.append(dict(seed=seed,card=card,action=action,original_prefix=route,physical_monster=action//10-1,
             old_strength=old.state.vector[offset+STRENGTH],corrected_strength=f.state.vector[offset+STRENGTH],branches=following))
     terms={"powers.AngryPower":("onAttacked","StrengthPower"),"actions.common.ApplyPowerAction":("update","isDeadOrEscaped"),
-        "cards.green.DaggerThrow":("use","DiscardAction"),"cards.green.UnderhandedStrike":("use","DamageAction"),
+        "cards.green.DaggerThrow":("use","DiscardAction"),"cards.green.SneakyStrike":("use","DamageAction"),
         "cards.colorless.SwiftStrike":("use","DamageAction")}
     methods=dump(tuple(terms));pins={}
     for name,(method,term) in terms.items():
