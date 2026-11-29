@@ -23,6 +23,8 @@ if __name__ == '__main__':
     cli = ArgumentParser()
     cli.add_argument('edition')
     cli.add_argument('folder', type=Path)
-    cli.add_argument('indexes', nargs='+', type=int, choices=range(1, 5))
+    cli.add_argument('indexes', nargs='+', type=int)
     args = cli.parse_args()
+    if any(index<1 or not (files.HERE/'background_native/development'/f'random0{index}'/'recording'/'RESULT.json').is_file() for index in args.indexes):
+        cli.error('Expected a completed original-game recording for every requested index')
     run(args.edition, args.folder, args.indexes)

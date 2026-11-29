@@ -4,6 +4,8 @@
 
 ### 训练前还剩哪些实质问题
 
+v76 已把五份原版随机对局逐步重放到阵亡。五局共 1,216 次原版输入，核对 22,493 组字段，均通过实质差异检查。第五局在第 8 层点击换脸商人的“继续”后，两边都保留 66 血、35 金，再决定摸脸、交易或离开。第 9 层宝箱领取芒果前后，两边都有喝药的选项。到第 211 步，两边同在第 13 层阵亡，剩 67 金。原始记录保留了死亡敌人图标的消退差异。[五局分步对照](development_pairs/v76/originals) · [换脸商人和篝火分支](development_pairs/native_events/BRANCHES.json) · [宝箱的八个可选分支](ordinary_pairs/reward_inventory/chest/BRANCHES.json)
+
 v74 在同一批 200 个开发种子中首次全部走到阵亡，199 局全程通过检查。余下一局在第 4 层选攻击牌时漏掉了腰带里的速度药水，仍能继续打到第 8 层。全批共 32,442 步，独立重跑得到相同轨迹。补上速度药水后的独立分支测试覆盖 15 种操作组合。[200 局成绩](discovery-courier-200-v74/TRIAGE.json) · [速度药水实测](development_pairs/following_combat/SPEED.json)
 
 第五局由原版留空种子开局，随机生成 `121543227943717030`。静默猎手 A20 打了 211 步，在第 13 层以 0 血、67 金币阵亡。v73 的首个资源差异发生在第 98 步。原版点换脸商人的“继续”，打开三个选项，维持 66 血、35 金。模拟器却直接执行了第一个选项，变成 60 血、85 金。此前第 92 步已经发现篝火离开画面的差异。[可复算的原版整局记录](background_native/development/random05/random05-portable.tar.gz) · [v73 逐步对照](development_pairs/original-random05/process_boss_and_rewards/COMPARISON.json)

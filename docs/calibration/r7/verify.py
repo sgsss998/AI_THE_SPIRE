@@ -693,3 +693,36 @@ for name,digest in oil["evidence"].items():
 assert read("oracles/V74.json")["candidate_issues"] == 0
 assert read("discovery-courier-200-v74/manifest.json")["jobs"] == read("discovery-courier-200-v73/manifest.json")["jobs"]
 print("Verified the fifth random retail start, its original ending, the first material event error, and potion and split counterexamples.")
+
+latest = "development_pairs/v76/originals"
+inputs = fields = 0
+state_signatures = set()
+for i, n in enumerate((187,395,105,318,211),1):
+    loc = root/latest/f"random0{i}"
+    sample, reviewed, compared = (json.loads((loc/name).read_bytes()) for name in ("EPISODE.json","REVIEW.json","COMPARISON.json"))
+    assert sample["review_sha"] == sha256((loc/"REVIEW.json").read_bytes()).hexdigest()
+    assert sample["compare_sha"] == sha256((loc/"COMPARISON.json").read_bytes()).hexdigest()
+    assert (sample["original_inputs"],sample["reason"],sample["determinism"]["matched"]) == (n,"loss",True)
+    assert compared["naturally_replayed"] and reviewed["passing_in_measured_scope"] and reviewed["checked_original_inputs"] == n
+    assert reviewed["first_problem"] is None and not compared["unbound_or_different"]
+    inputs += n
+    fields += sample["state_groups"]
+    state_signatures.add(compared["signature"]["state_sha256"])
+assert len(state_signatures) == 1 and (inputs,fields) == (1216,22493)
+assert compared["journal_sha256"] == old_fifth["journal_sha256"]
+assert all(not compared["rows"][i]["after"] and not compared["rows"][i]["action_review"]["missing"] for i in (97,102,103))
+room = read("development_pairs/native_events/BRANCHES.json")
+assert room["journal_sha256"] == old_fifth["journal_sha256"] and len(room["face_choices"]) == 3 and len(room["interlude_actions"]) == 12
+assert room["adapter_sha256"] == sha256((source/"development_pairs/native_events/session.py").read_bytes()).hexdigest()
+chest = read("ordinary_pairs/reward_inventory/chest/BRANCHES.json")
+assert {(r["index"],r["action"]) for r in chest} == {(103,k) for k in (70,105,110,111,171)} | {(104,k) for k in (70,105,171)}
+actual_bottle = read("ordinary_pairs/reward_inventory/chest/ORIGINAL_103.json")
+assert actual_bottle["status"] == "settled" and actual_bottle["seed"] == terminal["seed"] and actual_bottle["prefix"] == 102
+bottle, offered_again, picked = actual_bottle["receipts"]
+assert bottle["sent"] == "potion use 0" and bottle["rewards"] == offered_again["rewards"]
+assert [k[0] for k in offered_again["belt"]] == ["EntropicBrew","ColorlessPotion"] and picked["belt"] == offered_again["belt"]
+assert picked["rewards"] == [] and picked["gold"] == 35 and picked["hp"] == picked["max"] == 80
+historical = read("oracles/V76.json")
+assert historical["candidate_issues"] == 0 and historical["historical_bugs_caught"] == 3
+assert [(i["sequence"],i["action"]) for i in historical["restored_original_inputs"]] == [(698,171),(749,171)]
+print("Verified five random original runs on one model interface, including all 211 inputs of the newest game.")
