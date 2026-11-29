@@ -1,0 +1,116 @@
+{
+  "game": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "mod_sha256": "c3353c10e64c621b723e9fd7d0502dfa796f828b101b68513594a5f5ef83fbaf",
+  "shipped_methods": {
+    "monsters.ending.SpireShield.takeTurn()V": {
+      "sha256": "517d5de494eac082674017ef388caeade82b1aead1e53038fa717bd4f43eac7b",
+      "operations": [
+        "66: NEW com.megacrit.cardcrawl.actions.common.DamageAction",
+        "74: GETFIELD com.megacrit.cardcrawl.monsters.ending.SpireShield.damage:Ljava/util/ArrayList;",
+        "81: CHECKCAST com.megacrit.cardcrawl.cards.DamageInfo",
+        "87: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DamageAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/cards/DamageInfo;Lcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;)V",
+        "210: NEW com.megacrit.cardcrawl.actions.common.GainBlockAction",
+        "218: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.GainBlockAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "264: NEW com.megacrit.cardcrawl.actions.common.DamageAction",
+        "272: GETFIELD com.megacrit.cardcrawl.monsters.ending.SpireShield.damage:Ljava/util/ArrayList;",
+        "279: CHECKCAST com.megacrit.cardcrawl.cards.DamageInfo",
+        "285: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DamageAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/cards/DamageInfo;Lcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;)V",
+        "302: NEW com.megacrit.cardcrawl.actions.common.GainBlockAction",
+        "310: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.GainBlockAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "322: NEW com.megacrit.cardcrawl.actions.common.GainBlockAction",
+        "329: GETFIELD com.megacrit.cardcrawl.monsters.ending.SpireShield.damage:Ljava/util/ArrayList;",
+        "336: CHECKCAST com.megacrit.cardcrawl.cards.DamageInfo",
+        "339: GETFIELD com.megacrit.cardcrawl.cards.DamageInfo.output:I",
+        "342: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.GainBlockAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V"
+      ]
+    },
+    "monsters.ending.SpireShield.die()V": {
+      "sha256": "d27cd320540540f065fe5eb4a7f67bcd5a1a4a23bc0c101e87d6b0b336213122",
+      "operations": [
+        "37: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDead:Z",
+        "44: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDying:Z",
+        "53: LDC Surrounded",
+        "99: LDC Surrounded",
+        "108: LDC BackAttack",
+        "125: LDC BackAttack"
+      ]
+    },
+    "monsters.ending.SpireSpear.die()V": {
+      "sha256": "d27cd320540540f065fe5eb4a7f67bcd5a1a4a23bc0c101e87d6b0b336213122",
+      "operations": [
+        "37: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDead:Z",
+        "44: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDying:Z",
+        "53: LDC Surrounded",
+        "99: LDC Surrounded",
+        "108: LDC BackAttack",
+        "125: LDC BackAttack"
+      ]
+    },
+    "monsters.AbstractMonster.updateDeathAnimation()V": {
+      "sha256": "42a8b094a23f1b776254406aa2fe5b3eb8bed9cc969e22a898c84f8d18610afd",
+      "operations": [
+        "1: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDying:Z",
+        "65: PUTFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDead:Z",
+        "106: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.powers:Ljava/util/ArrayList;",
+        "109: INVOKEVIRTUAL java.util.ArrayList.clear()V"
+      ]
+    },
+    "monsters.ending.CorruptHeart.usePreBattleAction()V": {
+      "sha256": "eea39af97845fad76d550a86c520e4d435ad3fd974766879fae189779c02afd5",
+      "operations": [
+        "57: NEW com.megacrit.cardcrawl.powers.InvinciblePower",
+        "63: INVOKESPECIAL com.megacrit.cardcrawl.powers.InvinciblePower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "82: NEW com.megacrit.cardcrawl.powers.BeatOfDeathPower",
+        "88: INVOKESPECIAL com.megacrit.cardcrawl.powers.BeatOfDeathPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V"
+      ]
+    },
+    "powers.BeatOfDeathPower.onAfterUseCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;Lcom/megacrit/cardcrawl/actions/utility/UseCardAction;)V": {
+      "sha256": "c35f2e5f8745382ab78f8b936192cac06a8705ed0fcb816cecdb49f75dc8a871",
+      "operations": [
+        "1: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.BeatOfDeathPower.flash()V",
+        "5: NEW com.megacrit.cardcrawl.actions.common.DamageAction",
+        "12: NEW com.megacrit.cardcrawl.cards.DamageInfo",
+        "17: GETFIELD com.megacrit.cardcrawl.powers.BeatOfDeathPower.owner:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+        "21: GETFIELD com.megacrit.cardcrawl.powers.BeatOfDeathPower.amount:I",
+        "24: GETSTATIC com.megacrit.cardcrawl.cards.DamageInfo$DamageType.THORNS:Lcom/megacrit/cardcrawl/cards/DamageInfo$DamageType;",
+        "27: INVOKESPECIAL com.megacrit.cardcrawl.cards.DamageInfo.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;ILcom/megacrit/cardcrawl/cards/DamageInfo$DamageType;)V",
+        "33: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DamageAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/cards/DamageInfo;Lcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;)V",
+        "36: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.BeatOfDeathPower.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "40: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.BeatOfDeathPower.updateDescription()V"
+      ]
+    },
+    "powers.InvinciblePower.onAttackedToChangeDamage(Lcom/megacrit/cardcrawl/cards/DamageInfo;I)I": {
+      "sha256": "64d9ea516aaa2290403d56dcf1a695711218e1d94ceec08009ae143962f7e7f2",
+      "operations": [
+        "2: GETFIELD com.megacrit.cardcrawl.powers.InvinciblePower.amount:I",
+        "9: GETFIELD com.megacrit.cardcrawl.powers.InvinciblePower.amount:I",
+        "15: GETFIELD com.megacrit.cardcrawl.powers.InvinciblePower.amount:I",
+        "20: PUTFIELD com.megacrit.cardcrawl.powers.InvinciblePower.amount:I",
+        "24: GETFIELD com.megacrit.cardcrawl.powers.InvinciblePower.amount:I",
+        "32: PUTFIELD com.megacrit.cardcrawl.powers.InvinciblePower.amount:I",
+        "36: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.InvinciblePower.updateDescription()V"
+      ]
+    },
+    "actions.common.DiscardAtEndOfTurnAction.update()V": {
+      "sha256": "6434f7b104a8853c6d8663d8bcee78a224c7a29da0167f2d2d1229c30a18c669",
+      "operations": [
+        "181: INVOKESTATIC java.util.Collections.shuffle(Ljava/util/List;)V",
+        "209: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.triggerOnEndOfPlayerTurn()V"
+      ]
+    }
+  },
+  "installed_method_sha256": "7e0d11f83e266a387a572a6d3eed97b9618a849ec97bafb2ab92d7591626fbab",
+  "installed_operations": [
+    "METHOD arbitrarySomewhatSeedRelatedNumber()J",
+    "0: GETSTATIC com.megacrit.cardcrawl.core.Settings.seed:Ljava/lang/Long;",
+    "10: GETSTATIC com.megacrit.cardcrawl.core.Settings.seed:Ljava/lang/Long;",
+    "16: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.floorNum:I",
+    "20: LDC2_W 55",
+    "25: GETSTATIC com.megacrit.cardcrawl.actions.GameActionManager.turn:I",
+    "4: LDC shuffle",
+    "48: LDC .fixesEnabled) {",
+    "55: INVOKEVIRTUAL java.lang.Class.getName()Ljava/lang/String;",
+    "61: LDC .shuffle($1, new java.util.Random(",
+    "74: LDC .arbitrarySomewhatSeedRelatedNumber()));} else {$proceed($$);}"
+  ]
+}
