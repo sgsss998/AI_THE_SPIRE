@@ -72,6 +72,12 @@ def check():
     pair=read(late/'nightmare_state/PAIR.json')
     assert pair['initial_deck_equal'] and pair['legal_original_branches']
     assert pair['candidate']['observation_dimension']==3652 and pair['candidate']['actions']==224
+    relative=(late/'nightmare_state').relative_to(ROOT)
+    public_sources=ROOT.parents[2]/'calibration_src/experiments/sa_calibration_round7'/relative
+    source_files=(public_sources/'state.cpp',late/'nightmare_state/schema.json',public_sources/'edition.py')
+    pins='|'.join(sha256(path.read_bytes()).hexdigest() for path in source_files)
+    version=pair['parent']['state_sha256']+'+r7-card-instance-values-206-v1'+pins
+    assert sha256(version.encode()).hexdigest()==pair['candidate']['state_sha256']
     for position in pair['pairs'].values():
         assert position['identical_masks'] and not position['old_changes'] and position['new_changes']
     for r in pair['original']:
@@ -87,5 +93,13 @@ def check():
         for r in cases:
             artifact=ROOT/'development_pairs/joint_choices'/key/(str(r['index'])+'.json')
             assert sha256(artifact.read_bytes()).hexdigest()==r['receipt']
+    integrated=read(ROOT/'development_pairs/joint_choices/SEVEN_PROGRESS.json')
+    assert integrated['signature']==linked['signature'] and integrated['completed']==7
+    assert (sum(r['inputs'] for r in integrated['cases']),sum(r['original_groups'] for r in integrated['cases']))==(1442,26696)
+    benchmark=ROOT/'discovery-courier-200-campfire-and-events'
+    bench=read(benchmark/'RESULT.json');measure=read(benchmark/'TRIAGE.json')
+    assert measure['counts']['natural_clean']==measure['deterministic_matches']==200
+    assert measure['decisions']==32670 and bench['max_floor']==31
+    for relative,pin in bench['shards'].items():assert sha256((benchmark/relative).read_bytes()).hexdigest()==pin
     print('Verified seven original games, 200 development games, 704 fixed outcomes and the floor 51 route.')
 if __name__=='__main__':check()

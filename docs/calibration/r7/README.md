@@ -4,6 +4,8 @@
 
 ### 训练前还剩哪些实质问题
 
+集成篝火、事件选牌和觉醒者梦魇操作修正的 3,446 项状态版已重跑 200 个开发种子和七份完整原版实录。200 局、32,670 次操作全部走到自然结局并从头复现。七局的 1,442 次原版操作、26,696 组字段对照全部相符。仪式匕首数值修正使用独立的 3,652 项候选版，另行验收。[200 局](discovery-courier-200-campfire-and-events/TRIAGE.json) · [同版七局原版重放](development_pairs/joint_choices/SEVEN_PROGRESS.json)
+
 这处匕首差异已在完全相同的初始牌组中复现。玩家可以用梦魇选择 40 伤害或 400 伤害的同名匕首，随后打出手中第一张复制牌。旧版 S 两次相同，独立候选版增加了卡牌实例的数值，能在等待复制和出牌前区分两个分支。原版与候选模拟器都得到敌人剩 280 血和战斗结束两个结果。[同起点的两个原版分支与候选逐步对照](deep_state/historical_routes/current/build_paths/late_branches/nightmare_state/PAIR.json)
 
 29 个旧篝火局面已在原版逐一还原。229 次操作、258 个状态覆盖返回篝火、取消预选、换一张同名牌、预选时丢药，以及只升级最终确认的那张牌。29 组操作在同一集成版全部对上。修复后再按原策略打完整局，20 局全程通过，1 局阵亡前仍有别处告警，8 局在后续场景停下。同版另复核了 17 个事件的 111 个状态。[29 局原版与整局结果](development_pairs/campfire_inventory/RESULT.json) · [两类场景的集成复验](development_pairs/joint_choices/ORIGINAL_PAIRS.json)
