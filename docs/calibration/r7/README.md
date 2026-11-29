@@ -8,6 +8,8 @@
 
 中途逐步对照还查出了黑球二连击和爆炸倒计时的显示偏差，两项修复都有原版对照。当前仍在用开发种子找遗漏，尚未冻结版本或启动大规模训练。[黑球攻击次数](development_pairs/natural_act_four/darkling_intent/REPORT.md) · [爆炸倒计时](development_pairs/registered_exploder_timer/REPORT.md)
 
+修正这两项以及已退场敌人的能力显示后，这条路线抽查的 4,915 组局面和动作读数已全部对齐。其中四组需要在同一决策处等原版伤害数字出现后再比较。盾矛战另走普通点牌流程，核实了角色朝向。[逐步核对结果](development_pairs/natural_act_four/full_victory_audit/REPORT.md) · [四组原版补测](development_pairs/natural_act_four/native_intent_wait/REPORT.md)
+
 在本仓库根目录运行 `python3 docs/calibration/r7/development_pairs/natural_act_four/native_direct/verify.py`，即可核对已发布的整局原版记录。
 
 ### 训练前还剩哪些实质问题
