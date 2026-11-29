@@ -791,3 +791,44 @@ for case in forks:
     refs = [r for r in smith if r["case"] == case["index"]]
     assert [(r["position"],r["native_card"]) for r in refs] == [(r["physical_position"],r["card"]) for r in case["branches"]]
 print("Verified the 704 natural endings, the Singing Bowl in three original trials, and 51 individually identified campfire upgrades.")
+
+cohort = "discovery-courier-200-v77-audited"
+registration = read(f"{cohort}/manifest.json")
+assert registration["jobs"] == read("discovery-courier-200-v76/manifest.json")["jobs"]
+sig77 = registration["environment"]["interface"]["state_sha256"]
+raw77 = read(f"{cohort}/RESULT.json")
+assert raw77["max_floor"]==31 and read(f"{cohort}/TRIAGE.json")["counts"]=={"natural":200,"natural_clean":200}
+rows77 = []
+for name,checksum in raw77["shards"].items():
+    f=root/cohort/name
+    assert sha256(f.read_bytes()).hexdigest()==checksum
+    rows77.extend(map(json.loads,gzip.open(f,"rt")))
+assert len(rows77)==200 and sum(len(r["actions"]) for r in rows77)==32670
+for record,job in zip(rows77,registration["jobs"]):
+    assert record["reason"]=="loss" and not record["first_issue"] and record["determinism"]["matched"]
+    assert record["seed"]==job["seed"] and record["process_rng"]["process_initial_words"]==job["process_rng"]["initial_words"]
+assert any(r["created_sessions"]>1 for r in rows77)
+groups=inputs=0
+for i in range(1,6):
+    loc=root/f"development_pairs/v77/originals/random0{i}"
+    ep,comp,review=(json.loads((loc/n).read_bytes()) for n in ("EPISODE.json","COMPARISON.json","REVIEW.json"))
+    assert ep["reason"]=="loss" and ep["determinism"]["matched"] and review["passing_in_measured_scope"] and review["first_problem"] is None
+    assert ep["compare_sha"]==sha256((loc/"COMPARISON.json").read_bytes()).hexdigest() and comp["signature"]["state_sha256"]==sig77
+    assert ep["review_sha"]==sha256((loc/"REVIEW.json").read_bytes()).hexdigest() and review["checked_original_inputs"]==ep["original_inputs"]
+    inputs+=ep["original_inputs"];groups+=ep["state_groups"]
+assert (inputs,groups)==(1216,22493)
+cases=read("development_pairs/v77/RETAINED.json")["cases"]
+assert len(cases)==13 and sum(c["after"]["reason"]=="loss" and not c["after"]["flagged"] for c in cases)==11
+assert all(c["after"]["repeat"] and c["version"]==sig77 for c in cases)
+tests=0
+for i in (654,1073,1143,1363,1562,1585,1620):
+    family="development_pairs/discovery_mechanics"
+    native,start,model=(read(f"{family}/{n}_{i}.json") for n in ("RETAIL_MATCH","MATCH_START","MATCH_PAIRS"))
+    assert native["status"]=="settled" and native["source"]==bowl["original"] and native["seed"]==model["job"]["seed"]
+    first=next(r for r in native["rows"] if "clicked" in r)
+    assert first["board"]["actual"]==start["layout"] and native["rows"][-1]["deck"]==start["deck"]+[[start["layout"][first["clicked"]],0]]
+    assert {(a,b) for a,b,hit in model["pairs"]}=={(a,b) for a in range(12) for b in range(12) if a!=b}
+    assert all(hit==(start["layout"][a]==start["layout"][b]) for a,b,hit in model["pairs"]) and model["exit_to_map"]
+    tests+=len(model["pairs"])
+assert tests==924 and read("oracles/V77.json")["candidate_issues"]==0
+print("Verified 200 clean paired development games, 1,216 independent original inputs and 924 physical first-pair choices.")
