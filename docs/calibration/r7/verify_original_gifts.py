@@ -40,5 +40,24 @@ def check():
     assert len(games)==200 and all(r['reason']=='loss' and r['determinism']['matched'] for r in games)
     triage=read(camp/'TRIAGE.json')
     assert triage['counts']['natural_clean']==200 and triage['decisions']==32670
-    print('Seven original games, 1442 inputs, 26696 field groups, 200 development games verified.')
+    fixed=ROOT/'physical-v81-regression'
+    with gzip.open(fixed/'games.jsonl.gz','rt') as stream:
+        games=[json.loads(line) for line in stream]
+    caps=read(fixed/'CONTINUED_CAPS.json')
+    assert caps['original_archive_sha256']==sha256((fixed/'games.jsonl.gz').read_bytes()).hexdigest()
+    assert {r['seed'] for r in caps['cases']}=={r['seed'] for r in games if r['reason']=='cap'}
+    assert len(games)==704 and sum(g['reason']=='loss' for g in games)==693
+    assert caps['naturally_completed']==11 and all(r['outcome']=='loss' for r in caps['cases'])
+    assert sum(len(r['remaining_actions']) for r in caps['cases'])==269
+    menus=read(fixed/'PHYSICAL_PARTIAL_MENUS.json')['cases']
+    assert len(menus)==11 and sum(len(r['partial_menus']) for r in menus)==22
+    assert all(r['incomplete_action_sets']==0 for r in caps['cases'])
+    late=ROOT/'deep_state/historical_routes/current/build_paths/late_branches'
+    route=read(late/'full-catalyst.json')
+    assert route['ordinary_start'] and route['independent_replay'] and len(route['actions'])==1319
+    assert route['end']['floor']==51 and route['end']['keys']==[1,1,1] and route['end']['hp']==7
+    pair=read(late/'ORIGINAL_PAIR.json')
+    assert pair['archive_sha256']==sha256((late/'VANILLA.json.gz').read_bytes()).hexdigest()
+    assert (pair['frames'],pair['field_groups'],pair['field_differences'])==(10,118,0)
+    print('Verified seven original games, 200 development games, 704 fixed outcomes and the floor 51 route.')
 if __name__=='__main__':check()

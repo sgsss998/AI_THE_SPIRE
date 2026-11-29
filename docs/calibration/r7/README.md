@@ -4,6 +4,10 @@
 
 ### 训练前还剩哪些实质问题
 
+v81 固定 704 局全部打到阵亡，11 局触及原步数上限，续跑共 269 次操作后也都阵亡。逐步检查仍有 11 局、22 个局面没验全可选动作；v80 是 12 局、23 个局面。[704 局、续跑及菜单明细](physical-v81-regression)
+
+后期定向路线已推进到第 51 层。模拟器从涅奥走了 1,319 次操作，三把钥匙齐全，打死觉醒者两条命，剩 7/91 血进入唐努与德卡的战斗。换打法探索后，从头重放了这条路线。觉醒者第二条命的「梦魇」选牌另在原版对照了 9 次操作、118 组字段，核实可以撤回、选中指定的同名牌、丢弃瓶中精灵，下一回合拿到三张正确的复制牌。[第 51 层完整路线](deep_state/historical_routes/current/build_paths/late_branches/full-catalyst.json) · [原版梦魇逐步对照](deep_state/historical_routes/current/build_paths/late_branches/ORIGINAL_PAIR.json)
+
 集成涅奥送牌和巨口储蓄罐修正后，同一版重放了七份原版随机开局的完整实录，合计 1,442 次操作、26,696 组字段对照。七局全部走到同一场阵亡，另起模拟器重跑也得到相同轨迹。[七局结果及实录校验值](development_pairs/neow_rare_timing/SEVEN_ORIGINALS.json)
 
 第七局由原版静默猎手 A20 留空种子开局。游戏生成种子 `2901815153466194108`，103 次操作后在第 7 层阵亡，剩 0 血、22 金。旧版在领涅奥稀有牌后短暂少显示一张牌。复查三个原版种子，在唯一能点「离开」时，发牌动画里已经是最终进牌组的那张实体牌。修正后重放这一局的 103 次操作，1,896 组已检查字段全部相符，两边阵亡时的楼层、血量和金币也相同。[原版完整实录](background_native/development/random07) · [修正后逐步检查](development_pairs/neow_rare_timing/SEVENTH.json) · [原版逐帧验证](development_pairs/neow_rare_timing/RETAIL_2901815153466194108.json)
