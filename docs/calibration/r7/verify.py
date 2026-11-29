@@ -492,3 +492,28 @@ assert (awards["continued"]["seed"],awards["continued"]["engine_floor"],awards["
 assert sum(len(r["branches"]) for r in awards["cases"])==11
 assert read("oracles/V63.json")["candidate_issues"]==0
 print("Verified 24 committed Courier predictions and four complete retail episodes on the same signed interface.")
+
+natural=read("late_shops/courier/natural/FIRST_NATURAL.json")
+assert natural["prefix_public"]==106 and natural["original_inputs_including_purchase"]==107
+assert sum(natural["checked_field_counts"].values())==752 and natural["differences"]==[]
+assert natural["prospective"]["predicted"]["item"]=="Eviscerate" and natural["new_stock"][0]==["Skewer",63]
+assert natural["native_post_gold"]==116
+matched=read("development_pairs/MATCH.json")
+assert len({(t["first"],t["second"]) for t in matched["paired_tiles"]})==132
+assert sum(t["matched"] for t in matched["paired_tiles"])==12 and matched["returned_to_map"]
+effects=read("ordinary_pairs/EFFECTS.json")["rows"]
+assert sum(len(t["branches"]) for t in effects)==28 and all(t["effects"]["counterexamples"]>=2 for t in effects)
+for row in effects:
+    assert row["before_actions"]==[] and sorted(t["action"] for t in row["branches"])==row["after_actions"]
+assert len(read("late_shops/courier/supplies/BRANCHES.json"))==42
+assert len(read("deep_state/historical_routes/current/fish/RESULT.json")["branches"])==5
+assert len(read("deep_events/wheel_relics/ALLOW.json"))==60
+assert all(x["continued"]["terminal"] and x["continued"]["steps"]==59 for x in read("deep_events/wheel_relics/RESULTS.json"))
+for i in range(1,5):
+    directory=f"development_pairs/v66/evidence/random0{i}/"
+    item=read(directory+"EPISODE.json")
+    assert item["true_inputs"]==checks[i-1]["true_inputs"] and item["natural_terminal"]=="loss"
+    assert item["full_repeat"]["matched"] and item["episode_checks"]
+    assert item["complete_comparison"]==sha256((root/directory/"COMPARISON.json").read_bytes()).hexdigest()
+    assert item["fields_review"]==sha256((root/directory/"REVIEW.json").read_bytes()).hexdigest()
+print("Verified the natural Courier divergence and the physical card, boss, wheel and ordinary-monster branches.")

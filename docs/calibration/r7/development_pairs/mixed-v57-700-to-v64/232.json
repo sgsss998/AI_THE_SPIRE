@@ -1,0 +1,73 @@
+{
+  "index": 232,
+  "before": {
+    "seed": 5702769676937339510,
+    "strategy": "boss_relic_and_poison",
+    "reason": "unsupported",
+    "floor": 20,
+    "page": "GRID_UNVERIFIED",
+    "actions": 303,
+    "first_partial": {
+      "step": 303,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+        "engine_steps": 258,
+        "hp": 34,
+        "max_hp": 71,
+        "gold": 5,
+        "floor": 20,
+        "act": 2,
+        "event": "AUGMENTER",
+        "legal": [
+          110,
+          111,
+          112
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "e12f832b79f8a8d834e72d89538589775ed760a66e6045b5ce1466a683a83da4"
+      },
+      "after": {
+        "page": "GRID_UNVERIFIED",
+        "scene": "act2/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+        "engine_steps": 259,
+        "hp": 34,
+        "max_hp": 71,
+        "gold": 5,
+        "floor": 20,
+        "act": 2,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "permanent_grid_task_origin_or_occurrence_binding_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "b66631f9b014f3c3171d7d2eb9b9c5c84fa6bedf1195721281814cabfaa31fd7"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "e6b475fc44cf517fcb666f6be8a6d21a7527effe7e3bbd0baa8b9641503eaebf",
+    "repeat": true,
+    "cause": [
+      "permanent_grid_task_origin_or_occurrence_binding_unverified"
+    ]
+  },
+  "after": {
+    "seed": 5702769676937339510,
+    "strategy": "boss_relic_and_poison",
+    "reason": "loss",
+    "floor": 24,
+    "page": "DELEGATED",
+    "actions": 392,
+    "first_partial": null,
+    "first_semantic": null,
+    "flagged": false,
+    "trace": "99934363e36e37fcfc4ba9c2d524cbea37ee88d8f1c6326d5515d1a131bb14bf",
+    "repeat": true,
+    "cause": []
+  }
+}
