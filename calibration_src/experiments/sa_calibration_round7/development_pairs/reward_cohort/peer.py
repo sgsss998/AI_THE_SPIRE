@@ -47,6 +47,8 @@ def run(root):
                        relics=[[r['id'],r['counter']] for r in g['relics']],
                        belt=[[p['id'],p['can_use'],p['can_discard']] for p in g['potions']])
             last=state
+            if cfg.get('paint_trial') and (root/'paint-receipt').exists():
+                state['paint_random']=json.loads((root/'paint-receipt').read_bytes())
             if not cfg['chest'] and len(events)<3:
                 if (g['screen_type']!='EVENT' or screen.get('event_id')!='Wheel of Change'
                     or 'choose' not in commands or not state['options']

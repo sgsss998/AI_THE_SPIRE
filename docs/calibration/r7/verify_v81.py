@@ -35,5 +35,16 @@ def verify():
         if r['action']=='RELIC':assert len(r['negative_offsets'])==9
     runs=read('development_pairs/reward_cohort/RECHECKED.json')['cases']
     assert len(runs)==16 and sum(not x['result']['flagged'] for x in runs)==9
+    six=read('development_pairs/v81/SIX_ORIGINALS.json')
+    assert six['signature']==version and six['natural']==dict(original_games=6,actions=1339,comparisons=24800,countdown_observations=1345,naturally_active_countdowns=0)
+    for source,checksum in six['sources'].items():assert sha256((docs/source).read_bytes()).hexdigest()==checksum
+    active=read('development_pairs/v81/ORIGINAL_PAIR.json')
+    assert active['tested']==48 and active['differences']==0 and len(active['steps'])==7
+    paint=Path('development_pairs/paint_inventory')
+    cases=read(paint/'COMPARISON.json')['cases']
+    assert len(cases)==13 and all(r['engine_matches'] and not r['model_offer'] for r in cases)
+    published=read(paint/'PUBLIC.json')['results']
+    assert len(published)==10 and all(r['available'] for r in published) and sum(not r['gaps'] for r in published)==9
+    for i in (2408,2892):assert read(paint/f'GAME_{i}.json')['matched']
     print('Verified v81 state collision and six actual reward choices, 38 original boards, and 704 v80 endings.')
 if __name__=='__main__':verify()

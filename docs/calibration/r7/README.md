@@ -4,9 +4,13 @@
 
 ### 训练前还剩哪些实质问题
 
+v81 已从头重放六份由原版随机开局的静默猎手 A20 实录。六局均走到原版同一场阵亡，1,339 次操作、24,800 组原有字段全部相符。新加的「神气制胜」倒计数另查了 1,345 个状态，这六局都没有激活该能力。另在原版专门打出这张牌和五张「偏折」，核对 7 个状态、48 组字段，第五张触发时全部敌人的生命和格挡与模型一致。[六局随机实录对照](development_pairs/v81/SIX_ORIGINALS.json) · [能力激活时的原版对照](development_pairs/v81/ORIGINAL_PAIR.json)
+
+「战纹涂料」会给牌组中两张技能牌升级。旧版的 13 个问题局里，模拟内核能算对选中的牌，模型却一个都拿不到。在独立开发版中，10 个宝箱或转盘局面已可以点选，并逐一核对了升级的是哪两张牌。两次原版游戏对照分别是宝箱中的「刀刃之舞」与「斗篷与匕首」，以及转盘中的「防御」与「生存者」。剩下 3 个局面属于精英或首领奖励，另有 1 个双遗物宝箱还缺另一个选项。[13 次原版规则核对](development_pairs/paint_inventory/COMPARISON.json) · [10 个模型按钮](development_pairs/paint_inventory/PUBLIC.json) · [原版宝箱](development_pairs/paint_inventory/GAME_2408.json) · [原版转盘](development_pairs/paint_inventory/GAME_2892.json)
+
 第 48 层找到了 S 漏掉关键信息的反例。敌人、手牌、原有 3,445 项状态和 224 个可选动作都相同，打出同一张「铁蒺藜」，一边触发「神气制胜」并杀死爆炸机，另一边没有触发。v81 在状态末尾补入还需打几张牌触发伤害。原状态编号、动作编号都保留。新旧两个触发分支已在同一条 1,140 步的路线重放。[完整反例](development_pairs/v81/MODEL.json)
 
-v81 的奖励按钮也用原版实际点过。宝箱的香炉和蓝钥匙可以二选一，取得巫毒娃娃后计数应等于牌组里的诅咒数，转盘抽到日晷、送货员或黑石护符都应允许领取。六个选择分支复核了物品、计数、钥匙、血量、金币、药水和牌组。单独重跑涉及这类问题的 16 局，有 9 局全程通过，5 局之后遇到别的停点，另 2 局阵亡前仍有告警。[实机逐项对照](development_pairs/v81/REWARD_CONTROLS.json) · [16 局重跑](development_pairs/reward_cohort/RECHECKED.json)
+v81 的奖励按钮也用原版实际点过。宝箱的香炉和蓝钥匙可以二选一，取得毒巫娃娃后计数应等于牌组里的诅咒数，转盘抽到日晷、送货员或黑石护符都应允许领取。六个选择分支复核了物品、计数、钥匙、血量、金币、药水和牌组。单独重跑涉及这类问题的 16 局，有 9 局全程通过，5 局之后遇到别的停点，另 2 局阵亡前仍有告警。[实机逐项对照](development_pairs/v81/REWARD_CONTROLS.json) · [16 局重跑](development_pairs/reward_cohort/RECHECKED.json)
 
 另外两组修复各自保留了独立版本。原版定向复现了 38 个翻牌局面，模拟器另测 5,016 种有顺序的两次翻牌。修复后 34 局走到阵亡，4 局在后续环节中止。尸爆的 29 个旧停点核对了原版怪物的真实伤害与护盾，22 局全程通过，1 局阵亡前仍有菜单缺项，6 局遇到后续问题。这些局数各自按同一批问题种子统计。[翻牌结果](development_pairs/matching_inventory/SUMMARY.json) · [尸爆结果](development_pairs/death_causes/verified/ROUTES.json)
 

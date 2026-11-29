@@ -42,3 +42,5 @@ def make(edition,*,process_master,excluded_seeds=()):
     parent=getattr(module,'panache_parent',None)
     if parent is None:raise ValueError('No registered 3446-field Panache edition')
     return CountdownGym(module,parent,options)
+
+SilentA20=make

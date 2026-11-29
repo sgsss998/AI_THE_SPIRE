@@ -14,7 +14,7 @@ HERE=Path(__file__).resolve().parent
 def relic_class(name):
     return 'Courier' if name=='THE_COURIER' else lookup('relics',name)
 
-def run(i,action):
+def position(i,action):
     path=HERE/'cases'/f'{i}.json'
     case=campaign.read(path)
     cfg=case['after']
@@ -43,6 +43,12 @@ def run(i,action):
         initial['pools']={k:[names[survey.REL[x]] for x in native[k]] for k in ('common','uncommon','rare')}
         initial['misc']=words(native['all_rng'][6])
         initial['relic']=words(native['all_rng'][11])
+    return path,case,initial
+
+def run(i,action):
+    path,case,initial=position(i,action)
+    cfg=case['after']
+    job=case['job']
     def prepare(root,display):
         (root/'start').write_text(json.dumps(dict(initial,display=display)))
         return ['-Dspire.r7.relicOffer='+str(root/'start')]
