@@ -1,0 +1,97 @@
+{
+  "label": "discard-1047",
+  "job": {
+    "index": 1047,
+    "seed": 3365909842821791963,
+    "strategy": "early_burning_elite",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        18115475980078550972,
+        6741697670286179489
+      ],
+      "shop_pitch": true
+    }
+  },
+  "previous": {
+    "seed": 3365909842821791963,
+    "strategy": "early_burning_elite",
+    "reason": "unsupported",
+    "floor": 10,
+    "page": "DELEGATED",
+    "actions": 158,
+    "first_partial": {
+      "step": 158,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 136,
+        "hp": 55,
+        "max_hp": 66,
+        "gold": 32,
+        "floor": 10,
+        "act": 1,
+        "event": null,
+        "legal": [
+          0,
+          1,
+          12,
+          13,
+          14,
+          15,
+          16,
+          22,
+          23,
+          24,
+          25,
+          26,
+          32,
+          33,
+          34,
+          35,
+          36,
+          42,
+          43,
+          44,
+          45,
+          46,
+          52,
+          53,
+          54,
+          55,
+          56,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "dd3f49a6d307cef6d5f0de54ca1b738cc8d0b7356d1f47f1e552bd44ac811c0e"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 137,
+        "hp": 55,
+        "max_hp": 66,
+        "gold": 32,
+        "floor": 10,
+        "act": 1,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "death_boundary_unknown"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "90ab20b6b7d29f638aa43e92be46b240e32e36ddefc006155867ce185e9b5de5"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "012fb25dbf38b002aef57a62e7cce41f2e6d78d0fafeaa746644f5397469c9f0",
+    "repeat": true,
+    "cause": [
+      "death_boundary_unknown"
+    ]
+  }
+}

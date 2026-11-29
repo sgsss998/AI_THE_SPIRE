@@ -4,6 +4,10 @@
 
 ### 训练前还剩哪些实质问题
 
+v80 完成六份原版随机整局的重放，六次都走到同一场阵亡。覆盖 1,339 次原版操作和 24,800 组对照，在已经检查的字段里没有实质差异。七种打法的 200 局独立跑了两遍，每局结果一致，合计 32,670 次决策。最深到 31 层，4 局进入第二幕。专门重跑的 34 个旧问题和对照用例中，27 局全程通过，另 7 局还有问题。开发用的一万局正在用同一版本重跑。正式验收和大规模训练尚待完成。[六局逐步记录](development_pairs/v80/originals) · [200 局成绩](discovery-courier-200-v80/TRIAGE.json) · [34 个用例](development_pairs/v80/RETAINED.json)
+
+真实影响决策的一个例子出现在「杂技」。摸牌堆只剩部分牌时，需要先摸完，再洗弃牌堆，接着补足。保留的原版洗牌顺序与模拟结果一致，原先报错的种子从开局走了 171 步，在第 6 层阵亡。另一个例子是颚虫被荆棘弹死后还给自己加格挡，已经按原版中止了这次加格挡。[杂技原版洗牌](development_pairs/discard_shuffle_witness/ORIGINAL.json) · [种子整局](development_pairs/v80/REPLAY_1073.json) · [颚虫原版对照](deep_state/historical_routes/current/build_paths/jaws/RESULT.json)
+
 现有网络已经可以读取全部 3,445 项状态，在 224 个动作里选一个合法动作并在游戏环境中执行。权重保存和重载后，相同局面下的动作与结果一致。新的验收入口同样复核了六份原版随机实录，1,339 次输入、24,800 组字段均通过。本轮参数更新 0 次。开始大规模训练仍取决于全新一万局和后期覆盖验收。[训练接口实测](acceptance_wide/V78_TRAINER_PROBE.json) · [六局逐项核对](acceptance_wide/SIX_DEVELOPMENT_ORIGINALS.json)
 
 首批一万局里，v76 复查后还剩 540 个已知问题局。把这 540 局全部拿到 v78，从开局重跑两遍，新增 37 局全程通过。其余 503 局中，324 局走到模型无法操作的场景，4 局执行操作报错，175 局打到阵亡但途中有异常。下一步优先修相同原因反复出现的战斗和奖励问题。[540 局逐项结果](development_pairs/v78/previously_flagged/RESULT.json)

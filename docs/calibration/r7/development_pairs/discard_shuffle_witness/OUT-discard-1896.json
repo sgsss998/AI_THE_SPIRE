@@ -1,0 +1,74 @@
+{
+  "label": "discard-1896",
+  "job": {
+    "index": 1896,
+    "seed": 7849177387399382921,
+    "strategy": "fixed",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        13161037323147070120,
+        15463968159382257812
+      ],
+      "shop_pitch": true
+    }
+  },
+  "previous": {
+    "seed": 7849177387399382921,
+    "strategy": "fixed",
+    "reason": "loss",
+    "floor": 4,
+    "page": "GAME_OVER",
+    "actions": 97,
+    "first_partial": {
+      "step": 96,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 100,
+        "hp": 9,
+        "max_hp": 66,
+        "gold": 142,
+        "floor": 4,
+        "act": 1,
+        "event": null,
+        "legal": [
+          0,
+          2,
+          11,
+          21,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "a94612c0b50203e7e0952fcb260e03aebb085b48080468b01cf161064e291182"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 101,
+        "hp": 9,
+        "max_hp": 66,
+        "gold": 142,
+        "floor": 4,
+        "act": 1,
+        "event": null,
+        "legal": [
+          170
+        ],
+        "gaps": [
+          "spore_full_mask_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "2cbe6ef8275d81b8e6c432a4c6702475eeda91700585589913d90e6cbd4e3953"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "f03ce2a74ef3d4812b87be58337ba0316cedda202f65237a2cbc0e5262fb26e1",
+    "repeat": true,
+    "cause": []
+  }
+}
