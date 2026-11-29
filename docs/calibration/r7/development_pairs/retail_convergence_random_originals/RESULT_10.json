@@ -1,0 +1,254 @@
+{
+  "seed": 3031831059401513777,
+  "floor": 6,
+  "hp": 0,
+  "journal": "1da5ffcc31bf09bbc608b85658b55931566ff1bad811f081440322db167a28ba",
+  "original": 117,
+  "consecutive_verified_actions": 116,
+  "situations": {
+    "shuffle": {
+      "original": 6,
+      "paired": 6
+    },
+    "targeted_in_multi_enemy_fight": {
+      "original": 15,
+      "paired": 15
+    },
+    "simultaneous_multi_enemy_damage": {
+      "original": 2,
+      "paired": 2
+    },
+    "boss": {
+      "original": 0,
+      "paired": 0
+    },
+    "relic_counter": {
+      "original": 0,
+      "paired": 0
+    },
+    "random_event": {
+      "original": 7,
+      "paired": 7
+    },
+    "reward": {
+      "original": 11,
+      "paired": 11
+    },
+    "potion": {
+      "original": 2,
+      "paired": 2
+    }
+  },
+  "game": 10,
+  "edition": "experiments.sa_calibration_round7.development_pairs.registered_retail_convergence.edition",
+  "signature": "8a1e35f74673a90f29ca85a16b05cbc82cc519eb05c5e9c3d5a0a8de24039b5f",
+  "width": 3657,
+  "blank_seed_start": null,
+  "seed_set": false,
+  "terminal_pairs": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 85,
+        "floor": 6,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 85,
+        "floor": 6,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "actual_end": {
+    "floor": 6,
+    "hp": 0,
+    "max_hp": 66,
+    "gold": 85,
+    "screen": "GAME_OVER",
+    "room_type": "MonsterRoomElite",
+    "screen_state": {
+      "score": 68,
+      "victory": false
+    }
+  },
+  "replayed": 117,
+  "compared_groups": 2214,
+  "per_group": {
+    "all_living_monster_powers": 90,
+    "all_player_powers": 90,
+    "corpse_powers": 90,
+    "deck": 118,
+    "discard_multiset": 90,
+    "draw_multiset": 90,
+    "enemies": 89,
+    "enemy_intents": 89,
+    "exhaust_multiset": 90,
+    "hand": 89,
+    "hand_cost_playable_target": 83,
+    "incoming": 90,
+    "keys": 118,
+    "map_xy": 6,
+    "next_x": 6,
+    "offered_cards": 3,
+    "page": 118,
+    "pile_counts": 89,
+    "potions": 118,
+    "relics": 118,
+    "resources": 118,
+    "rewards": 8,
+    "selected_hand": 89,
+    "terminal": 118,
+    "turn_energy_block": 89,
+    "won": 118
+  },
+  "distinct_states": 118,
+  "extra_timer_receipts": 118,
+  "extra_timer_mismatches": 0,
+  "actual_action_checks": 117,
+  "additional_casts": 60,
+  "naturally_replayed": true,
+  "passed": false,
+  "first_problem": {
+    "index": 117,
+    "phase": "after",
+    "kind": "state",
+    "fields": {
+      "enemy_intents": {
+        "model": [
+          [
+            "sentry",
+            6
+          ]
+        ],
+        "original": [
+          [
+            "sentry",
+            1
+          ]
+        ]
+      },
+      "incoming": {
+        "original": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "model": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "corpse_powers": {
+        "original": [
+          {},
+          {}
+        ],
+        "model": [
+          {
+            "poison": 4
+          },
+          {}
+        ]
+      }
+    },
+    "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+  },
+  "remaining": [
+    {
+      "index": 117,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "enemy_intents": {
+          "model": [
+            [
+              "sentry",
+              6
+            ]
+          ],
+          "original": [
+            [
+              "sentry",
+              1
+            ]
+          ]
+        },
+        "incoming": {
+          "original": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          "model": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "corpse_powers": {
+          "original": [
+            {},
+            {}
+          ],
+          "model": [
+            {
+              "poison": 4
+            },
+            {}
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    }
+  ],
+  "raw_hash": "70b8724b9e5d7010d674bac397feaa150950751787e268a00b74e43c03b5624d",
+  "evidence": {
+    "ACTIONS.jsonl": "1da5ffcc31bf09bbc608b85658b55931566ff1bad811f081440322db167a28ba",
+    "AUTOSAVE_SEED.json": "0cf90eb056bfacbf9b5f9e8d9f87d074350b608a51fc2907c6486ef2c9ef3528",
+    "START_INPUT.json": "736d050ab67206358fdd7c6924a1344d01e79d57333745608409a9a6c408fde6",
+    "RESULT.json": "bd675ef6a8c08e2584061f5aabd08a5a681967b5022bbe26a91a46c208db2c37"
+  }
+}

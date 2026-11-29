@@ -12,6 +12,8 @@
 
 在本仓库根目录运行 `python3 docs/calibration/r7/development_pairs/natural_act_four/native_direct/verify.py`，即可核对已发布的整局原版记录。
 
+另取三局由原版自行生成种子的实录，在合并版中按原操作重放。两局分别在第 8、16 层阵亡，187 步和 318 步的已查读数都相符。第三局第 117 步也是唯一可做的“结束回合”，两边均在第 6 层阵亡，剩余 0/66 血、85 金。原版进入死亡结算后仍显示哨卫最后一击为 10，并已清空一具尸体的毒；模拟器在这一帧显示来袭为 0、尸体剩 4 毒。此时已经失去战斗操作机会。这一局保留了结算画面的状态差异。[第 8 层](development_pairs/retail_convergence_random_originals/RESULT_01.json) · [第 16 层](development_pairs/retail_convergence_random_originals/RESULT_04.json) · [第 6 层及首处差异](development_pairs/retail_convergence_random_originals/RESULT_10.json)
+
 ### 训练前还剩哪些实质问题
 
 集成篝火、事件选牌和觉醒者梦魇操作修正的 3,446 项状态版已重跑 200 个开发种子和七份完整原版实录。200 局、32,670 次操作全部走到自然结局并从头复现。七局的 1,442 次原版操作、26,696 组字段对照全部相符。仪式匕首数值修正使用独立的 3,652 项候选版，另行验收。[200 局](discovery-courier-200-campfire-and-events/TRIAGE.json) · [同版七局原版重放](development_pairs/joint_choices/SEVEN_PROGRESS.json)

@@ -1,0 +1,126 @@
+{
+  "seed": 16289822888592037007,
+  "floor": 16,
+  "hp": 0,
+  "journal": "5f6ab95800c359802c790ed02be50ce42a0d4b693aea85aeda9c92eb92bb8285",
+  "original": 318,
+  "consecutive_verified_actions": 318,
+  "situations": {
+    "shuffle": {
+      "original": 10,
+      "paired": 10
+    },
+    "targeted_in_multi_enemy_fight": {
+      "original": 32,
+      "paired": 32
+    },
+    "simultaneous_multi_enemy_damage": {
+      "original": 0,
+      "paired": 0
+    },
+    "boss": {
+      "original": 59,
+      "paired": 59
+    },
+    "relic_counter": {
+      "original": 2,
+      "paired": 2
+    },
+    "random_event": {
+      "original": 9,
+      "paired": 9
+    },
+    "reward": {
+      "original": 34,
+      "paired": 34
+    },
+    "potion": {
+      "original": 3,
+      "paired": 3
+    }
+  },
+  "game": 4,
+  "edition": "experiments.sa_calibration_round7.development_pairs.registered_retail_convergence.edition",
+  "signature": "8a1e35f74673a90f29ca85a16b05cbc82cc519eb05c5e9c3d5a0a8de24039b5f",
+  "width": 3657,
+  "blank_seed_start": null,
+  "seed_set": false,
+  "terminal_pairs": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 106,
+        "floor": 16,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 106,
+        "floor": 16,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "actual_end": {
+    "floor": 16,
+    "hp": 0,
+    "max_hp": 66,
+    "gold": 106,
+    "screen": "GAME_OVER",
+    "room_type": "MonsterRoomBoss",
+    "screen_state": {
+      "score": 200,
+      "victory": false
+    }
+  },
+  "replayed": 318,
+  "compared_groups": 5994,
+  "per_group": {
+    "all_living_monster_powers": 243,
+    "all_player_powers": 243,
+    "corpse_powers": 243,
+    "deck": 319,
+    "discard_multiset": 243,
+    "draw_multiset": 243,
+    "enemies": 241,
+    "enemy_intents": 241,
+    "exhaust_multiset": 243,
+    "hand": 241,
+    "hand_cost_playable_target": 229,
+    "incoming": 243,
+    "keys": 319,
+    "map_xy": 16,
+    "next_x": 16,
+    "offered_cards": 9,
+    "page": 319,
+    "pile_counts": 241,
+    "potions": 319,
+    "relics": 319,
+    "resources": 319,
+    "rewards": 25,
+    "selected_hand": 241,
+    "terminal": 319,
+    "turn_energy_block": 241,
+    "won": 319
+  },
+  "distinct_states": 319,
+  "extra_timer_receipts": 319,
+  "extra_timer_mismatches": 0,
+  "actual_action_checks": 318,
+  "additional_casts": 183,
+  "naturally_replayed": true,
+  "passed": true,
+  "first_problem": null,
+  "remaining": [],
+  "raw_hash": "d9fdea49f5e655e23a7f6ddd546f8bb161842e9f7e853df6c5e4c6bbacf16328",
+  "evidence": {
+    "ACTIONS.jsonl": "5f6ab95800c359802c790ed02be50ce42a0d4b693aea85aeda9c92eb92bb8285",
+    "AUTOSAVE_SEED.json": "1599047f1ff7dc775ac143bb8a8a191e33689fb177ab343d101255bace48921a",
+    "START_INPUT.json": "6aab27cf3acc736bdb6c5c19a4508d28600cdac17a07863183921f38b5bbf74c",
+    "RESULT.json": "9c4c8db46ab92731308264c9ae95a506646fa5e87a4c3bcca685bbc7ef45d984"
+  }
+}
