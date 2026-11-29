@@ -535,7 +535,7 @@ for edition in ("physical-v66-regression", "physical-v69-regression"):
 
 for name, expected in (("discovery-late-10000-v39",(10000,9320,7745)),("discovery-mix-1000-v64",(1000,978,956)),
                        ("discovery-courier-200-v70",(200,192,192)),("discovery-courier-200-v72",(200,196,194)),
-                       ("discovery-courier-200-v73",(200,199,199))):
+                       ("discovery-courier-200-v73",(200,199,199)),("discovery-courier-200-v74",(200,200,199))):
     folder=root/name
     totals=read(f"{name}/RESULT.json")
     assert totals["manifest_sha256"]==sha256((folder/"manifest.json").read_bytes()).hexdigest()
@@ -655,3 +655,41 @@ for i, n in enumerate((187,395,105,318), 1):
     assert sample["compare_sha"] == sha256((recording / "COMPARISON.json").read_bytes()).hexdigest()
     assert sample["review_sha"] == sha256((recording / "REVIEW.json").read_bytes()).hexdigest()
 print("Verified the Awakened One through the opening of floor 51, the Cleric's physical card choice, the ordinary death cases, and 704 signed v71 runs.")
+
+import tarfile
+fifth = root/"background_native/development/random05"
+public = read("background_native/development/random05/PUBLICATION.json")
+with tarfile.open(fifth/"random05-portable.tar.gz","r:gz") as archive:
+    assert set(archive.getnames()) == set(public["members"]) | {"PUBLICATION.json"}
+    assert all(sha256(archive.extractfile(k).read()).hexdigest() == h for k,h in public["members"].items())
+    wire = list(map(json.loads,archive.extractfile("wire.jsonl")))
+    assert [r["command"] for r in wire if r["command"].split()[0]=="start"] == ["start THE_SILENT 20"]
+    assert json.load(archive.extractfile("AUTOSAVE_SEED.json"))["seed_set"] is False
+    played = list(map(json.loads,archive.extractfile("ACTIONS.jsonl")))
+    outcome = json.load(archive.extractfile("RESULT.json"))
+assert outcome["status"] == "natural_terminal" and len(played) == outcome["actions"] == 211
+terminal = played[-1]["after"]["raw"]["game_state"]
+assert (terminal["seed"],terminal["screen_type"],terminal["floor"],terminal["current_hp"],terminal["gold"]) == (121543227943717030,"GAME_OVER",13,0,67)
+opening_face = played[97]
+assert opening_face["command"] == "choose 0" and opening_face["before"]["raw"]["game_state"]["choice_list"] == ["continue"]
+assert opening_face["after"]["raw"]["game_state"]["choice_list"] == ["touch","trade","leave"]
+old_fifth = read("development_pairs/original-random05/process_boss_and_rewards/COMPARISON.json")
+assert (old_fifth["checked_original_inputs"],old_fifth["original_inputs"]) == (98,211)
+assert old_fifth["rows"][97]["after"]["resources"]["original"][:3] == [66,66,35]
+assert old_fifth["rows"][97]["after"]["resources"]["model"][:3] == [60,66,85]
+assert all(70 in played[k]["legal"] for k in (102,103))
+purge = read("development_pairs/reward_recheck/PURGE_WIRE.json")
+assert purge["command"] == "key CANCEL" and purge["action"] == 173 and purge["rejected_mutations"] == 4
+assert len(purge["receipt"]["restored_rows"]) == 12 and len(purge["receipt"]["unchanged_deck"]) == 13
+assert purge["receipt"]["unchanged_deck"] == [c["uuid"] for c in purge["after"]["raw"]["game_state"]["deck"]]
+routes = read("development_pairs/following_combat/FINAL_ROUTES.json")["rows"]
+assert sorted(r["steps"] for r in routes) == [196,200,293] and all(r["reason"]=="loss" and r["checks"]["matched"] and not r["partial"] for r in routes)
+assert len(read("development_pairs/following_combat/SPEED.json")["branches"]) == 15
+oil = read("ordinary_pairs/snecko/MODULE.json")
+source = root.parents[2]/"calibration_src/experiments/sa_calibration_round7"
+for name,digest in oil["evidence"].items():
+    folder = (source if Path(name).suffix in (".py",".cpp",".java") else root) / "ordinary_pairs/snecko"
+    assert sha256((folder/name).read_bytes()).hexdigest() == digest
+assert read("oracles/V74.json")["candidate_issues"] == 0
+assert read("discovery-courier-200-v74/manifest.json")["jobs"] == read("discovery-courier-200-v73/manifest.json")["jobs"]
+print("Verified the fifth random retail start, its original ending, the first material event error, and potion and split counterexamples.")
