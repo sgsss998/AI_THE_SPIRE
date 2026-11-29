@@ -1,0 +1,521 @@
+{
+  "index": 2692,
+  "job": {
+    "index": 2692,
+    "seed": 6470047041434618674,
+    "strategy": "supplies",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        16225252748844031506,
+        3746121875763765662
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "c8f81e15560d2755fc853012195cb64e05cae73132130c80d2460367bdff8315",
+  "source_trace": "523bba677e6449444fb05900ad8fbdcc6c02d385d3a2215d3ca71bd1ed0b643e",
+  "actions": [
+    110,
+    113,
+    110,
+    110,
+    20,
+    23,
+    2,
+    11,
+    170,
+    0,
+    23,
+    2,
+    110,
+    172,
+    170,
+    25,
+    11,
+    12,
+    110,
+    110,
+    110,
+    171,
+    110,
+    13,
+    11,
+    0,
+    0,
+    170,
+    10,
+    10,
+    170,
+    3,
+    110,
+    172,
+    0,
+    0,
+    170,
+    10,
+    10,
+    10,
+    110,
+    111,
+    111,
+    110,
+    171,
+    110,
+    110,
+    110,
+    110,
+    110,
+    121,
+    172,
+    110,
+    110,
+    110,
+    110,
+    171,
+    110,
+    111,
+    114,
+    172,
+    171,
+    110,
+    10,
+    170,
+    170,
+    70,
+    12,
+    10,
+    10,
+    170,
+    19,
+    0,
+    1,
+    110,
+    172,
+    5,
+    170,
+    5,
+    14,
+    3,
+    110,
+    172,
+    170,
+    19,
+    18,
+    170,
+    2,
+    8,
+    110,
+    172,
+    2,
+    170,
+    2,
+    3,
+    4,
+    110,
+    172,
+    170,
+    170,
+    110,
+    110,
+    110,
+    110,
+    171,
+    111,
+    110,
+    110,
+    110,
+    110,
+    110,
+    171,
+    110,
+    110,
+    171,
+    110,
+    14,
+    12,
+    1,
+    170,
+    0,
+    21,
+    20,
+    1,
+    23,
+    23,
+    23,
+    170,
+    2,
+    0,
+    110,
+    172,
+    23,
+    170,
+    110,
+    111,
+    111,
+    110,
+    171,
+    110,
+    3,
+    3,
+    13,
+    2,
+    110,
+    172,
+    21,
+    75,
+    170,
+    20,
+    20,
+    12,
+    0,
+    170,
+    13,
+    5,
+    0,
+    170,
+    7,
+    110,
+    172,
+    10,
+    12,
+    110,
+    111,
+    111,
+    110
+  ],
+  "source_status": "loss",
+  "previous_scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+  "original_problem": {
+    "step": 167,
+    "before": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+      "engine_steps": 152,
+      "hp": 40,
+      "max_hp": 66,
+      "gold": 240,
+      "floor": 12,
+      "act": 1,
+      "event": null,
+      "legal": [
+        110,
+        171
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "89485f30ae8cd539de1e2d3d8d1f4935a468ab3120371acd26bf02462df6524c"
+    },
+    "after": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+      "engine_steps": 153,
+      "hp": 40,
+      "max_hp": 66,
+      "gold": 240,
+      "floor": 12,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        171
+      ],
+      "gaps": [
+        "native_reward_legal_oracle_partial",
+        "inventory_or_claim_actions_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "cd38ce89aabc16009b986286368d92f6d923c52563e4ee1ebed70aaef3bfb5fd"
+    }
+  },
+  "previous_page": "COMBAT_REWARD",
+  "page": "COMBAT_REWARD",
+  "before": {
+    "resources": [
+      40.0,
+      66.0,
+      240.0,
+      12.0,
+      1.0,
+      20.0
+    ],
+    "floor": 12.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      5.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        1
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        98,
+        0
+      ],
+      [
+        55,
+        0
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        163,
+        0
+      ],
+      [
+        215,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "RUNIC_PYRAMID",
+        0
+      ],
+      [
+        "PANTOGRAPH",
+        0
+      ],
+      [
+        "WHITE_BEAST_STATUE",
+        0
+      ],
+      [
+        "SINGING_BOWL",
+        0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        3.0,
+        27.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 152,
+    "packet": "552cb02ad2c9b6867cdf336ba9e01e522b9611e9429e4c3522954a615ba4afec"
+  },
+  "after": {
+    "resources": [
+      40.0,
+      66.0,
+      240.0,
+      12.0,
+      1.0,
+      20.0
+    ],
+    "floor": 12.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      5.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        1
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        98,
+        0
+      ],
+      [
+        55,
+        0
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        163,
+        0
+      ],
+      [
+        215,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "RUNIC_PYRAMID",
+        0
+      ],
+      [
+        "PANTOGRAPH",
+        0
+      ],
+      [
+        "WHITE_BEAST_STATUE",
+        0
+      ],
+      [
+        "SINGING_BOWL",
+        0
+      ]
+    ],
+    "belt": [
+      "FRUIT_JUICE",
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 153,
+    "packet": "2f14d9111648d90a45a0e258181b18f552939ed748d584b5cab61bcc487b3594"
+  },
+  "owner": "experiments.sa_calibration_round7.special_loot.session.SpecialLoot",
+  "public_actions": [
+    105,
+    171
+  ],
+  "public_rewards": [],
+  "underlying": [
+    {
+      "slot": 0,
+      "kind": "SKIP",
+      "legal": true,
+      "attributes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "original_rights": [
+    50,
+    75,
+    81
+  ]
+}

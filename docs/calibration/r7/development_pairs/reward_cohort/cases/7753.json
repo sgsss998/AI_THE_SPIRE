@@ -1,0 +1,392 @@
+{
+  "index": 7753,
+  "job": {
+    "index": 7753,
+    "seed": 7146675025512855440,
+    "strategy": "explore",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        13080168964646809825,
+        15518361422850598782
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "c8f81e15560d2755fc853012195cb64e05cae73132130c80d2460367bdff8315",
+  "source_trace": "0a4fda84ad1bd60701f311854ebf1a02fead893b4503e0333d3b7e32903c3ad4",
+  "actions": [
+    110,
+    113,
+    110,
+    110,
+    21,
+    2,
+    0,
+    170,
+    10,
+    13,
+    11,
+    0,
+    170,
+    23,
+    23,
+    1,
+    20,
+    20,
+    170,
+    3,
+    1,
+    0,
+    1,
+    170,
+    24,
+    110,
+    111,
+    177,
+    110,
+    105,
+    110,
+    110,
+    171,
+    110,
+    110,
+    112,
+    172,
+    111,
+    110
+  ],
+  "source_status": "loss",
+  "previous_scene": "act1/TREASURE/TREASURE_ROOM/DELEGATED",
+  "original_problem": {
+    "step": 39,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/TREASURE/TREASURE_ROOM/DELEGATED",
+      "engine_steps": 32,
+      "hp": 42,
+      "max_hp": 66,
+      "gold": 110,
+      "floor": 3,
+      "act": 1,
+      "event": null,
+      "legal": [
+        110,
+        171
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "5e20de9704c78f5247de3aea452f97fddb27ff4f719dc481ff373890e99d976b"
+    },
+    "after": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/TREASURE/REWARDS/COMBAT_REWARD",
+      "engine_steps": 33,
+      "hp": 42,
+      "max_hp": 66,
+      "gold": 110,
+      "floor": 3,
+      "act": 1,
+      "event": null,
+      "legal": [
+        111,
+        171
+      ],
+      "gaps": [
+        "native_reward_legal_oracle_partial",
+        "inventory_or_claim_actions_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "fbe774906ffbf7304ae8dfc624b7621bff6d89dea1dfa221bbeb2c6b2b0c99d6"
+    }
+  },
+  "previous_page": "DELEGATED",
+  "page": "COMBAT_REWARD",
+  "before": {
+    "resources": [
+      42.0,
+      66.0,
+      110.0,
+      3.0,
+      1.0,
+      20.0
+    ],
+    "floor": 3.0,
+    "area": [
+      20.0,
+      6.0,
+      0.0,
+      6.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        359,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "COFFEE_DRIPPER",
+        0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        12.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 32,
+    "packet": "16b85467b4c3b4e3a3a28ac358606bef2d9ea14983d8c0a9b4611995e1573c8c"
+  },
+  "after": {
+    "resources": [
+      42.0,
+      66.0,
+      110.0,
+      3.0,
+      1.0,
+      20.0
+    ],
+    "floor": 3.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      6.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        359,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "COFFEE_DRIPPER",
+        0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        2.0,
+        31.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        5.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 33,
+    "packet": "32d86ce77ea38083ec46e16921037a9ec5a84d42d8b797c4df76671de5dddfa3"
+  },
+  "owner": "experiments.sa_calibration_round7.development_rewards.encounters.chests.Chest",
+  "public_actions": [
+    111,
+    171
+  ],
+  "public_rewards": [
+    [
+      2,
+      31,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      5,
+      2,
+      31,
+      0,
+      0,
+      1
+    ]
+  ],
+  "underlying": [
+    {
+      "slot": 0,
+      "kind": "RELIC",
+      "legal": true,
+      "attributes": [
+        31.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 1,
+      "kind": "KEY",
+      "legal": true,
+      "attributes": [
+        2.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "SKIP",
+      "legal": true,
+      "attributes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "original_rights": [
+    81,
+    82,
+    83
+  ]
+}

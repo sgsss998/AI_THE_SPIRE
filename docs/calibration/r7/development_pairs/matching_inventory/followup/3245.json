@@ -1,0 +1,1306 @@
+{
+  "index": 3245,
+  "job": {
+    "index": 3245,
+    "seed": 164285937069586245,
+    "strategy": "survival",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        1998252551972609605,
+        8457409047020499416
+      ],
+      "shop_pitch": true
+    }
+  },
+  "edition": "experiments.sa_calibration_round7.development_pairs.matching_inventory.edition",
+  "signature": "a188c0e7a8be88778b2e565a33d6346f3c98d361324ebde1f4998492111b270c",
+  "trace_sha256": "b8874a84db55c5c48743aaef5dcba17c4581f46f09008732cefa6286ad97a1f1",
+  "deterministic": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "unsupported",
+    "repeat_trace_sha256": "b8874a84db55c5c48743aaef5dcba17c4581f46f09008732cefa6286ad97a1f1"
+  },
+  "full_prefix": [
+    110,
+    112,
+    111,
+    110,
+    111,
+    4,
+    5,
+    113,
+    172,
+    22,
+    170,
+    21,
+    3,
+    0,
+    21,
+    170,
+    4,
+    0,
+    2,
+    170,
+    21,
+    0,
+    11,
+    11,
+    170,
+    4,
+    12,
+    10,
+    170,
+    11,
+    13,
+    110,
+    110,
+    111,
+    171,
+    110,
+    110,
+    110,
+    110,
+    112,
+    110,
+    110,
+    12,
+    0,
+    13,
+    10,
+    170,
+    4,
+    111,
+    172,
+    0,
+    1,
+    170,
+    0,
+    2,
+    2,
+    21,
+    170,
+    20,
+    1,
+    111,
+    172,
+    1,
+    170,
+    1,
+    22,
+    20,
+    170,
+    22,
+    110,
+    110,
+    111,
+    171,
+    110,
+    110,
+    110,
+    115,
+    119,
+    119,
+    113,
+    120,
+    112,
+    113,
+    110,
+    121,
+    115,
+    110,
+    110,
+    110,
+    171,
+    111,
+    0,
+    4,
+    2,
+    1,
+    170,
+    3,
+    112,
+    172,
+    11,
+    11,
+    10,
+    170,
+    15,
+    3,
+    1,
+    10,
+    10,
+    170,
+    4,
+    3,
+    12,
+    10,
+    170,
+    11,
+    4,
+    3,
+    11,
+    10,
+    170,
+    10,
+    110,
+    110,
+    111,
+    171,
+    110,
+    110,
+    171,
+    110,
+    110,
+    110,
+    110,
+    171,
+    110,
+    2,
+    113,
+    172,
+    4,
+    12,
+    170,
+    0,
+    10,
+    11,
+    170,
+    10,
+    3,
+    1,
+    1,
+    170,
+    10,
+    11,
+    12,
+    1,
+    170,
+    110,
+    110,
+    171,
+    110,
+    22,
+    2,
+    3,
+    22,
+    170,
+    0,
+    22,
+    2,
+    111,
+    172,
+    170,
+    3,
+    0,
+    1,
+    0,
+    170,
+    4,
+    3,
+    22,
+    170,
+    3,
+    112,
+    172,
+    1,
+    11,
+    170,
+    11,
+    3,
+    2,
+    1,
+    170,
+    12,
+    1,
+    1,
+    170
+  ],
+  "last_six_states": [
+    {
+      "actions_executed": 188,
+      "action_next": 170,
+      "observed": {
+        "page": "DELEGATED",
+        "gaps": [],
+        "hp": [
+          8.0,
+          76.0,
+          178.0
+        ],
+        "floor": 11,
+        "act": 1,
+        "public_choices": [
+          170
+        ],
+        "engine_steps": 176,
+        "raw_legal": [
+          80
+        ],
+        "physical_engine_legal": [
+          80
+        ],
+        "held": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ],
+          [
+            "STONE_CALENDAR",
+            7.0
+          ],
+          [
+            "FROZEN_EGG",
+            0.0
+          ],
+          [
+            "PEAR",
+            0.0
+          ]
+        ],
+        "potions": [
+          null,
+          null
+        ],
+        "monsters": {
+          "input": 1,
+          "queue": 0,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 176,
+          "alive": 1,
+          "turn": 5,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "JAW_WORM",
+              "hp": 12,
+              "max": 43,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {
+                "POISON": 11,
+                "STRENGTH": 5
+              }
+            },
+            {
+              "id": "SPIKE_SLIME_M",
+              "hp": 0,
+              "max": 31,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {
+                "POISON": 6
+              }
+            }
+          ]
+        },
+        "storage_rows": [
+          [
+            29.0,
+            12.0,
+            43.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            11.0
+          ],
+          [
+            53.0,
+            0.0,
+            31.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "published_rows": [
+          [
+            29.0,
+            12.0,
+            43.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            11.0
+          ],
+          [
+            53.0,
+            0.0,
+            31.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "leader_position_is_in_scope": false
+      }
+    },
+    {
+      "actions_executed": 189,
+      "action_next": 12,
+      "observed": {
+        "page": "DELEGATED",
+        "gaps": [],
+        "hp": [
+          8.0,
+          76.0,
+          178.0
+        ],
+        "floor": 11,
+        "act": 1,
+        "public_choices": [
+          1,
+          3,
+          12,
+          170
+        ],
+        "engine_steps": 177,
+        "raw_legal": [
+          5,
+          10,
+          15,
+          80
+        ],
+        "physical_engine_legal": [
+          5,
+          10,
+          15,
+          80
+        ],
+        "held": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ],
+          [
+            "STONE_CALENDAR",
+            8.0
+          ],
+          [
+            "FROZEN_EGG",
+            0.0
+          ],
+          [
+            "PEAR",
+            0.0
+          ]
+        ],
+        "potions": [
+          null,
+          null
+        ],
+        "monsters": {
+          "input": 1,
+          "queue": 0,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 177,
+          "alive": 1,
+          "turn": 6,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "JAW_WORM",
+              "hp": 1,
+              "max": 43,
+              "block": 9,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {
+                "POISON": 13,
+                "STRENGTH": 10
+              }
+            },
+            {
+              "id": "SPIKE_SLIME_M",
+              "hp": 0,
+              "max": 31,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {
+                "POISON": 6
+              }
+            }
+          ]
+        },
+        "storage_rows": [
+          [
+            29.0,
+            1.0,
+            43.0,
+            9.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            53.0,
+            0.0,
+            31.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "published_rows": [
+          [
+            29.0,
+            1.0,
+            43.0,
+            9.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            53.0,
+            0.0,
+            31.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "leader_position_is_in_scope": false
+      }
+    },
+    {
+      "actions_executed": 190,
+      "action_next": 1,
+      "observed": {
+        "page": "DELEGATED",
+        "gaps": [],
+        "hp": [
+          7.0,
+          76.0,
+          178.0
+        ],
+        "floor": 11,
+        "act": 1,
+        "public_choices": [
+          1,
+          2,
+          170
+        ],
+        "engine_steps": 178,
+        "raw_legal": [
+          5,
+          10,
+          80
+        ],
+        "physical_engine_legal": [
+          5,
+          10,
+          80
+        ],
+        "held": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ],
+          [
+            "STONE_CALENDAR",
+            8.0
+          ],
+          [
+            "FROZEN_EGG",
+            0.0
+          ],
+          [
+            "PEAR",
+            0.0
+          ]
+        ],
+        "potions": [
+          null,
+          null
+        ],
+        "monsters": {
+          "input": 1,
+          "queue": 0,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 178,
+          "alive": 1,
+          "turn": 6,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "JAW_WORM",
+              "hp": 1,
+              "max": 43,
+              "block": 6,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {
+                "POISON": 13,
+                "WEAK": 1,
+                "STRENGTH": 10
+              }
+            },
+            {
+              "id": "SPIKE_SLIME_M",
+              "hp": 0,
+              "max": 31,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {
+                "POISON": 6
+              }
+            }
+          ]
+        },
+        "storage_rows": [
+          [
+            29.0,
+            1.0,
+            43.0,
+            6.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            53.0,
+            0.0,
+            31.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "published_rows": [
+          [
+            29.0,
+            1.0,
+            43.0,
+            6.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            53.0,
+            0.0,
+            31.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "leader_position_is_in_scope": false
+      }
+    },
+    {
+      "actions_executed": 191,
+      "action_next": 1,
+      "observed": {
+        "page": "DELEGATED",
+        "gaps": [],
+        "hp": [
+          6.0,
+          76.0,
+          178.0
+        ],
+        "floor": 11,
+        "act": 1,
+        "public_choices": [
+          1,
+          170
+        ],
+        "engine_steps": 179,
+        "raw_legal": [
+          5,
+          80
+        ],
+        "physical_engine_legal": [
+          5,
+          80
+        ],
+        "held": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ],
+          [
+            "STONE_CALENDAR",
+            8.0
+          ],
+          [
+            "FROZEN_EGG",
+            0.0
+          ],
+          [
+            "PEAR",
+            0.0
+          ]
+        ],
+        "potions": [
+          null,
+          null
+        ],
+        "monsters": {
+          "input": 1,
+          "queue": 0,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 179,
+          "alive": 1,
+          "turn": 6,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "JAW_WORM",
+              "hp": 1,
+              "max": 43,
+              "block": 6,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {
+                "POISON": 13,
+                "WEAK": 1,
+                "STRENGTH": 10
+              }
+            },
+            {
+              "id": "SPIKE_SLIME_M",
+              "hp": 0,
+              "max": 31,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {
+                "POISON": 6
+              }
+            }
+          ]
+        },
+        "storage_rows": [
+          [
+            29.0,
+            1.0,
+            43.0,
+            6.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            53.0,
+            0.0,
+            31.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "published_rows": [
+          [
+            29.0,
+            1.0,
+            43.0,
+            6.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            53.0,
+            0.0,
+            31.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "leader_position_is_in_scope": false
+      }
+    },
+    {
+      "actions_executed": 192,
+      "action_next": 170,
+      "observed": {
+        "page": "DELEGATED",
+        "gaps": [],
+        "hp": [
+          5.0,
+          76.0,
+          178.0
+        ],
+        "floor": 11,
+        "act": 1,
+        "public_choices": [
+          170
+        ],
+        "engine_steps": 180,
+        "raw_legal": [
+          80
+        ],
+        "physical_engine_legal": [
+          80
+        ],
+        "held": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ],
+          [
+            "STONE_CALENDAR",
+            8.0
+          ],
+          [
+            "FROZEN_EGG",
+            0.0
+          ],
+          [
+            "PEAR",
+            0.0
+          ]
+        ],
+        "potions": [
+          null,
+          null
+        ],
+        "monsters": {
+          "input": 1,
+          "queue": 0,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 180,
+          "alive": 1,
+          "turn": 6,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "JAW_WORM",
+              "hp": 1,
+              "max": 43,
+              "block": 6,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {
+                "POISON": 13,
+                "WEAK": 1,
+                "STRENGTH": 10
+              }
+            },
+            {
+              "id": "SPIKE_SLIME_M",
+              "hp": 0,
+              "max": 31,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {
+                "POISON": 6
+              }
+            }
+          ]
+        },
+        "storage_rows": [
+          [
+            29.0,
+            1.0,
+            43.0,
+            6.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            53.0,
+            0.0,
+            31.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "published_rows": [
+          [
+            29.0,
+            1.0,
+            43.0,
+            6.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            53.0,
+            0.0,
+            31.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "leader_position_is_in_scope": false
+      }
+    },
+    {
+      "actions_executed": 193,
+      "action_next": null,
+      "observed": {
+        "page": "REWARD_UNVERIFIED",
+        "gaps": [
+          "reward_page_semantics_unverified"
+        ],
+        "hp": [
+          5.0,
+          76.0,
+          178.0
+        ],
+        "floor": 11,
+        "act": 1,
+        "public_choices": [],
+        "engine_steps": 181,
+        "raw_legal": [
+          81,
+          82,
+          83,
+          84,
+          85,
+          86
+        ],
+        "physical_engine_legal": [
+          81,
+          82,
+          83,
+          84,
+          85,
+          86
+        ],
+        "held": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ],
+          [
+            "STONE_CALENDAR",
+            0.0
+          ],
+          [
+            "FROZEN_EGG",
+            0.0
+          ],
+          [
+            "PEAR",
+            0.0
+          ]
+        ],
+        "potions": [
+          null,
+          null
+        ]
+      }
+    }
+  ],
+  "obstacle": [
+    "reward_page_semantics_unverified"
+  ],
+  "post_matching_scope": true
+}
