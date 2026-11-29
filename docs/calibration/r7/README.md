@@ -2,6 +2,14 @@
 
 本分支从 R6 提交 `4c27087` 起步。第一批一万局用于找问题。正式验收另用冻结之后才产生的种子。
 
+### 同种子复刻的边界
+
+原版商店里，快递员补货会用到游戏进程里的随机数。固定本局种子、卡池、货位、价格条件和买牌操作，只改变进程随机数，三组实验分别出现 6、4、5 种不同的补牌。随后做了 24 次盲预测。每次先读取购买前的状态，独立程序提交预测的哈希后，原版才执行购买。24 次的补牌、报价、余额、卡牌随机数和商店随机数都对上。实验调用的是原版购买方法，自然对局遇到快递员后还需再核一遍。[原版实验](late_shops/courier/GLOBAL_RANDOM.json) · [24 次预测逐条记录](late_shops/courier/prediction/RESULT.json)
+
+同一版接口已重放四份开发期真机录像。四局都从开局走到阵亡，合计 1,005 次原版输入、1,009 个原版状态、18,610 组字段。四局也通过独立的整局动作检查。原版弹窗的纯确认保留在原始记录中。[第一局](development_pairs/v64/evidence/random01/EPISODE.json) · [第二局](development_pairs/v64/evidence/random02/EPISODE.json) · [第三局](development_pairs/v64/evidence/random03/EPISODE.json) · [第四局](development_pairs/v64/evidence/random04/EPISODE.json)
+
+v54 的混合打法 1,000 局已跑完。969 局自然结束，其中 896 局全过程通过检查，73 局到阵亡仍有未核清的地方，另 31 局没走到终点。拆出来的三个奖励问题已复测，包括使用烟雾弹后的空奖励页、灵体外质拦截首领金币，以及燃烧精英的古钱币和绿钥匙能否分开领取。此前停在第 3 层的历史样本现已走到第 11 层阵亡。[千局分项](discovery-mix-1000-v54/TRIAGE.json) · [三种奖励的 11 条操作路线](ordinary_rewards/RESULT.json)
+
 ### 第四局真机已经对到阵亡
 
 静默猎手 A20 留空种子开局，原版生成 `16289822888592037007`，第 16 层在史莱姆老大处阵亡。模拟器按真机的 318 次操作重放到底，比较了 319 个原版状态、5,994 组字段。v62 在约定检查项里剩余实质差异为零。原始操作和初次失败的结果均已保留。[真机起点与结果](background_native/development/random04/REPORT.json) · [318 步逐项对照](background_native/development/random04/replays/terminal-v62/COMPARISON.json)

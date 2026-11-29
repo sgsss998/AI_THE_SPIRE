@@ -1,0 +1,107 @@
+{
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "seed": 5257878323317610457,
+  "prefix": 833,
+  "moves": [
+    14,
+    3,
+    21,
+    0,
+    170,
+    3,
+    2,
+    32,
+    170,
+    0,
+    1,
+    33
+  ],
+  "frames": [
+    {
+      "step": 834,
+      "legal": [
+        0,
+        3,
+        21,
+        22,
+        31,
+        32,
+        170
+      ],
+      "physical_targets": [
+        1,
+        2
+      ],
+      "health_block": [
+        [
+          0,
+          0
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          20,
+          31
+        ]
+      ]
+    },
+    {
+      "step": 842,
+      "legal": [
+        0,
+        2,
+        3,
+        4,
+        31,
+        170
+      ],
+      "physical_targets": [
+        2
+      ],
+      "health_block": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          40
+        ]
+      ]
+    }
+  ],
+  "original_on_death": [
+    "0: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+    "3: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.areMonstersBasicallyDead()Z",
+    "6: IFNE ->53",
+    "9: ALOAD_0",
+    "10: GETFIELD com.megacrit.cardcrawl.powers.CorpseExplosionPower.owner:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+    "13: GETFIELD com.megacrit.cardcrawl.core.AbstractCreature.currentHealth:I",
+    "16: IFGT ->53",
+    "19: ALOAD_0",
+    "20: NEW com.megacrit.cardcrawl.actions.common.DamageAllEnemiesAction",
+    "23: DUP",
+    "24: ACONST_NULL",
+    "25: ALOAD_0",
+    "26: GETFIELD com.megacrit.cardcrawl.powers.CorpseExplosionPower.owner:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+    "29: GETFIELD com.megacrit.cardcrawl.core.AbstractCreature.maxHealth:I",
+    "32: ALOAD_0",
+    "33: GETFIELD com.megacrit.cardcrawl.powers.CorpseExplosionPower.amount:I",
+    "36: IMUL",
+    "37: ICONST_1",
+    "38: INVOKESTATIC com.megacrit.cardcrawl.cards.DamageInfo.createDamageMatrix(IZ)[I",
+    "41: GETSTATIC com.megacrit.cardcrawl.cards.DamageInfo$DamageType.THORNS:Lcom/megacrit/cardcrawl/cards/DamageInfo$DamageType;",
+    "44: GETSTATIC com.megacrit.cardcrawl.actions.AbstractGameAction$AttackEffect.FIRE:Lcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;",
+    "47: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DamageAllEnemiesAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;[ILcom/megacrit/cardcrawl/cards/DamageInfo$DamageType;Lcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;)V",
+    "50: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.CorpseExplosionPower.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+    "53: RETURN"
+  ],
+  "public_route": "deep_state/endgame_search/health/after-blast-poison-f39.json",
+  "module_sha256": "b473edfd64e468a626f7976cd8cd6eef7a2a60e7129d250a47337aa3bae30bca"
+}

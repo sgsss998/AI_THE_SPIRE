@@ -471,3 +471,24 @@ continued=read("timed-v59-regression/CONTINUED_CAPS.json")["cases"]
 assert len(continued)==11 and all(r["outcome"]=="loss" for r in continued)
 assert read("oracles/V62.json")["candidate_issues"]==0
 print("Verified the fourth retail death at floor 16, 318 actual commands, both potion branches and all five final enemy positions.")
+
+courier=read("late_shops/courier/prediction/RESULT.json")
+assert courier["with_process_state_correct"]==len(courier["tests"])==24
+assert sorted(map(len,courier["seed_only_results"].values()))==[4,5,6]
+assert all(t["prediction"]==t["original"] and len(t["committed"])==64 for t in courier["tests"])
+scores=read("discovery-mix-1000-v54/TRIAGE.json")
+assert (scores["deterministic_matches"],scores["decisions"],scores["counts"]["natural"],scores["counts"]["natural_clean"])==(1000,156086,969,896)
+checks=[]
+for i in range(1,5):
+    folder=f"development_pairs/v64/evidence/random0{i}/"
+    evidence=read(folder+"EPISODE.json")
+    assert evidence["episode_checks"] and evidence["natural_terminal"]=="loss" and evidence["full_repeat"]["matched"]
+    assert sha256((root/folder/"COMPARISON.json").read_bytes()).hexdigest()==evidence["complete_comparison"]
+    assert sha256((root/folder/"REVIEW.json").read_bytes()).hexdigest()==evidence["fields_review"]
+    checks.append(evidence)
+assert [sum(e[k] for e in checks) for k in ("true_inputs","original_states","field_groups")]==[1005,1009,18610]
+awards=read("ordinary_rewards/RESULT.json")
+assert (awards["continued"]["seed"],awards["continued"]["engine_floor"],awards["continued"]["reason"])==(4000025,11,"loss")
+assert sum(len(r["branches"]) for r in awards["cases"])==11
+assert read("oracles/V63.json")["candidate_issues"]==0
+print("Verified 24 committed Courier predictions and four complete retail episodes on the same signed interface.")
