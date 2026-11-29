@@ -897,3 +897,35 @@ for index,orders in pairs["cases"].items():
         assert [r["options"] for r in raw["rows"]]==[r["options"] for r in orders[when]["observed"]]
 assert read("oracles/V78.json")["candidate_issues"]==0
 print("Verified the v77 fixed cohort, all 1,028 rechecks, v78 original episodes, paired reward orders, and both outstanding floor-eight cases.")
+group="background_native/development/random06"
+source=read(f"{group}/REPORT.json")
+sealed=read(f"{group}/PUBLICATION.json")
+assert sha256((root/group/sealed["archive"]).read_bytes()).hexdigest()==sealed["sha256"]
+assert source["generated_by_original"] and source["original_seed_set"] is False and not source["official_holdout"]
+assert (source["floor"],source["hp"],source["gold"],source["native_steps"],source["paired"])==(7,0,39,123,123)
+group="development_pairs/v78/originals/random06"
+six=read(f"{group}/CHECKS.json")
+comparison=read(f"{group}/COMPARISON.json")
+ep=read(f"{group}/EPISODE.json")
+assert comparison["signature"]["state_sha256"]==sig78 and comparison["seed"]==source["seed"]==7676086948238941996
+assert comparison["naturally_replayed"] and comparison["passing_in_measured_scope"] and comparison["first_problem"] is None
+assert len(comparison["previous_findings"])==six["deliberately_wrong_amounts_rejected"]==10
+assert six["reports"]["raw"]==source["comparison_sha256"] and six["reports"]["reviewed"]==ep["compare_sha"]==sha256((root/group/"COMPARISON.json").read_bytes()).hexdigest()
+assert ep["reason"]=="loss" and ep["determinism"]["matched"] and (ep["original_inputs"],ep["state_groups"])==(123,2307)
+assert sum("retail_class" in item for item in six["original_objects"])==8 and sum(item.get("original_move")==5 for item in six["original_objects"])==2
+assert all(s["encoded"]==s["expected"] for s in comparison["sleep_flag_comparisons"])
+fixed78=read("physical-v78-regression/RESULT.json")
+ends78=read("physical-v78-regression/CONTINUED_CAPS.json")
+assert fixed78["archive_sha256"]==ends78["original_archive_sha256"]==sha256((root/"physical-v78-regression/games.jsonl.gz").read_bytes()).hexdigest()
+assert fixed78["summary"]["outcomes"]=={"loss":693,"cap":11} and fixed78["summary"]["deaths_with_partial_action_sets"]==11
+assert ends78["naturally_completed"]==11 and all(c["outcome"]=="loss" and c["repeat"]["matched"] and not c["incomplete_action_sets"] for c in ends78["cases"])
+print("Verified the sixth blank-seed retail original, all ten resolved reports, and the v78 fixed cohort.")
+
+group="development_pairs/v78/previously_flagged"
+rerun=read(f"{group}/RESULT.json")
+rows=list(map(json.loads,gzip.open(root/group/"cases.jsonl.gz","rt")))
+assert len(rows)==rerun["previous_findings"]==540 and all(r["after"]["repeat"] for r in rows)
+assert sum(map(is_clean,rows))==rerun["clean"]==37 and len(rerun["remaining"])==503
+assert [r["job"] for r in rows]==read(f"{group}/manifest.json")["jobs"]
+assert sorted(r["job"]["index"] for r in rows if not is_clean(r))==rerun["remaining"]
+print("Verified all 540 independently repeated prior findings on v78.")
