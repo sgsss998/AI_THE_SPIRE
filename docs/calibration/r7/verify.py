@@ -726,3 +726,31 @@ historical = read("oracles/V76.json")
 assert historical["candidate_issues"] == 0 and historical["historical_bugs_caught"] == 3
 assert [(i["sequence"],i["action"]) for i in historical["restored_original_inputs"]] == [(698,171),(749,171)]
 print("Verified five random original runs on one model interface, including all 211 inputs of the newest game.")
+
+for cohort, size, clean, natural, actions in (
+    ("discovery-mix-10000-v57", 10000, 8972, 9566, 1565804),
+    ("discovery-courier-200-v76", 200, 198, 198, 32487),
+):
+    folder = root / cohort
+    manifest, summary, triage = (json.loads((folder / name).read_bytes()) for name in ("manifest.json","RESULT.json","TRIAGE.json"))
+    assert manifest["purpose"] != "acceptance" and len(manifest["jobs"]) == size
+    assert sha256((folder / "manifest.json").read_bytes()).hexdigest() == summary["manifest_sha256"]
+    assert triage["episodes"] == triage["deterministic_matches"] == size
+    assert (triage["counts"]["natural_clean"],triage["counts"]["natural"],triage["decisions"]) == (clean,natural,actions)
+    seen = set()
+    n = 0
+    for name, checksum in summary["shards"].items():
+        shard = folder / name
+        assert sha256(shard.read_bytes()).hexdigest() == checksum
+        for row in map(json.loads,gzip.open(shard,"rt")):
+            assert row["seed"] not in seen and row["determinism"]["matched"]
+            seen.add(row["seed"])
+            n += len(row["actions"])
+    assert n == actions and seen == {j["seed"] for j in manifest["jobs"]}
+assert manifest["jobs"] == read("discovery-courier-200-v74/manifest.json")["jobs"]
+brew_rng = read("ordinary_pairs/reward_inventory/chest/ORIGINAL_RNG_104.json")
+assert brew_rng["status"] == "settled" and brew_rng["fixture"] is False and brew_rng["prefix"] == 103
+events = [line.split("\t") for line in brew_rng["potion_rng"]]
+assert events[0][2:] == ["18","EntropicBrew","Potion Slot"] and ["26","EntropicBrew","ColorlessPotion"] in [r[2:] for r in events]
+assert brew_rng["receipts"][-1]["belt"] == [["Potion Slot",False,False],["ColorlessPotion",False,True]]
+print("Verified every trace in the 10,000-game development batch, the matched 200 games, and the second retail chest branch.")
