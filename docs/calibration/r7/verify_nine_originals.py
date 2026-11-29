@@ -22,6 +22,9 @@ def verify():
     assert not ninth['field_differences'] and ninth['observations']==346
     assert ninth['field_counts']['living_enemies_with_intents']==269
     assert [r['index'] for r in ninth['legal_menu_differences']]==[238]
+    effects=read(files/'LIVING_POWERS_9.json')
+    assert effects['journal']==ninth['journal'] and effects['signature']==ninth['signature']
+    assert (effects['frames'],effects['living_actors'],effects['differences'])==(269,428,[])
     attempts=read(files/'RETAIL_REPEAT_9.json')
     assert (attempts['overlap'],attempts['different_commands'],attempts['core_differences'])==(341,[],[])
     assert [d['index'] for d in attempts['raw_field_differences']]==[112]
