@@ -929,3 +929,11 @@ assert sum(map(is_clean,rows))==rerun["clean"]==37 and len(rerun["remaining"])==
 assert [r["job"] for r in rows]==read(f"{group}/manifest.json")["jobs"]
 assert sorted(r["job"]["index"] for r in rows if not is_clean(r))==rerun["remaining"]
 print("Verified all 540 independently repeated prior findings on v78.")
+
+six=read("acceptance_wide/SIX_DEVELOPMENT_ORIGINALS.json")
+assert len(six["originals"])==6 and six["fields_and_process_preserved_for_all"]
+assert (six["total_inputs"],six["total_groups"],six["formal_seeds_created"],six["optimizer_updates"])==(1339,24800,0,0)
+probe=read("acceptance_wide/V78_TRAINER_PROBE.json")
+assert probe["interface"]["state_sha256"]==sig78 and probe["selected"] in probe["legal"]
+assert probe["round_trip"] and probe["optimizer_updates"]==0 and probe["parameters_before"]==probe["parameters_after"]
+print("Verified six recordings through the admission runner and the signed neural-policy forward pass.")
