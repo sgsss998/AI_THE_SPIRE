@@ -4,6 +4,18 @@
 
 ### 训练前还剩哪些实质问题
 
+这处匕首差异已在完全相同的初始牌组中复现。玩家可以用梦魇选择 40 伤害或 400 伤害的同名匕首，随后打出手中第一张复制牌。旧版 S 两次相同，独立候选版增加了卡牌实例的数值，能在等待复制和出牌前区分两个分支。原版与候选模拟器都得到敌人剩 280 血和战斗结束两个结果。[同起点的两个原版分支与候选逐步对照](deep_state/historical_routes/current/build_paths/late_branches/nightmare_state/PAIR.json)
+
+29 个旧篝火局面已在原版逐一还原。229 次操作、258 个状态覆盖返回篝火、取消预选、换一张同名牌、预选时丢药，以及只升级最终确认的那张牌。29 组操作在同一集成版全部对上。修复后再按原策略打完整局，20 局全程通过，1 局阵亡前仍有别处告警，8 局在后续场景停下。同版另复核了 17 个事件的 111 个状态。[29 局原版与整局结果](development_pairs/campfire_inventory/RESULT.json) · [两类场景的集成复验](development_pairs/joint_choices/ORIGINAL_PAIRS.json)
+
+发现一对旧版 S 无法区分的局面。两份受控模拟只改了「梦魇」将要复制的一张「仪式匕首」的伤害值，分别为 40 和 400。旧版 3,446 个状态值和 224 个动作的可选情况完全相同。结束回合后分别生成三张 40 和三张 400 的匕首，模型仍分辨不出。另在原版实际对满 320 血的复活觉醒者打出复制牌，两个分支都执行同一条出牌指令。40 伤害那边敌人剩 280 血，400 伤害那边战斗当场结束。[旧版相同 S 和 A 的记录](deep_state/historical_routes/current/build_paths/late_branches/PENDING_PAIR.json) · [原版 40 伤害](deep_state/historical_routes/current/build_paths/late_branches/nightmare_state/VANILLA_40.json.gz) · [原版 400 伤害](deep_state/historical_routes/current/build_paths/late_branches/nightmare_state/VANILLA_400.json.gz)
+
+17 个原来卡在活墙、有翼雕像或净化祭坛的局面，现都能选中原版允许的每一张牌、撤销、重选并离开。111 个原版状态核对了 314 个实体牌位置，121 次变形结果与原版抽到的牌相同。整局重跑后，15 局全程通过，另 2 局在后面的商店或战斗又遇到问题。[17 局原始结果](development_pairs/event_deck_selection/REPORT.md)
+
+篝火还抓到一个会改变决策的错误。玩家在升级菜单喝了果汁，原版可以保留增加的 5 点血量和上限，退回篝火再换一张牌升级。旧版模拟器在「返回」时报错。修正后的同一组 8 次操作逐步对照通过，离开时双方都是 29/71 血，果汁已消耗，另一瓶火焰药水仍在。[原版实测](development_pairs/campfire_inventory/RETAIL_886_fruitback.json) · [修正前](development_pairs/campfire_inventory/FRUIT_BACK_BASELINE.json) · [修正后](development_pairs/campfire_inventory/FRUIT_BACK_INTEGRATED.json)
+
+第 51 层的定向分支也已经打到结局。角色带着 7 血进入唐努和德卡这场战斗，20 次操作后阵亡。全局 1,339 次操作从开局独立重放一致，尚未进入第四幕。[完整结局](deep_state/historical_routes/current/build_paths/late_branches/twin-first.json)
+
 v81 固定 704 局全部打到阵亡，11 局触及原步数上限，续跑共 269 次操作后也都阵亡。逐步检查仍有 11 局、22 个局面没验全可选动作；v80 是 12 局、23 个局面。[704 局、续跑及菜单明细](physical-v81-regression)
 
 后期定向路线已推进到第 51 层。模拟器从涅奥走了 1,319 次操作，三把钥匙齐全，打死觉醒者两条命，剩 7/91 血进入唐努与德卡的战斗。换打法探索后，从头重放了这条路线。觉醒者第二条命的「梦魇」选牌另在原版对照了 9 次操作、118 组字段，核实可以撤回、选中指定的同名牌、丢弃瓶中精灵，下一回合拿到三张正确的复制牌。[第 51 层完整路线](deep_state/historical_routes/current/build_paths/late_branches/full-catalyst.json) · [原版梦魇逐步对照](deep_state/historical_routes/current/build_paths/late_branches/ORIGINAL_PAIR.json)

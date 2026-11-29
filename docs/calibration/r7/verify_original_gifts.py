@@ -59,5 +59,33 @@ def check():
     pair=read(late/'ORIGINAL_PAIR.json')
     assert pair['archive_sha256']==sha256((late/'VANILLA.json.gz').read_bytes()).hexdigest()
     assert (pair['frames'],pair['field_groups'],pair['field_differences'])==(10,118,0)
+    collision=read(late/'PENDING_PAIR.json')['both_cases']
+    assert all(collision[0][key]==collision[1][key] for key in ('S','A','next_S','action'))
+    for damage in (40,400):
+        with gzip.open(late/'nightmare_state'/f'VANILLA_{damage}.json.gz','rt') as original:
+            states=json.load(original)['rows']
+        assert len(states)==11 and states[9]['command']=='play 1 2'
+        before=states[9]['snapshot']['game_state']; after=states[10]['snapshot']['game_state']
+        assert before['combat_state']['monsters'][2]['current_hp']==320
+        if damage==40:assert after['combat_state']['monsters'][2]['current_hp']==280
+        else:assert after['room_phase']==after['screen_type']=='COMPLETE'
+    pair=read(late/'nightmare_state/PAIR.json')
+    assert pair['initial_deck_equal'] and pair['legal_original_branches']
+    assert pair['candidate']['observation_dimension']==3652 and pair['candidate']['actions']==224
+    for position in pair['pairs'].values():
+        assert position['identical_masks'] and not position['old_changes'] and position['new_changes']
+    for r in pair['original']:
+        assert sha256((late/'nightmare_state'/r['archive']).read_bytes()).hexdigest()==r['original_sha256']
+        expected=280 if r['amount']==40 else 0
+        assert r['steps'][-1]['fields']['resulting_awakened_hp']==[expected,expected]
+    camp=read(ROOT/'development_pairs/campfire_inventory/RESULT.json')
+    assert (camp['registered'],camp['original_frames'],camp['original_commands'],camp['natural_clean'])==(29,258,229,20)
+    linked=read(ROOT/'development_pairs/joint_choices/ORIGINAL_PAIRS.json')
+    for key,count,frames in (('events',17,111),('campfires',29,258)):
+        cases=linked['groups'][key]
+        assert len(cases)==count and sum(r['frames'] for r in cases)==frames
+        for r in cases:
+            artifact=ROOT/'development_pairs/joint_choices'/key/(str(r['index'])+'.json')
+            assert sha256(artifact.read_bytes()).hexdigest()==r['receipt']
     print('Verified seven original games, 200 development games, 704 fixed outcomes and the floor 51 route.')
 if __name__=='__main__':check()
