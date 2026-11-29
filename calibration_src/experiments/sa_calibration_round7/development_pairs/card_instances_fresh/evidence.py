@@ -11,12 +11,13 @@ from ...background_native.development_start import HERE as NATIVE
 from ...background_native.offscreen_probe import digest,RETAIL
 from . import prefix,observer
 
-def initial_bundle(folder,output):
+def initial_bundle(folder,output,expected_stop='unconfirmed_native_input'):
     start=campaign.read(folder/'START_INPUT.json')
     files={name:(folder/name).read_bytes() for name in ('AUTOSAVE_SEED.json','SEED.json','ACTIONS.jsonl','wire.jsonl','packets.jsonl','RESULT.json')}
     for p in (folder/'native_oracle').rglob('native_oracle.jsonl'):
         files[p.relative_to(folder).as_posix()]=p.read_bytes()
-    assert campaign.read(folder/'RESULT.json')['status']=='unconfirmed_native_input'
+    assert expected_stop in ('unconfirmed_native_input','unsupported_or_error')
+    assert campaign.read(folder/'RESULT.json')['status']==expected_stop
     assert start['original_game']==RETAIL and start['seed_argument'] is None
     for key,name in [('freeze','freeze-source'),('seed_inventory','prior-seeds.json')]:
         files[name]=Path(start[key]).read_bytes()
@@ -24,7 +25,7 @@ def initial_bundle(folder,output):
         start[key]=name
     files['START_INPUT.json']=(json.dumps(start,indent=2)+'\n').encode()
     receipt=dict(format='r7-interrupted-development-retail-v1',original_start_sha256=digest(folder/'START_INPUT.json'),
-                 status='unconfirmed_native_input',members={k:sha256(v).hexdigest() for k,v in files.items()})
+                 status=expected_stop,members={k:sha256(v).hexdigest() for k,v in files.items()})
     files['PUBLICATION.json']=(json.dumps(receipt,indent=2)+'\n').encode()
     with output.open('wb') as raw,gzip.GzipFile(filename='',fileobj=raw,mode='wb',mtime=0) as stream,tarfile.open(fileobj=stream,mode='w|') as bag:
         for name,body in sorted(files.items()):
