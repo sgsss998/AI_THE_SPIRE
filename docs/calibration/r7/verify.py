@@ -534,7 +534,7 @@ for edition in ("physical-v66-regression", "physical-v69-regression"):
     assert sum(len(c["findings"]) for c in holes["cases"])==holes["menus"]==100
 
 for name, expected in (("discovery-late-10000-v39",(10000,9320,7745)),("discovery-mix-1000-v64",(1000,978,956)),
-                       ("discovery-courier-200-v70",(200,192,192))):
+                       ("discovery-courier-200-v70",(200,192,192)),("discovery-courier-200-v72",(200,196,194))):
     folder=root/name
     totals=read(f"{name}/RESULT.json")
     assert totals["manifest_sha256"]==sha256((folder/"manifest.json").read_bytes()).hexdigest()
@@ -585,4 +585,13 @@ assert read(f"{courier}/RESTART.json")["independently_regenerated_archive_sha256
 late=read("deep_state/historical_routes/current/awakened-cultists.json")
 assert late["peak"]==50 and late["reason"]=="loss" and len(late["actions"])==1164
 assert [r["new_hp"] for r in read("deep_state/historical_routes/current/awakened/RESULT.json")["branches"]]==[[37,0,320],[44,0,313]]
-print("Verified three 704-game death counts, three development campaigns, four original transcripts, two potion timings and the floor-50 route.")
+assert read("discovery-courier-200-v72/manifest.json")["jobs"] == read("discovery-courier-200-v70/manifest.json")["jobs"]
+events="deep_events/v70_encounters"
+aug=read(f"{events}/AUGMENT.json")["pairs"]
+match=read(f"{events}/MATCH.json")["pairs"]
+assert len({(row["first"],row["second"]) for row in aug})==506
+assert len({(row["first"],row["second"]) for row in match})==132 and sum(r["hit"] for r in match)==20
+assert all(read(f"{events}/NATIVE_{seed}.json")["status"]=="settled" for seed in (7701612588646641355,8011059893217155464,7200920478373047171))
+rechecks=read("development_pairs/process-recheck-v57-v71/RESULT.json")
+assert (rechecks["cases"],rechecks["repeats"],rechecks["clean"])==(43,43,33)
+print("Verified three fixed regressions, four development campaigns, original transcripts, potion timings, three events and the floor-50 route.")

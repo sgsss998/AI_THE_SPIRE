@@ -4,6 +4,10 @@
 
 ### 训练前还剩哪些实质问题
 
+v72 用与 v70 完全相同的 200 个游戏种子、进程随机初态和七种打法重跑。196 局走到阵亡，其中 194 局全程通过、2 局漏过奖励选项。另有 4 局中断，v70 是 8 局中断。最深从第 21 层走到第 31 层。每局独立重复两次。四份历史原版录像也已在 v71 逐步对照到阵亡。[200 局审计](discovery-courier-200-v72/TRIAGE.json) · [八个旧停点重放](development_pairs/process-recheck-v70-v72/RESULT.json) · [原版四局](development_pairs/v71/originals)
+
+三个事件的定向原版对照已完成。灵体外质使捞金币只扣血；改造人遇到御守时可能两张牌只换回一张；翻牌游戏在相同入场随机状态下，原版与模拟器的 12 格牌面逐格相同。改造人的 506 种有序双选和翻牌的 132 种有序双选都已执行。[三个事件的实测记录](deep_events/v70_encounters/REPORT.md)
+
 v70 固定打法的 704 局已从各自登记的随机初态重跑两次。693 局在前 300 步内阵亡，另外 11 局接着走了 260 步，也全部阵亡。全程 98,141 步。21 局曾经漏掉可选动作。保留 703 局、重新计算最后一局后，整份记录与原件逐字节相同。[逐局记录和续跑](physical-v70-regression) · [断点恢复验证](late_shops/courier/training/RESTART.json)
 
 第三幕专项已用一颗历史真人种子从涅奥开局，模拟器实际打过蛇女并集齐三把钥匙。第 50 层觉醒者战，击杀一名信徒后旧接口丢失全部动作。现已逐个核对两个存活目标，出「突然一拳」分别让信徒 44→37 血或觉醒者 320→313 血。整局最终在第 1,164 个输入后阵亡。第四幕仍缺一局自然抵达的记录。[完整对局](deep_state/historical_routes/current/awakened-cultists.json) · [目标与伤害](deep_state/historical_routes/current/awakened/RESULT.json)
