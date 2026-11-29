@@ -754,3 +754,40 @@ events = [line.split("\t") for line in brew_rng["potion_rng"]]
 assert events[0][2:] == ["18","EntropicBrew","Potion Slot"] and ["26","EntropicBrew","ColorlessPotion"] in [r[2:] for r in events]
 assert brew_rng["receipts"][-1]["belt"] == [["Potion Slot",False,False],["ColorlessPotion",False,True]]
 print("Verified every trace in the 10,000-game development batch, the matched 200 games, and the second retail chest branch.")
+
+folder = root/"physical-v76-regression"
+fixed76 = json.loads((folder/"RESULT.json").read_bytes())
+extra76 = json.loads((folder/"CONTINUED_CAPS.json").read_bytes())
+assert sha256((folder/"games.jsonl.gz").read_bytes()).hexdigest() == fixed76["archive_sha256"] == extra76["original_archive_sha256"]
+with gzip.open(folder/"games.jsonl.gz","rt") as fp:
+    base76 = list(map(json.loads,fp))
+assert len(base76) == fixed76["identical_full_state_repeats"] == 704
+limits = {r["seed"]:r["trace_sha256"] for r in base76 if r["reason"]=="cap"}
+assert len(limits) == len(extra76["cases"]) == 11 and all(r["repeat"]["matched"] for r in base76)
+assert all(r["repeat"]["matched"] and r["outcome"]=="loss" and limits[r["seed"]]==r["original_prefix_trace_sha256"] for r in extra76["cases"])
+assert sum(bool(r["incomplete_action_sets"]) for r in base76) == 12 and not any(r["incomplete_action_sets"] for r in extra76["cases"])
+assert sum(len(r["actions"]) for r in base76)+sum(len(r["remaining_actions"]) for r in extra76["cases"]) == 98281
+family = "development_pairs/discovery_mechanics"
+bowl = read(f"{family}/ELITE_COMPARISON.json")
+assert bowl["fields"] == 91
+for name,steps in (("health",4),("card",4),("key",5)):
+    actual = root/family/f"RETAIL_{name}.json"
+    comparison = bowl["cases"][name]
+    assert len(comparison["states"])==steps and sha256(actual.read_bytes()).hexdigest()==comparison["original"]
+    raw = json.loads(actual.read_bytes())
+    assert raw["status"]=="settled" and raw["seed"]==3826693790723176702 and raw["source"]==bowl["original"]
+    end = raw["rows"][-1]
+    assert [end["hp"],end["max_hp"],end["gold"]] == ([1,72,272] if name=="card" else [3,74,272])
+    assert end["options"] == ([] if name=="key" else ["emerald_key"])
+branches = read(f"{family}/ELITE_BRANCHES.json")
+assert branches["signature"] == bowl["signature"] and len(branches["routes"])==10
+assert (branches["continued"]["reason"],branches["continued"]["engine_floor"],len(branches["continued"]["actions"])) == ("loss",14,285)
+assert branches["continued"]["determinism"]["matched"]
+family = "development_pairs/discovery_boundaries"
+smith = read(f"{family}/ORIGINAL.json")["rows"]
+forks = read(f"{family}/BRANCHES.json")["rows"]
+assert len(smith)==51 and sum(r["bottle_updated"] for r in smith)==1
+for case in forks:
+    refs = [r for r in smith if r["case"] == case["index"]]
+    assert [(r["position"],r["native_card"]) for r in refs] == [(r["physical_position"],r["card"]) for r in case["branches"]]
+print("Verified the 704 natural endings, the Singing Bowl in three original trials, and 51 individually identified campfire upgrades.")
