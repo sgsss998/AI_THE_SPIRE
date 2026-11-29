@@ -2,6 +2,14 @@
 
 本分支从 R6 提交 `4c27087` 起步。第一批一万局用于找问题。正式验收另用冻结之后才产生的种子。
 
+### 静默猎手 A20 原版整局实测
+
+种子 `991784430` 由模拟器挑出，用来验证能否复现一直走到心脏的路线。原版从涅奥开始，在同一个游戏进程里走完 837 次决策，全程没有读档。原版和模拟器都在第 56 层击败心脏，剩余 31/66 血、74 金。原版胜利得分为 2643。这个结果适用于这颗种子和这串操作。[原版整局记录](development_pairs/natural_act_four/native_direct/REPORT.md) · [盾矛战普通点牌复验](development_pairs/natural_act_four/native_click/REPORT.md)
+
+中途逐步对照还查出了黑球二连击和爆炸倒计时的显示偏差，两项修复都有原版对照。当前仍在用开发种子找遗漏，尚未冻结版本或启动大规模训练。[黑球攻击次数](development_pairs/natural_act_four/darkling_intent/REPORT.md) · [爆炸倒计时](development_pairs/registered_exploder_timer/REPORT.md)
+
+在本仓库根目录运行 `python3 docs/calibration/r7/development_pairs/natural_act_four/native_direct/verify.py`，即可核对已发布的整局原版记录。
+
 ### 训练前还剩哪些实质问题
 
 集成篝火、事件选牌和觉醒者梦魇操作修正的 3,446 项状态版已重跑 200 个开发种子和七份完整原版实录。200 局、32,670 次操作全部走到自然结局并从头复现。七局的 1,442 次原版操作、26,696 组字段对照全部相符。仪式匕首数值修正使用独立的 3,652 项候选版，另行验收。[200 局](discovery-courier-200-campfire-and-events/TRIAGE.json) · [同版七局原版重放](development_pairs/joint_choices/SEVEN_PROGRESS.json)
