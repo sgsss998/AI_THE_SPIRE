@@ -1,6 +1,4 @@
 """Follow both original runs from identical saved fixture parameters and compare all compressed inputs."""
-from copy import copy
-from dataclasses import replace
 from hashlib import sha256
 import gzip,json
 from tempfile import TemporaryDirectory
@@ -14,8 +12,8 @@ from ......endgame_search.tournament import step
 from . import edition
 
 P=edition.HERE
-def compare():
-    runtime=SimpleNamespace(make_engine=lambda:edition.make_engine(original_sources=()),make_session=edition.make_session)
+def compare(model=edition,destination=None):
+    runtime=SimpleNamespace(make_engine=lambda:model.make_engine(original_sources=()),make_session=model.make_session)
     pairs={};docs=[]
     with TemporaryDirectory() as tmp:
         initial=build(tmp,P/'entry.cpp','_r7_mixed_dagger_entry')
@@ -27,6 +25,8 @@ def compare():
                 old=s.parent_frame;v=f.state.vector
                 assert v[:3446]==old.state.vector and f.supported_actions==old.supported_actions
                 assert f.policy_mask==s.real_action_mask(frame_id=f.frame_id)
+                errors=model.checks.audit_frame(f)
+                assert not errors,(amount,i,errors)
                 msg=row['snapshot'];g=msg['game_state'];cmd=row['command']
                 native=g.get('combat_state',{});hand=native.get('hand',[]);op=None;checks={}
                 if i in (8,9):
@@ -61,14 +61,16 @@ def compare():
                 source_initial_master=[(c['id'],c.get('misc',0),c['upgrades']) for c in rows[0]['snapshot']['game_state']['deck']],
                 steps=out))
         assert docs[0]['source_initial_master']==docs[1]['source_initial_master']
+        assert docs[0]['steps'][0]['state_sha']==docs[1]['steps'][0]['state_sha']
     contrasted={}
     for i in (8,9):
         a,aa,ma=pairs[(40,i)];b,bb,mb=pairs[(400,i)]
         changed=[j for j,(x,y) in enumerate(zip(a,b,strict=True)) if x!=y]
         new=[j for j,(x,y) in enumerate(zip(aa,bb,strict=True)) if x!=y]
-        assert ma==mb
+        assert ma==mb and not changed,(i,changed)
+        assert new==({8:[3446,3449,3648],9:[3446,3447,3448,3452,3453]}[i]),(i,new)
         contrasted[i]=dict(old_changes=changed,new_changes=new,mask_width=len(ma),identical_masks=True)
-    write(P/'PAIR.json',dict(candidate=edition.interface_signature().metadata(),parent=edition.card_parent.interface_signature().metadata(),
+    write(destination or P/'PAIR.json',dict(candidate=model.interface_signature().metadata(),parent=model.card_parent.interface_signature().metadata(),
          initial_deck_equal=True,legal_original_branches=True,pairs=contrasted,original=docs))
     print('Same physical starting deck, two original choices',contrasted,flush=True)
 

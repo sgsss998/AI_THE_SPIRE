@@ -2,6 +2,7 @@
 from dataclasses import replace
 from functools import lru_cache
 from hashlib import sha256
+from math import isfinite
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
@@ -54,8 +55,14 @@ def checks_for(parent):
         base=trimmed(frame);issues=list(parent.checks.audit_frame(for_parent(base)));tail=frame.state.vector[START:]
         if frame.done or not frame.state.vector[7]:
             if any(tail):issues.append(dict(kind='card_instance_outside_battle'))
-        elif any(n!=int(n) or not -32768<=n<=32767 for n in tail):
+        elif any(not isfinite(n) or n!=int(n) or not -32768<=n<=32767 for n in tail):
             issues.append(dict(kind='card_instance_range'))
+        else:
+            for first,size,face,stride in ((0,10,1253,6),(10,64,1313,2),(74,64,1441,2),
+                                           (138,64,1569,2),(202,4,1741,3)):
+                for slot in range(size):
+                    if tail[first+slot] and not base.state.vector[face+stride*slot]:
+                        issues.append(dict(kind='card_value_without_entity',position=START+first+slot))
         return issues
     def transition(before,action,after):
         return parent.checks.audit_transition(for_parent(trimmed(before)),action,for_parent(trimmed(after)))
