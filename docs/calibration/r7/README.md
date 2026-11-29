@@ -4,6 +4,14 @@
 
 ### 训练前还剩哪些实质问题
 
+集成涅奥送牌和巨口储蓄罐修正后，同一版重放了七份原版随机开局的完整实录，合计 1,442 次操作、26,696 组字段对照。七局全部走到同一场阵亡，另起模拟器重跑也得到相同轨迹。[七局结果及实录校验值](development_pairs/neow_rare_timing/SEVEN_ORIGINALS.json)
+
+第七局由原版静默猎手 A20 留空种子开局。游戏生成种子 `2901815153466194108`，103 次操作后在第 7 层阵亡，剩 0 血、22 金。旧版在领涅奥稀有牌后短暂少显示一张牌。复查三个原版种子，在唯一能点「离开」时，发牌动画里已经是最终进牌组的那张实体牌。修正后重放这一局的 103 次操作，1,896 组已检查字段全部相符，两边阵亡时的楼层、血量和金币也相同。[原版完整实录](background_native/development/random07) · [修正后逐步检查](development_pairs/neow_rare_timing/SEVENTH.json) · [原版逐帧验证](development_pairs/neow_rare_timing/RETAIL_2901815153466194108.json)
+
+另一局的停点确实改变了进程。带着巨口储蓄罐打赢第二幕首领，进入第 34 层本应增加 12 金币，旧版接口要求金币不动，在这里报错。修正后，原来相同的 566 步全部重现，进入宝箱房时金币从 139 涨到 151，继续走到第 42 层阵亡。原版定向核对了 20 种持有遗物、血量和钥匙组合。这局之前还有一处篝火药带操作待核。[原版金币与钥匙](development_pairs/boss_reward_transition/ORIGINAL.json) · [修复后整局](development_pairs/boss_reward_transition/ROUTE-wide.json)
+
+v81 的 200 个开发种子用七种打法各重放两遍，32,670 次操作，200 局都自然结束，逐局重复结果一致。最深到第 31 层，4 局进入第二幕。训练前仍需覆盖后两幕和心脏，并通过冻结后的全新一万局。[200 局逐项结果](discovery-courier-200-v81/TRIAGE.json)
+
 v81 已从头重放六份由原版随机开局的静默猎手 A20 实录。六局均走到原版同一场阵亡，1,339 次操作、24,800 组原有字段全部相符。新加的「神气制胜」倒计数另查了 1,345 个状态，这六局都没有激活该能力。另在原版专门打出这张牌和五张「偏折」，核对 7 个状态、48 组字段，第五张触发时全部敌人的生命和格挡与模型一致。[六局随机实录对照](development_pairs/v81/SIX_ORIGINALS.json) · [能力激活时的原版对照](development_pairs/v81/ORIGINAL_PAIR.json)
 
 「战纹涂料」会给牌组中两张技能牌升级。旧版的 13 个问题局里，模拟内核能算对选中的牌，模型却一个都拿不到。在独立开发版中，10 个宝箱或转盘局面已可以点选，并逐一核对了升级的是哪两张牌。两次原版游戏对照分别是宝箱中的「刀刃之舞」与「斗篷与匕首」，以及转盘中的「防御」与「生存者」。剩下 3 个局面属于精英或首领奖励，另有 1 个双遗物宝箱还缺另一个选项。[13 次原版规则核对](development_pairs/paint_inventory/COMPARISON.json) · [10 个模型按钮](development_pairs/paint_inventory/PUBLIC.json) · [原版宝箱](development_pairs/paint_inventory/GAME_2408.json) · [原版转盘](development_pairs/paint_inventory/GAME_2892.json)
