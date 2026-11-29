@@ -46,6 +46,7 @@ def preflight(root,suite,dossier,stats):
     if geometry.tail(signature['action_version']) is not None:
         stats['registered_development_processes']=development_inputs(root,dossier['discovery_reports'],signature)
         stats['fixed_process_replays']=fixed_evidence.verify(root,dossier['edition'],signature)
+        stats['fixed_process_replays']['continued']=fixed_evidence.verify_continuations(root,signature,stats['fixed_process_replays'])
     return development
 
 _original=bind(gate.old.training,geometry=geometry,verify_episode=verify_episode)

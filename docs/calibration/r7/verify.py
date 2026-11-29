@@ -567,4 +567,22 @@ assert (choice["independent_seeds"],choice["independent_original_runs"],choice["
 brew=read("ordinary_pairs/brew/PAIRED.json")
 assert brew["ref"]==sha256((root/"ordinary_pairs/brew/ORIGINAL.json").read_bytes()).hexdigest()
 assert brew["frames"][1]["grants"]==brew["frames"][2]["belt"]==["SneckoOil","SpeedPotion"]
-print("Verified both 704-game death counts, three development campaigns, four original transcripts, and two potion timings.")
+fixed70=root/"physical-v70-regression"
+fixed_jobs=read("physical-v70-regression/process-manifest.json")["jobs"]
+with gzip.open(fixed70/"games.jsonl.gz","rt") as stream:
+    fixed_rows=[json.loads(line) for line in stream]
+assert len(fixed_rows)==len(fixed_jobs)==704
+assert all(row["seed"]==job["seed"] and row["process_rng"]["process_initial_words"]==job["initial_words"]
+           and row["repeat"]["matched"] for row,job in zip(fixed_rows,fixed_jobs,strict=True))
+continued=read("physical-v70-regression/CONTINUED_CAPS.json")
+capped={r["seed"]:r for r in fixed_rows if r["reason"]=="cap"}
+assert {c["seed"] for c in continued["cases"]}==set(capped) and len(capped)==11
+assert all(c["outcome"]=="loss" and c["repeat"]["matched"] and c["original_prefix_trace_sha256"]==capped[c["seed"]]["trace_sha256"] for c in continued["cases"])
+assert sum(len(r["actions"]) for r in fixed_rows)+sum(len(c["remaining_actions"]) for c in continued["cases"])==98141
+assert sum(r["reason"]=="loss" for r in fixed_rows)==693
+assert sum(bool(r["incomplete_action_sets"]) for r in fixed_rows)==21
+assert read(f"{courier}/RESTART.json")["independently_regenerated_archive_sha256"]==sha256((fixed70/"games.jsonl.gz").read_bytes()).hexdigest()
+late=read("deep_state/historical_routes/current/awakened-cultists.json")
+assert late["peak"]==50 and late["reason"]=="loss" and len(late["actions"])==1164
+assert [r["new_hp"] for r in read("deep_state/historical_routes/current/awakened/RESULT.json")["branches"]]==[[37,0,320],[44,0,313]]
+print("Verified three 704-game death counts, three development campaigns, four original transcripts, two potion timings and the floor-50 route.")

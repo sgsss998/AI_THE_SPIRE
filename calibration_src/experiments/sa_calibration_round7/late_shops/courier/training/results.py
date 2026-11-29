@@ -70,6 +70,10 @@ if __name__=='__main__':
     if args.final:
         assert all(g['registered']==g['finished'] for g in result.values())
         result['fixed_public_gate']=fixed_evidence.verify(files.HERE.parents[1],edition.__name__,edition.interface_signature().metadata())
+        result['fixed_public_gate']['continued']=fixed_evidence.verify_continuations(files.HERE.parents[1],edition.interface_signature().metadata(),result['fixed_public_gate'])
+        restart=files.read(HERE/'RESTART.json')
+        assert restart['independently_regenerated_archive_sha256']==result['fixed_public_gate']['archive_sha256']
+        result['fixed_restart']=restart
         result['native_and_targeted']=native_and_shop()
         files.write(HERE/'V70_RESULTS.json',result)
     for key,r in result.items():print(key,{k:v for k,v in r.items() if k not in ('issues','changed_vs_v69','originals_to_death')},flush=True)

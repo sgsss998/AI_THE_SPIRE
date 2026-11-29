@@ -72,3 +72,31 @@ def verify(project, edition_name, signature):
     return dict(games=len(states), repeated_state_trajectories=len(states),
                 manifest_sha256=summary['registration_sha256'], archive_sha256=summary['archive_sha256'],
                 outcomes=ends, partial_menus_in_games=partial_games)
+
+
+def verify_continuations(project, signature, fixed):
+    directory=project/'experiments/sa_calibration_round7/regression'/signature['state_sha256']
+    if not fixed['outcomes'].get('cap'):
+        return dict(continued=0,natural_total=sum(n for kind,n in fixed['outcomes'].items() if kind in regression.NATURAL))
+    report=acceptance.read(directory/'CONTINUED_CAPS.json')
+    require(report['interface']==signature and report['original_archive_sha256']==fixed['archive_sha256'] and
+            report['process_registration_sha256']==fixed['manifest_sha256'],'Unbound fixed continuations')
+    with gzip.open(directory/'games.jsonl.gz','rt') as stream:
+        originals={i:r for i,line in enumerate(stream) if (r:=json.loads(line))['reason']=='cap'}
+    continued=report['cases'];jobs=acceptance.read(directory/'process-manifest.json')['jobs']
+    require([r['index'] for r in continued]==list(originals),'Missing, duplicate or unregistered continued game')
+    extra=0
+    for row in continued:
+        old=originals[row['index']];span=len(old['actions']);actions=old['actions']+row['remaining_actions']
+        require(row['seed']==old['seed'] and row['old_floor']==old['engine_floor'] and row['old_actions']==span and
+                row['matched_original_prefix_frames']==span+1 and row['original_prefix_trace_sha256']==old['trace_sha256'],
+                'Continuation before the historic cap differs')
+        require(row['outcome'] in regression.NATURAL and row['final_frame_count']==row['new_actions']+1 and
+                row['new_actions']==len(actions)>span and row['final_action_sha256']==regression.digest(actions),
+                'Incomplete or contradictory terminal trajectory')
+        check_row(dict(row,trace_sha256=row['final_frame_trace_sha256']),jobs[row['index']])
+        extra+=len(row['remaining_actions'])
+    require(report['naturally_completed']==len(continued),'Unfinished continued game')
+    return dict(continued=len(continued),extra_actions=extra,all_natural_continuations=True,
+                natural_total=sum(n for kind,n in fixed['outcomes'].items() if kind in regression.NATURAL)+len(continued),
+                continued_sha256=acceptance.hashfile(directory/'CONTINUED_CAPS.json'))

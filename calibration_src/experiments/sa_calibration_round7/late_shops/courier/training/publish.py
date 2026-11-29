@@ -5,7 +5,7 @@ from types import SimpleNamespace
 from experiments.sa_calibration_round2.frontiers.session import _local_dependencies as bind
 from . import admission,register as base,campaign
 HERE=Path(__file__).resolve().parent
-def needed(root):return {str((HERE/n).relative_to(root)) for n in ('publish.py','admission.py','fixed704.py','fixed_evidence.py','resume704.py')}
+def needed(root):return {str((HERE/n).relative_to(root)) for n in ('publish.py','admission.py','fixed704.py','fixed_evidence.py','resume704.py','continued_caps.py')}
 def seal(root,suite,dossier,release,commit,mapping,destination):
     if not needed(root)<=campaign.files.read(mapping).keys():raise ValueError('Release mapping lacks the exact process gate, registrar or fixed-suite validation')
     return bind(base.prior.seal,runner=campaign,wide_gate=SimpleNamespace(evaluate=admission.evaluate))(root,suite,dossier,release,commit,mapping,destination)
