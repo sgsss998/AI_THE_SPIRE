@@ -832,3 +832,68 @@ for i in (654,1073,1143,1363,1562,1585,1620):
     tests+=len(model["pairs"])
 assert tests==924 and read("oracles/V77.json")["candidate_issues"]==0
 print("Verified 200 clean paired development games, 1,216 independent original inputs and 924 physical first-pair choices.")
+group = "physical-v77-regression"
+base = read(f"{group}/RESULT.json")
+continued = read(f"{group}/CONTINUED_CAPS.json")
+archive = root / group / "games.jsonl.gz"
+assert sha256(archive.read_bytes()).hexdigest() == base["archive_sha256"] == continued["original_archive_sha256"]
+games = list(map(json.loads, gzip.open(archive,"rt")))
+caps = {r["seed"]:r for r in continued["cases"]}
+assert len(games)==704 and len(caps)==11 and {r["seed"] for r in games if r["reason"]=="cap"}==set(caps)
+assert sum(r["incomplete_action_sets"] for r in games)==17 and sum(bool(r["incomplete_action_sets"]) for r in games)==11
+for game in games:
+    assert game["repeat"]["matched"]
+    if game["seed"] not in caps:
+        assert game["reason"]=="loss"
+        continue
+    c=caps[game["seed"]]
+    assert c["original_prefix_trace_sha256"]==game["trace_sha256"] and c["outcome"]=="loss" and c["repeat"]["matched"]
+    assert c["matched_original_prefix_frames"]==len(game["actions"])+1 and c["incomplete_action_sets"]==0
+assert sum(c["new_actions"]-c["old_actions"] for c in caps.values())==269
+
+group="development_pairs/process-recheck-v57-10000-v76"
+summary=read(f"{group}/RESULT.json")
+rows=list(map(json.loads,gzip.open(root/group/"cases.jsonl.gz","rt")))
+assert [r["job"] for r in rows]==read(f"{group}/manifest.json")["jobs"]
+assert len(rows)==1028 and sum(r["after"]["repeat"] for r in rows)==1028
+is_clean=lambda r: r["after"]["reason"] in ("loss","win") and not r["after"]["flagged"]
+assert sum(map(is_clean,rows))==summary["clean"]==488 and len(summary["remaining"])==540
+assert [r["after"] for r in rows if not is_clean(r)]==summary["remaining"]
+
+group="discovery-courier-200-v78"
+registration=read(f"{group}/manifest.json")
+assert registration["jobs"]==read("discovery-courier-200-v77-audited/manifest.json")["jobs"]
+sig78=registration["environment"]["interface"]["state_sha256"]
+summary=read(f"{group}/RESULT.json")
+rows=[]
+for name,checksum in summary["shards"].items():
+    path=root/group/name
+    assert sha256(path.read_bytes()).hexdigest()==checksum
+    rows.extend(map(json.loads,gzip.open(path,"rt")))
+assert len(rows)==200 and sum(len(r["actions"]) for r in rows)==32670
+for r,job in zip(rows,registration["jobs"]):
+    assert (r["seed"],r["strategy"])==(job["seed"],job["strategy"]) and is_clean({"after":dict(reason=r["reason"],flagged=bool(r["first_issue"] or r["incomplete_action_sets"] or r["semantic_counts"] or r["action_gap_counts"]))})
+    assert r["process_rng"]["process_initial_words"]==job["process_rng"]["initial_words"] and r["determinism"]["matched"]
+retained=read("development_pairs/v78/RETAINED.json")["cases"]
+assert len(retained)==18 and sum(map(is_clean,retained))==16
+assert {r["label"] for r in retained if not is_clean(r)}=={"315","3260"} and all(r["version"]==sig78 and r["after"]["repeat"] for r in retained)
+inputs=fields=0
+for i in range(1,6):
+    folder=root/f"development_pairs/v78/originals/random0{i}"
+    ep,review,cmp=(json.loads((folder/n).read_bytes()) for n in ("EPISODE.json","REVIEW.json","COMPARISON.json"))
+    assert ep["reason"]=="loss" and ep["determinism"]["matched"] and cmp["signature"]["state_sha256"]==sig78
+    assert review["passing_in_measured_scope"] and review["first_problem"] is None
+    assert review["checked_original_inputs"]==ep["original_inputs"] and ep["review_sha"]==sha256((folder/"REVIEW.json").read_bytes()).hexdigest()
+    assert ep["compare_sha"]==sha256((folder/"COMPARISON.json").read_bytes()).hexdigest()
+    inputs+=ep["original_inputs"];fields+=ep["state_groups"]
+assert (inputs,fields)==(1216,22493)
+pairs=read("development_pairs/elite_modifiers/BOTH_ORDERS.json")
+assert (pairs["signature"],pairs["original_states"],pairs["original_inputs"])==(sig78,35,25)
+for index,orders in pairs["cases"].items():
+    for when,key in (("before","BEFORE_"),("after","")):
+        p=root/f"development_pairs/elite_modifiers/RETAIL_{key}{index}.json"
+        raw=json.loads(p.read_bytes())
+        assert raw["source"]==pairs["original"] and sha256(p.read_bytes()).hexdigest()==orders[when]["source"]
+        assert [r["options"] for r in raw["rows"]]==[r["options"] for r in orders[when]["observed"]]
+assert read("oracles/V78.json")["candidate_issues"]==0
+print("Verified the v77 fixed cohort, all 1,028 rechecks, v78 original episodes, paired reward orders, and both outstanding floor-eight cases.")
