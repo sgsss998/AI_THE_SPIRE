@@ -1,0 +1,407 @@
+{
+  "signature": "461556719099527062a7642d11f8051ac92f7328e96137945e3c4235b1fc4e46",
+  "results": [
+    {
+      "index": 2408,
+      "job": {
+        "index": 2408,
+        "seed": 7730102144566169720,
+        "strategy": "survival",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            4221297841296791248,
+            13960385203302491401
+          ],
+          "shop_pitch": true
+        }
+      },
+      "result": {
+        "seed": 7730102144566169720,
+        "strategy": "survival",
+        "reason": "loss",
+        "floor": 11,
+        "page": "DELEGATED",
+        "actions": 175,
+        "first_partial": null,
+        "first_semantic": null,
+        "flagged": false,
+        "trace": "e4decf1d13f12a56dafeaf0c36722cce582bad9fcca40c48068ecf9022dfc5eb",
+        "repeat": true,
+        "cause": []
+      }
+    },
+    {
+      "index": 2892,
+      "job": {
+        "index": 2892,
+        "seed": 3043491565528112853,
+        "strategy": "fixed",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            613095434883856962,
+            16457167598749290866
+          ],
+          "shop_pitch": true
+        }
+      },
+      "result": {
+        "seed": 3043491565528112853,
+        "strategy": "fixed",
+        "reason": "loss",
+        "floor": 6,
+        "page": "DELEGATED",
+        "actions": 179,
+        "first_partial": null,
+        "first_semantic": null,
+        "flagged": false,
+        "trace": "b44bf9a987133cb34767249d4612180d6decbf76c8f62df2f5ea26e46f696624",
+        "repeat": true,
+        "cause": []
+      }
+    },
+    {
+      "index": 4336,
+      "job": {
+        "index": 4336,
+        "seed": 2017377315072021284,
+        "strategy": "survival",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            11732598611368325802,
+            3442141482672272395
+          ],
+          "shop_pitch": true
+        }
+      },
+      "result": {
+        "seed": 2017377315072021284,
+        "strategy": "survival",
+        "reason": "loss",
+        "floor": 11,
+        "page": "DELEGATED",
+        "actions": 242,
+        "first_partial": {
+          "step": 173,
+          "before": {
+            "page": "DELEGATED",
+            "scene": "act1/TREASURE/TREASURE_ROOM/DELEGATED",
+            "engine_steps": 162,
+            "hp": 47,
+            "max_hp": 72,
+            "gold": 178,
+            "floor": 9,
+            "act": 1,
+            "event": null,
+            "legal": [
+              105,
+              110,
+              171
+            ],
+            "gaps": [],
+            "complete": true,
+            "done": false,
+            "sha256": "9553c15214308126ea4b6c90a316e02708eed4dd48795a51048f80ea803d2330"
+          },
+          "after": {
+            "page": "COMBAT_REWARD",
+            "scene": "act1/TREASURE/REWARDS/COMBAT_REWARD",
+            "engine_steps": 163,
+            "hp": 47,
+            "max_hp": 72,
+            "gold": 178,
+            "floor": 9,
+            "act": 1,
+            "event": null,
+            "legal": [
+              105,
+              111,
+              112,
+              171
+            ],
+            "gaps": [
+              "native_reward_legal_oracle_partial",
+              "inventory_or_claim_actions_unverified"
+            ],
+            "complete": false,
+            "done": false,
+            "sha256": "e294a8f329dfdf1dd4fc49a00fc0a2efd3e57a8139896a478bccff90be6b4723"
+          }
+        },
+        "first_semantic": null,
+        "flagged": true,
+        "trace": "41dbcb4ffbcf3b05f871f6777961c074da45a1664820eb59da6f20994fb3a5fd",
+        "repeat": true,
+        "cause": []
+      }
+    },
+    {
+      "index": 4847,
+      "job": {
+        "index": 4847,
+        "seed": 6925765051419721484,
+        "strategy": "supplies",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            10683485284456788205,
+            14213272771906153024
+          ],
+          "shop_pitch": true
+        }
+      },
+      "result": {
+        "seed": 6925765051419721484,
+        "strategy": "supplies",
+        "reason": "loss",
+        "floor": 33,
+        "page": "DELEGATED",
+        "actions": 362,
+        "first_partial": {
+          "step": 297,
+          "before": {
+            "page": "DELEGATED",
+            "scene": "act2/MONSTER/BATTLE/DELEGATED",
+            "engine_steps": 246,
+            "hp": 46,
+            "max_hp": 46,
+            "gold": 48,
+            "floor": 30,
+            "act": 2,
+            "event": null,
+            "legal": [
+              1,
+              2,
+              13,
+              14,
+              15,
+              71,
+              75,
+              105,
+              106,
+              170
+            ],
+            "gaps": [],
+            "complete": true,
+            "done": false,
+            "sha256": "e1c64190eb4ced9bc5333731d9b3cfc1f0fdc4ddb2f889d89ff8f71edfd8e2ca"
+          },
+          "after": {
+            "page": "DELEGATED",
+            "scene": "act2/MONSTER/BATTLE/DELEGATED",
+            "engine_steps": 247,
+            "hp": 46,
+            "max_hp": 46,
+            "gold": 48,
+            "floor": 30,
+            "act": 2,
+            "event": null,
+            "legal": [
+              105,
+              106,
+              110,
+              111,
+              112,
+              113,
+              114,
+              115
+            ],
+            "gaps": [
+              "hand_belt_effect_or_target_unverified"
+            ],
+            "complete": false,
+            "done": false,
+            "sha256": "a980275db34d0a233d64f4a40a57c15c2d45c77d5f07dc7ffe0221048b92abd9"
+          }
+        },
+        "first_semantic": null,
+        "flagged": true,
+        "trace": "2c5497d9108fc2ed079421ac911bb034e27182c29118bdcef84a8225d3824bce",
+        "repeat": true,
+        "cause": []
+      }
+    },
+    {
+      "index": 5927,
+      "job": {
+        "index": 5927,
+        "seed": 4584465353955256838,
+        "strategy": "survival",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            17042095595374622171,
+            11906557587580847296
+          ],
+          "shop_pitch": true
+        }
+      },
+      "result": {
+        "seed": 4584465353955256838,
+        "strategy": "survival",
+        "reason": "loss",
+        "floor": 16,
+        "page": "DELEGATED",
+        "actions": 383,
+        "first_partial": null,
+        "first_semantic": null,
+        "flagged": false,
+        "trace": "1e73e476ee9991f727a48c55ae4195645b30177208704e6b8e1b3efcf8b37d08",
+        "repeat": true,
+        "cause": []
+      }
+    },
+    {
+      "index": 6081,
+      "job": {
+        "index": 6081,
+        "seed": 7598127810910354946,
+        "strategy": "supplies",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            688835530280398863,
+            8906910681348703849
+          ],
+          "shop_pitch": true
+        }
+      },
+      "result": {
+        "seed": 7598127810910354946,
+        "strategy": "supplies",
+        "reason": "loss",
+        "floor": 16,
+        "page": "DELEGATED",
+        "actions": 250,
+        "first_partial": null,
+        "first_semantic": null,
+        "flagged": false,
+        "trace": "e922063bed2ecc23ca853401b38b3e7b39a411ae13f14360e7433d0691fcb8fb",
+        "repeat": true,
+        "cause": []
+      }
+    },
+    {
+      "index": 7406,
+      "job": {
+        "index": 7406,
+        "seed": 5196475937051803458,
+        "strategy": "survival",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            11751143382080058360,
+            4665230795636510106
+          ],
+          "shop_pitch": true
+        }
+      },
+      "result": {
+        "seed": 5196475937051803458,
+        "strategy": "survival",
+        "reason": "loss",
+        "floor": 12,
+        "page": "DELEGATED",
+        "actions": 171,
+        "first_partial": null,
+        "first_semantic": null,
+        "flagged": false,
+        "trace": "fe53f8b71e43661bce7f008c78296341e595c5e048d0da28894b5c18d5bd791e",
+        "repeat": true,
+        "cause": []
+      }
+    },
+    {
+      "index": 8244,
+      "job": {
+        "index": 8244,
+        "seed": 9213897164338921721,
+        "strategy": "survival",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            197796617397591332,
+            8944645276955386405
+          ],
+          "shop_pitch": true
+        }
+      },
+      "result": {
+        "seed": 9213897164338921721,
+        "strategy": "survival",
+        "reason": "loss",
+        "floor": 13,
+        "page": "DELEGATED",
+        "actions": 209,
+        "first_partial": null,
+        "first_semantic": null,
+        "flagged": false,
+        "trace": "66c717037b7c17be0e40d67b33746a47fe6263b278e8d6b3e39875115fb2bf64",
+        "repeat": true,
+        "cause": []
+      }
+    },
+    {
+      "index": 8375,
+      "job": {
+        "index": 8375,
+        "seed": 2701671868503233370,
+        "strategy": "attacks",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            12662077487466195274,
+            13179965543948408311
+          ],
+          "shop_pitch": true
+        }
+      },
+      "result": {
+        "seed": 2701671868503233370,
+        "strategy": "attacks",
+        "reason": "loss",
+        "floor": 16,
+        "page": "DELEGATED",
+        "actions": 272,
+        "first_partial": null,
+        "first_semantic": null,
+        "flagged": false,
+        "trace": "5cbe4e5bb21dbc1661189315ecab125c11f76618618b7767ab2cf25edd535861",
+        "repeat": true,
+        "cause": []
+      }
+    },
+    {
+      "index": 9463,
+      "job": {
+        "index": 9463,
+        "seed": 6905802180453821380,
+        "strategy": "explore",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            17147206767706833694,
+            1874014062558638872
+          ],
+          "shop_pitch": true
+        }
+      },
+      "result": {
+        "seed": 6905802180453821380,
+        "strategy": "explore",
+        "reason": "loss",
+        "floor": 11,
+        "page": "DELEGATED",
+        "actions": 275,
+        "first_partial": null,
+        "first_semantic": null,
+        "flagged": false,
+        "trace": "cfd837a517320f5a45079f47a1aa3e9bbc75e756afb887720b68b4a73050e97a",
+        "repeat": true,
+        "cause": []
+      }
+    }
+  ]
+}

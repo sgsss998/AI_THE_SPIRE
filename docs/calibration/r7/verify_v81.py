@@ -46,5 +46,8 @@ def verify():
     published=read(paint/'PUBLIC.json')['results']
     assert len(published)==10 and all(r['available'] for r in published) and sum(not r['gaps'] for r in published)==9
     for i in (2408,2892):assert read(paint/f'GAME_{i}.json')['matched']
+    routes=read(paint/'ROUTES.json')['results']
+    assert len(routes)==10 and all(r['result']['reason']=='loss' and r['result']['repeat'] for r in routes)
+    assert {r['index'] for r in routes if r['result']['flagged']}=={4336,4847}
     print('Verified v81 state collision and six actual reward choices, 38 original boards, and 704 v80 endings.')
 if __name__=='__main__':verify()
