@@ -65,6 +65,61 @@
       }
     }
   ],
+  "last_decision_pair": {
+    "before": {
+      "done": false,
+      "legal_actions": [
+        170
+      ],
+      "hp": 10,
+      "max_hp": 66,
+      "gold": 85,
+      "floor": 6,
+      "act": 1,
+      "original_screen": "NONE",
+      "original_commands": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    },
+    "after": {
+      "done": true,
+      "legal_actions": [],
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 85,
+      "floor": 6,
+      "act": 1,
+      "original_screen": "GAME_OVER",
+      "original_commands": [
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {
+        "enemy_intents": {
+          "model": [
+            [
+              "sentry",
+              6
+            ]
+          ],
+          "original": [
+            [
+              "sentry",
+              1
+            ]
+          ]
+        }
+      }
+    }
+  },
   "actual_end": {
     "floor": 6,
     "hp": 0,
@@ -244,7 +299,7 @@
       "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
     }
   ],
-  "raw_hash": "70b8724b9e5d7010d674bac397feaa150950751787e268a00b74e43c03b5624d",
+  "raw_hash": "cd8cb990106a1c55160dd0903f5e2c7b59e74db210768b0e3ae67eabdd30539b",
   "evidence": {
     "ACTIONS.jsonl": "1da5ffcc31bf09bbc608b85658b55931566ff1bad811f081440322db167a28ba",
     "AUTOSAVE_SEED.json": "0cf90eb056bfacbf9b5f9e8d9f87d074350b608a51fc2907c6486ef2c9ef3528",

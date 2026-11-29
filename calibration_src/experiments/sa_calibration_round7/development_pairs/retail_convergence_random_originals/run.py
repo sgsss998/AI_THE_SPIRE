@@ -25,7 +25,7 @@ def run(i):
     issue=r['first_problem'];clean=r['checked_original_inputs'] if not issue else max(0,min(r['checked_original_inputs'],issue['index']-1))
     measured=measured_original(dest,r['original_inputs'],clean)
     out=dict(**measured,game=i,edition=r['edition'],signature=r['signature']['state_sha256'],width=r['signature']['observation_dimension'],blank_seed_start=start['seed_argument'],seed_set=seed['seed_set'],
-             terminal_pairs=r['terminal_pairs'],actual_end=dict(floor=end['floor'],hp=end['current_hp'],max_hp=end['max_hp'],gold=end['gold'],screen=end['screen_type'],room_type=end['room_type'],screen_state=end['screen_state']),
+             terminal_pairs=r['terminal_pairs'],last_decision_pair=r['last_decision_pair'],actual_end=dict(floor=end['floor'],hp=end['current_hp'],max_hp=end['max_hp'],gold=end['gold'],screen=end['screen_type'],room_type=end['room_type'],screen_state=end['screen_state']),
              replayed=r['checked_original_inputs'],compared_groups=r['field_group_checks'],per_group=r['measured_fields'],distinct_states=r['distinct_checked_native_states'],
              extra_timer_receipts=r['timer_observations'],extra_timer_mismatches=r['timer_mismatches'],actual_action_checks=sum('action_review' in z for z in r['rows']),
              additional_casts=len(r['observed_card_invocations']),naturally_replayed=r['naturally_replayed'],passed=r['passing_in_measured_scope'],

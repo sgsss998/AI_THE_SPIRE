@@ -2,6 +2,7 @@
 from contextvars import ContextVar
 from dataclasses import replace
 from functools import lru_cache
+import json
 from types import SimpleNamespace
 from experiments.sa_calibration_round2.frontiers.session import _local_dependencies as bind
 from ..registered_retail_convergence import edition, geometry
@@ -11,6 +12,7 @@ from ..hexaghost_burn.compare import compose
 
 EXPECTED='8a1e35f74673a90f29ca85a16b05cbc82cc519eb05c5e9c3d5a0a8de24039b5f'
 extra=ContextVar('original_per_enemy_countdowns',default=None)
+final_pair=ContextVar('last_two_source_boundaries',default=frozenset())
 
 @lru_cache(maxsize=1)
 def registered():
@@ -53,6 +55,14 @@ def build(checks_for_tenth):
                         if i>=5:raise ValueError('Unknown original Exploder entity index')
                         values[i]=sources[0]
             native_timer=list(map(int,f.state.vector[3652:]));token=(snap['session'],snap['sequence']);extra.get()[token]={'original':values,'simulator':native_timer}
+            if token in final_pair.get():
+                mask=[i for i,allowed in enumerate(f.supported_actions) if allowed]
+                extra.get()[token]['public']={
+                    'done':bool(f.done),'legal_actions':mask,'hp':int(f.state.vector[0]),
+                    'max_hp':int(f.state.vector[1]),'gold':int(f.state.vector[2]),
+                    'floor':int(f.state.vector[3]),'act':int(f.state.vector[4]),
+                    'original_screen':g['screen_type'],'original_commands':snap['raw']['available_commands'],
+                    'whole_comparator_differences':dict(differences)}
             if g['screen_type']=='GAME_OVER' and f.done:
                 extra.get()[token]['terminal']={'native':dict(hp=g['current_hp'],max_hp=g['max_hp'],gold=g['gold'],floor=g['floor'],act=g['act'],won=bool(g['screen_state']['victory'])),
                                               'model':dict(hp=int(f.state.vector[0]),max_hp=int(f.state.vector[1]),gold=int(f.state.vector[2]),floor=int(f.state.vector[3]),act=int(f.state.vector[4]),won=bool(e._source._env.won))}
@@ -74,12 +84,19 @@ def build(checks_for_tenth):
 def run(folder,i):
     with geometry.for_runtime(edition):
         if geometry.describe(registered()[0]).width!=3657:raise ValueError('Source geometry not active')
+    with (folder/'ACTIONS.jsonl').open() as journal:
+        last=json.loads(next(reversed(journal.readlines())))
+    keys=[(last[side]['session'],last[side]['sequence']) for side in ('before','after')]
+    end_token=final_pair.set(frozenset(keys))
     observations={};token=extra.set(observations)
     try:report=build(i==10).adjudicate(folder,edition.__name__,i in (8,9))
-    finally:extra.reset(token)
+    finally:
+        extra.reset(token)
+        final_pair.reset(end_token)
     assert report['signature']==registered()[0].metadata() and observations
     report['timer_observations']=len(observations)
     report['timer_active_observations']=sum(any(r['original']) for r in observations.values())
     report['timer_mismatches']=sum(r['original']!=r['simulator'] for r in observations.values())
     report['terminal_pairs']=[r['terminal'] for r in observations.values() if 'terminal' in r]
+    report['last_decision_pair']={phase:observations[key]['public'] for phase,key in zip(('before','after'),keys) if key in observations and 'public' in observations[key]}
     return report
