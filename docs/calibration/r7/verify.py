@@ -517,3 +517,54 @@ for i in range(1,5):
     assert item["complete_comparison"]==sha256((root/directory/"COMPARISON.json").read_bytes()).hexdigest()
     assert item["fields_review"]==sha256((root/directory/"REVIEW.json").read_bytes()).hexdigest()
 print("Verified the natural Courier divergence and the physical card, boss, wheel and ordinary-monster branches.")
+
+for edition in ("physical-v66-regression", "physical-v69-regression"):
+    table = read(f"{edition}/RESULT.json")
+    history = root / edition / "games.jsonl.gz"
+    assert sha256(history.read_bytes()).hexdigest() == table["archive_sha256"]
+    with gzip.open(history,"rt") as source:
+        games = [json.loads(line) for line in source]
+    assert len({g["seed"] for g in games}) == len(games) == 704
+    assert Counter(g["reason"] for g in games) == {"loss":693,"cap":11}
+    continued = read(f"{edition}/CONTINUED_CAPS.json")
+    assert continued["original_archive_sha256"] == table["archive_sha256"]
+    assert {c["seed"] for c in continued["cases"] if c["outcome"]=="loss" and c["new_actions"]>c["old_actions"]} == {g["seed"] for g in games if g["reason"]=="cap"}
+    holes = read(f"{edition}/PARTIAL_MENUS.json")
+    assert holes["source"]==table["archive_sha256"] and len(holes["cases"])==21
+    assert sum(len(c["findings"]) for c in holes["cases"])==holes["menus"]==100
+
+for name, expected in (("discovery-late-10000-v39",(10000,9320,7745)),("discovery-mix-1000-v64",(1000,978,956)),
+                       ("discovery-courier-200-v70",(200,192,192))):
+    folder=root/name
+    totals=read(f"{name}/RESULT.json")
+    assert totals["manifest_sha256"]==sha256((folder/"manifest.json").read_bytes()).hexdigest()
+    jobs=read(f"{name}/manifest.json")["jobs"]
+    seen=set()
+    natural=clean=0
+    for shard,digest in sorted(totals["shards"].items()):
+        assert sha256((folder/shard).read_bytes()).hexdigest()==digest
+        with gzip.open(folder/shard,"rt") as source:
+            for line in source:
+                game=json.loads(line); j=jobs[len(seen)]
+                assert (j["seed"],j["strategy"])==(game["seed"],game["strategy"]) and j["seed"] not in seen
+                seen.add(j["seed"])
+                assert game["determinism"]["matched"]
+                ended=game["reason"] in {"win","loss"}
+                natural+=ended
+                clean+=ended and not (game["first_issue"] or game["incomplete_action_sets"] or game["semantic_counts"] or game["action_gap_counts"])
+                if "process_rng" in j:
+                    assert game["process_rng"]["process_initial_words"]==j["process_rng"]["initial_words"]
+    assert (len(seen),natural,clean)==expected
+
+courier="late_shops/courier/training"
+originals=[read(f"{courier}/originals/random0{i}/EPISODE.json") for i in range(1,5)]
+assert all(r["reason"]=="loss" and r["determinism"]["matched"] and r["process_rng"]["process_initial_words"] is None for r in originals)
+assert [sum(r[k] for r in originals) for k in ("original_inputs","actual_actions","native_states","state_groups")]==[1005,996,1009,18610]
+sales=read(f"{courier}/SWEEP.json")
+assert len(sales)==44 and len({(r["seed"],r["step"],r["slot"]) for r in sales if r["bought"] and r["episode"]["purchases"]})==44
+choice=read("deep_events/distilled/RESULT.json")
+assert (choice["independent_seeds"],choice["independent_original_runs"],choice["sum_decisions"],choice["total_field_comparisons"],choice["material_differences"])==(1,3,425,3576,0)
+brew=read("ordinary_pairs/brew/PAIRED.json")
+assert brew["ref"]==sha256((root/"ordinary_pairs/brew/ORIGINAL.json").read_bytes()).hexdigest()
+assert brew["frames"][1]["grants"]==brew["frames"][2]["belt"]==["SneckoOil","SpeedPotion"]
+print("Verified both 704-game death counts, three development campaigns, four original transcripts, and two potion timings.")

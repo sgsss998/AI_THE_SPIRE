@@ -1,0 +1,90 @@
+{
+  "edition": "b2ee5bea29f815a672f1dc2050b5de04ea2e36517298302db7780e0c8fd75706",
+  "cases": [
+    {
+      "seed": 6052978645707300996,
+      "prefix": 285,
+      "additional_inputs": [
+        110,
+        110,
+        110,
+        171
+      ],
+      "start_gold": 19.0,
+      "final_gold": 19.0,
+      "destination": "BOSS_CHEST_ROOM",
+      "original_reference": "ordinary_rewards/RESULT.json"
+    },
+    {
+      "seed": 4702356537067780413,
+      "prefix": 138,
+      "additional_inputs": [
+        110,
+        113,
+        110,
+        171
+      ],
+      "start_gold": 23.0,
+      "final_gold": 53.0,
+      "destination": "DELEGATED",
+      "original_reference": "ordinary_rewards/RESULT.json"
+    },
+    {
+      "seed": 17000044,
+      "prefix": 41,
+      "public_inputs": [
+        20
+      ],
+      "dead": [
+        0
+      ],
+      "physical": [
+        {
+          "id": "ACID_SLIME_S",
+          "hp": 0,
+          "max": 12,
+          "block": 0,
+          "half_dead": false,
+          "escaping": false,
+          "will_escape": false,
+          "targetable": false,
+          "powers": {}
+        },
+        {
+          "id": "SPIKE_SLIME_M",
+          "hp": 26,
+          "max": 32,
+          "block": 0,
+          "half_dead": false,
+          "escaping": false,
+          "will_escape": false,
+          "targetable": true,
+          "powers": {}
+        }
+      ],
+      "old_mask": [
+        1,
+        2,
+        20,
+        23,
+        170
+      ],
+      "current": [
+        1,
+        2,
+        20,
+        23,
+        170
+      ],
+      "original_method": {
+        "sha256": "e12deffd0ac3cff65819538bd5cc07932e504148e743c5979eef52ffb8795217",
+        "checks": [
+          "LDC Poison",
+          "hasPower",
+          "IFEQ",
+          "ApplyPowerToRandomEnemyAction"
+        ]
+      }
+    }
+  ]
+}

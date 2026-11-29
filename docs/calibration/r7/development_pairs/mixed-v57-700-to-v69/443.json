@@ -1,0 +1,73 @@
+{
+  "index": 443,
+  "before": {
+    "seed": 7772465238672328358,
+    "strategy": "early_burning_elite",
+    "reason": "unsupported",
+    "floor": 19,
+    "page": "GRID_UNVERIFIED",
+    "actions": 267,
+    "first_partial": {
+      "step": 267,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+        "engine_steps": 214,
+        "hp": 58,
+        "max_hp": 71,
+        "gold": 195,
+        "floor": 19,
+        "act": 2,
+        "event": "AUGMENTER",
+        "legal": [
+          110,
+          111,
+          112
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "4ea53a685478a047695d28927d250f5a4379ed18856ce4e4847d7855908aa8b2"
+      },
+      "after": {
+        "page": "GRID_UNVERIFIED",
+        "scene": "act2/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+        "engine_steps": 215,
+        "hp": 58,
+        "max_hp": 71,
+        "gold": 195,
+        "floor": 19,
+        "act": 2,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "permanent_grid_task_origin_or_occurrence_binding_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "d69302099ca28a2e7336c48028959f1f7dcea9318e9bd96f881f37133325b739"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "0a29f64a94c78c6a1fdd3af533304b759d92dafd3c6ea5de3da648cc99d1ea01",
+    "repeat": true,
+    "cause": [
+      "permanent_grid_task_origin_or_occurrence_binding_unverified"
+    ]
+  },
+  "after": {
+    "seed": 7772465238672328358,
+    "strategy": "early_burning_elite",
+    "reason": "loss",
+    "floor": 30,
+    "page": "DELEGATED",
+    "actions": 375,
+    "first_partial": null,
+    "first_semantic": null,
+    "flagged": false,
+    "trace": "7b93b642ef83ad2f0148f36b26b123d7b562d6686afd0d069dd87569231cc9cd",
+    "repeat": true,
+    "cause": []
+  }
+}
