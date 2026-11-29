@@ -534,7 +534,8 @@ for edition in ("physical-v66-regression", "physical-v69-regression"):
     assert sum(len(c["findings"]) for c in holes["cases"])==holes["menus"]==100
 
 for name, expected in (("discovery-late-10000-v39",(10000,9320,7745)),("discovery-mix-1000-v64",(1000,978,956)),
-                       ("discovery-courier-200-v70",(200,192,192)),("discovery-courier-200-v72",(200,196,194))):
+                       ("discovery-courier-200-v70",(200,192,192)),("discovery-courier-200-v72",(200,196,194)),
+                       ("discovery-courier-200-v73",(200,199,199))):
     folder=root/name
     totals=read(f"{name}/RESULT.json")
     assert totals["manifest_sha256"]==sha256((folder/"manifest.json").read_bytes()).hexdigest()
@@ -595,3 +596,62 @@ assert all(read(f"{events}/NATIVE_{seed}.json")["status"]=="settled" for seed in
 rechecks=read("development_pairs/process-recheck-v57-v71/RESULT.json")
 assert (rechecks["cases"],rechecks["repeats"],rechecks["clean"])==(43,43,33)
 print("Verified three fixed regressions, four development campaigns, original transcripts, potion timings, three events and the floor-50 route.")
+
+boss_path = "deep_state/historical_routes/current/awakened/retail"
+verified = read(f"{boss_path}/VERIFIED.json")
+assert verified["invalid_witnesses_rejected"] == 11 and verified["previous_stops_after"] == 2
+for case, expected in (("gate", 125), ("survivor", 104)):
+    raw_path = root / boss_path / case / "VANILLA.json.gz"
+    archived = read(f"{boss_path}/{case}/RESULT.json")
+    assert verified["cases"][case]["original_archive_sha256"] == archived["original_archive_sha256"] == sha256(raw_path.read_bytes()).hexdigest()
+    assert archived["field_group_comparisons"] == expected and archived["differing_field_groups"] == 0
+    assert archived["reached_second_boss"] and archived["original_acknowledgments"] == 1
+    assert archived["steps"][-1]["fields"]["enemies"][0] == archived["steps"][-1]["fields"]["enemies"][1] == [["deca",265,265,0],["donu",265,265,0]]
+
+rewards_path = "development_pairs/reward_recheck"
+cleric = read(f"{rewards_path}/CLERIC_ORIGINAL.json")
+model = read(f"{rewards_path}/CLERIC.json")
+assert model["original"] == sha256((root/rewards_path/"CLERIC_ORIGINAL.json").read_bytes()).hexdigest()
+assert len(cleric["commands"]) == 21 and cleric["fixture"] is False and cleric["status"] == "settled"
+frames = cleric["grids"]
+assert [f.get("sent") for f in frames] == ["choose 1","key CANCEL","choose 2","confirm","choose 0",None]
+assert [f["confirm_up"] for f in frames[:4]] == [False,True,False,True]
+assert frames[0]["shown"] == frames[2]["shown"] and cleric["selected"] == frames[2]["shown"][2]
+assert frames[0]["shown"][1][1:] == cleric["selected"][1:] and frames[0]["shown"][1][0] != cleric["selected"][0]
+assert frames[-1]["deck"] == [card for card in frames[0]["deck"] if card[0] != cleric["selected"][0]]
+assert frames[-1]["screen"] == "MAP" and frames[-1]["gold"] == frames[0]["gold"] == 137 and cleric["commands"][-1]["prior"]["gold"] == 212
+assert len(model["positions"]) == 12 and [r["action"] for r in model["positions"]] == list(range(110,122))
+for i, row in enumerate(model["positions"]):
+    card = frames[0]["shown"][i]
+    assert row["card"] == card[1:] and row["remaining"] == [c[1:] for c in frames[0]["deck"] if c[0] != card[0]]
+assert len(read(f"{rewards_path}/CHEST_ELITE.json")) == 13
+parties = read("development_pairs/gremlin_thieves/RESULT.json")
+assert [len(b["branches"]) for b in parties["branches"]] == [7,9,1]
+assert all(r["end"] == "loss" and r["original_prefix_matches"] and r["repeat"]["matched"] and not r["partial"] for r in parties["full_campaign_replays"])
+remaining = read("development_pairs/process-recheck-v72-v73/RESULT.json")
+assert (remaining["cases"], remaining["clean"], remaining["repeats"]) == (6,5,6)
+reg71 = root / "physical-v71-regression"
+with gzip.open(reg71 / "games.jsonl.gz", "rt") as packed:
+    rows71 = list(map(json.loads,packed))
+reg = read("physical-v71-regression/RESULT.json")
+assert reg["archive_sha256"] == sha256((reg71/"games.jsonl.gz").read_bytes()).hexdigest()
+jobs = read("physical-v71-regression/process-manifest.json")["jobs"]
+assert len(jobs) == len(rows71) == 704 and len({r["seed"] for r in rows71}) == 704
+assert all(r["seed"] == j["seed"] and r["repeat"]["matched"] and r["process_rng"]["process_initial_words"] == j["initial_words"] for j,r in zip(jobs,rows71,strict=True))
+extended = read("physical-v71-regression/CONTINUED_CAPS.json")
+capped = {r["seed"]:r for r in rows71 if r["reason"] == "cap"}
+assert len(capped) == len(extended["cases"]) == 11 and extended["original_archive_sha256"] == reg["archive_sha256"]
+assert all(r["outcome"] == "loss" and r["repeat"]["matched"] and r["original_prefix_trace_sha256"] == capped[r["seed"]]["trace_sha256"] for r in extended["cases"])
+assert sum(len(r["actions"]) for r in rows71) + sum(len(r["remaining_actions"]) for r in extended["cases"]) == 98168
+assert sum(bool(r["incomplete_action_sets"]) for r in rows71) == 20 and not any(r["incomplete_action_sets"] for r in extended["cases"])
+assert read("oracles/V73.json")["historical_bugs_caught"] == 3 and read("oracles/V73.json")["candidate_issues"] == 0
+assert read("discovery-courier-200-v73/manifest.json")["jobs"] == read("discovery-courier-200-v72/manifest.json")["jobs"]
+for i, n in enumerate((187,395,105,318), 1):
+    recording = root / f"development_pairs/v73/originals/random0{i}"
+    sample = json.loads((recording / "EPISODE.json").read_bytes())
+    review = json.loads((recording / "REVIEW.json").read_bytes())
+    assert sample["original_inputs"] == review["checked_original_inputs"] == n and sample["reason"] == "loss"
+    assert sample["determinism"]["matched"] and review["passing_in_measured_scope"] and review["first_problem"] is None
+    assert sample["compare_sha"] == sha256((recording / "COMPARISON.json").read_bytes()).hexdigest()
+    assert sample["review_sha"] == sha256((recording / "REVIEW.json").read_bytes()).hexdigest()
+print("Verified the Awakened One through the opening of floor 51, the Cleric's physical card choice, the ordinary death cases, and 704 signed v71 runs.")

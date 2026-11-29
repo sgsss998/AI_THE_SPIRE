@@ -1,0 +1,71 @@
+{
+  "manifest_sha256": "6cd46eea2a0730066285f1e6a35af0a76e49481713c3f384ad3b4758eb72c08b",
+  "cases": 6,
+  "clean": 5,
+  "repeats": 6,
+  "remaining": [
+    {
+      "seed": 4963285894029671703,
+      "strategy": "survival",
+      "reason": "unsupported",
+      "floor": 7,
+      "page": "DELEGATED",
+      "actions": 116,
+      "first_partial": {
+        "step": 74,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 69,
+          "hp": 64,
+          "max_hp": 66,
+          "gold": 94,
+          "floor": 4,
+          "act": 1,
+          "event": null,
+          "legal": [
+            0,
+            70,
+            105,
+            170
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "bc79b01cb60691035d4b70115524f3cdd864a0a3ac094420b0061beb6622ed97"
+        },
+        "after": {
+          "page": "R7_SECRET_WEAPON_GRID",
+          "scene": "act1/MONSTER/BATTLE/R7_SECRET_WEAPON_GRID",
+          "engine_steps": 70,
+          "hp": 64,
+          "max_hp": 66,
+          "gold": 94,
+          "floor": 4,
+          "act": 1,
+          "event": null,
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "gaps": [
+            "combat_selection_inventory_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "49ff680368b77fddb026848717ffa7d1e797ac07649bc9c3c61f25d29149f5c4"
+        }
+      },
+      "first_semantic": null,
+      "flagged": true,
+      "trace": "0340ffcb6d2e6501f407b3389d001a0658d653a5a7e4a8c2ccf4c618a9cad478",
+      "repeat": true,
+      "cause": [
+        "death_boundary_unknown"
+      ]
+    }
+  ]
+}
