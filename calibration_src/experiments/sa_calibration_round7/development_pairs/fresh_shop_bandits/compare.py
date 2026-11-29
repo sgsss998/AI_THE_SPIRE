@@ -27,10 +27,13 @@ def targets(snap,capture):
                 or m['max_hp']!=n['max_hp'] or m['block']!=n['block'] or n['class']!='com.megacrit.cardcrawl.monsters.exordium.Sentry'
                 or m['is_gone'] or m['half_dead'] or any(n[k] for k in ('escaped','half_dead','is_dead','is_dying','is_escaping'))):
             raise ValueError('Ambiguous or unavailable original target')
-        evidence=campaign.read(HERE/f'POISON_{i}.json')
+        selected=len(game['screen_state']['selected'])
+        if selected not in (0,1):raise ValueError('Unmeasured selection size')
+        suffix=f'{i}-selected' if selected else str(i)
+        evidence=campaign.read(HERE/f'POISON_{suffix}.json')
         before=evidence['states'][0]
         powers={p['id']:p['amount'] for p in m['powers']}
-        if (before[i]!=dict(hp=n['hp'],powers=powers) or evidence['target']!=i or evidence['seed']!=game['seed']
+        if (before[i]!=dict(hp=n['hp'],powers=powers) or evidence['target']!=i or evidence['prefix']!=89+selected or evidence['seed']!=game['seed']
                 or evidence['commands'][0]!=f'potion use 1 {i}' or evidence['archive_sha256']!=digest(HERE/evidence['archive'])):
             raise ValueError('Physical target trial differs from this capture')
     belt=list(game['potions'])

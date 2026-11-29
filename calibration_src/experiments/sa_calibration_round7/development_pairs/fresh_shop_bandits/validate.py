@@ -41,16 +41,18 @@ def validate_run(here,bundle):
 
 def validate(here,bundle):
     log,tenth=validate_run(here,bundle)
-    target=read(here/'TARGET_RESULTS.json')
-    assert target['edition']==tenth['model']
-    for i,branch in enumerate(target['branches']):
-        proof=read(here/f'POISON_{i}.json')
-        data=(here/proof['archive']).read_bytes()
-        assert hashlib.sha256(data).hexdigest()==proof['archive_sha256']
-        actual=[json.loads(x) for x in gzip.decompress(data).splitlines()]
-        assert branch['target']==proof['target']==i and actual[89]['command']==f'potion use 1 {i}'
-        assert [r['command'] for r in actual[:89]]==[r['command'] for r in log[:89]]
-        assert branch['matched']==(len(branch['frames'])==4 and all(s['model']==s['original'] for s in branch['frames']))
+    for count,name in [(89,'TARGET_RESULTS.json'),(90,'SELECTED_RESULTS.json')]:
+        target=read(here/name)
+        assert target['edition']==tenth['model'] and len(target['branches'])==3
+        for i,branch in enumerate(target['branches']):
+            suffix=str(i) if count==89 else f'{i}-selected'
+            proof=read(here/f'POISON_{suffix}.json')
+            data=(here/proof['archive']).read_bytes()
+            assert hashlib.sha256(data).hexdigest()==proof['archive_sha256']
+            actual=[json.loads(x) for x in gzip.decompress(data).splitlines()]
+            assert count==proof['prefix'] and branch['target']==proof['target']==i and actual[count]['command']==f'potion use 1 {i}'
+            assert [r['command'] for r in actual[:count]]==[r['command'] for r in log[:count]]
+            assert branch['matched'] and len(branch['frames'])==93-count and all(s['model']==s['original'] for s in branch['frames'])
     print('10 same endings; 8 full checks; 2117 original inputs; first mismatch in game 10 comes after death',flush=True)
 if __name__=='__main__':
     import sys
