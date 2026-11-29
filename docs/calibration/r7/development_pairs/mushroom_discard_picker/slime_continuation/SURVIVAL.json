@@ -1,0 +1,1385 @@
+{
+  "seed": 4216759971218490079,
+  "signature": "87953d73f761f856a4441d7f91c25be2511b41b094fccbd53c02078cb2c33e82",
+  "native": "43003aed02c07b2e5590b94aaf4d99f1fa61aa03d5453c59fe1faa16b3525df1",
+  "previous_native": "9b72a0184ccc55c50dd94c6839b37cd0286beeb4e9db32421f47445dd89ae3f9",
+  "changed_input": "same potion delayed",
+  "prior_before_split": [
+    {
+      "id": "SpikeSlime_L",
+      "hp": 30,
+      "max_hp": 71,
+      "block": 0,
+      "gone": false,
+      "intent": "UNKNOWN",
+      "damage": -1,
+      "hits": 1,
+      "powers": {
+        "Split": -1
+      }
+    },
+    {
+      "id": "SlimeBoss",
+      "hp": 0,
+      "max_hp": 150,
+      "block": 0,
+      "gone": true,
+      "intent": "UNKNOWN",
+      "damage": -1,
+      "hits": 1,
+      "powers": {}
+    },
+    {
+      "id": "AcidSlime_L",
+      "hp": 63,
+      "max_hp": 71,
+      "block": 0,
+      "gone": false,
+      "intent": "ATTACK_DEBUFF",
+      "damage": 12,
+      "hits": 1,
+      "powers": {
+        "Split": -1
+      }
+    }
+  ],
+  "before_split": [
+    {
+      "id": "SpikeSlime_L",
+      "hp": 30,
+      "max_hp": 71,
+      "block": 0,
+      "gone": false,
+      "intent": "UNKNOWN",
+      "damage": -1,
+      "hits": 1,
+      "powers": {
+        "Split": -1
+      }
+    },
+    {
+      "id": "SlimeBoss",
+      "hp": 0,
+      "max_hp": 150,
+      "block": 0,
+      "gone": true,
+      "intent": "UNKNOWN",
+      "damage": -1,
+      "hits": 1,
+      "powers": {}
+    },
+    {
+      "id": "AcidSlime_L",
+      "hp": 63,
+      "max_hp": 71,
+      "block": 0,
+      "gone": false,
+      "intent": "ATTACK_DEBUFF",
+      "damage": 12,
+      "hits": 1,
+      "powers": {
+        "Split": -1
+      }
+    }
+  ],
+  "blocks": [
+    5,
+    7
+  ],
+  "before_hp": 7,
+  "after_hp": [
+    0,
+    2
+  ],
+  "split_living_decisions": [
+    {
+      "after_actions": 315,
+      "roster": [
+        {
+          "id": "SpikeSlime_M",
+          "hp": 30,
+          "max_hp": 30,
+          "block": 0,
+          "gone": false,
+          "intent": "DEBUFF",
+          "damage": -1,
+          "hits": 1,
+          "powers": {}
+        },
+        {
+          "id": "SpikeSlime_L",
+          "hp": 0,
+          "max_hp": 71,
+          "block": 0,
+          "gone": true,
+          "intent": "DEBUFF",
+          "damage": -1,
+          "hits": 1,
+          "powers": {}
+        },
+        {
+          "id": "SpikeSlime_M",
+          "hp": 30,
+          "max_hp": 30,
+          "block": 0,
+          "gone": false,
+          "intent": "ATTACK_DEBUFF",
+          "damage": 10,
+          "hits": 1,
+          "powers": {}
+        },
+        {
+          "id": "SlimeBoss",
+          "hp": 0,
+          "max_hp": 150,
+          "block": 0,
+          "gone": true,
+          "intent": "UNKNOWN",
+          "damage": -1,
+          "hits": 1,
+          "powers": {}
+        },
+        {
+          "id": "AcidSlime_L",
+          "hp": 63,
+          "max_hp": 71,
+          "block": 0,
+          "gone": false,
+          "intent": "ATTACK_DEBUFF",
+          "damage": 12,
+          "hits": 1,
+          "powers": {
+            "Split": -1
+          }
+        }
+      ],
+      "verified_physical_rows": [
+        {
+          "position": 0,
+          "id": "SpikeSlime_M",
+          "hp": 30,
+          "block": 0,
+          "split_marker": false,
+          "status_real": {},
+          "status_model": {},
+          "status_equal": true
+        },
+        {
+          "position": 2,
+          "id": "SpikeSlime_M",
+          "hp": 30,
+          "block": 0,
+          "split_marker": false,
+          "status_real": {},
+          "status_model": {},
+          "status_equal": true
+        },
+        {
+          "position": 4,
+          "id": "AcidSlime_L",
+          "hp": 63,
+          "block": 0,
+          "split_marker": true,
+          "status_real": {
+            "split": -1
+          },
+          "status_model": {
+            "split": -1
+          },
+          "status_equal": true
+        }
+      ],
+      "menu": {
+        "play 3": 2,
+        "play 4": 3,
+        "play 5": 4,
+        "play 1 0": 10,
+        "play 2 0": 11,
+        "play 1 2": 30,
+        "play 2 2": 31,
+        "play 1 4": 50,
+        "play 2 4": 51,
+        "end": 170
+      },
+      "public_target_bindings": [
+        {
+          "action": 10,
+          "command": "play 1 0",
+          "position": 0,
+          "actor": "SpikeSlime_M"
+        },
+        {
+          "action": 11,
+          "command": "play 2 0",
+          "position": 0,
+          "actor": "SpikeSlime_M"
+        },
+        {
+          "action": 30,
+          "command": "play 1 2",
+          "position": 2,
+          "actor": "SpikeSlime_M"
+        },
+        {
+          "action": 31,
+          "command": "play 2 2",
+          "position": 2,
+          "actor": "SpikeSlime_M"
+        },
+        {
+          "action": 50,
+          "command": "play 1 4",
+          "position": 4,
+          "actor": "AcidSlime_L"
+        },
+        {
+          "action": 51,
+          "command": "play 2 4",
+          "position": 4,
+          "actor": "AcidSlime_L"
+        }
+      ],
+      "forecast_original": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "forecast_model": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "raw_differences": {
+        "relics": {
+          "model": [
+            [
+              "ringofthesnake",
+              -1
+            ],
+            [
+              "neowslament",
+              -1
+            ],
+            [
+              "incenseburner",
+              5
+            ],
+            [
+              "oddmushroom",
+              -1
+            ],
+            [
+              "paperkrane",
+              -1
+            ],
+            [
+              "slingofcourage",
+              -1
+            ]
+          ],
+          "original": [
+            [
+              "ringofthesnake",
+              -1
+            ],
+            [
+              "neowslament",
+              -2
+            ],
+            [
+              "incenseburner",
+              5
+            ],
+            [
+              "oddmushroom",
+              -1
+            ],
+            [
+              "paperkrane",
+              -1
+            ],
+            [
+              "slingofcourage",
+              -1
+            ]
+          ]
+        }
+      },
+      "direct_telegraph_by_physical_slot": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            12,
+            1
+          ]
+        ]
+      ],
+      "health": 2,
+      "turn": 8
+    },
+    {
+      "after_actions": 318,
+      "roster": [
+        {
+          "id": "SpikeSlime_M",
+          "hp": 21,
+          "max_hp": 30,
+          "block": 0,
+          "gone": false,
+          "intent": "DEBUFF",
+          "damage": -1,
+          "hits": 1,
+          "powers": {}
+        },
+        {
+          "id": "SpikeSlime_L",
+          "hp": 0,
+          "max_hp": 71,
+          "block": 0,
+          "gone": true,
+          "intent": "DEBUFF",
+          "damage": -1,
+          "hits": 1,
+          "powers": {}
+        },
+        {
+          "id": "SpikeSlime_M",
+          "hp": 30,
+          "max_hp": 30,
+          "block": 0,
+          "gone": false,
+          "intent": "ATTACK_DEBUFF",
+          "damage": 10,
+          "hits": 1,
+          "powers": {}
+        },
+        {
+          "id": "SlimeBoss",
+          "hp": 0,
+          "max_hp": 150,
+          "block": 0,
+          "gone": true,
+          "intent": "UNKNOWN",
+          "damage": -1,
+          "hits": 1,
+          "powers": {}
+        },
+        {
+          "id": "AcidSlime_L",
+          "hp": 63,
+          "max_hp": 71,
+          "block": 0,
+          "gone": false,
+          "intent": "ATTACK_DEBUFF",
+          "damage": 12,
+          "hits": 1,
+          "powers": {
+            "Split": -1
+          }
+        }
+      ],
+      "verified_physical_rows": [
+        {
+          "position": 0,
+          "id": "SpikeSlime_M",
+          "hp": 21,
+          "block": 0,
+          "split_marker": false,
+          "status_real": {},
+          "status_model": {},
+          "status_equal": true
+        },
+        {
+          "position": 2,
+          "id": "SpikeSlime_M",
+          "hp": 30,
+          "block": 0,
+          "split_marker": false,
+          "status_real": {},
+          "status_model": {},
+          "status_equal": true
+        },
+        {
+          "position": 4,
+          "id": "AcidSlime_L",
+          "hp": 63,
+          "block": 0,
+          "split_marker": true,
+          "status_real": {
+            "split": -1
+          },
+          "status_model": {
+            "split": -1
+          },
+          "status_equal": true
+        }
+      ],
+      "menu": {
+        "play 2": 1,
+        "play 3": 2,
+        "play 1 0": 10,
+        "play 4 0": 13,
+        "play 1 2": 30,
+        "play 4 2": 33,
+        "play 1 4": 50,
+        "play 4 4": 53,
+        "end": 170
+      },
+      "public_target_bindings": [
+        {
+          "action": 10,
+          "command": "play 1 0",
+          "position": 0,
+          "actor": "SpikeSlime_M"
+        },
+        {
+          "action": 13,
+          "command": "play 4 0",
+          "position": 0,
+          "actor": "SpikeSlime_M"
+        },
+        {
+          "action": 30,
+          "command": "play 1 2",
+          "position": 2,
+          "actor": "SpikeSlime_M"
+        },
+        {
+          "action": 33,
+          "command": "play 4 2",
+          "position": 2,
+          "actor": "SpikeSlime_M"
+        },
+        {
+          "action": 50,
+          "command": "play 1 4",
+          "position": 4,
+          "actor": "AcidSlime_L"
+        },
+        {
+          "action": 53,
+          "command": "play 4 4",
+          "position": 4,
+          "actor": "AcidSlime_L"
+        }
+      ],
+      "forecast_original": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "forecast_model": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "raw_differences": {
+        "relics": {
+          "model": [
+            [
+              "ringofthesnake",
+              -1
+            ],
+            [
+              "neowslament",
+              -1
+            ],
+            [
+              "incenseburner",
+              5
+            ],
+            [
+              "oddmushroom",
+              -1
+            ],
+            [
+              "paperkrane",
+              -1
+            ],
+            [
+              "slingofcourage",
+              -1
+            ]
+          ],
+          "original": [
+            [
+              "ringofthesnake",
+              -1
+            ],
+            [
+              "neowslament",
+              -2
+            ],
+            [
+              "incenseburner",
+              5
+            ],
+            [
+              "oddmushroom",
+              -1
+            ],
+            [
+              "paperkrane",
+              -1
+            ],
+            [
+              "slingofcourage",
+              -1
+            ]
+          ]
+        }
+      },
+      "direct_telegraph_by_physical_slot": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            12,
+            1
+          ]
+        ]
+      ],
+      "health": 2,
+      "turn": 8
+    },
+    {
+      "after_actions": 319,
+      "roster": [
+        {
+          "id": "SpikeSlime_M",
+          "hp": 21,
+          "max_hp": 30,
+          "block": 0,
+          "gone": false,
+          "intent": "DEBUFF",
+          "damage": -1,
+          "hits": 1,
+          "powers": {}
+        },
+        {
+          "id": "SpikeSlime_L",
+          "hp": 0,
+          "max_hp": 71,
+          "block": 0,
+          "gone": true,
+          "intent": "DEBUFF",
+          "damage": -1,
+          "hits": 1,
+          "powers": {}
+        },
+        {
+          "id": "SpikeSlime_M",
+          "hp": 27,
+          "max_hp": 30,
+          "block": 0,
+          "gone": false,
+          "intent": "ATTACK_DEBUFF",
+          "damage": 6,
+          "hits": 1,
+          "powers": {
+            "Weakened": 1
+          }
+        },
+        {
+          "id": "SlimeBoss",
+          "hp": 0,
+          "max_hp": 150,
+          "block": 0,
+          "gone": true,
+          "intent": "UNKNOWN",
+          "damage": -1,
+          "hits": 1,
+          "powers": {}
+        },
+        {
+          "id": "AcidSlime_L",
+          "hp": 63,
+          "max_hp": 71,
+          "block": 0,
+          "gone": false,
+          "intent": "ATTACK_DEBUFF",
+          "damage": 12,
+          "hits": 1,
+          "powers": {
+            "Split": -1
+          }
+        }
+      ],
+      "verified_physical_rows": [
+        {
+          "position": 0,
+          "id": "SpikeSlime_M",
+          "hp": 21,
+          "block": 0,
+          "split_marker": false,
+          "status_real": {},
+          "status_model": {},
+          "status_equal": true
+        },
+        {
+          "position": 2,
+          "id": "SpikeSlime_M",
+          "hp": 27,
+          "block": 0,
+          "split_marker": false,
+          "status_real": {
+            "weakened": 1
+          },
+          "status_model": {
+            "weakened": 1
+          },
+          "status_equal": true
+        },
+        {
+          "position": 4,
+          "id": "AcidSlime_L",
+          "hp": 63,
+          "block": 0,
+          "split_marker": true,
+          "status_real": {
+            "split": -1
+          },
+          "status_model": {
+            "split": -1
+          },
+          "status_equal": true
+        }
+      ],
+      "menu": {
+        "play 2": 1,
+        "play 3": 2,
+        "play 1 0": 10,
+        "play 1 2": 30,
+        "play 1 4": 50,
+        "end": 170
+      },
+      "public_target_bindings": [
+        {
+          "action": 10,
+          "command": "play 1 0",
+          "position": 0,
+          "actor": "SpikeSlime_M"
+        },
+        {
+          "action": 30,
+          "command": "play 1 2",
+          "position": 2,
+          "actor": "SpikeSlime_M"
+        },
+        {
+          "action": 50,
+          "command": "play 1 4",
+          "position": 4,
+          "actor": "AcidSlime_L"
+        }
+      ],
+      "forecast_original": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "forecast_model": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "raw_differences": {
+        "relics": {
+          "model": [
+            [
+              "ringofthesnake",
+              -1
+            ],
+            [
+              "neowslament",
+              -1
+            ],
+            [
+              "incenseburner",
+              5
+            ],
+            [
+              "oddmushroom",
+              -1
+            ],
+            [
+              "paperkrane",
+              -1
+            ],
+            [
+              "slingofcourage",
+              -1
+            ]
+          ],
+          "original": [
+            [
+              "ringofthesnake",
+              -1
+            ],
+            [
+              "neowslament",
+              -2
+            ],
+            [
+              "incenseburner",
+              5
+            ],
+            [
+              "oddmushroom",
+              -1
+            ],
+            [
+              "paperkrane",
+              -1
+            ],
+            [
+              "slingofcourage",
+              -1
+            ]
+          ]
+        }
+      },
+      "direct_telegraph_by_physical_slot": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            12,
+            1
+          ]
+        ]
+      ],
+      "health": 2,
+      "turn": 8
+    },
+    {
+      "after_actions": 320,
+      "roster": [
+        {
+          "id": "SpikeSlime_M",
+          "hp": 21,
+          "max_hp": 30,
+          "block": 0,
+          "gone": false,
+          "intent": "DEBUFF",
+          "damage": -1,
+          "hits": 1,
+          "powers": {}
+        },
+        {
+          "id": "SpikeSlime_L",
+          "hp": 0,
+          "max_hp": 71,
+          "block": 0,
+          "gone": true,
+          "intent": "DEBUFF",
+          "damage": -1,
+          "hits": 1,
+          "powers": {}
+        },
+        {
+          "id": "SpikeSlime_M",
+          "hp": 27,
+          "max_hp": 30,
+          "block": 0,
+          "gone": false,
+          "intent": "ATTACK_DEBUFF",
+          "damage": 6,
+          "hits": 1,
+          "powers": {
+            "Weakened": 1
+          }
+        },
+        {
+          "id": "SlimeBoss",
+          "hp": 0,
+          "max_hp": 150,
+          "block": 0,
+          "gone": true,
+          "intent": "UNKNOWN",
+          "damage": -1,
+          "hits": 1,
+          "powers": {}
+        },
+        {
+          "id": "AcidSlime_L",
+          "hp": 53,
+          "max_hp": 71,
+          "block": 0,
+          "gone": false,
+          "intent": "ATTACK_DEBUFF",
+          "damage": 12,
+          "hits": 1,
+          "powers": {
+            "Split": -1
+          }
+        }
+      ],
+      "verified_physical_rows": [
+        {
+          "position": 0,
+          "id": "SpikeSlime_M",
+          "hp": 21,
+          "block": 0,
+          "split_marker": false,
+          "status_real": {},
+          "status_model": {},
+          "status_equal": true
+        },
+        {
+          "position": 2,
+          "id": "SpikeSlime_M",
+          "hp": 27,
+          "block": 0,
+          "split_marker": false,
+          "status_real": {
+            "weakened": 1
+          },
+          "status_model": {
+            "weakened": 1
+          },
+          "status_equal": true
+        },
+        {
+          "position": 4,
+          "id": "AcidSlime_L",
+          "hp": 53,
+          "block": 0,
+          "split_marker": true,
+          "status_real": {
+            "split": -1
+          },
+          "status_model": {
+            "split": -1
+          },
+          "status_equal": true
+        }
+      ],
+      "menu": {
+        "end": 170
+      },
+      "public_target_bindings": [],
+      "forecast_original": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "forecast_model": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "raw_differences": {
+        "relics": {
+          "model": [
+            [
+              "ringofthesnake",
+              -1
+            ],
+            [
+              "neowslament",
+              -1
+            ],
+            [
+              "incenseburner",
+              5
+            ],
+            [
+              "oddmushroom",
+              -1
+            ],
+            [
+              "paperkrane",
+              -1
+            ],
+            [
+              "slingofcourage",
+              -1
+            ]
+          ],
+          "original": [
+            [
+              "ringofthesnake",
+              -1
+            ],
+            [
+              "neowslament",
+              -2
+            ],
+            [
+              "incenseburner",
+              5
+            ],
+            [
+              "oddmushroom",
+              -1
+            ],
+            [
+              "paperkrane",
+              -1
+            ],
+            [
+              "slingofcourage",
+              -1
+            ]
+          ]
+        }
+      },
+      "direct_telegraph_by_physical_slot": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            12,
+            1
+          ]
+        ]
+      ],
+      "health": 2,
+      "turn": 8
+    }
+  ],
+  "original_targets_hit": [
+    {
+      "after_actions": 316,
+      "command": "play 1 0",
+      "slot": 0,
+      "actor": "SpikeSlime_M",
+      "hp_before": 30,
+      "hp_after": 21
+    },
+    {
+      "after_actions": 319,
+      "command": "play 4 2",
+      "slot": 2,
+      "actor": "SpikeSlime_M",
+      "hp_before": 30,
+      "hp_after": 27
+    },
+    {
+      "after_actions": 320,
+      "command": "play 1 4",
+      "slot": 4,
+      "actor": "AcidSlime_L",
+      "hp_before": 63,
+      "hp_after": 53
+    }
+  ],
+  "terminal_step": 321,
+  "prior_end": "GAME_OVER",
+  "new_end": "GAME_OVER",
+  "measured_field_groups": 5736,
+  "raw_differences": {
+    "relics": {
+      "model": [
+        [
+          "ringofthesnake",
+          -1
+        ],
+        [
+          "neowslament",
+          -1
+        ],
+        [
+          "incenseburner",
+          5
+        ],
+        [
+          "oddmushroom",
+          -1
+        ],
+        [
+          "paperkrane",
+          -1
+        ],
+        [
+          "slingofcourage",
+          -1
+        ]
+      ],
+      "original": [
+        [
+          "ringofthesnake",
+          -1
+        ],
+        [
+          "neowslament",
+          -2
+        ],
+        [
+          "incenseburner",
+          5
+        ],
+        [
+          "oddmushroom",
+          -1
+        ],
+        [
+          "paperkrane",
+          -1
+        ],
+        [
+          "slingofcourage",
+          -1
+        ]
+      ]
+    },
+    "enemy_intents": {
+      "model": [
+        [
+          "spikeslimem",
+          3
+        ],
+        [
+          "spikeslimem",
+          6
+        ],
+        [
+          "acidslimel",
+          3
+        ]
+      ],
+      "original": [
+        [
+          "spikeslimem",
+          6
+        ],
+        [
+          "spikeslimem",
+          3
+        ],
+        [
+          "acidslimel",
+          3
+        ]
+      ]
+    },
+    "incoming": {
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "model": [
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          1
+        ]
+      ]
+    }
+  }
+}
