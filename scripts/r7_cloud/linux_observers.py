@@ -18,6 +18,20 @@ ASTRO_INPUTS = {
 }
 ASTRO_OUTPUT = "ac02b7ece31eb0210b9338ea370ea596cdd05e5125d41eea790b4e7b8275fb34"
 PAIRS = Path("experiments/sa_calibration_round7/development_pairs")
+TRANSFORM = PAIRS / "registered_permanent_transforms"
+TRANSFORM_INPUTS = {
+    "vendor/sts_lightspeed/src/game/Game.cpp": ASTRO_INPUTS["vendor/sts_lightspeed/src/game/Game.cpp"],
+    (ASTRO / "kernel.py").as_posix(): ASTRO_INPUTS[(ASTRO / "kernel.py").as_posix()],
+    (TRANSFORM / "rules.py").as_posix(): "16edd5f0d5b4e1689703b255eb26d0e368f181839044cb5aa5926a4d04d692ba",
+    (TRANSFORM / "transform.cpp").as_posix(): "8cc778f797f1cc224d7448bbe7564917511c8ae2e707eec8657660510a38ccec",
+}
+GENERATED = {
+    "_r7_astro_filtered_pool": ("filtered.cpp", ASTRO / "astro_kernel.cpp", ASTRO_INPUTS, ASTRO_OUTPUT,
+                                "registered_permanent_grids.kernel.source_text"),
+    "_r7_permanent_event_transform": ("permanent.cpp", TRANSFORM / "transform.cpp", TRANSFORM_INPUTS,
+                                      "47b1b570edbed59079737551072accae0125614248e97bf11b310cd737a847a8",
+                                      "registered_permanent_transforms.rules.library"),
+}
 # Production observers with names that predate the _r7_ convention.
 # The exact source and declaration are checked before the compiler is called.
 LEGACY_OBSERVERS = {
@@ -31,18 +45,20 @@ LEGACY_OBSERVERS = {
 }
 
 
-def checked_astro(profile, temporary_folder, source, name):
-    if name != "_r7_astro_filtered_pool" or source != Path(temporary_folder).resolve() / "filtered.cpp":
+def checked_generated(profile, temporary_folder, source, name):
+    recipe = GENERATED.get(name)
+    if recipe is None or source != Path(temporary_folder).resolve() / recipe[0]:
         raise ValueError(f"No registered source generator for {name}: {source}")
-    for relative, expected in ASTRO_INPUTS.items():
+    _, suffix, inputs, expected_sha, owner = recipe
+    for relative, expected in inputs.items():
         checked(profile / relative, expected)
     kernel = importlib.import_module("experiments.sa_calibration_round7.development_pairs.registered_permanent_grids.kernel")
     if Path(kernel.__file__).resolve() != (profile / ASTRO / "kernel.py").resolve():
-        raise ValueError("Astrolabe generator imported from a different runtime")
-    expected = (kernel.source_text() + "\n" + (profile / ASTRO / "astro_kernel.cpp").read_text()).encode()
-    if checked(source, ASTRO_OUTPUT).read_bytes() != expected:
-        raise ValueError("The generated Astrolabe source is not reproduced by its recorded inputs")
-    return ASTRO_OUTPUT
+        raise ValueError("Generated observation imported from a different runtime")
+    expected = (kernel.source_text() + "\n" + (profile / suffix).read_text()).encode()
+    if checked(source, expected_sha).read_bytes() != expected:
+        raise ValueError(f"The generated source for {name} differs from its exact recorded inputs")
+    return expected_sha, inputs, owner
 
 
 def install_observers(runtime, registry, evidence, compiler="g++", *, source_root=None):
@@ -62,8 +78,8 @@ def install_observers(runtime, registry, evidence, compiler="g++", *, source_roo
             raise ValueError(f"Unregistered source for {name}: {source}")
         generated = not source.is_relative_to(profile)
         if generated:
-            source_sha = checked_astro(profile, _temporary_folder, source, name)
-            relative = Path("generated/filtered.cpp")
+            source_sha, inputs, generator = checked_generated(profile, _temporary_folder, source, name)
+            relative = Path("generated") / source.name
         else:
             relative = source.relative_to(profile)
             reference = REF / relative
@@ -83,8 +99,7 @@ def install_observers(runtime, registry, evidence, compiler="g++", *, source_roo
         if generated:
             build_source = build_dir / source.name
             shutil.copyfile(source, build_source)
-            write(build_dir, "GENERATOR.json", dict(inputs=ASTRO_INPUTS, source_sha256=source_sha,
-                                                   generator="registered_permanent_grids.kernel.source_text"))
+            write(build_dir, "GENERATOR.json", dict(inputs=inputs, source_sha256=source_sha, generator=generator))
         else:
             build_source = runtime / relative
         module, _ = compile_observer(runtime, build_dir, name, build_source, source_sha, registry,
