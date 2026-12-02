@@ -14,9 +14,11 @@ import sysconfig
 import tempfile
 
 from linux_receipt import REFERENCE, digest, elf
+from linux_neow_variants import VARIANTS, kernel
 
 
 TICKET = "https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7350385705"
+INVENTORY = "8a93c23f28711367b06528f778db41cee722eeba65aa4cee18315f969678685f"
 CORE = "521b47792bfc9336fa0f9b21cead0aab249780b2d49124edee39da4e0e65b9aa"
 LOG = "dcb525987307e5d8f18b6bf0d19b2a58833b088bbec3d0ed2c3f55baeec4cf1b"
 HAND = "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5"
@@ -31,6 +33,7 @@ FOUR = {
     "_sa_r2_tea_pending": "experiments/sa_calibration_round2/tea_state/pending.cpp",
     "_sa_round2_event_quotes": "experiments/sa_calibration_round2/events/quote.cpp",
 }
+EXISTING = {"_hand_public_event_probe", "_setup_hand_commit", "_ordinary_hand_icons", "_wing_physical"}
 
 
 def check_host():
@@ -86,9 +89,48 @@ def import_elf(name, path, expected):
     return loaded
 
 
-def registration(runtime, directory, compiler):
+def existing_artifacts(runtime, path, ref, load=True):
+    report = json.loads(checked(path, INVENTORY).read_bytes())
+    found = {}
+    for name in sorted(EXISTING):
+        choices = report["artifacts"][name]
+        if len(choices) != 1:
+            raise ValueError(f"Expected one registered Linux ELF for {name}, found {len(choices)}")
+        row = choices[0]
+        entry = next(r for r in ref if (r["artifact_basename"] or "").split(".")[0] == name)
+        for rel, sha in entry["original_source_hashes"].items():
+            if not rel.endswith("/BUILD.json"):
+                source_path(runtime, rel, sha)
+        chosen = (runtime / row["path"]).resolve()
+        if runtime not in chosen.parents:
+            raise ValueError(f"Registered path outside runtime for {name}")
+        checked(chosen, row["sha256"])
+        if load:
+            import_elf(name, chosen, row["sha256"])
+        found[name] = dict(path=str(chosen), sha256=row["sha256"], reference_pin=entry["reference_manifest_sha256"])
+    return found
+
+
+def pybind_headers(runtime):
+    candidates = []
+    configured = os.environ.get("PYBIND11_INCLUDE_DIR")
+    if configured:
+        candidates.append(Path(configured))
+    try:
+        import pybind11
+        candidates.append(Path(pybind11.get_include()))
+    except ImportError:
+        pass
+    candidates.extend((runtime / "vendor/sts_lightspeed/pybind11/include",
+                       Path("/usr/local/include"), Path("/usr/include")))
+    for headers in candidates:
+        if (headers / "pybind11/pybind11.h").is_file():
+            return headers.resolve()
+    raise FileNotFoundError("pybind11 headers: set PYBIND11_INCLUDE_DIR to the path used by Dot's build")
+
+
+def registration(runtime, directory, compiler, inventory):
     check_host()
-    import pybind11
     hand, ref, core, log, sources = bindings(runtime)
     output = Path(tempfile.mkdtemp(dir=directory, prefix="r7-hand-linux-"))
     artifacts = {}
@@ -104,32 +146,44 @@ def registration(runtime, directory, compiler):
     (include_dir / "env").mkdir(parents=True)
     shutil.copyfile(env_header, include_dir / "env/Env.h")
     includes = [include_dir, runtime / "vendor/sts_lightspeed/include",
-                runtime / "vendor/json_include", Path(sysconfig.get_path("include")), Path(pybind11.get_include())]
+                runtime / "vendor/json_include", Path(sysconfig.get_path("include")), pybind_headers(runtime)]
     commands = []
-    for name, relative in FOUR.items():
+    build_sources = dict(FOUR)
+    if inventory:
+        artifacts.update(existing_artifacts(runtime, inventory, ref))
+        build_sources.update(VARIANTS)
+    for name, relative in build_sources.items():
         binding = next(r for r in ref if (r["artifact_basename"] or "").split(".")[0] == name)
         witness = {}
         for rel, sha in binding["original_source_hashes"].items():
-            if not rel.endswith("/BUILD.json"):
+            generated = "/build/" in rel and rel.endswith("GameContext.cpp")
+            if not rel.endswith(("/BUILD.json", ".a", ".patch")) and not generated:
                 witness[rel] = str(source_path(runtime, rel, sha))
+        library = core
+        variant = None
+        if name in VARIANTS:
+            library, variant = kernel(runtime, name, binding, output, core, compiler, includes)
         target = output / (name + suffix)
         cmd = [compiler, "-std=c++17", "-O3", "-DNDEBUG", "-fPIC", "-fvisibility=hidden",
                "-Wno-unknown-pragmas", "-shared", *["-I" + str(i) for i in includes],
-               witness[relative], str(core), "-o", str(target)]
+               witness[relative], str(library), "-o", str(target)]
         commands.append(cmd)
         print("Building", name, flush=True)
         subprocess.run(cmd, check=True)
         sha = digest(target)
         import_elf(name, target, sha)
         artifacts[name] = dict(path=str(target), sha256=sha, reference_pin=binding["reference_manifest_sha256"])
+        if variant:
+            artifacts[name]["variant"] = variant
     result = dict(kind="R7 Linux hand-order build", source=TICKET, archived_hand_pin=HAND,
                   linux_core_sha256=digest(core), compiler=compiler,
                   compiler_version=subprocess.check_output([compiler, "--version"], text=True).splitlines()[0],
                   compiler_commands=commands, parent_log_sha256=digest(log), artifacts=artifacts,
+                  original_linux_inventory=str(inventory) if inventory else None,
                   source_checks={rel: digest(path) for rel, path in sources.items()}, full_replays=0)
     path = output / "LINUX_HAND.json"
     path.write_text(json.dumps(result, sort_keys=True, indent=2) + "\n")
-    print(f"Loaded three reported ELF modules; compiled and loaded four probes. Registry: {path}")
+    print(f"Loaded {len(artifacts)} Linux modules; built {len(commands)} probes. Registry: {path}; SHA-256: {digest(path)}")
 
 
 def install(runtime, registry_path):
@@ -142,11 +196,33 @@ def install(runtime, registry_path):
             record["source_checks"] != {rel: digest(p) for rel, p in sources.items()}):
         raise ValueError("Linux hand registry and runtime inputs differ")
     targets = record["artifacts"]
-    if set(targets) != set(THREE) | set(FOUR):
+    extra = set()
+    if record.get("original_linux_inventory"):
+        extra = set(EXISTING) | set(VARIANTS)
+        for name, item in existing_artifacts(runtime, Path(record["original_linux_inventory"]), ref, load=False).items():
+            if targets.get(name) != item:
+                raise ValueError(f"Previously built ELF differs from the verified Linux inventory: {name}")
+    if set(targets) != set(THREE) | set(FOUR) | extra:
         raise ValueError("Incomplete Linux hand registry")
     modules = {}
-    for name in (*THREE, *FOUR):
+    for name in (*THREE, *FOUR, *sorted(extra)):
         target = targets[name]
+        if name in (set(FOUR) | set(VARIANTS)):
+            path = Path(target["path"]).resolve()
+            if path.parent != registry_path.parent:
+                raise ValueError(f"Generated probe is outside its own recorded build directory: {path}")
+            entry = next(r for r in ref if (r["artifact_basename"] or "").split(".")[0] == name)
+            if target.get("reference_pin") != entry["reference_manifest_sha256"]:
+                raise ValueError(f"Unexpected reference identity for {name}")
+            if name in VARIANTS:
+                variant = target["variant"]
+                reference_source = next(sha for rel, sha in entry["original_source_hashes"].items()
+                                        if rel.startswith("experiments/") and rel.endswith("/GameContext.cpp"))
+                generated = path.parent / name
+                checked(generated / "GameContext.cpp", reference_source)
+                checked(generated / "libsts_core.a", variant["linux_archive_sha256"])
+                if variant["source_sha256"] != reference_source or variant["base_archive_sha256"] != CORE:
+                    raise ValueError(f"Unexpected source or base archive for {name}")
         sha = THREE.get(name, target["sha256"])
         if sha != target["sha256"]:
             raise ValueError(f"Build differs from independent Dot record: {name}")
@@ -164,7 +240,8 @@ def install(runtime, registry_path):
     candidate._load = select_hand
     extension = importlib.import_module("experiments.policy_event_integration.session")
     prior_extension = extension.load_extension
-    pins = {r["reference_manifest_sha256"]: r for r in ref if (r["artifact_basename"] or "").split(".")[0] in FOUR}
+    allowed = set(FOUR) | extra
+    pins = {r["reference_manifest_sha256"]: r for r in ref if (r["artifact_basename"] or "").split(".")[0] in allowed}
     def select_probe(manifest, wanted):
         if wanted not in pins:
             return prior_extension(manifest, wanted)
@@ -172,10 +249,13 @@ def install(runtime, registry_path):
         if Path(manifest).resolve() != (runtime / entry["path"]).resolve():
             raise ValueError(f"Unknown manifest for {wanted}: {manifest}")
         for rel, sha in entry["original_source_hashes"].items():
-            if not rel.endswith("/BUILD.json"):
+            if not rel.endswith(("/BUILD.json", ".a", ".patch")) and not ("/build/" in rel and rel.endswith("GameContext.cpp")):
                 source_path(runtime, rel, sha)
         return modules[entry["artifact_basename"].split(".")[0]]
     extension.load_extension = select_probe
+    if "_wing_physical" in modules:
+        wing = importlib.import_module("experiments.wing_removal_640.session")
+        wing.observer = lambda: select_probe(wing.BUILD, wing.PIN)
     return hashlib.sha256(registry_path.read_bytes()).hexdigest()
 
 
@@ -184,6 +264,8 @@ if __name__ == "__main__":
     parser.add_argument("--runtime", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--cxx", default=os.environ.get("CXX", "g++"))
+    parser.add_argument("--existing-inventory", type=Path, help="use the original 35234ab Linux inventory for the full 14-module route")
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    registration(args.runtime.resolve(), args.output_dir.resolve(), shutil.which(args.cxx) or args.cxx)
+    inventory = args.existing_inventory.resolve() if args.existing_inventory else None
+    registration(args.runtime.resolve(), args.output_dir.resolve(), shutil.which(args.cxx) or args.cxx, inventory)

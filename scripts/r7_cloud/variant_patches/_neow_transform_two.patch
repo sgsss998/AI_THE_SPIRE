@@ -1,0 +1,59 @@
+--- GameContext.cpp
++++ GameContext.cpp
+@@ -2330,20 +2330,22 @@
+ }
+ 
+ void GameContext::chooseNeowOption(const Neow::Option &o) {
++    const int hpBonus = static_cast<int>(static_cast<float>(maxHp) * 0.1f);
+ 
+     switch (o.d) {
+         case Neow::Drawback::TEN_PERCENT_HP_LOSS:
+-            maxHp = static_cast<int>(0.9f * static_cast<float>(maxHp));
+-            curHp = std::min(curHp, maxHp);
++            loseMaxHp(hpBonus);
+             break;
+ 
+         case Neow::Drawback::NO_GOLD:
+             gold = 0;
+             break;
+ 
+-        case Neow::Drawback::PERCENT_DAMAGE:
+-            curHp = curHp / 10 * 7;
+-            break;
++        case Neow::Drawback::PERCENT_DAMAGE: {
++            const int damage = (curHp / 10) * 3;
++            if (damage > 0) playerLoseHp(damage);
++            break;
++        }
+ 
+         case Neow::Drawback::LOSE_STARTER_RELIC:
+             relics.remove(getStarterRelicForClass(cc));
+@@ -2414,7 +2416,7 @@
+             break;
+ 
+         case Neow::Bonus::TEN_PERCENT_HP_BONUS:
+-            playerIncreaseMaxHp(static_cast<int>(static_cast<float>(maxHp) * 0.1f));
++            playerIncreaseMaxHp(hpBonus);
+             regainControlAction(*this);
+             break;
+ 
+@@ -2457,7 +2459,9 @@
+         case Neow::Bonus::TRANSFORM_TWO_CARDS:
+             info.transformRng = NEOW_RNG;
+             openCardSelectScreen(CardSelectScreenType::TRANSFORM, 2);
+-            {
++            // The native chooser freezes the eligible deck first. Only the curse drawback
++            // resolves a separate obtain effect, which can finish while the chooser is open.
++            if (o.d == Neow::Drawback::CURSE) {
+                 int roll = cardRng.random(static_cast<int>(9));
+                 deck.obtain(*this, curseCardPool[roll]);
+             }
+@@ -2465,7 +2469,7 @@
+             break;
+ 
+         case Neow::Bonus::TWENTY_PERCENT_HP_BONUS:
+-            maxHp += static_cast<int>(static_cast<float>(maxHp) * 0.2f);
++            playerIncreaseMaxHp(2 * hpBonus);
+             regainControlAction(*this);
+             break;
+ 
