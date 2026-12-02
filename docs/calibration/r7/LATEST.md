@@ -2,6 +2,12 @@
 
 ## 12 月 3 日更新
 
+**367 个旧问题局，同版全程通过 264 局，上次为 248 局。** 原先通过的 248 局全部保住。新增 16 局沿上版操作都实际走到了旧问题位置，随后自然结束。剩余 103 局中，62 局中断，41 局虽走到结局，途中仍有不完整的动作。仍有 35 局的第一个问题出现在一只怪物死亡后。固定的另一批 704 局在同一版全部自然阵亡，11 局在原步数上限后又走了合计 270 步。当前仍在环境校准阶段，冻结新万局和模型训练尚待放行。[367 局独立复核](development_pairs/registered_courier_and_combat_rewards/AUDIT_367.json) · [16 局逐局比较旧操作](development_pairs/registered_courier_and_combat_rewards/GAIN_PATHS.json) · [固定 704 局](development_pairs/registered_courier_and_combat_rewards/FIXED_704.json)
+
+**又开了两局原版随机游戏。** 第 22 局的 255 次输入都能在模拟器执行，双方第 14 层阵亡，0/66 血、29 金。第 164 步首次观察到差异，原版死亡真菌的能力已经清空，模拟器仍显示力量和孢子。第 23 局原版打到第 132 步、第 7 层阵亡，当前模拟器核对到第 118 步。第 47 步转盘停下时，原版仍有 40 血，等玩家点开奖品才扣到 31 血。模拟器提前扣了这 9 血。第 118 步的抽牌堆选牌尚未接上。两局均由游戏留空种子开局。[第 22 局逐步结果](development_pairs/registered_courier_and_combat_rewards/originals/22.json) · [第 23 局逐步结果](development_pairs/registered_courier_and_combat_rewards/originals/23.json)
+
+**新一批修复已进同一候选版。** 四个史莱姆弃牌问题在五条原版分支核对了 98 个画面。星盘、药贩和复制神社保留逐张牌的物理位置，图书馆核对了同一局 20 个选项。上一候选版 11 个定向样本中，8 局全程通过，另外 3 局留下更晚的异常。加入药贩、神社和图书馆后，已知心脏路线 837 步再度走通。新版本正在重跑 367 局及 704 局。[史莱姆弃牌](development_pairs/registered_split_discard/REPORT.md) · [星盘](development_pairs/registered_nine_permanent_origins/PUBLISH_ASTRO.json) · [药贩](development_pairs/registered_nine_permanent_origins/PUBLISH_AUGMENT.json) · [复制神社](development_pairs/registered_nine_permanent_origins/PUBLISH_DUPLICATE.json) · [图书馆](development_pairs/registered_city_library_choices/REPORT.md) · [11 局定向复测](development_pairs/registered_permanent_choices_and_shops/FOCUSED_ELEVEN.json) · [新候选版的心脏路线](development_pairs/registered_book_and_event_transforms/GYM_REPLAY.json)
+
 **同一候选版复核第 18、19、20、21 局，803 个原版输入全部执行，14,743 组状态检查。** 每个输入的状态差异、可用操作、结局与分别经过原版对照的记录逐项相同。第 18 局的最后 15 处原始状态差异已修复。额外的“等待”操作能在原版通过停手重现。另行把最后一回合开始时的 1 血改成 15 血，原版和模型都在受击后剩 8 血，仍能继续打。第 19 局原版守护者临死一击的攻击图标和指令接口给出的下一招伤害各自保留。同期已知心脏路线仍是 837/837。独立模型的新种子训练胜率仍待验收与训练。[四局逐项对照](development_pairs/registered_slime_and_purge_effects/ORIGINAL_PROOFS.json) · [第 18 局原件与范围](development_pairs/registered_split_slime_terminal/REPORT.md) · [第 20 局](development_pairs/registered_mushroom_fruit/REPORT.md) · [第 21 局](development_pairs/registered_round21_wake/REPORT.md)
 
 **商店里，选同名牌和药水到账的时机都能实际验证。** 瓶装闪电的五张防御逐张选对；瓶装火焰的五张打击、两张不同升级状态的匕首投掷也逐张选对。在删牌窗口喝熵之酿，原版先显示两个空药栏，下一次更新两瓶一起到账。快选、等待、取消、确认、分别丢弃都已核对。固定问题局 #1004 和 #2859 在组合版上已分别自然走完 210 步和 133 步。组合版定向复测的 10 局中，9 局全程正常并自然阵亡，#5965 走到第 22 层出现下一处奖励差异。瓶装火焰与开心小花已完成单项校准，待下一版合跑。[同版十局明细](development_pairs/registered_slime_and_purge_effects/FOCUSED_TEN.json)[商店三局与操作记录](development_pairs/registered_remaining_shops/REPORT.md)
