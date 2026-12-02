@@ -17,6 +17,8 @@ ASTRO_INPUTS = {
     (ASTRO / "astro_kernel.cpp").as_posix(): "1f3af3db017eae321385ff300639bf4702113539865db4561451a9e5f2f2e43d",
 }
 ASTRO_OUTPUT = "ac02b7ece31eb0210b9338ea370ea596cdd05e5125d41eea790b4e7b8275fb34"
+LOUSE_SOURCE = Path("experiments/sa_calibration_round7/development_pairs/registered_enemy_exits/settle.cpp")
+LOUSE_SHA = "f0bdc62ee05ee82c017ead5df4b36f9638e010fc1d927a40402cfe59719a74ce"
 
 
 def checked_astro(profile, temporary_folder, source, name):
@@ -41,10 +43,13 @@ def install_observers(runtime, registry, evidence, compiler="g++", *, source_roo
     original = builder.build
 
     def build(_temporary_folder, source, name):
-        if not re.fullmatch(r"_r7_[a-z0-9_]+", name):
+        louse = name == "_registered_louse_exits"
+        if not louse and not re.fullmatch(r"_r7_[a-z0-9_]+", name):
             raise ValueError(f"Unknown observation module name: {name}")
         source = Path(source).resolve()
         profile = source_root or runtime
+        if louse and (source != profile / LOUSE_SOURCE or digest(source) != LOUSE_SHA):
+            raise ValueError(f"Unregistered louse observer source: {source}")
         generated = not source.is_relative_to(profile)
         if generated:
             source_sha = checked_astro(profile, _temporary_folder, source, name)
