@@ -2,6 +2,12 @@
 
 ## 12 月 3 日更新
 
+**统一版逐局核验完成，367 局中有 225 局全程通过，上版为 189 局。** 新增 39 局通过，3 个原已通过的种子在死亡结算时报错，净增 36 局。225 局中有 210 局保留了到旧问题点的操作前缀，15 局更早改变了路线。剩余 142 局包含 58 局自然阵亡但中途有缺项、84 局中断。固定 704 局全部自然阵亡，其中 11 局续走合计 270 步。该版仍处于开发测试。[逐案对账和回退清单](development_pairs/registered_rooms_and_boss_gifts/AUDIT_367.json) · [固定 704 局](development_pairs/registered_rooms_and_boss_gifts/FIXED_704.json) · [367 盘原始轨迹](development_pairs/registered_rooms_and_boss_gifts/cohort)
+
+**10 个事件旧停点全部走过，9 局一路打到阵亡。** 大鱼与黏液世界做了 15 条原版分支，逐项核对 55 个现场和 38 个故意改错的反例。第 10 局走到第 357 步，随后遇到新的战后领奖问题。另有 3 场黑星精英的双遗物按正反两种顺序领取，6 次原版实测共 476 项比较一致。4 个直接击杀现场验证了尸体、号角和毒素传递，包括死去的大块头不会因玩家再打防御而加力量。[大鱼与黏液](development_pairs/registered_event_result_choices/RESULT.json) · [黑星双遗物](development_pairs/registered_repeat_black_star/REPORT.md) · [死亡后结算](development_pairs/registered_ordinary_lethal/REPORT.md)
+
+**云端原件已取回核验。** 校验了 Linux 压缩包及包内四个文件，随后和提交 f47ff96 的本地回放逐字段对照。首奖 4 个动作前后的 5 个状态一致，整局 837 步一致，结局是第 56 层击败心脏，31/66 血、74 金。[云端原件回执](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7356535139)
+
 **第 17 个原版随机局抓到了会改变打法的问题。** 静默猎手在第 4 层打到第 116 步时，真菌死亡后的原版仍可打两张防御和一张生存者，统一版 d28 的动作菜单漏掉三项。原版完成 120 次输入后阵亡，d28 只跟到 115 步。第四层的操作已保留，供后续版本逐步复测。[原版记录](development_pairs/registered_emerald_comparison/ORIGINAL_RANDOM17.tar.gz) · [首处差异](development_pairs/registered_rooms_and_boss_gifts/originals/17.json)
 
 **四家商店实买药锅，逐瓶对齐。** 两边都能打开地图、返回、选中同一瓶药，剩下四瓶及其顺序一致。持添水时选中的药水消失，腰带仍为空。其中一家还走了另一个出口，返回商人后花 43 金买下精准。16 次故意改错记录的测试均检出差异。[四家店的原版与模拟器对照](development_pairs/registered_shop_acquisitions/CAULDRON.md)
