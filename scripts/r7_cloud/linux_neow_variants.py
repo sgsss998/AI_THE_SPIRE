@@ -30,7 +30,8 @@ def kernel(runtime, name, reference, output, core, compiler, includes):
     if digest(source) != expected:
         raise ValueError(f"Patched {name} source differs from the validated game rules")
     members = subprocess.check_output(["ar", "t", str(core)], text=True).splitlines()
-    candidates = [member for member in members if member.rsplit("/", 1)[-1] in ("GameContext.cpp.o", "GameContext.o")]
+    candidates = [member for member in members if member.rsplit("/", 1)[-1] in
+                  ("GameContext.cpp.o", "GameContext.o", "src_game_GameContext.cpp.o")]
     if len(candidates) != 1 or len(set(members)) != len(members):
         raise ValueError(f"Ambiguous GameContext member in Linux archive: {candidates}")
     member = candidates[0]

@@ -101,20 +101,27 @@ def existing_artifacts(runtime, path, ref, load=True):
     found = {}
     for name in sorted(EXISTING):
         choices = report["artifacts"][name]
-        if len(choices) != 1:
-            raise ValueError(f"Expected one registered Linux ELF for {name}, found {len(choices)}")
-        row = choices[0]
+        verified = []
+        for choice in choices:
+            file = (runtime / choice["path"]).resolve()
+            if runtime not in file.parents:
+                raise ValueError(f"Registered path outside runtime for {name}")
+            checked(file, choice["sha256"])
+            header = elf(file)
+            if not header or (header["machine_id"], header["bits"]) != (62, 64):
+                raise ValueError(f"Not an x86_64 ELF for {name}: {file}")
+            verified.append((choice["sha256"], str(file)))
+        if len({sha for sha, path in verified}) != 1:
+            raise ValueError(f"Expected one distinct Linux ELF content for {name}: {verified}")
+        artifact_sha, selected = min(verified)
         entry = next(r for r in ref if (r["artifact_basename"] or "").split(".")[0] == name)
         for rel, sha in entry["original_source_hashes"].items():
             if not rel.endswith("/BUILD.json"):
                 source_path(runtime, rel, sha)
-        chosen = (runtime / row["path"]).resolve()
-        if runtime not in chosen.parents:
-            raise ValueError(f"Registered path outside runtime for {name}")
-        checked(chosen, row["sha256"])
+        chosen = Path(selected)
         if load:
-            import_elf(name, chosen, row["sha256"])
-        found[name] = dict(path=str(chosen), sha256=row["sha256"], reference_pin=entry["reference_manifest_sha256"])
+            import_elf(name, chosen, artifact_sha)
+        found[name] = dict(path=str(chosen), sha256=artifact_sha, reference_pin=entry["reference_manifest_sha256"])
     return found
 
 

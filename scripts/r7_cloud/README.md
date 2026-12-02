@@ -66,3 +66,14 @@ python -B scripts/r7_cloud/probe_runtime.py --runtime "$R7_TEMP_RUNTIME" --linux
 Dot 已在 Linux 实际编译和导入四个扩展，并在工单回传登记 SHA-256 `d5193683877d23b3dc3bb3f3562582a6214a92ab7f9f0e2c68330cb5e22c2735`。可追加 `--registered-four <ca23493 的 LINUX_HAND.json>` 以复用这四个产物。保留该登记文件及其四个 ELF，避免重复编译。Dot 此次使用 pybind11 2.13.6；有多份头文件时，用 `PYBIND11_INCLUDE_DIR` 指明同一份。生成的源码在不同构建编号目录中时，工具以文件字节摘要验证和定位。
 
 完整 837 步的 Mac 加载追踪另观测到物理选牌探针 `_public_grid193`，共 15 个扩展。带 `--existing-inventory` 的构建会一并编译这个探针，核对其既有 C++ 来源和构建记录，用同次 Linux 手牌排序内核链接。仅跑首奖时实际加载数仍按该次运行记录。
+
+### 独立生成 Linux 的第一层静态接口
+
+用正式登记得到的 `LINUX_HAND.json` 运行。此步骤在新目录中用 Linux 编译器编译并载入死亡队列观察器，计算 Linux 自己的 A193 和已结算接口。它还用公开源码及 Mac 历史回执的摘要重新计算历史接口，并在种子 1 的真实开局对照全部 3118 个状态值、193 位动作掩码和页面。
+
+```sh
+python -B scripts/r7_cloud/linux_frontier.py --runtime "$R7_TEMP_RUNTIME" \
+  --linux-hand "$R7_LINUX_HAND_JSON" --output-dir /tmp/r7-linux-contracts
+```
+
+交回 `FRONTIER_EVIDENCE.json` 与生成的两份接口记录。该阶段的回执只覆盖一个开局。首奖及整局分别用后续候选回放结果计数。
