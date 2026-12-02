@@ -1,0 +1,88 @@
+{
+  "index": 2712,
+  "task": "DISCARD",
+  "before_gaps": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "first_menu_after": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "original_route": "6dc1831beef00d8b4dae88d879f9dd19de482137bce082699781ac2e00c63654",
+  "old_decisions": 227,
+  "matching_prefix": 227,
+  "decisions": 227,
+  "stop": "loss",
+  "cause": [],
+  "floor": 10,
+  "first_partial": {
+    "step": 137,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/ELITE/BATTLE/DELEGATED",
+      "engine_steps": 117,
+      "hp": 59,
+      "max_hp": 66,
+      "gold": 24,
+      "floor": 7,
+      "act": 1,
+      "event": null,
+      "legal": [
+        0,
+        1,
+        2,
+        4,
+        13,
+        23,
+        33,
+        70,
+        71,
+        105,
+        106,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "9e3b5327434c6d5cc6e4634d7010a6af90cd9bf480be2225482f0619a471a9ab"
+    },
+    "after": {
+      "page": "DELEGATED",
+      "scene": "act1/ELITE/BATTLE/DELEGATED",
+      "engine_steps": 118,
+      "hp": 59,
+      "max_hp": 66,
+      "gold": 24,
+      "floor": 7,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        106,
+        110,
+        111,
+        112,
+        113
+      ],
+      "gaps": [
+        "hand_belt_effect_or_target_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "4f2913ed6d90a460d3e8cf0161c3ee1f78941650ddea988ee185a635b6ada64e"
+    }
+  },
+  "first_semantic": null,
+  "counts": {},
+  "incomplete": 8,
+  "determinism": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "loss",
+    "repeat_trace_sha256": "f55c42304fb9848661d7245cc1264b38bc7257b2ac812c969badbbec0a37b897"
+  },
+  "process_receipt": "4a4a6d0696c0610f04e827fa55dd77b9fe881730a67e621d86239298141c20e4",
+  "signature": "cbc88a4689451af24e9ba90d6097d3867fd10287a7b1d847ab05cb2b2ea3042d",
+  "output_route": "8abacf1de23d99a0bfc16226b7346e9593d5309c35f260f27d4fa08852b646b3"
+}

@@ -35,6 +35,7 @@ FOUR = {
     "_sa_round2_event_quotes": "experiments/sa_calibration_round2/events/quote.cpp",
 }
 EXISTING = {"_hand_public_event_probe", "_setup_hand_commit", "_ordinary_hand_icons", "_wing_physical"}
+FULL_ROUTE = {"_public_grid193": "experiments/action193_grid/grid.cpp"}
 
 
 def check_host():
@@ -173,6 +174,7 @@ def registration(runtime, directory, compiler, inventory, prior_hand):
     if inventory:
         artifacts.update(existing_artifacts(runtime, inventory, ref))
         build_sources.update(VARIANTS)
+        build_sources.update(FULL_ROUTE)
     for name, relative in build_sources.items():
         binding = next(r for r in ref if (r["artifact_basename"] or "").split(".")[0] == name)
         witness = {}
@@ -221,6 +223,7 @@ def install(runtime, registry_path):
     extra = set()
     if record.get("original_linux_inventory"):
         extra = set(EXISTING) | set(VARIANTS)
+        extra.update(name for name in FULL_ROUTE if name in targets)
         for name, item in existing_artifacts(runtime, Path(record["original_linux_inventory"]), ref, load=False).items():
             if targets.get(name) != item:
                 raise ValueError(f"Previously built ELF differs from the verified Linux inventory: {name}")
@@ -229,7 +232,7 @@ def install(runtime, registry_path):
     modules = {}
     for name in (*THREE, *FOUR, *sorted(extra)):
         target = targets[name]
-        if name in (set(FOUR) | set(VARIANTS)):
+        if name in (set(FOUR) | set(VARIANTS) | set(FULL_ROUTE)):
             path = Path(target["path"]).resolve()
             if path.parent != registry_path.parent:
                 raise ValueError(f"Generated probe is outside its own recorded build directory: {path}")

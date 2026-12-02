@@ -393,6 +393,18 @@
         "experiments/wing_removal_640/build.py": "9756c8aebba119d5f3ab7a163151fa7d0a05ca46a8aff43e21f57125c9496a30",
         "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5"
       }
+    },
+    {
+      "path": "experiments/action193_grid/build/8f4e12fa-3863-4262-9de4-b3a25e920dbb/BUILD.json",
+      "reference_manifest_sha256": "c211ddcff632c8e463c76061977ba30bfb94bc7742cf8c8490cfd48ca6ce5a37",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_public_grid193.cpython-312-darwin.so",
+      "reference_artifact_sha256": "ebcc95768f487192f50c6f1a18054c2e0946d8c05800b5d705f2d719960e2d06",
+      "original_source_hashes": {
+        "experiments/action193_grid/grid.cpp": "2ad88634a5f96a5f107087179917d1f18f55da2852cd177c4cb24b1f41d25d97",
+        "experiments/action193_grid/build.py": "efb0cac4696b8de0d274315c45c54eab8f1a25178263a0cb82946306a73b6676",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5"
+      }
     }
   ],
   "observed_extension_names": [
@@ -411,5 +423,8 @@
     "sts_env",
     "sts_public_probe"
   ],
-  "format": 1
+  "format": 1,
+  "full_route_additional_extensions": [
+    "_public_grid193"
+  ]
 }

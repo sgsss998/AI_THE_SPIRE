@@ -1,6 +1,20 @@
-# 静默猎手 A20 校准进展 · 2026-12-02
+# 静默猎手 A20 校准进展 · 2026-12-03
 
-## 本轮同版复测
+## 12 月 3 日更新
+
+**三项修复合并后，旧问题局从 60 局全程通过增至 62 局。** 同一版 `ad82f850` 把 367 个问题局全部重跑两遍。162 局走到了结局但中途仍有缺项，143 局中断。原有那一局同时报出的规则差异已消失。固定 704 局全数自然阵亡，记录中的菜单缺项为零。定向心脏路线 837 步通过。[367 局独立复核](development_pairs/registered_joint_boundaries/AUDIT_367.json) · [704 局完整复核](development_pairs/registered_joint_boundaries/FIXED_704.json) · [心脏路线](development_pairs/registered_joint_boundaries/GYM_REPLAY.json)
+
+**又开了一局真正随机的原版。** 静默猎手 A20 留空种子，游戏生成 `14884052790034469362`。原版从开局到第 13 层阵亡，共 199 次输入；模拟器复播至同一结局，两边均为 0/66 血、188 金。200 个连续状态共比较 3,585 次字段组。第 7 步起的 18 次名称差异，已由原版猎杀者的实际能力类和下回合抽牌记录核实。首个剩余差异在第 99 步，原版死去的真菌仍带孢子、力量和虚弱，模拟器这三个显示值已清空。同一处差异同时出现在第 99 步之后和第 100 步之前。该局留在开发集。[原版操作与记录](development_pairs/original_predator_power/ORIGINAL_RANDOM11.tar.gz) · [逐项复核](development_pairs/original_predator_power/RESULT.json)
+
+| 在下一候选版合并的修复 | 原版证据 | 单项复跑 |
+| --- | --- | --- |
+| 史莱姆老大首次分裂 | 11 个局面、24 个决策点，另有同一回合改动 3 点血的阈值对照 | 11 局都通过旧停点，7 局随后全程通过，4 局遇到更晚的问题。[原版与逐局记录](development_pairs/registered_slime_split_family/REPORT.md) |
+| 领奖或选牌期间喝果汁、熵之药水 | 7 个种子、16 条原版操作分支，核对 39 个界面及药水随机数 | 34 个相关问题局中，27 局越过旧差异，其中 20 局随后全程通过。[原版与逐局记录](development_pairs/registered_reward_bottles/REPORT.md) |
+| 首领战选弃牌时操作烟雾弹 | 原版验证守护者和六火亡魂禁喝、可丢，普通敌人的对照可逃跑 | 5 个对应的原问题局均全程通过。[原始回放汇总](development_pairs/registered_hand_bottle_rules/SMOKE_RESULT.json) |
+
+三组合到 `a9d53c4f` 后，公共训练接口再次走通 837 步心脏路线，367 和 704 的同版回归另行统计。当前仍在开发校准。[合并版心脏路线](development_pairs/registered_family_candidate/GYM_REPLAY.json)
+
+## 12 月 2 日同版复测
 
 本地统一候选版 `83dec2cd` 合并了领奖、篝火和三形体修复。公共训练接口重新走完种子 `991784430` 的 837 次决策，第 56 层击败心脏，剩 31/66 血、74 金。第 2069 号问题局也重现了原有的 627 个动作，通过第 39 层三形体，第 40 层蛇女战仍中断。[心脏回放](development_pairs/registered_unified_candidate/GYM_REPLAY.json) · [第 2069 局](development_pairs/registered_unified_candidate/FLOOR_40.json)
 

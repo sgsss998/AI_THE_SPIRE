@@ -64,3 +64,5 @@ python -B scripts/r7_cloud/probe_runtime.py --runtime "$R7_TEMP_RUNTIME" --linux
 如果要接入首奖实际加载的全部 14 个扩展，给第一条命令增加 `--existing-inventory <35234ab 的原始 LINUX_BUILD_INVENTORY.json>`。此模式会验证并复用该次 Linux 构建中另外四份通用 ELF。三个涅奥规则变体各自从 MIT 模拟器原始源码还原校准过的 GameContext.cpp，逐字节核对 Mac 记录，再用 Linux GCC 编译替换相应静态库中的一个目标文件，复查其余所有归档成员不变，最后链接并加载 Linux 模块。三个补丁的上游许可见 `calibration_src/patches/sts_lightspeed-LICENSE.md`。宽度、菜单、抽牌、状态流和终局均以实际回放结果判断。
 
 Dot 已在 Linux 实际编译和导入四个扩展，并在工单回传登记 SHA-256 `d5193683877d23b3dc3bb3f3562582a6214a92ab7f9f0e2c68330cb5e22c2735`。可追加 `--registered-four <ca23493 的 LINUX_HAND.json>` 以复用这四个产物。保留该登记文件及其四个 ELF，避免重复编译。Dot 此次使用 pybind11 2.13.6；有多份头文件时，用 `PYBIND11_INCLUDE_DIR` 指明同一份。生成的源码在不同构建编号目录中时，工具以文件字节摘要验证和定位。
+
+完整 837 步的 Mac 加载追踪另观测到物理选牌探针 `_public_grid193`，共 15 个扩展。带 `--existing-inventory` 的构建会一并编译这个探针，核对其既有 C++ 来源和构建记录，用同次 Linux 手牌排序内核链接。仅跑首奖时实际加载数仍按该次运行记录。

@@ -1,0 +1,80 @@
+{
+  "index": 4726,
+  "task": "GAMBLE",
+  "before_gaps": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "first_menu_after": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "original_route": "865ac208a883b478c685fb8a70946eab0cad1f4d7573b6194747909e702ba116",
+  "old_decisions": 179,
+  "matching_prefix": 179,
+  "decisions": 179,
+  "stop": "loss",
+  "cause": [],
+  "floor": 6,
+  "first_partial": {
+    "step": 79,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 72,
+      "hp": 43,
+      "max_hp": 66,
+      "gold": 90,
+      "floor": 4,
+      "act": 1,
+      "event": null,
+      "legal": [
+        70,
+        71,
+        105,
+        106,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "e824b5da5280e6f9fbc4844677add938230f603aa913c991887005e15ea9bda9"
+    },
+    "after": {
+      "page": "DELEGATED",
+      "scene": "act1/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 73,
+      "hp": 43,
+      "max_hp": 66,
+      "gold": 90,
+      "floor": 4,
+      "act": 1,
+      "event": null,
+      "legal": [
+        106,
+        110,
+        111,
+        112,
+        172
+      ],
+      "gaps": [
+        "hand_belt_effect_or_target_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "2e23d050fd08d1bcd917fed2ac93892ad503aba2e68e1aa3b4c5d00f142be69a"
+    }
+  },
+  "first_semantic": null,
+  "counts": {},
+  "incomplete": 4,
+  "determinism": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "loss",
+    "repeat_trace_sha256": "30d9e12fbb67a9c7e888dbc5b6824d3d072341786a7dd1794a6b2a61bcca6397"
+  },
+  "process_receipt": "f5c3764ec29cc06bc8947c2d8b388602717add5c295fe8b5a6d069a797f0d056",
+  "signature": "cbc88a4689451af24e9ba90d6097d3867fd10287a7b1d847ab05cb2b2ea3042d",
+  "output_route": "e59f6bfb91cae6838553ae989980f71e7fa19785284377154f52210181d4b106"
+}
