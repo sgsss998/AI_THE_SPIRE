@@ -2,6 +2,10 @@
 
 ## 12 月 3 日更新
 
+**32 个战斗选牌缺项全部修过原停点，30 局全程通过。** 涉及秘密技法、秘密武器、深谋远虑、战吼和梦魇。原版实际跑了 88 个分支、观察了 445 个决策点。32 局都保留了出错之前的原操作。余下两局后来分别停在配对事件和首领选牌。公开训练接口已能重放已知心脏路线 837 步。[选牌逐项复核](development_pairs/registered_selection_controls/RESULT.json) · [心脏路线](development_pairs/registered_reward_and_selection/GYM_REPLAY.json)
+
+**史莱姆第二次分裂的 8 个旧停点，6 局沿原操作跨过。** 原版实际分别攻击了左边和右边的同名子体，核对扣血的是指定的一只。两个仍有问题的局面均有一只大史莱姆在分裂前已经死亡。另有两局贤者之石的首领领奖已对齐，相同操作在原版和模拟器分别领取 71 金和 76 金，均走到了第 17 层的首领宝箱。[第二次分裂](development_pairs/registered_child_split_lifecycle/REPORT.md) · [首领领奖](development_pairs/registered_stone_boss_loot/REPORT.md)
+
 **又有 15 局跨过各自的第一个领奖停点。** 两局单遗物精英和五局歌唱碗奖励合计五局全程走到阵亡，两局在更晚的奖励页停下。八局冒险者事件中，五局走到阵亡，其中一局后来仍缺铁匠菜单动作，另三局在更晚处停下。三组分别做过 2、10、17 次原版房间对照。它们是单项试验，是否改善整批以合并复测为准。[单遗物精英](development_pairs/registered_single_elite_rewards/REPORT.md) · [歌唱碗](development_pairs/registered_bowl_enemy_rewards/REPORT.md) · [冒险者](development_pairs/registered_adventurer_rewards/REPORT.md)
 
 Linux 已实际编译并加载第四幕，开始重放已知种子。首奖前又遇到星盘模块临时生成的源码路径问题。本次将生成器、输入及输出的校验加入云端运行入口。[Dot 工单及回执](https://github.com/sgsss998/laoming-task-os/issues/23)
