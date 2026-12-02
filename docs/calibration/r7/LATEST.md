@@ -2,6 +2,12 @@
 
 ## 12 月 3 日更新
 
+**Linux 已用独立训练接口跑完已知心脏路线。** 在提交 `f47ff96` 的运行入口，Dot 用种子 991784430 从头执行了 837/837 个动作，首奖 4/4 一致。第 799 个输入边界到达第 56 层，击败心脏时还剩 31/66 血、74 金，状态与动作记录和本地参考一致。它证明这条路线可以跨平台重放。独立学习策略在新种子上的胜率仍待训练和实测。[Linux 回执及四个文件指纹](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7355848068)
+
+**第 16 个原版随机种子全程逐步一致。** 游戏自行生成种子 10231490579234996408，78 次输入，第 2 层阵亡，双方均为 0/66 血、114 金。79 个连续状态的 1,571 次字段组比较没有发现差异。这局覆盖前两层。第 15 个随机种子打到第 16 层，258 次输入中唯一报告的数值差异是死亡画面上的守护者伤害字段。原版另加 4 点生命重复同一击，核实本招 36 伤害与下招减益的结算。两个随机样本均归入开发集。[第 16 局原始记录](development_pairs/registered_emerald_comparison/ORIGINAL_RANDOM16.tar.gz) · [逐步比较](development_pairs/registered_rooms_and_boss_gifts/originals/16.json) · [第 15 局的两个原版对照](development_pairs/registered_guardian_bash/REPORT.md)
+
+**选牌和锻造的 17 个旧缺项都已走过。** 其中 15 局通过公开训练接口一直打到自然阵亡，2 局在后面遇到其他缺项。37 个原版操作分支与 35 个时序实验逐个配对。5 个战斗中有尸体时的选牌案例已验证选中、改选、撤回和确认，其中 4 局自然阵亡。另有 4 个领奖或营地案例做了原版分支对照。上述修复已进入统一版 `d28b6308`，正在重跑整批问题局和固定基准。这一版已走完整条 837 步心脏路线。[17 局结果](development_pairs/registered_permanent_picker_belt/RESULT.json) · [5 局战斗弃牌](development_pairs/registered_corpse_hand_selection/REPORT.md) · [铃铛](development_pairs/registered_boss_bell_gifts/REPORT.md) · [小屋](development_pairs/registered_sozu_house/REPORT.md) · [挖掘](development_pairs/registered_shovel_campfire/REPORT.md) · [统一版心脏路线](development_pairs/registered_rooms_and_boss_gifts/GYM_REPLAY.json)
+
 **同一版本重跑全部 367 个旧问题局，189 局全程通过，比上一版多 47 局。** 上一版通过的 142 局全部保住。新增 47 局都按原操作走过原来的问题位置。189 局中有 8 个更早已通过的种子在抵达旧停点前改变了路线。余下 178 局中，74 局自然阵亡但中途仍有缺项，104 局中断。首个问题最多的是怪物死亡后菜单缺失（48 局），其次是战斗奖励（25 局）和商店（24 局）。同版固定 704 局全部自然阵亡，其中 11 局续跑了共 270 步。已知心脏路线在训练接口上走通 837 步。冻结版新万局仍待运行。[逐局独立复核](development_pairs/registered_reward_and_selection/AUDIT_367.json) · [367 条原始回放](development_pairs/registered_reward_and_selection/cohort) · [固定 704 局](development_pairs/registered_reward_and_selection/FIXED_704.json) · [心脏路线](development_pairs/registered_reward_and_selection/GYM_REPLAY.json)
 
 **原版实测又定位了三个战斗问题。** 死虱身上的格挡应当归零，修复后 6 局走过原停点，4 局自然阵亡。瓶装旋风和绿钥匙可按两种顺序领取，均能选中同一张毒雾。石头日历提前结束战斗时，手里的悔恨不会继续扣血。三个商店还实买了日晷、会员卡和战纹，逐项核对原价、折扣、删牌费和升级的牌。这些是单项结果，正在下一统一版本验证。[死亡清格挡](development_pairs/registered_death_queue_families/REPORT.md) · [瓶装旋风](development_pairs/registered_burning_bottle/REPORT.md) · [石头日历](development_pairs/registered_calendar_jaw_loot/REPORT.md) · [三笔商店购买](development_pairs/registered_shop_acquisitions/REPORT.md)
@@ -109,9 +115,8 @@ Linux 端已编译加载 15 个模块。在相同开局，3,118 个状态值和 
 ### 与 R7 真机和训练接口交叉核对
 
 - **结论一致，证据不混算。** 云端两晚只证明基础模拟器能执行大量随机合法动作，不检查它漏报了哪些动作，也未对比原版。云端最深第 18 层，和 R7 开发批次最深第 42 层、定向路线在第 56 层击败心脏，使用的版本或策略不同，不是互相矛盾。两晚局数不并入上面的 704 局、开发万局或冻结验收。
-- **同一条路线，不算第二次独立通关。** 云端已核对原版记录使用种子 `991784430` 和 837 次操作。首奖零基序号 19–22 为 `110, 110, 177, 171`，分别是领金币、打开三选一、跳过、继续；两个 110 对应不同界面。云端只读校对了这一段参考记录，未在 Linux 上跑过首奖。
-- **本地通过、云端待跑。** 本地已留下 837 步真机和训练接口的结果。云端在隔离工作区重编译了 14 个 Linux 校验模块。早期回放入口在开局前缺少原版本的 `experiments/compact_frontier193/SETTLED_INTERFACE.json`；该文件和已实测用到的项目源码现已推送。Linux 构建产物需用本平台的记录与行为结果核对。Linux 尚无首奖或整局回放结果，不把本地通过转记为云端通过。下一步取到同版接口记录后，先对首奖菜单及操作后状态，再对整局。
-- **正式验收没有变化。** 统一候选版已复测旧版 367 个问题局，仍有 307 局带异常。继续用原版核对修复，合并后用同一版再跑旧问题局与固定组，再决定是否冻结。现有证据不代表已启动训练或具备新种子独立通关能力。
+- 同一条路线的原版、本地和 Linux 结果现已齐全。已知种子 991784430 的 837 个动作、心脏胜利时的血量和金币均一致。新种子独立胜率另行评估。[Linux 实际运行](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7355848068)
+- 完成双跑复核的最近一个完整 367 局批次有 189 局全程通过，178 局仍有问题。下一统一版的逐局结果正在收集。[最近完成的整批复核](development_pairs/registered_reward_and_selection/AUDIT_367.json)
 
 <details>
 <summary>云端最终检查点（源文件 SHA-256）</summary>
