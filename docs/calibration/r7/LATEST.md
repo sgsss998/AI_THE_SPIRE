@@ -2,6 +2,10 @@
 
 ## 12 月 3 日更新
 
+**地精之角的七个死亡停点已跨过。** 原版实际打了 23 次对照。击杀一只怪后，猎手会多 1 点能量并抽 1 张牌，其他敌人还活着时仍能出牌。移除遗物、或让怪物剩血，均不会触发。七局从头复测，一局自然阵亡，六局走到更晚的选牌或击杀。后续 367 局合并复测单独统计。[七局逐项记录](development_pairs/registered_death_lifecycle/REPORT.md)
+
+云端在 GCC 14 上已通过第四幕前两个编译单元，又在搜索模块遇到相同的标准库声明缺失。云端已单独验证该编译单元补齐声明后可编译。本次将修正带回统一版本。[Dot 原始工单](https://github.com/sgsss998/laoming-task-os/issues/23)
+
 **两类领奖页的 17 个原停点全部跨过。** 六局蘑菇事件全程走到阵亡。十一局黑星精英奖励另有七局全程走到阵亡，四局在更晚的位置遇到其他问题。两组共在原版实际操作 28 条领奖分支。原版从重建的房间开始验领奖，模拟器从原种子开局验整局。统一复测完成后再更新 367 局总数。[蘑菇事件的六局](development_pairs/registered_fungi_rewards/REPORT.md) · [黑星双遗物的十一局](development_pairs/registered_elite_generation/REPORT.md)
 
 云端已补齐回放所需的 Python 依赖，下一次实际运行停在第四幕模块编译。本次给两个编译单元补齐 GCC 需要的标准库声明。云端首奖与整局数字以 Linux 下次实际运行结果为准。[云端任务与原始回执](https://github.com/sgsss998/laoming-task-os/issues/23)
