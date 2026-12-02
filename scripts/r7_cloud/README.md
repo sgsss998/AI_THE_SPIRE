@@ -37,3 +37,15 @@ python -B scripts/r7_cloud/linux_receipt.py --runtime "$R7_TEMP_RUNTIME" --outpu
 ```
 
 首奖实跑追踪到 14 个动态库文件，同时读取 22 份与平台有关的构建记录（含基础后端清单）。清单单列多个同名产物、缺件及来源不同的情形。这个任务只盘点文件。计算跨平台的行为一致率要等到 Linux 加载器校验自身构建回执、实际加载候选版之后。
+
+### 登记基础后端
+
+在构建所用的 Linux Python 环境中，传入**基础** `sts_env` 与同次构建的 `sts_public_probe` 路径（相对于运行树）。后续手牌排序版本有同名库，请按构建记录区分。命令先核对原始源树和地图补丁的摘要，再从选定路径实际导入 ELF，读取原生观测版本、维数和动作数，检查探针入口。收据写到独立目录，记录实际加载的 Linux 二进制及编译日志，保留原版的历史构建文件。
+
+```sh
+python -B scripts/r7_cloud/register_linux_backend.py --runtime "$R7_TEMP_RUNTIME" \
+  --backend "$R7_BASE_ELF" --probe "$R7_PUBLIC_PROBE_ELF" --build-log "$R7_BUILD_LOG" \
+  --output-dir /tmp/r7-linux-base-contracts
+```
+
+输出为 Linux `backend_build.json` 和使用其摘要派生的 A193 接口契约。成功回执只证明基础后端真实加载以及 `4 / 1761 / 146` 布局验证通过。手牌排序内核、死亡队列和其他扩展各有自己的源码与构建约束。应逐层登记 Linux 身份并验证，再将整局输出与 Mac 的状态和动作序列比较。请勿以这两份文件替换 Mac 的历史回执，亦不要将基础后端登记计入首奖或 837 步回放数。

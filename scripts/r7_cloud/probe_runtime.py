@@ -37,13 +37,14 @@ def prepare(runtime):
     conflicts = []
     # Published Python/C++ sources retain paths used by signature calculations.
     # Game data and native libraries must already exist in the Linux runtime.
+    source_suffixes = {".py", ".cpp", ".hpp", ".h", ".inc", ".java", ".patch", ".json"}
     sources = ((path, path.relative_to(PUBLIC)) for path in PUBLIC.rglob("*")
-               if path.suffix in {".py", ".cpp", ".hpp", ".h", ".inc", ".java", ".patch", ".json"} and path.is_file())
+               if (path.suffix in source_suffixes or path.name == "CMakeLists.txt") and path.is_file())
     def resources():
         for round_no in range(3, 8):
             archive = REPO / f"docs/calibration/r{round_no}"
             target = Path(f"experiments/sa_calibration_round{round_no}")
-            if round_no in (3, 4, 5, 6):
+            if round_no in (3, 4, 5):
                 # The runtime spells this filename in uppercase on case-sensitive Linux.
                 yield archive / "interface.json", target / "INTERFACE.json"
             for path in archive.rglob("*"):
