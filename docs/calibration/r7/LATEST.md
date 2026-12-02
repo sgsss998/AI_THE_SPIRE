@@ -1,5 +1,13 @@
 # 静默猎手 A20 校准进展 · 2026-12-02
 
+## 本轮同版复测
+
+本地统一候选版 `83dec2cd` 合并了领奖、篝火和三形体修复。公共训练接口重新走完种子 `991784430` 的 837 次决策，第 56 层击败心脏，剩 31/66 血、74 金。第 2069 号问题局也重现了原有的 627 个动作，通过第 39 层三形体，第 40 层蛇女战仍中断。[心脏回放](development_pairs/registered_unified_candidate/GYM_REPLAY.json) · [第 2069 局](development_pairs/registered_unified_candidate/FLOOR_40.json)
+
+在原版还原第 40 层出错前的战斗局面并真正结束回合后，敌方对象由 7 个增至 9 个，仍可出牌。模拟器底层也有 9 个对象，旧接口只容纳 7 个，丢失全部合法动作。另有一把已死亡的匕首在模拟器底层残留 2 层中毒。模拟器从开局重放，原版对照从受控战斗现场开始，两种证据分别记录。[原版与模拟器逐项核对](development_pairs/registered_dagger_boundary/PAIRED_2069.json)
+
+同版的 367 个开发问题局和固定 704 局已启动本地复测。云端先校验 100 个历史分片和 367 项原始输入，原版记录核对与 Linux 实际重放分别计数。[云端运行说明](../../../scripts/r7_cloud/README.md)
+
 ## 真机、模拟器和训练接口
 
 静默猎手 A20 种子 `991784430` 在原版从涅奥打到击败心脏。训练接口从头重放同一串 837 次决策，同样在第 56 层获胜，剩余 31/66 血、74 金。每一步都与模拟器直接运行的 3,657 个状态值和 224 个动作的合法性标记核对。训练接口正确报告心脏胜利，终局奖励为 1.0。该种子是定向开发用例。[原版记录](development_pairs/natural_act_four/native_direct/REPORT.md) · [训练接口结果](development_pairs/registered_heart_gym/GYM_REPLAY.json)
