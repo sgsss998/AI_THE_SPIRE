@@ -1,0 +1,11 @@
+{
+  "id":"silent-r1-privileged-draw-top-v1",
+  "base_width":3118,
+  "width":3121,
+  "actions":193,
+  "fields":["draw_top_backend_card_id_plus_one","draw_top_upgraded","draw_top_availability"],
+  "offsets":[3118,3119,3120],
+  "availability":{"0":"not_in_combat_or_terminal","1":"combat_with_empty_draw_pile","2":"present"},
+  "padding_when_absent":[0,0],
+  "source":"Simulated combat draw pile, back() at the current decision; no shuffle or future projection. A present card can remain on top when the hand is full or drawing is forbidden."
+}
