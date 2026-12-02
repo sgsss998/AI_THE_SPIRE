@@ -2,6 +2,10 @@
 
 ## 12 月 3 日更新
 
+**又有 15 局跨过各自的第一个领奖停点。** 两局单遗物精英和五局歌唱碗奖励合计五局全程走到阵亡，两局在更晚的奖励页停下。八局冒险者事件中，五局走到阵亡，其中一局后来仍缺铁匠菜单动作，另三局在更晚处停下。三组分别做过 2、10、17 次原版房间对照。它们是单项试验，是否改善整批以合并复测为准。[单遗物精英](development_pairs/registered_single_elite_rewards/REPORT.md) · [歌唱碗](development_pairs/registered_bowl_enemy_rewards/REPORT.md) · [冒险者](development_pairs/registered_adventurer_rewards/REPORT.md)
+
+Linux 已实际编译并加载第四幕，开始重放已知种子。首奖前又遇到星盘模块临时生成的源码路径问题。本次将生成器、输入及输出的校验加入云端运行入口。[Dot 工单及回执](https://github.com/sgsss998/laoming-task-os/issues/23)
+
 **367 个旧问题局在同一版重跑，142 局全程通过，比上版多 16 局。** 上版通过的 126 局全部保住。其余 225 局中，105 局自然结束但途中仍有异常，120 局中断。两局报出的状态比较差异均保留在结果中。新增通过的 16 局都沿旧操作走到了原问题位置。另有 8 个原已通过的样本，本轮策略提前分岔，强制重放旧操作也在更早位置遇到了不可用动作，这 8 局仅计当前策略整局通过。相同版本下，固定 704 局全部自然阵亡，已知心脏路线 837 步通关。[367 局逐项核对](development_pairs/registered_chests_and_transforms/AUDIT_367.json) · [8 局旧操作对照](development_pairs/registered_chests_and_transforms/EARLIER_BRANCHES.json) · [704 局](development_pairs/registered_chests_and_transforms/FIXED_704.json) · [837 步](development_pairs/registered_chests_and_transforms/GYM_REPLAY.json)
 
 **第 14 局原版随机种子走了 307 步，在第 16 层阵亡。** 原版和模拟器终局均为 0/66 血、106 金。第 106 步的死虱能力随原版死亡动画自行消失。第 307 步存在规则差异：守护者击杀猎手时，原版仍保留 4 层尖刺外壳，模拟器已提前换成 60 层模式转换。原版从开局重放相同的 306 步，再分别以 3 血和 7 血结束回合。3 血死亡时外壳保留，7 血时剩 1 血，外壳移除、模式转换生效。此前两局原版随机种子在这个版本复核了 428 步和 132 步，已核对的字段里没有剩余差异。[第 14 局原始记录](development_pairs/registered_emerald_comparison/ORIGINAL_RANDOM14.tar.gz) · [3 血原版](development_pairs/registered_guardian_terminal/RETAIL_plus0.json.gz) · [7 血原版](development_pairs/registered_guardian_terminal/RETAIL_plus4.json.gz) · [模拟器对照](development_pairs/registered_guardian_terminal/MODEL.json) · [第 12、13 局](development_pairs/registered_chests_and_transforms/ORIGINAL_PAIRS.json)

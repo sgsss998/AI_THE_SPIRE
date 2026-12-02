@@ -30,9 +30,12 @@ def write(directory, name, record):
     return path
 
 
-def compile_observer(runtime, destination, name, source, source_sha, registry, compiler, *, additional_sources=(), variant_reference=None):
+def compile_observer(runtime, destination, name, source, source_sha, registry, compiler, *, additional_sources=(), variant_reference=None, generated=False):
     _, _, core, log, sources = bindings(runtime)
     checked(source, source_sha)
+    source_id = source.relative_to(destination if generated else runtime).as_posix()
+    if generated:
+        source_id = "generated/" + source_id
     header = next(p for key, p in sources.items() if key.endswith("/include/env/Env.h"))
     includes = [header.parents[1], runtime / "vendor/sts_lightspeed/include", runtime / "vendor/json_include",
                 Path(sysconfig.get_path("include")), pybind_headers(runtime)]
@@ -55,7 +58,7 @@ def compile_observer(runtime, destination, name, source, source_sha, registry, c
     loaded = import_elf(name, out, sha)
     return loaded, write(destination, name + ".json", dict(
         kind="linux_compiled_observer", name=name, file=str(out), sha256=sha,
-        source=source.relative_to(runtime).as_posix(), source_sha256=source_sha,
+        source=source_id, source_sha256=source_sha,
         hand_registry_sha256=digest(registry), core_sha256=digest(core), parent_log_sha256=digest(log),
         env_header_sha256=digest(header), additional_sources={p.name: digest(p) for p in additional_sources}, variant=variant, command=cmd,
         compiler_version=subprocess.check_output([compiler, "--version"], text=True).splitlines()[0]))
