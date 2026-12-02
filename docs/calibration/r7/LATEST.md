@@ -2,6 +2,10 @@
 
 ## 12 月 3 日更新
 
+**第 17 个原版随机局抓到了会改变打法的问题。** 静默猎手在第 4 层打到第 116 步时，真菌死亡后的原版仍可打两张防御和一张生存者，统一版 d28 的动作菜单漏掉三项。原版完成 120 次输入后阵亡，d28 只跟到 115 步。第四层的操作已保留，供后续版本逐步复测。[原版记录](development_pairs/registered_emerald_comparison/ORIGINAL_RANDOM17.tar.gz) · [首处差异](development_pairs/registered_rooms_and_boss_gifts/originals/17.json)
+
+**四家商店实买药锅，逐瓶对齐。** 两边都能打开地图、返回、选中同一瓶药，剩下四瓶及其顺序一致。持添水时选中的药水消失，腰带仍为空。其中一家还走了另一个出口，返回商人后花 43 金买下精准。16 次故意改错记录的测试均检出差异。[四家店的原版与模拟器对照](development_pairs/registered_shop_acquisitions/CAULDRON.md)
+
 **Linux 已用独立训练接口跑完已知心脏路线。** 在提交 `f47ff96` 的运行入口，Dot 用种子 991784430 从头执行了 837/837 个动作，首奖 4/4 一致。第 799 个输入边界到达第 56 层，击败心脏时还剩 31/66 血、74 金，状态与动作记录和本地参考一致。它证明这条路线可以跨平台重放。独立学习策略在新种子上的胜率仍待训练和实测。[Linux 回执及四个文件指纹](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7355848068)
 
 **第 16 个原版随机种子全程逐步一致。** 游戏自行生成种子 10231490579234996408，78 次输入，第 2 层阵亡，双方均为 0/66 血、114 金。79 个连续状态的 1,571 次字段组比较没有发现差异。这局覆盖前两层。第 15 个随机种子打到第 16 层，258 次输入中唯一报告的数值差异是死亡画面上的守护者伤害字段。原版另加 4 点生命重复同一击，核实本招 36 伤害与下招减益的结算。两个随机样本均归入开发集。[第 16 局原始记录](development_pairs/registered_emerald_comparison/ORIGINAL_RANDOM16.tar.gz) · [逐步比较](development_pairs/registered_rooms_and_boss_gifts/originals/16.json) · [第 15 局的两个原版对照](development_pairs/registered_guardian_bash/REPORT.md)
