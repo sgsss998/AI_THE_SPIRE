@@ -32,10 +32,13 @@ def environment(edition):
     signature = module.interface_signature().metadata()
     if edition == EDITION:
         assert signature == read(R6/"INTERFACE.json")
-    sources = [Path(__file__), HERE/"episode.py", HERE/"oracles/step_checks.py"]
-    if signature["observation_dimension"] == 3127:
+    sources = [Path(__file__), HERE/"episode.py", HERE/"oracles/step_checks.py", HERE/"policy_confirm.py"]
+    if signature["observation_dimension"] >= 3127:
         sources.append(HERE/"oracles/extended.py")
+    if signature["observation_dimension"] == 3152:
+        sources.append(HERE/"oracles/physical.py")
     return {"entry": edition, "interface": signature, "parent": PUBLIC_COMMIT,
+            "policy_revision":"fixed-v1, survival-confirm-v2, explore-v1",
             "runner_sources": {str(p.relative_to(HERE)): sha(p) for p in sources if p.is_file()}}
 
 def new_manifest(folder, count, cap, env, purpose="discovery", replay=None):
