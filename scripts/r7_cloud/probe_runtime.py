@@ -130,7 +130,7 @@ def check_first_reward(module, evidence):
     (evidence / "FIRST_REWARD.json").write_text(json.dumps(checks, indent=2) + "\n")
 
 
-def run(runtime, evidence, replay, status, linux_hand=None, derive_linux=False, frontier=None):
+def run(runtime, evidence, replay, status, linux_hand=None, derive_linux=False, frontier=None, wheel_check=False):
     status["copied_files"], status["source_conflicts"] = prepare(runtime)
     for name, expected in PORTABLE_INPUTS.items():
         if hashlib.sha256((runtime / name).read_bytes()).hexdigest() != expected:
@@ -168,7 +168,9 @@ def run(runtime, evidence, replay, status, linux_hand=None, derive_linux=False, 
             status["linux_hand_registry_sha256"] = install(runtime, linux_hand)
         from linux_observers import install_observers
         from linux_fourth import install_fourth
+        from linux_wheel_rng import install as install_wheel,verify as verify_wheel
         status["runtime_observer_receipts"] = str(install_observers(runtime, linux_hand, evidence, compiler, source_root=profile))
+        wheel_reader = install_wheel(runtime,profile,linux_hand,evidence,compiler)
         status["fourth_act_receipts"] = str(install_fourth(runtime, linux_hand, evidence, compiler))
         if derive_linux:
             status["stage"] = "validate Linux v76 contract and its two complete reference openings"
@@ -183,6 +185,10 @@ def run(runtime, evidence, replay, status, linux_hand=None, derive_linux=False, 
     if signature != reference["edition"] and not linux_hand:
         raise ValueError(f"Expected signature {reference['edition']}, got {signature}")
     status["stage"] = "candidate loaded"
+    if wheel_check:
+        if not linux_hand:raise ValueError("The wheel RNG check requires the Linux build registration")
+        verify_wheel(wheel_reader,module,evidence)
+        status["matched_wheel_rng_openings"] = 2
     if not replay:
         return
     status["stage"] = "compare four first-reward actions against the original game"
@@ -204,6 +210,7 @@ def run(runtime, evidence, replay, status, linux_hand=None, derive_linux=False, 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--runtime", type=Path, required=True, help="existing separate working copy of the Linux runtime")
+    parser.add_argument("--check-wheel-rng",action="store_true",help="compare 14 random streams and five ordered relic pools against both Mac openings")
     parser.add_argument("--replay", action="store_true", help="also play the full route after matching the signature")
     parser.add_argument("--linux-hand", type=Path, help="use this separately registered Linux hand-order build")
     parser.add_argument("--derive-linux-contracts", action="store_true",
@@ -228,7 +235,7 @@ def main():
         status["release_commit"] = subprocess.check_output(
             ["git", "-C", str(REPO), "rev-parse", "HEAD"], text=True).strip()
         run(root, evidence, args.replay, status, args.linux_hand.resolve() if args.linux_hand else None, args.derive_linux_contracts,
-            args.registered_frontier.resolve() if args.registered_frontier else None)
+            args.registered_frontier.resolve() if args.registered_frontier else None,args.check_wheel_rng)
     except Exception as exc:
         status.update(error=repr(exc), missing_file=getattr(exc, "filename", None),
                       missing_module=getattr(exc, "name", None), traceback=traceback.format_exc())
