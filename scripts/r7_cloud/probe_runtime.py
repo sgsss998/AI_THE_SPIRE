@@ -26,6 +26,13 @@ REFERENCE_HASHES = {
     "registered_heart_gym/GYM_REPLAY.json": "9196c8e9845a3f902d3a351d056fd38355f128169374093a3a683471ef444c5f",
     "registered_unified_candidate/GYM_REPLAY.json": "fca8e80b6a84b6f8b880ac97ea2f180519465f2afba48803e88cc1284bfd687d",
 }
+PORTABLE_INPUTS = {
+    "experiments/reward_resolution193/RETAIL_POOLS.json": "caa7e5ac8d75a3cab0a0d43902c73fceff0f885d86c717207f2ea9ec465ed329",
+    "experiments/sa_calibration_round7/combat_edges/boss_purse/ROUTES.json": "07365b4e9a911d92ea11db3636386933207e76014e4212ce3392e2d3700cdb63",
+    "experiments/neow_rules_patch/neow_hp.patch": "b57575c332e121c1d922c4450b9b9baccc160b59f37c6a615781ac230a266506",
+    "experiments/neow_transform_two193/transform.patch": "e9da19c3ffbe97c29b1e84f2acbf415963dfe154d8fa5b11f7955768c50c92bb"
+}
+
 
 
 def inside(path, parent):
@@ -118,6 +125,9 @@ def check_first_reward(module, evidence):
 
 def run(runtime, evidence, replay, status, linux_hand=None, derive_linux=False, frontier=None):
     status["copied_files"], status["source_conflicts"] = prepare(runtime)
+    for name, expected in PORTABLE_INPUTS.items():
+        if hashlib.sha256((runtime / name).read_bytes()).hexdigest() != expected:
+            raise ValueError(f"Portable input differs from the source run: {name}")
     status["verified_reference_hashes"] = {}
     for name, digest in REFERENCE_HASHES.items():
         for path in (REPORTS / "development_pairs" / name,
