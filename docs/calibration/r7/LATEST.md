@@ -2,6 +2,10 @@
 
 ## 12 月 3 日更新
 
+**Linux 已复现首场战斗和领奖。** Dot 在 f47ff96 上实际走了 23 次输入，首奖四个动作 4/4 一致。金币由 99 变为 119，返回地图时双方均为 53/66 血、13 张牌。独立 837 步入口首试缺少 Gymnasium，云端补齐后正在重跑。[Dot 的实测回执](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7355255738)
+
+**守护者最后一击已修正。** 原版第 14 个随机种子的 307 次操作在新版完整回放。同一回合分别以 3 血、7 血实测，两种结局的守护者能力都已对齐。原版对外数据同时带有本招伤害和下一招次数，原始差异保留，复核附上动作队列。11 个快递员商店里遗漏的 17 个无色牌购买动作也已打通，购买、扣款、补货物品和价格经过逐项实测，其中 3 家店菜单全部对齐，另外 8 家仍缺遗物选项。[守护者逐步对照](development_pairs/registered_guardian_terminal/REPORT.md) · [商店 17 次实买](development_pairs/registered_shop_frontiers/REPORT.md)
+
 **32 个战斗选牌缺项全部修过原停点，30 局全程通过。** 涉及秘密技法、秘密武器、深谋远虑、战吼和梦魇。原版实际跑了 88 个分支、观察了 445 个决策点。32 局都保留了出错之前的原操作。余下两局后来分别停在配对事件和首领选牌。公开训练接口已能重放已知心脏路线 837 步。[选牌逐项复核](development_pairs/registered_selection_controls/RESULT.json) · [心脏路线](development_pairs/registered_reward_and_selection/GYM_REPLAY.json)
 
 **史莱姆第二次分裂的 8 个旧停点，6 局沿原操作跨过。** 原版实际分别攻击了左边和右边的同名子体，核对扣血的是指定的一只。两个仍有问题的局面均有一只大史莱姆在分裂前已经死亡。另有两局贤者之石的首领领奖已对齐，相同操作在原版和模拟器分别领取 71 金和 76 金，均走到了第 17 层的首领宝箱。[第二次分裂](development_pairs/registered_child_split_lifecycle/REPORT.md) · [首领领奖](development_pairs/registered_stone_boss_loot/REPORT.md)
