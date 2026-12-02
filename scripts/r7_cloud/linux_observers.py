@@ -17,8 +17,18 @@ ASTRO_INPUTS = {
     (ASTRO / "astro_kernel.cpp").as_posix(): "1f3af3db017eae321385ff300639bf4702113539865db4561451a9e5f2f2e43d",
 }
 ASTRO_OUTPUT = "ac02b7ece31eb0210b9338ea370ea596cdd05e5125d41eea790b4e7b8275fb34"
-LOUSE_SOURCE = Path("experiments/sa_calibration_round7/development_pairs/registered_enemy_exits/settle.cpp")
-LOUSE_SHA = "f0bdc62ee05ee82c017ead5df4b36f9638e010fc1d927a40402cfe59719a74ce"
+PAIRS = Path("experiments/sa_calibration_round7/development_pairs")
+# Production observers with names that predate the _r7_ convention.
+# The exact source and declaration are checked before the compiler is called.
+LEGACY_OBSERVERS = {
+    "_registered_louse_exits": ("registered_enemy_exits/settle.cpp", "f0bdc62ee05ee82c017ead5df4b36f9638e010fc1d927a40402cfe59719a74ce"),
+    "_registered_wheel_phase": ("registered_wheel_removal/phase.cpp", "33bee3a1680b2652ed0c155c136108fa968ac6ea3ac9cd9ed02c771c9472b52b"),
+    "_three_shapes_physical": ("registered_three_shapes/physical.cpp", "8fa81c7236b999e0c2b6755712f0e5cdece715bcb76e54eece906bfa0528d70b"),
+    "_registered_choke_control": ("registered_louse_choke/counter.cpp", "70856186fb078719a3a062b22b2a7b4b7c0c0d5ed72b43b4d194e8c271e4e929"),
+    "_registered_calendar_queue": ("registered_calendar_jaw_loot/queue.cpp", "77217c50fe0a978e7927ab55cdddce534c2f4ce3c37483b3d09d4d222dee0115"),
+    "_three_shapes_settle": ("registered_three_shapes/settle.cpp", "630c08ba3881d34ad17d333f78e7c298cbf387b8d2b398feb9bdf5d42454614d"),
+    "_verified_dead_poison": ("registered_sentry_boundary/cleanup.cpp", "14c7bf48068b669cd294ee8f2f1749389811e65fb0cb70faf043dcebc8d38e77"),
+}
 
 
 def checked_astro(profile, temporary_folder, source, name):
@@ -43,13 +53,13 @@ def install_observers(runtime, registry, evidence, compiler="g++", *, source_roo
     original = builder.build
 
     def build(_temporary_folder, source, name):
-        louse = name == "_registered_louse_exits"
-        if not louse and not re.fullmatch(r"_r7_[a-z0-9_]+", name):
+        legacy = LEGACY_OBSERVERS.get(name)
+        if legacy is None and not re.fullmatch(r"_r7_[a-z0-9_]+", name):
             raise ValueError(f"Unknown observation module name: {name}")
         source = Path(source).resolve()
         profile = source_root or runtime
-        if louse and (source != profile / LOUSE_SOURCE or digest(source) != LOUSE_SHA):
-            raise ValueError(f"Unregistered louse observer source: {source}")
+        if legacy is not None and (source != profile / PAIRS / legacy[0] or digest(source) != legacy[1]):
+            raise ValueError(f"Unregistered source for {name}: {source}")
         generated = not source.is_relative_to(profile)
         if generated:
             source_sha = checked_astro(profile, _temporary_folder, source, name)
