@@ -2,6 +2,12 @@
 
 ## 12 月 3 日更新
 
+**补回真菌死后的三张可出牌，第 17 局原版已完整对齐。** 新组合版逐步走完 120/120 次输入，2,373 组字段一致，最终双方第 4 层阵亡，0/66 血、143 金。另从头分别打出两张同名防御，确认进入弃牌堆的是不同实体。此前第 16 局的 78 步和已知心脏路线的 837 步在这个版本上也全程一致。[第 17 局原版和分叉](development_pairs/registered_spore_live_menu/REPORT.md) · [新组合版逐步核验](development_pairs/registered_combat_and_merchant_gifts/originals/17.json) · [心脏路线](development_pairs/registered_combat_and_merchant_gifts/GYM_REPLAY.json)
+
+**已定位上版三个回退的共同原因。** 窒息击杀带格挡的虱子时，两段代码先后处理了同一次格挡清除。修正版在三个旧种子中恢复到第 3、6、6 层自然阵亡，同时保住另外 6 个通用死亡用例。另外 3 局核对了跨回合毒杀时，号角的抽牌与标本的毒素传递。[三个回退的逐版对照](development_pairs/registered_death_settlement_ownership/REPORT.md) · [跨回合结算](development_pairs/registered_turn_casualties/REPORT.md)
+
+**商店浑天仪的十组奖励及两次实际领牌已对齐。** 第二幕商店首次重建时误用了第一幕升级概率。按原版第二幕 A20 的 12.5% 重新设定后，两边都能领取升级毒雾，陶瓷小鱼同时给 9 金。另有三个召唤铃宝箱分别在原版拿取、放弃，6 次实测做了 535 项比较。[浑天仪](development_pairs/registered_shop_acquisitions/ORRERY.md) · [召唤铃](development_pairs/registered_following_bell/REPORT.md)
+
 **统一版逐局核验完成，367 局中有 225 局全程通过，上版为 189 局。** 新增 39 局通过，3 个原已通过的种子在死亡结算时报错，净增 36 局。225 局中有 210 局保留了到旧问题点的操作前缀，15 局更早改变了路线。剩余 142 局包含 58 局自然阵亡但中途有缺项、84 局中断。固定 704 局全部自然阵亡，其中 11 局续走合计 270 步。该版仍处于开发测试。[逐案对账和回退清单](development_pairs/registered_rooms_and_boss_gifts/AUDIT_367.json) · [固定 704 局](development_pairs/registered_rooms_and_boss_gifts/FIXED_704.json) · [367 盘原始轨迹](development_pairs/registered_rooms_and_boss_gifts/cohort)
 
 **10 个事件旧停点全部走过，9 局一路打到阵亡。** 大鱼与黏液世界做了 15 条原版分支，逐项核对 55 个现场和 38 个故意改错的反例。第 10 局走到第 357 步，随后遇到新的战后领奖问题。另有 3 场黑星精英的双遗物按正反两种顺序领取，6 次原版实测共 476 项比较一致。4 个直接击杀现场验证了尸体、号角和毒素传递，包括死去的大块头不会因玩家再打防御而加力量。[大鱼与黏液](development_pairs/registered_event_result_choices/RESULT.json) · [黑星双遗物](development_pairs/registered_repeat_black_star/REPORT.md) · [死亡后结算](development_pairs/registered_ordinary_lethal/REPORT.md)
