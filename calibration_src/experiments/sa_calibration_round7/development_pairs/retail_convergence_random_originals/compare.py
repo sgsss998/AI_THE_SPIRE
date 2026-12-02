@@ -36,7 +36,9 @@ def build(checks_for_tenth):
     def model_to_original(a,row,f,e):return legacy.model_to_original(a,row,base(f),e)
     def decoded(g,f,e):
         n,m=legacy.decoded(g,base(f),e)
-        if 'all_living_monster_powers' in m:
+        if 'all_living_monster_powers' in m and any(
+                actor['id']=='Exploder' and actor['current_hp']>0 and not actor.get('is_gone')
+                for actor in g['combat_state']['monsters']):
             actors=[(i,actor) for i,actor in enumerate(g['combat_state']['monsters']) if actor['current_hp']>0 and not actor.get('is_gone')]
             for (i,actor),powers in zip(actors,m['all_living_monster_powers'],strict=True):
                 if actor['id']=='Exploder':powers['explosive']=int(f.state.vector[3652+i])

@@ -2,6 +2,10 @@
 
 ## 12 月 3 日更新
 
+**新版已经执行第 18 局全部 290 个原版输入，双方都在第 16 层阵亡，0/66 血、77 金。** 史莱姆首领分裂后喝能力药水，原版亮出的三张牌和跳过现已逐个验证。仍有 15 处状态差异，集中在死亡动画后遗留的能力和最后一回合怪物的位置、意图。已知心脏路线在同一新版也再次跑完 837 步。367 个旧问题局和固定 704 局的这轮复测仍在进行。[四个药水选项](development_pairs/registered_split_boss_offer/RESULT.json) · [第 18 局逐项原件](development_pairs/registered_courier_and_combat_rewards/REPLAY18_slimes02.json.gz) · [心脏路线](development_pairs/registered_courier_and_combat_rewards/GYM_REPLAY.json)
+
+**原版实测了出牌选项打开时能否喝药、丢药或等待。** 四个现场共做 40 个原版分支，比较 183 个状态，含 791 次不输入指令的游戏更新。第 19 个自然随机局另有一个会影响出牌判断的差异：匕首投掷击中虱子后，弃牌窗口内仍应显示蜷缩，等弃牌确认后才换成格挡。三只虱子均已分别用作原版目标。第 21 个留空种子的原版随机局也已归档。[四个现场](development_pairs/registered_battle_offer_belt/RESULT.json) · [虱子与守护者](development_pairs/registered_louse_dagger_turn/REPORT.md) · [第 21 局原始记录](development_pairs/registered_emerald_comparison/ARCHIVE_21.json)
+
 **同一版重跑 367 个旧问题局，248 局全程正常，较上版多 23 局，原先通过的 225 局全部保住。** 剩下 119 局中，52 局会走到阵亡但中途漏过操作，67 局仍然中断。新增通过的 23 局中，21 局沿原操作走到旧问题位置，2 局提前换了走法。固定 704 局全部自然阵亡，其中 11 局在最初步数上限后继续到结局。第 4925 局买大锅的凭证曾把屏幕第几个按钮当成仓位，核对器现在分别验证实物位置、公开按钮、171 金扣款和五瓶药水。367 条原始轨迹均保持逐字节一致。[367 局逐项结果](development_pairs/registered_combat_and_merchant_gifts/AUDIT_367.json) · [704 局](development_pairs/registered_combat_and_merchant_gifts/FIXED_704.json) · [核对器修正前后的原始证据](development_pairs/registered_combat_and_merchant_gifts/VERIFIER_REPLAY.json)
 
 **第 18 局原版同种子重录至第 16 层阵亡，共 290 步。** 原版三次独立对照确认翻牌结尾会自动进入“离开”。第 46 步没有漏掉可改变结果的选牌。12 处下回合额外抽两张的能力也逐一对上了原版能力种类和层数。本版走到 260/290，第一次实质差异是史莱姆分裂后喝能力药水，模型缺少三张牌和跳过操作。第 20 局由原版留空种子开局，131 步均可重放，双方第 7 层阵亡，0/71 血、146 金。第 24 步“不能抽牌”的标记仍有差异。[第 18 局完整原版](development_pairs/registered_match_recording/ARCHIVE18_slimes02.json) · [逐项核实](development_pairs/registered_match_recording/GROUNDED18.json) · [第 20 局](development_pairs/registered_combat_and_merchant_gifts/originals/20.json)
