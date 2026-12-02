@@ -107,7 +107,7 @@ def check_first_reward(module, evidence):
     (evidence / "FIRST_REWARD.json").write_text(json.dumps(checks, indent=2) + "\n")
 
 
-def run(runtime, evidence, replay, status):
+def run(runtime, evidence, replay, status, linux_hand=None):
     status["copied_files"], status["source_conflicts"] = prepare(runtime)
     status["verified_reference_hashes"] = {}
     for name, digest in REFERENCE_HASHES.items():
@@ -127,12 +127,18 @@ def run(runtime, evidence, replay, status):
     os.chdir(runtime)
     sys.dont_write_bytecode = True
     sys.path[:0] = [str(runtime / name) for name in (".", "scripts", "src", "build", "vendor/sts-lightspeed-toolkit")]
+    if linux_hand:
+        from linux_hand_runtime import install
+        status["stage"] = "authenticate Linux hand-order build and probes"
+        status["linux_hand_registry_sha256"] = install(runtime, linux_hand)
+        status["stage"] = "import and compute Linux candidate signature"
     module = importlib.import_module(f"{PAIR}.{CANDIDATE}.edition")
     expected_path = REPORTS / "development_pairs" / CANDIDATE / "GYM_REPLAY.json"
     reference = json.loads(expected_path.read_bytes())
     signature = module.interface_signature().state_sha256
     status["actual_signature"] = signature
-    if signature != reference["edition"]:
+    status["reference_signature"] = reference["edition"]
+    if signature != reference["edition"] and not linux_hand:
         raise ValueError(f"Expected signature {reference['edition']}, got {signature}")
     status["stage"] = "candidate loaded"
     if not replay:
@@ -145,8 +151,10 @@ def run(runtime, evidence, replay, status):
     checker = importlib.import_module(f"{PAIR}.registered_gym_reward_coverage.gym_check")
     checker.check(module, adapter, evidence)
     observed = json.loads((evidence / "GYM_REPLAY.json").read_bytes())
-    if observed != reference:
-        different = sorted(k for k in set(reference) | set(observed) if observed.get(k) != reference.get(k))
+    different = sorted(k for k in set(reference) | set(observed) if observed.get(k) != reference.get(k))
+    if linux_hand and observed.get("edition") == signature and "edition" in different:
+        different.remove("edition")
+    if different:
         raise ValueError(f"Fresh replay differs from the reference: {different}")
     status.update(stage="matched 837 actions", verified_full_replays=1)
 
@@ -155,6 +163,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--runtime", type=Path, required=True, help="existing separate working copy of the Linux runtime")
     parser.add_argument("--replay", action="store_true", help="also play the full route after matching the signature")
+    parser.add_argument("--linux-hand", type=Path, help="use this separately registered Linux hand-order build")
     args = parser.parse_args()
     root = args.runtime.resolve()
     tmp = Path(tempfile.gettempdir()).resolve()
@@ -169,7 +178,7 @@ def main():
     try:
         status["release_commit"] = subprocess.check_output(
             ["git", "-C", str(REPO), "rev-parse", "HEAD"], text=True).strip()
-        run(root, evidence, args.replay, status)
+        run(root, evidence, args.replay, status, args.linux_hand.resolve() if args.linux_hand else None)
     except Exception as exc:
         status.update(error=repr(exc), missing_file=getattr(exc, "filename", None),
                       missing_module=getattr(exc, "name", None), traceback=traceback.format_exc())

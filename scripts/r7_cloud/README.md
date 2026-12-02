@@ -49,3 +49,14 @@ python -B scripts/r7_cloud/register_linux_backend.py --runtime "$R7_TEMP_RUNTIME
 ```
 
 输出为 Linux `backend_build.json` 和使用其摘要派生的 A193 接口契约。成功回执只证明基础后端真实加载以及 `4 / 1761 / 146` 布局验证通过。手牌排序内核、死亡队列和其他扩展各有自己的源码与构建约束。应逐层登记 Linux 身份并验证，再将整局输出与 Mac 的状态和动作序列比较。请勿以这两份文件替换 Mac 的历史回执，亦不要将基础后端登记计入首奖或 837 步回放数。
+
+### 接入 Dot 工单中实际使用的手牌排序内核
+
+针对 [工单 23 的 ELF 回执](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7350385705)，保留当次的 `linux_runtime/`、编译日志及原有源树。使用编译其扩展的 Linux x86_64 CPython 3.12 环境和已安装的 pybind11。
+
+```sh
+python -B scripts/r7_cloud/linux_hand_runtime.py --runtime "$R7_TEMP_RUNTIME" --output-dir /tmp/r7-linux-builds
+python -B scripts/r7_cloud/probe_runtime.py --runtime "$R7_TEMP_RUNTIME" --linux-hand "$R7_LINUX_HAND_JSON" --replay
+```
+
+第二行的 `$R7_LINUX_HAND_JSON` 指向第一行新输出的 `LINUX_HAND.json`。构建器按工单公布的独立摘要校验 Linux 静态库、原编译日志和三份 hand-order ELF，逐项核对手牌构建的 C++ 源、Python 适配器和实际使用的 Env.h。它从同份静态库编译并实际导入缺失的死亡队列、牌堆顶部、事件报价、茶具四个扩展。完整命令和产物摘要写入新目录。回放进程将已验证的 Linux 构建用于对应的手牌排序和四种探针调用，未登记的加载请求仍使用原校验器。Linux 首奖、终局和首次差异均以实际回执为准。
