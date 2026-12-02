@@ -118,3 +118,16 @@ python -B scripts/r7_cloud/trace_difference.py --index 886 \
 ```
 
 回传 `FIRST_编号.json`、`LOCAL_ROW_编号.json` 和 Linux 构建身份。一次诊断沿用原编号、原策略、原随机初值，计入原局的解释记录。
+
+### 343 组合版旧 367 局的独立复测
+
+`linux_343_cohort.py` 先核对 367 条 Mac 轨迹、原始随机输入、修正后的 30 份运行代码，以及完整的接口和两个开局状态。正式运行调用 `registered_combat_and_merchant_gifts.run.replay`，另以同版 `run.verify` 实际核对商店购入记录。每个分片输出 Linux 自己的构建回执、逐局全轨迹及差异。
+
+```sh
+python -B scripts/r7_cloud/linux_343_cohort.py --preflight
+python -B scripts/r7_cloud/linux_343_cohort.py --indices 4925 493 \
+  --runtime "$R7_RUNTIME" --linux-hand "$R7_HAND_RECEIPT" \
+  --registered-frontier "$R7_FRONTIER_RECEIPT" --output "$R7_343_EVIDENCE"
+```
+
+首次实跑交回 `REGISTRATION.json`、`SHARD.json` 和两份 `comparison/*.json`，有错误时另附 `errors/*.json`。后续按 367 个原编号升序的位置分片，`--positions 0 64` 为前 64 个。每次运行分配新目录，从开场执行两遍。复测同一原编号时保留所有回执，并按编号统计。新随机万局单独排期。
