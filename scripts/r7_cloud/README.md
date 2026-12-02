@@ -29,3 +29,11 @@ python -B scripts/r7_cloud/probe_runtime.py --runtime "$R7_TEMP_RUNTIME" --repla
 ### macOS 与 Linux 的构建身份
 
 历史环境的完整接口记录含平台构建清单摘要。底层扩展加载器还逐项校验构建回执、源码和动态库的字节摘要。Linux 编译出的 ELF 文件和 macOS 的 Mach-O 文件具有独立身份。若严格加载在此停下，应保留报错和真实 Linux 构建清单。跨平台验证需要独立登记 Linux 的源版本、编译参数、产物及依赖摘要，然后用相同的种子和操作比较首奖与整条路线的状态和合法动作。将实际通过的范围作为独立 Linux 结果记录。当前探针执行严格加载，未实现另一套平台注册。
+
+在 Linux 构建目录上运行以下命令即可生成独立的 ELF 构建清单，`--build-log` 可重复传入命令日志或 `compile_commands.json`。如果构建日志已经丢失，可省略这一项并在交回时注明。输出记录实际二进制的 SHA-256、ELF 类型与架构、Python ABI、构建日志摘要以及能从源树核对的输入。原始编译命令保存在所给日志中，请随收据一并留存。
+
+```sh
+python -B scripts/r7_cloud/linux_receipt.py --runtime "$R7_TEMP_RUNTIME" --output-dir /tmp/r7-dot-inputs --build-log "$R7_BUILD_LOG"
+```
+
+首奖实跑追踪到 14 个动态库文件，同时读取 22 份与平台有关的构建记录（含基础后端清单）。清单单列多个同名产物、缺件及来源不同的情形。这个任务只盘点文件。计算跨平台的行为一致率要等到 Linux 加载器校验自身构建回执、实际加载候选版之后。
