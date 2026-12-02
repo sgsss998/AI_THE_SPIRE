@@ -63,12 +63,14 @@ def archive(name):
     if result['status']=='natural_terminal':
         native.check_original(root,dev=saved['seed_set'])
     else:
-        assert result['status']=='unsupported_or_error'
+        assert result['status'] in ('unsupported_or_error','original_board_settled')
         wire=native.rows(root/'wire.jsonl')
         commands=[r['command'] for r in wire if r['command'].split()[0] not in ('ready','state','start')]
         assert commands==[r['command'] for r in journal]
         packets=native.rows(root/'packets.jsonl')
         native.bind_native(journal,{(p['session'],p['sequence']):p for p in packets},[observer],declaration['launch_id'])
+        if result['status']=='original_board_settled':
+            files['BOARD_WAIT.jsonl']=(root/'BOARD_WAIT.jsonl').read_bytes()
     dest=HERE/f'ORIGINAL18_{name}.tar.gz'
     for k,content in files.items():
         if any(path in content for path in (b'/Users/',b'/private/tmp/',b'/private/var/',b'/Volumes/')):
@@ -85,27 +87,27 @@ def archive(name):
                 hp=g['current_hp'],reason=result.get('cause'),journal_sha256=native.digest(root/'ACTIONS.jsonl'),
                 archive_sha256=native.digest(dest))
 
-def compare(name):
+def compare(name,runtime=edition,output=HERE):
     root=FOLDER/name
     initial=native.read(root/'START_INPUT.json')
     assert initial.get('development_archive')=='random18' and native.read(root/'AUTOSAVE_SEED.json')['seed_set']
-    original=suite(edition,HERE).run.__globals__['compare']
+    original=suite(runtime,output).run.__globals__['compare']
     build=original.__globals__['build']
     def historical(checks_for_tenth):
         assert not checks_for_tenth
         implementation=build(False)
         def adjudicate(folder,version,earlier_sample):
-            if folder!=root or earlier_sample or version!=edition.__name__:raise ValueError('Unexpected retry identity')
+            if folder!=root or earlier_sample or version!=runtime.__name__:raise ValueError('Unexpected retry identity')
             return implementation.adjudicate(folder,version,True)
         return SimpleNamespace(adjudicate=adjudicate)
     result=bind(original,build=historical)(root,18)
     assert result['development_replay'] and result['original_inputs']==native.read(root/'RESULT.json')['actions']
     encoded=json.dumps(result,ensure_ascii=False,separators=(',',':')).encode()
-    full=HERE/f'REPLAY18_{name}.json.gz'
+    full=output/f'REPLAY18_{name}.json.gz'
     full.write_bytes(gzip.compress(encoded,mtime=0))
     return {**{k:result[k] for k in ('seed','original_inputs','checked_original_inputs','field_group_checks','first_problem',
                                       'passing_in_measured_scope','terminal_pairs','last_decision_pair')},
-            'interface':edition.interface_signature().state_sha256,'full_sha256':native.digest(full)}
+            'interface':runtime.interface_signature().state_sha256,'full_sha256':native.digest(full)}
 
 if __name__=='__main__':
     import sys

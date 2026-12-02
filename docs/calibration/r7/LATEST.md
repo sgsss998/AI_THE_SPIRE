@@ -2,6 +2,12 @@
 
 ## 12 月 3 日更新
 
+**同一版重跑 367 个旧问题局，248 局全程正常，较上版多 23 局，原先通过的 225 局全部保住。** 剩下 119 局中，52 局会走到阵亡但中途漏过操作，67 局仍然中断。新增通过的 23 局中，21 局沿原操作走到旧问题位置，2 局提前换了走法。固定 704 局全部自然阵亡，其中 11 局在最初步数上限后继续到结局。第 4925 局买大锅的凭证曾把屏幕第几个按钮当成仓位，核对器现在分别验证实物位置、公开按钮、171 金扣款和五瓶药水。367 条原始轨迹均保持逐字节一致。[367 局逐项结果](development_pairs/registered_combat_and_merchant_gifts/AUDIT_367.json) · [704 局](development_pairs/registered_combat_and_merchant_gifts/FIXED_704.json) · [核对器修正前后的原始证据](development_pairs/registered_combat_and_merchant_gifts/VERIFIER_REPLAY.json)
+
+**第 18 局原版同种子重录至第 16 层阵亡，共 290 步。** 原版三次独立对照确认翻牌结尾会自动进入“离开”。第 46 步没有漏掉可改变结果的选牌。12 处下回合额外抽两张的能力也逐一对上了原版能力种类和层数。本版走到 260/290，第一次实质差异是史莱姆分裂后喝能力药水，模型缺少三张牌和跳过操作。第 20 局由原版留空种子开局，131 步均可重放，双方第 7 层阵亡，0/71 血、146 金。第 24 步“不能抽牌”的标记仍有差异。[第 18 局完整原版](development_pairs/registered_match_recording/ARCHIVE18_slimes02.json) · [逐项核实](development_pairs/registered_match_recording/GROUNDED18.json) · [第 20 局](development_pairs/registered_combat_and_merchant_gifts/originals/20.json)
+
+**商店里已经找到会改变补货结果的非种子随机因素。** 三组原版实测都出现了相同的复制牌操作和当下收益，却消耗不同次数的随机数。随后分别将实测值带入同一个原版商店，买同一张牌，三组都补出了不同的牌。另有 8 家信使商店的 17 个遗物购买位置和 5 次连续购买已完成原版对照，进入下版组合复测。[多利之镜与补货实验](development_pairs/registered_shop_acquisitions/MIRROR_REPORT.md) · [17 个位置及连续购买](development_pairs/registered_courier_relic_stock/REPORT.md)
+
 **新随机局揭出了两处全程回放才看得到的问题。** 第 18 局的真机种子是 2216956353112528563。首录在第 2 层翻牌事件第 39 步被录制器停止。同种子重开，前 39 步的指令和对照字段均一致。继续到第 16 层第 286 步，史莱姆分裂，敌人表含 3 个活体和 4 个已经离场的对象。角色尚余 1 血，旧采集器只接受 6 行。第 19 局由真机独立随机开种，运行 265 步，在第 16 层阵亡。模拟器也重放了全部 265 步，4,892 组字段核对中，第 151 步首次不同，弃牌期间少显示了第一只虱子的 10 层蜷缩。[第 18 局首次记录](development_pairs/registered_match_recording/ARCHIVE18_recording.json) · [第 18 局同种子重录](development_pairs/registered_match_recording/ARCHIVE18_match01.json) · [第 19 局逐步结果](development_pairs/registered_combat_and_merchant_gifts/originals/19.json)
 
 **浑天仪商店的 20 个可选位置全部实际领取过。** 原版与模拟器逐一核对了牌名、等级、牌组、金币和剩余四份奖励。15 个带陶瓷小鱼的选项均加 9 金。[20 次领牌结果](development_pairs/registered_shop_acquisitions/ORRERY_ALL_CLAIMS.json)

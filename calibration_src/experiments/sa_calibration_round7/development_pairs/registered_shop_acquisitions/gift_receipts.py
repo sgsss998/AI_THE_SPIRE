@@ -18,8 +18,14 @@ def verify(row,runtime,job):
         label,proof=sale;is_potion=label=='cauldron_purchases'
         assert command[0]==(cauldron.OP if is_potion else 'verified_registered_orrery')
         slot=command[1];before=f.state.vector
-        item=cauldron.store.row_at(before,slot)
-        assert (slot,item[1],item[3])==(proof['physical_slot'],cauldron.POT if is_potion else instant.K('ORRERY'),proof['paid'])
+        physical=tuple(e._source._env.observe())
+        offer=cauldron.store.row_at(physical,slot)
+        visible=action-110
+        listing=cauldron.store.shop_rows(physical)
+        assert 0<=visible<len(listing) and listing[visible][0]==slot
+        item=cauldron.store.row_at(before,visible)
+        assert item==listing[visible][1] and item[:5]==offer[:5] and item[5]==1
+        assert (slot,item[0],item[1],item[3])==(proof['physical_slot'],2,cauldron.POT if is_potion else instant.K('ORRERY'),proof['paid'])
         words,pitch=e._courier_reward_process.state(e._source._env)
         a,b,calls=gift_purchase.presentation(words,pitch,1)
         assert list(words)==proof['before_words'] and list((a,b))==proof['after_words'] and calls==5+pitch and pitch==proof['audible']
