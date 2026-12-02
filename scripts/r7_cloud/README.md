@@ -79,3 +79,15 @@ python -B scripts/r7_cloud/linux_frontier.py --runtime "$R7_TEMP_RUNTIME" \
 交回 `FRONTIER_EVIDENCE.json` 与生成的两份接口记录。该阶段的回执只覆盖一个开局。首奖及整局分别用后续候选回放结果计数。
 
 回放还会在游戏首次遇到对应场景时编译临时 C++ 观察器。Mac 的完整路线记录中出现了 16 种单文件观察器和一个单独的第四幕规则库。Linux 回放把每个单文件观察器实际使用的源码、编译命令、基础库和 ELF 摘要写到回执目录的 `on_demand_observers/`。第四幕库在 `fourth_act/` 单独留证，核对生成的绑定源码与四个修改过的模拟器源码，对比归档中每个目标文件。这里使用原始模拟器的串行接口。Mac 的源码对照已完成，Linux 加载情况按新回执填写。
+
+### 把 Linux 已通过的 A193 契约接入候选回放
+
+保留工单 23 中 `69d669ac…` 的 15 模块登记目录及 `c925af2a…` 的开局回执目录。以下命令复用两份收据、此前已编译的死亡观察器和对应的 ELF。输出目录必须有空间容纳运行树的目录项及新编译的文件。
+
+```sh
+python -B scripts/r7_cloud/probe_runtime.py --runtime "$R7_TEMP_RUNTIME" \
+  --linux-hand "$R7_LINUX_HAND_JSON" --derive-linux-contracts \
+  --registered-frontier "$R7_FRONTIER_EVIDENCE_JSON" --replay
+```
+
+它先在独立目录从 A193 向上生成 13 层真实接口。每层使用原签名算法、重新读取上层收据并核对历史记录中的游戏规则版本、状态/动作宽度、动作坐标、卡表及动作协议。第一、二层额外和已通过的 Linux A193、SETTLED 两份接口逐字段复核。随后对旧版 v76 中写死的父接口摘要，核对原始源文件、全部跨平台契约字段和种子 1、35 的完整开局向量与合法动作，再在独立目录登记 Linux 自己的父摘要。已传入的历史运行树与原回执保留。交回 `LAYERS.json`、`V76_EQUIVALENCE.json`、`FIRST_REWARD.json`、`GYM_REPLAY.json` 和 `STATUS.json` 中本次实际形成的文件。若某层停止，回传最后完成的层、异常路径和完整回溯。

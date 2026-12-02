@@ -217,7 +217,7 @@ def registration(runtime, directory, compiler, inventory, prior_hand):
     print(f"Loaded {len(artifacts)} Linux modules; built {len(commands)} probes. Registry: {path}; SHA-256: {digest(path)}")
 
 
-def install(runtime, registry_path):
+def install(runtime, registry_path, *, profile=None, linux_probes=None):
     """Replace two build-selection functions in this process, preserving all game rules."""
     check_host()
     hand, ref, core, _, sources = bindings(runtime)
@@ -265,6 +265,19 @@ def install(runtime, registry_path):
     candidate = importlib.import_module("experiments.policy_backend_hand_order.candidate")
     prior = candidate._load
     def select_hand(receipt_path, wanted):
+        if profile is not None and Path(receipt_path).resolve() == (profile / hand["path"]).resolve():
+            active = profile / hand["path"]
+            if wanted not in (HAND, digest(active)):
+                raise ValueError("Unknown hand-order build for Linux profile")
+            actual = json.loads(active.read_bytes())
+            if actual["hand_registry_sha256"] != digest(registry_path):
+                raise ValueError("Linux hand-order receipt no longer matches the loaded build")
+            for name in THREE:
+                target = actual["modules"][name]
+                if Path(target["file"]).resolve() != Path(modules[name].__file__).resolve():
+                    raise ValueError("Linux hand-order receipt selected a different loaded binary")
+                checked(Path(target["file"]), target["sha256"])
+            return tuple(modules[n] for n in THREE)
         if wanted == HAND and Path(receipt_path).resolve() == (runtime / hand["path"]).resolve():
             checked(Path(receipt_path), HAND)
             return tuple(modules[n] for n in THREE)
@@ -275,6 +288,12 @@ def install(runtime, registry_path):
     allowed = set(FOUR) | extra
     pins = {r["reference_manifest_sha256"]: r for r in ref if (r["artifact_basename"] or "").split(".")[0] in allowed}
     def select_probe(manifest, wanted):
+        if linux_probes is not None and Path(manifest).resolve() in linux_probes:
+            accepted, new_pin, name, binary, sha = linux_probes[Path(manifest).resolve()]
+            if wanted not in (accepted, new_pin):
+                raise ValueError(f"Unexpected Linux manifest pin for {name}")
+            checked(Path(manifest), new_pin)
+            return import_elf(name, binary, sha)
         if wanted not in pins:
             return prior_extension(manifest, wanted)
         entry = pins[wanted]

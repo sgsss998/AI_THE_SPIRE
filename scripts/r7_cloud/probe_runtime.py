@@ -107,7 +107,7 @@ def check_first_reward(module, evidence):
     (evidence / "FIRST_REWARD.json").write_text(json.dumps(checks, indent=2) + "\n")
 
 
-def run(runtime, evidence, replay, status, linux_hand=None):
+def run(runtime, evidence, replay, status, linux_hand=None, derive_linux=False, frontier=None):
     status["copied_files"], status["source_conflicts"] = prepare(runtime)
     status["verified_reference_hashes"] = {}
     for name, digest in REFERENCE_HASHES.items():
@@ -128,13 +128,25 @@ def run(runtime, evidence, replay, status, linux_hand=None):
     sys.dont_write_bytecode = True
     sys.path[:0] = [str(runtime / name) for name in (".", "scripts", "src", "build", "vendor/sts-lightspeed-toolkit")]
     if linux_hand:
-        from linux_hand_runtime import install
+        compiler = shutil.which(os.environ.get("CXX", "g++")) or os.environ.get("CXX", "g++")
         status["stage"] = "authenticate Linux hand-order build and probes"
-        status["linux_hand_registry_sha256"] = install(runtime, linux_hand)
+        if derive_linux:
+            from linux_contracts import derive_all, bind_v76
+            status["stage"] = "derive and verify Linux parent contracts in a separate runtime"
+            profile = derive_all(runtime, linux_hand, evidence, compiler, frontier)
+            status["linux_hand_registry_sha256"] = hashlib.sha256(linux_hand.read_bytes()).hexdigest()
+            status["linux_parent_contracts"] = str(evidence / "LAYERS.json")
+        else:
+            from linux_hand_runtime import install
+            profile = runtime
+            status["linux_hand_registry_sha256"] = install(runtime, linux_hand)
         from linux_observers import install_observers
-        status["runtime_observer_receipts"] = str(install_observers(runtime, linux_hand, evidence, os.environ.get("CXX", "g++")))
         from linux_fourth import install_fourth
-        status["fourth_act_receipts"] = str(install_fourth(runtime, linux_hand, evidence, os.environ.get("CXX", "g++")))
+        status["runtime_observer_receipts"] = str(install_observers(runtime, linux_hand, evidence, compiler, source_root=profile))
+        status["fourth_act_receipts"] = str(install_fourth(runtime, linux_hand, evidence, compiler))
+        if derive_linux:
+            status["stage"] = "validate Linux v76 contract and its two complete reference openings"
+            bind_v76(profile, evidence)
         status["stage"] = "import and compute Linux candidate signature"
     module = importlib.import_module(f"{PAIR}.{CANDIDATE}.edition")
     expected_path = REPORTS / "development_pairs" / CANDIDATE / "GYM_REPLAY.json"
@@ -168,7 +180,14 @@ def main():
     parser.add_argument("--runtime", type=Path, required=True, help="existing separate working copy of the Linux runtime")
     parser.add_argument("--replay", action="store_true", help="also play the full route after matching the signature")
     parser.add_argument("--linux-hand", type=Path, help="use this separately registered Linux hand-order build")
+    parser.add_argument("--derive-linux-contracts", action="store_true",
+                        help="derive separate platform signatures and compare the historical opening witnesses")
+    parser.add_argument("--registered-frontier", type=Path, help="reuse the first two independently confirmed Linux parent contracts")
     args = parser.parse_args()
+    if args.registered_frontier and not args.derive_linux_contracts:
+        parser.error("--registered-frontier requires --derive-linux-contracts")
+    if args.derive_linux_contracts and not args.linux_hand:
+        parser.error("--derive-linux-contracts requires --linux-hand")
     root = args.runtime.resolve()
     tmp = Path(tempfile.gettempdir()).resolve()
     if not root.is_dir() or inside(root, REPO) or inside(REPO, root):
@@ -182,7 +201,8 @@ def main():
     try:
         status["release_commit"] = subprocess.check_output(
             ["git", "-C", str(REPO), "rev-parse", "HEAD"], text=True).strip()
-        run(root, evidence, args.replay, status, args.linux_hand.resolve() if args.linux_hand else None)
+        run(root, evidence, args.replay, status, args.linux_hand.resolve() if args.linux_hand else None, args.derive_linux_contracts,
+            args.registered_frontier.resolve() if args.registered_frontier else None)
     except Exception as exc:
         status.update(error=repr(exc), missing_file=getattr(exc, "filename", None),
                       missing_module=getattr(exc, "name", None), traceback=traceback.format_exc())

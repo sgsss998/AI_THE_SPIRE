@@ -9,7 +9,7 @@ from linux_frontier import REF, compile_observer
 from linux_receipt import digest
 
 
-def install_observers(runtime, registry, evidence, compiler="g++"):
+def install_observers(runtime, registry, evidence, compiler="g++", *, source_root=None):
     destination = evidence / "on_demand_observers"
     destination.mkdir()
     loaded = {}
@@ -20,7 +20,7 @@ def install_observers(runtime, registry, evidence, compiler="g++"):
         if not re.fullmatch(r"_r7_[a-z0-9_]+", name):
             raise ValueError(f"Unknown observation module name: {name}")
         source = Path(source).resolve()
-        relative = source.relative_to(runtime)
+        relative = source.relative_to(source_root or runtime)
         reference = REF / relative
         if relative.parts[:2] != ("experiments", "sa_calibration_round7") or not reference.is_file():
             raise ValueError(f"No published source for runtime observation: {relative}")
@@ -35,7 +35,7 @@ def install_observers(runtime, registry, evidence, compiler="g++"):
             return module
         build_dir = destination / name
         build_dir.mkdir()
-        module, _ = compile_observer(runtime, build_dir, name, source, source_sha, registry,
+        module, _ = compile_observer(runtime, build_dir, name, runtime / relative, source_sha, registry,
                                      shutil.which(compiler) or compiler)
         loaded[name] = (source_sha, module)
         return module
