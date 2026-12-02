@@ -18,6 +18,8 @@ from linux_fixed704 import MAC, EDITION, document
 ROUTES = {
     886: "0cd85bf8decf19219f1ada1e67c9c03d438265ed985edd302f393b2e21dda86b",
     1052: "fb8c74a436a9147c4daf8b7fed91b86582b5f655620216deba13a2a7c4d56576",
+    1504: "1ccced38c1359f3056bf157dcbdd14f400bb5a20c8a9cd45381ddb1d860fa002",
+    2069: "4c30d3c11a3e461800acc7b61622606c99606c342a862a22a376f99611c4a843",
 }
 
 def digest(blob):
