@@ -1,0 +1,27 @@
+# 静默猎手 A20 校准进展 · 2026-12-02
+
+## 真机、模拟器和训练接口
+
+静默猎手 A20 种子 `991784430` 在原版从涅奥打到击败心脏。训练接口从头重放同一串 837 次决策，同样在第 56 层获胜，剩余 31/66 血、74 金。每一步都与模拟器直接运行的 3,657 个状态值和 224 个动作的合法性标记核对。训练接口正确报告心脏胜利，终局奖励为 1.0。该种子是定向开发用例。[原版记录](development_pairs/natural_act_four/native_direct/REPORT.md) · [训练接口结果](development_pairs/registered_heart_gym/GYM_REPLAY.json)
+
+这次全程测试补齐了第 20 层领奖时喝熵之药水的动作，以及第 25 层篝火升级时丢弃能力药水的动作。原版分别实际演练了喝药后选牌、先丢药再返回、预选后换一张同名牌等操作，双方逐项核对了结果。[第 20 层的 20 次旁支操作](development_pairs/registered_gym_reward_coverage/PAIRED.json) · [第 25 层预选后丢药](development_pairs/registered_heart_grid_belt/PAIR_discard_in_preview.json)
+
+## 批量测试结果
+
+| 测试 | 版本 | 结果 |
+| --- | --- | --- |
+| 10,000 局开发排查 | `fcf933f1` | **9,633 局通过当时的检查，212 局中断，155 局打到阵亡但中途有问题。** 8 种打法，1,583,503 次决策，最深第 42 层。[问题分类](development_pairs/development_census/CENSUS_10000.json) · [逐局数据](runs/development-joint-rewards-10000/) |
+| 固定 704 局回归 | `8a1e35f7` | **704 局全部打到阵亡。** 693 局在初始步数内结束，剩余 11 局沿原路线续跑后结束。[独立复核](development_pairs/registered_retail_convergence/FIXED_704.json) · [704 局结果](regression/8a1e35f74673a90f29ca85a16b05cbc82cc519eb05c5e9c3d5a0a8de24039b5f/RESULT.json) · [11 局续跑](regression/8a1e35f74673a90f29ca85a16b05cbc82cc519eb05c5e9c3d5a0a8de24039b5f/CONTINUED_CAPS.json) |
+| 前 8,600 局中 306 个问题局复跑 | `569eba87` | 45 局全程通过。123 局仍中断，136 局仍有菜单缺项，2 局仍有药水状态缺项。后续两个药水反例已在更新版上单独修复并复跑。[306 局逐项结果](development_pairs/registered_discovery_repairs/EXCEPTIONS_8600_306.json) |
+| 心脏路线的训练接口复跑 | `1b7c3595` | **837/837 次决策通过**，与原版同一终局。[训练接口结果](development_pairs/registered_heart_gym/GYM_REPLAY.json) |
+
+## S 和 A 修到了哪里
+
+- **状态 S。** 正在选弃牌时，喝技能药水或迅捷药水会先清空药槽，等确认弃牌后才生效。旧 S 在两个用例里把喝掉和丢掉编码成相同状态。修复后能区分等待中的药效。两局均在原版从开局复现至阵亡，药效出现的时机和产生的牌已逐步对照。[两个反例和原版记录](development_pairs/registered_held_potions/REPORT.md)
+- **动作 A。** 已核对 Setup 选手牌、液态记忆选弃牌，以及虱子死亡后仍可选择的目标。三形体的复验也覆盖了死亡顺序、下回合动作和最后一击奖励。第 39 层的旧停点通过后，原测试路线继续到第 40 层蛇女战，出现新的匕首记录问题。[选牌](development_pairs/registered_setup_optional/REPORT.md) · [虱子](development_pairs/registered_louse_choke/REPORT.md) · [三形体对照](development_pairs/registered_three_shapes/PAIRED.json) · [第 40 层停点](development_pairs/registered_three_shapes/NATURAL.json)
+
+## 正式验收还差什么
+
+开发批次的 367 个问题局仍需按同一候选版逐个复测。已经定位的后续实质问题包括三哨卫死亡后的可选动作、第一幕首领奖励和第三幕蛇女的匕首记录。[已合并修复的 15 条重点路线](development_pairs/registered_choice_and_queue/CAUSAL.json) · [首领奖励现场](development_pairs/registered_boss_reward_followup/CASE_1504.json)
+
+放大训练的标准是冻结版本后，用全新一万局验证全部自然结束，同时检查漏动作和规则差异。旧反例应全部通过，原版抽查应无实质差异，测试还须覆盖准备训练的游戏阶段。当前仍处于开发校准，大规模训练尚未启动。
