@@ -40,6 +40,13 @@ def prepare(runtime):
     source_suffixes = {".py", ".cpp", ".hpp", ".h", ".inc", ".java", ".patch", ".json"}
     sources = ((path, path.relative_to(PUBLIC)) for path in PUBLIC.rglob("*")
                if (path.suffix in source_suffixes or path.name == "CMakeLists.txt") and path.is_file())
+    pool_inputs = []
+    for seed in (16, 46):
+        pool = REPO / f"scripts/r7_cloud/reference_pools/seed{seed}.json"
+        target = Path(f"native_runtime/compact_fixture_neow_transform_seed{seed}/offline_pool_evidence.json")
+        # Process-bound source inputs must agree even in a pre-existing runtime.
+        pool_inputs.append((pool, target))
+
     def resources():
         for round_no in range(3, 8):
             archive = REPO / f"docs/calibration/r{round_no}"
@@ -64,6 +71,8 @@ def prepare(runtime):
             shutil.copyfileobj(reader, writer)
         return 1
 
+    for src, relative in pool_inputs:
+        copied += place(src, relative, source_code=True)
     for src, relative in sources:
         copied += place(src, relative, source_code=True)
     for src, relative in resources():

@@ -53,6 +53,11 @@ def private_tree(runtime, folder):
         src = runtime / name
         if src.exists():
             (folder / name).symlink_to(src, target_is_directory=src.is_dir())
+    for seed in (16, 46):
+        path = Path(f"native_runtime/compact_fixture_neow_transform_seed{seed}/offline_pool_evidence.json")
+        if (runtime / path).is_file():
+            (folder / path.parent).mkdir(parents=True)
+            link(runtime / path, folder / path)
 
 
 class NativePins:

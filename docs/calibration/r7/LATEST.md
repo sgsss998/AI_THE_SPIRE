@@ -2,6 +2,12 @@
 
 ## 12 月 3 日更新
 
+原版第 12 个留空种子走了 428 步，在第 16 层阵亡。修正绿钥匙奖励的对照程序后，模拟器复现到同一结局，双方都是 0/66 血、148 金。第 361 步的蒸馏混沌逐张核过三张自动打出的牌、实际目标和结算。该局首个会改变选择的差异在“又见面了”，原版进入地图后继续禁止操作药水，正在修复。[原版全程记录](development_pairs/registered_emerald_comparison/REPORT.md) · [蒸馏混沌逐张对照](development_pairs/registered_chaos_casts/REPORT.md)
+
+复制神龛在两个旧停点共验证 47 个可选位置，原版另实点 6 条分支。第 4865 局全程通过，第 1504 局多前进 106 步，下一处停点在第 25 层的精英战。选牌用药进一步复测了 34 局，33 局越过原来的首个缺项，31 局全程通过。两项均已进入下一轮统一版本复测。[复制神龛](development_pairs/registered_duplicator/REPORT.md) · [选牌用药结果](development_pairs/registered_hand_bottle_rules/advanced/RESULT.json)
+
+Linux 端已编译加载 15 个模块。在相同开局，3,118 个状态值和 193 个动作标记与参考记录逐项相同。首个战斗奖励页和完整 837 步的跨平台结果仍待回传。[Dot 的原始回执](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7352320015)
+
 **三项修复合并后，旧问题局从 60 局全程通过增至 62 局。** 同一版 `ad82f850` 把 367 个问题局全部重跑两遍。162 局走到了结局但中途仍有缺项，143 局中断。原有那一局同时报出的规则差异已消失。固定 704 局全数自然阵亡，记录中的菜单缺项为零。定向心脏路线 837 步通过。[367 局独立复核](development_pairs/registered_joint_boundaries/AUDIT_367.json) · [704 局完整复核](development_pairs/registered_joint_boundaries/FIXED_704.json) · [心脏路线](development_pairs/registered_joint_boundaries/GYM_REPLAY.json)
 
 **又开了一局真正随机的原版。** 静默猎手 A20 留空种子，游戏生成 `14884052790034469362`。原版从开局到第 13 层阵亡，共 199 次输入；模拟器复播至同一结局，两边均为 0/66 血、188 金。200 个连续状态共比较 3,585 次字段组。第 7 步起的 18 次名称差异，已由原版猎杀者的实际能力类和下回合抽牌记录核实。首个剩余差异在第 99 步，原版死去的真菌仍带孢子、力量和虚弱，模拟器这三个显示值已清空。同一处差异同时出现在第 99 步之后和第 100 步之前。该局留在开发集。[原版操作与记录](development_pairs/original_predator_power/ORIGINAL_RANDOM11.tar.gz) · [逐项复核](development_pairs/original_predator_power/RESULT.json)
