@@ -36,6 +36,12 @@ def load_extension(runtime, name, relative_path):
     metadata = elf(path)
     if not metadata or not path.name.startswith(name + "."):
         raise ValueError(f"Expected {name} as an ELF shared object: {path}")
+    sibling_manifest = path.parent / "BUILD.json"
+    if sibling_manifest.is_file():
+        siblings = json.loads(sibling_manifest.read_bytes()).get("modules", {})
+        if (isinstance(siblings, dict) and "_fixture_setup" in siblings and
+                siblings.get(name, {}).get("sha256") == metadata["sha256"]):
+            raise ValueError(f"The hand-order manifest identifies this artifact; select the base build: {path}")
     spec = importlib.util.spec_from_file_location(name, path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
