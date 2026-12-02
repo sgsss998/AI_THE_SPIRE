@@ -15,12 +15,8 @@ import tempfile
 import probe_runtime as probe
 from linux_fixed704 import MAC, EDITION, document
 
-ROUTES = {
-    886: "0cd85bf8decf19219f1ada1e67c9c03d438265ed985edd302f393b2e21dda86b",
-    1052: "fb8c74a436a9147c4daf8b7fed91b86582b5f655620216deba13a2a7c4d56576",
-    1504: "1ccced38c1359f3056bf157dcbdd14f400bb5a20c8a9cd45381ddb1d860fa002",
-    2069: "4c30d3c11a3e461800acc7b61622606c99606c342a862a22a376f99611c4a843",
-}
+REFERENCE_RUNNER = "301604045bfdd78b9eada8a9b7d7362e64be8b88285ffbcf07f913670e3614a5"
+REFERENCE_RESULT = "a3c1e3ad35c23fa2f0f705d0edb72e748f05add44537bfbc99f1221852b1247d"
 
 def digest(blob):
     return hashlib.sha256(blob).hexdigest()
@@ -70,10 +66,21 @@ def compare(mac, linux):
     return differences
 
 def load_reference(index):
-    match,=(probe.REPORTS/'development_pairs'/probe.CANDIDATE/'cohort'/MAC).rglob(f'routes/{index:04}.json.gz')
-    data=match.read_bytes()
-    if digest(data)!=ROUTES[index]:raise ValueError(f"Archived job {index} changed")
-    packed=json.loads(gzip.decompress(data))
+    root = probe.REPORTS / 'development_pairs' / probe.CANDIDATE / 'cohort' / MAC / REFERENCE_RUNNER
+    data = (root / 'RESULT_0_of_1.json').read_bytes()
+    if digest(data) != REFERENCE_RESULT:
+        raise ValueError("The published Mac cohort changed")
+    result = json.loads(data)
+    matches = [row for row in result['rows'] if row['index'] == index]
+    if len(matches) != 1:
+        raise ValueError(f"Job {index} is not one of the 367 registered jobs")
+    entry = matches[0]
+    raw = (root / 'routes' / f'{index:04}.json.gz').read_bytes()
+    if digest(raw) != entry['record']:
+        raise ValueError(f"Archived job {index} changed")
+    packed = json.loads(gzip.decompress(raw))
+    if packed['identity']['signature'] != MAC or packed['identity']['job']['index'] != index or packed['row']['trace_sha256'] != entry['trace']:
+        raise ValueError(f"Archived job {index} has mismatched provenance")
     return packed['identity']['job'], packed['row']
 
 def observations(module, job, row):
@@ -125,7 +132,7 @@ def write_witness(target, module, job, row):
     with target.open('xb') as raw, gzip.GzipFile(fileobj=raw,mode='wb',filename='',mtime=0,compresslevel=6) as out:
         encode_frames(out,observations(module,job,row))
 
-def diagnose(index, output, module, job, mac_row):
+def diagnose(index, output, module, job, mac_row, reference=None):
     from experiments.sa_calibration_round7.development_pairs.registered_unified_candidate import campaign
     ix,raw=campaign.worker(job,EDITION,2000)
     row=json.loads(raw)
@@ -135,7 +142,9 @@ def diagnose(index, output, module, job, mac_row):
         raise ValueError("The Linux policy did not repeat its first trace")
     document(output/f'LOCAL_ROW_{index}.json',row)
     first=None
-    with gzip.open(witness_path(index),'rt') as reader:
+    first_public=None
+    first_policy=None
+    with gzip.open(reference or witness_path(index),'rt') as reader:
         cumulative=hashlib.sha256()
         checked=0
         live=iter(observations(module,job,row))
@@ -148,19 +157,28 @@ def diagnose(index, output, module, job, mac_row):
                 if first is None:first=dict(decision=n,kind='Linux trace ended',mac=mac['page'])
                 continue
             checked+=1
-            if first is None:
+            if first_public is None or first_policy is None:
                 diff=compare(mac,current)
-                if diff:
-                    first=dict(decision=n,prior_action=mac_row['actions'][n-1] if n else None,
-                               mac_page=mac['page'],linux_page=current['page'],differences=diff,
-                               mac_fingerprint=mac['frame'],linux_fingerprint=current['frame'])
+                if not diff:continue
+                observation=dict(decision=n,prior_action=mac_row['actions'][n-1] if n else None,
+                                 mac_page=mac['page'],linux_page=current['page'],
+                                 mac_fingerprint=mac['frame'],linux_fingerprint=current['frame'])
+                if first is None:first=dict(observation,differences=diff)
+                public_diff={key:value for key,value in diff.items() if key!='action'}
+                if first_public is None and public_diff:
+                    first_public=dict(observation,differences=public_diff)
+                if first_policy is None and 'action' in diff:
+                    first_policy=dict(observation,mac_action=mac['action'],linux_action=current['action'])
         for current in live:
             if first is None:first=dict(decision=checked,kind='Mac trace ended',linux=current['page'])
         if n!=len(mac_row['actions']) or cumulative.hexdigest()!=mac_row['trace_sha256']:
             raise ValueError("Mac witness does not reproduce the original full route")
     result=dict(index=index,inputs=job,runtime_platform=platform.system(),runtime_identity=module.interface_signature().state_sha256,
-                mac_identity=MAC,mac_trace=mac_row['trace_sha256'],linux_trace=row['trace_sha256'],
-                compared_decisions=checked,first_difference=first)
+                mac_identity=MAC,engine_module=module.__name__,worker_module=campaign.worker.__module__,
+                mac_runner_source=REFERENCE_RUNNER,mac_witness_sha256=digest((reference or witness_path(index)).read_bytes()),mac_trace=mac_row['trace_sha256'],linux_trace=row['trace_sha256'],
+                compared_decisions=checked,mac_decisions=len(mac_row['actions'])+1,linux_decisions=len(row['actions'])+1,
+                mac_action_count=len(mac_row['actions']),linux_action_count=len(row['actions']),
+                first_difference=first,first_public_difference=first_public,first_policy_divergence=first_policy)
     document(output/f'FIRST_{index}.json',result)
     print(index,'first difference',first and first['decision'],flush=True)
 
@@ -171,7 +189,8 @@ def main():
     p.add_argument('--linux-hand',type=Path)
     p.add_argument('--registered-frontier',type=Path)
     p.add_argument('--write-mac-witness',action='store_true')
-    p.add_argument('--index',type=int,choices=tuple(ROUTES),required=True)
+    p.add_argument('--index',type=int,required=True)
+    p.add_argument('--mac-witness',type=Path,help="independent Mac frame file, verified against the registered full job")
     args=p.parse_args()
     runtime,output=args.runtime.resolve(),args.output.resolve()
     if not __debug__ or not runtime.is_dir() or probe.inside(runtime,probe.REPO) or probe.inside(probe.REPO,runtime):
@@ -179,6 +198,12 @@ def main():
     if probe.inside(output,runtime) or probe.inside(runtime,output) or probe.inside(output,probe.REPO):
         p.error("Choose a separate evidence directory outside the release and runtime")
     output.mkdir(parents=True,exist_ok=True)
+    if args.mac_witness and args.write_mac_witness:
+        p.error("A writer cannot consume an existing witness")
+    reference = args.mac_witness.resolve() if args.mac_witness else witness_path(args.index)
+    job,mac_row=load_reference(args.index)
+    if not args.write_mac_witness and not reference.is_file():
+        p.error("Generate a registered Mac witness for this job and supply its path with --mac-witness")
     if platform.system()=='Linux':
         if args.write_mac_witness or not args.linux_hand:p.error("Linux requires --linux-hand")
         build=Path(tempfile.mkdtemp(prefix='diagnostic-build-',dir=output))
@@ -190,10 +215,9 @@ def main():
         sys.path[:0]=[str(runtime/q) for q in ('.','scripts','src','build','vendor/sts-lightspeed-toolkit')]
     else:p.error("Use the registered Linux or Mac runtime")
     module=importlib.import_module(EDITION)
-    job,mac_row=load_reference(args.index)
     if args.write_mac_witness:
         write_witness(output/witness_path(args.index).name,module,job,mac_row)
         print(args.index,mac_row['trace_sha256'],flush=True)
-    else:diagnose(args.index,output,module,job,mac_row)
+    else:diagnose(args.index,output,module,job,mac_row,reference)
 
 if __name__=='__main__':main()
