@@ -78,6 +78,12 @@ def prepare(runtime):
             shutil.copyfileobj(reader, writer)
         return 1
 
+    toolkit = REPO / "scripts/r7_cloud/toolkit_verify"
+    for name in ("LICENSE", "__init__.py", "lightspeed_adapter.py", "replay.py", "trace_cache.py"):
+        target = Path("vendor/sts-lightspeed-toolkit")
+        if name != "LICENSE":
+            target /= "verify"
+        copied += place(toolkit / name, target / name, source_code=True)
     for src, relative in pool_inputs:
         copied += place(src, relative, source_code=True)
     for src, relative in sources:
