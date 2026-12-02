@@ -91,3 +91,18 @@ python -B scripts/r7_cloud/probe_runtime.py --runtime "$R7_TEMP_RUNTIME" \
 ```
 
 它先在独立目录从 A193 向上生成 13 层真实接口。每层使用原签名算法、重新读取上层收据并核对历史记录中的游戏规则版本、状态/动作宽度、动作坐标、卡表及动作协议。第一、二层额外和已通过的 Linux A193、SETTLED 两份接口逐字段复核。随后对旧版 v76 中写死的父接口摘要，核对原始源文件、全部跨平台契约字段和种子 1、35 的完整开局向量与合法动作，再在独立目录登记 Linux 自己的父摘要。已传入的历史运行树与原回执保留。交回 `LAYERS.json`、`V76_EQUIVALENCE.json`、`FIRST_REWARD.json`、`GYM_REPLAY.json` 和 `STATUS.json` 中本次实际形成的文件。若某层停止，回传最后完成的层、异常路径和完整回溯。
+
+### Linux 固定 704 局
+
+`linux_fixed704.py` 读取历史 V76 清单的原字节，并核对 704 个输入与同版 Mac 的逐局结果。每次正式开跑重新核验两个 V76 开局的完整状态和按钮、Linux 当前签名和构建回执。每个编号调用已发布的 `registered_unified_candidate.fixed704.fixed_play` 两次确定性回放，遇到原步数上限再调用同模块的 `play` 做双份续跑。同一行的动作、过程摘要、终局、步数、首次差异、菜单缺口和续跑结果均可与 Mac 参考逐字段比较。
+
+只核 704 个输入：`python scripts/r7_cloud/linux_fixed704.py --preflight`。实跑前 8 个编号，命令如下。使用已装好 Linux 依赖、含 14 个原生模块的 Python。运行目录、回执输出目录和发布 checkout 要分开，以免复制工作树时递归包含输出。
+
+```sh
+python scripts/r7_cloud/linux_fixed704.py \
+  --runtime "$R7_RUNTIME" --linux-hand "$R7_HAND_RECEIPT" \
+  --registered-frontier "$R7_FRONTIER_RECEIPT" \
+  --output "$R7_FIXED_EVIDENCE" --start 0 --stop 8
+```
+
+区间含起点、不含终点。首次结果确认后继续 8 至 704，中断时从第一个尚未完成的编号继续。每份 `builds/<身份>/rows/NNNN.json` 保留完整实跑与按需续跑，`SHARD_*.json` 记录首差。相同身份的已有文件可复核续用；跨构建须保留各自身份，合计时按原编号去重。历史 Mac 签名和 Linux 签名独立记录。原 R6 公开摘要省略了逐局动作，本入口读取 `fixed_inputs/r6-records.json.gz`，解压后 SHA-256 对应 V76 清单原签名 `4c9fb48f45c3e837ce4eedfcfe64b88dfb9104c685eb3040b1edcd034d49f03e`。
