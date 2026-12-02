@@ -4,9 +4,11 @@
 
 **同版重跑 367 个旧问题局，126 局全程通过，107 局自然结束但有缺项，134 局仍会中断。** 新版 `bd6bf3a5` 保住了上一版通过的 96 局。新增 30 局里，29 局消除了中途缺项，1 局解除了中断。126 局都复现了第一次出错前的原始操作。固定 704 局全部自然阵亡，已知心脏路线 837 步完整通过。余下的 241 局中，最集中的首个停点是死亡后的衔接（52 局）和领奖页（47 局）。[367 局独立复核](development_pairs/registered_inventory_controls/AUDIT_367.json) · [固定 704 局](development_pairs/registered_inventory_controls/FIXED_704.json) · [心脏路线](development_pairs/registered_inventory_controls/GYM_REPLAY.json)
 
-云端在 `5e7a210` 上实测通过 13/13 层基础接口。继续打开完整候选版时，缺了“大鱼事件”开盒奖励顺序的 Linux 模块。已补上构建入口和原始差异。下次回执分别核实两个新版开局、首奖四个动作、整条 837 步；本地的数据单独计数。[Linux 本轮原始回执](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7353172264)
+云端已在 Linux 完成 13/13 个基础接口和 2/2 个新版开局。运行整局时还缺训练接口导入的 `verify.lightspeed_adapter`。截至此条回执，首奖四项及 837 步整局仍等待云端实际运行。[Dot 运行记录](https://github.com/sgsss998/laoming-task-os/issues/23)
 
-原版第 12 个留空种子走了 428 步，在第 16 层阵亡。修正绿钥匙奖励的对照程序后，模拟器复现到同一结局，双方都是 0/66 血、148 金。第 361 步的蒸馏混沌逐张核过三张自动打出的牌、实际目标和结算。该局首个会改变选择的差异在“又见面了”，原版进入地图后继续禁止操作药水，正在修复。[原版全程记录](development_pairs/registered_emerald_comparison/REPORT.md) · [蒸馏混沌逐张对照](development_pairs/registered_chaos_casts/REPORT.md)
+**三个单项已有原版证据。** 34 个战斗选牌用药旧局全部全程通过，共 7,812 次决策。七个诅咒钥匙宝箱均能开箱和领取，四局随后自然阵亡，三局遇到更晚的停点。七个永久变牌旧局均越过原停点，五局自然阵亡，另两局继续到第 27 层和第 26 层。三个单项已并入同一候选版 `4b2ae2e3`。统一统计以下一次完整 367 局复测为准。[选牌用药](development_pairs/registered_hand_bottle_rules/offer_brew/RESULT.json) · [诅咒钥匙](development_pairs/registered_cursed_chests/REPORT.md) · [两种变牌事件](development_pairs/registered_permanent_transforms/REPORT.md)
+
+**原版新开了两局随机游戏，均逐步复现到自然阵亡。** 第 12 局走了 428 步，到第 16 层，双方均为 0/66 血、148 金。“又见面了”事件修复后，原版留在同一房间地图时仍禁止喝药，模拟器也按这个规则运行。死虱的虚弱自行消失、绿钥匙晚 19 帧点亮，均有原版停手与主动操作的双重对照。第 13 局走了 132 步，到第 7 层，双方均为 0/66 血、61 金。末击后盗贼已抽到下回合的烟雾弹，原版画面仍保留刚打出的 11 点攻击。用 1 和 2 点生命做对照，双方实际伤害、金币、毒和随机数均吻合。两个样本分别在各自登记的版本上完成原因核验。[第 12 局](development_pairs/registered_random12_boundaries/REPORT.md) · [第 13 局](development_pairs/registered_looter_terminal/REPORT.md)
 
 复制神龛在两个旧停点共验证 47 个可选位置，原版另实点 6 条分支。第 4865 局全程通过，第 1504 局多前进 106 步，下一处停点在第 25 层的精英战。选牌用药进一步复测了 34 局，33 局越过原来的首个缺项，31 局全程通过。两项均已进入下一轮统一版本复测。[复制神龛](development_pairs/registered_duplicator/REPORT.md) · [选牌用药结果](development_pairs/registered_hand_bottle_rules/advanced/RESULT.json)
 

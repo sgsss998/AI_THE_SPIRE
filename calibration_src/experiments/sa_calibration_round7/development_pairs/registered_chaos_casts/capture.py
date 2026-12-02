@@ -17,7 +17,9 @@ def observer():
     with TemporaryDirectory() as t:return build(t,HERE/'current.cpp','_r7_chaos_current_card')
 def archive(number):
     return HERE.parent.parent/'background_native/development'/f'random{number:02}'/'recording'
-def run(number):
+def run(number, comparator=original, output=HERE):
+    output=Path(output)
+    output.mkdir(parents=True,exist_ok=True)
     folder=archive(number);journal=folder/'ACTIONS.jsonl';rows=[json.loads(x) for x in journal.read_text().splitlines()]
     hits={}
     for pos,r in enumerate(rows):
@@ -27,7 +29,7 @@ def run(number):
             s=rows[pos+off][phase];hits[(s['session'],s['sequence'])]=(r['index'],off,phase)
     frames={}
     def compose(previous):
-        controls=original.wrap(previous.methods)
+        controls=previous.methods
         def build_checker(sig):
             parent=controls.make_comparator(sig)
             def check(e,f,s):
@@ -41,15 +43,21 @@ def run(number):
                 return value
             return check
         methods=SimpleNamespace(**dict(vars(controls),make_comparator=build_checker))
-        return original.parent.joint.previous.compose(SimpleNamespace(**dict(vars(previous),methods=methods)))
-    assembled=bind(original.parent.joint.previous.build,registered=original.parent.registered,geometry=original.geometry,base=original.parent.base,compose=compose)
-    compare=bind(original.parent.joint.previous.run,registered=original.parent.registered,edition=original.edition,geometry=original.geometry,build=assembled)
+        return comparator.compose(SimpleNamespace(**dict(vars(previous),methods=methods)))
+    assembled=bind(comparator.build,compose=compose)
+    compare=bind(comparator.compare,build=assembled)
     result=compare(folder,number)
     assert len(rows)==result['original_inputs']==result['checked_original_inputs'] and result['journal_sha256']==campaign.sha(journal)
     assert frames and {f'{i}/{o}/{p}' for i,o,p in hits.values()}==set(frames)
-    campaign.write(HERE/f'MODEL_{number}.json',dict(journal=campaign.sha(journal),signature=result['signature']['state_sha256'],checked=len(rows),states=frames,
+    campaign.write(output/f'MODEL_{number}.json',dict(journal=campaign.sha(journal),signature=result['signature']['state_sha256'],checked=len(rows),states=frames,
                    original_findings=result['unbound_or_different']))
     print(number,len(rows),[(k,z['current'][:6]) for k,z in frames.items()],flush=True)
 if __name__=='__main__':
-    import sys
-    for n in sys.argv[1:]:run(int(n))
+    import argparse
+    from importlib import import_module
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('numbers',type=int,nargs='+')
+    parser.add_argument('--comparator',default=original.__name__)
+    parser.add_argument('--output',type=Path,default=HERE)
+    args=parser.parse_args()
+    for n in args.numbers:run(n,import_module(args.comparator),args.output)

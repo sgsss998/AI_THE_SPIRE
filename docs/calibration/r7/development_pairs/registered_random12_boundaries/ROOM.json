@@ -1,0 +1,229 @@
+{
+  "signature": "a26d623511e6879bd6d868b6d7e18b502c8d85549e9cf2c6b401e4c66d6de276",
+  "source": "75379f442cfc0ae017196d076953103bbc2e36de8a525add640709b2fbee68c2",
+  "original_inputs": 428,
+  "native_branches": {
+    "give_potion": {
+      "option": 110,
+      "hp": 57,
+      "gold": 31,
+      "cards": 16,
+      "relics": 2,
+      "original_event": "WeMeetAgain",
+      "leave": [
+        110
+      ],
+      "map": [
+        110
+      ],
+      "blocked_by_executor": [
+        71,
+        106,
+        71,
+        106
+      ],
+      "rejected_stale": true,
+      "next_room": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        14,
+        24,
+        71,
+        106,
+        170
+      ]
+    },
+    "give_card": {
+      "option": 111,
+      "hp": 57,
+      "gold": 31,
+      "cards": 15,
+      "relics": 2,
+      "original_event": "WeMeetAgain",
+      "leave": [
+        110
+      ],
+      "map": [
+        110
+      ],
+      "blocked_by_executor": [
+        71,
+        106,
+        71,
+        106
+      ],
+      "rejected_stale": true,
+      "next_room": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        11,
+        13,
+        21,
+        23,
+        70,
+        71,
+        105,
+        106,
+        170
+      ]
+    },
+    "attack": {
+      "option": 112,
+      "hp": 57,
+      "gold": 31,
+      "cards": 16,
+      "relics": 1,
+      "original_event": "WeMeetAgain",
+      "leave": [
+        110
+      ],
+      "map": [
+        110
+      ],
+      "blocked_by_executor": [
+        71,
+        106,
+        71,
+        106
+      ],
+      "rejected_stale": true,
+      "next_room": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        14,
+        24,
+        70,
+        71,
+        105,
+        106,
+        170
+      ]
+    }
+  },
+  "field_groups": 8358,
+  "complete_round": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 148,
+        "floor": 16,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 148,
+        "floor": 16,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "remaining": [
+    {
+      "index": 99,
+      "phase": "after",
+      "kind": "uncertain_corpse_powers",
+      "evidence": {
+        "index": 99,
+        "phase": "after",
+        "floor": 5,
+        "actors": [
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 0,
+            "dying": true,
+            "dead": false,
+            "native": {
+              "weakened": 1
+            },
+            "model": {}
+          }
+        ]
+      }
+    },
+    {
+      "index": 100,
+      "phase": "before",
+      "kind": "uncertain_corpse_powers",
+      "evidence": {
+        "index": 100,
+        "phase": "before",
+        "floor": 5,
+        "actors": [
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 0,
+            "dying": true,
+            "dead": false,
+            "native": {
+              "weakened": 1
+            },
+            "model": {}
+          }
+        ]
+      }
+    },
+    {
+      "index": 234,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "keys": {
+          "model": [
+            false,
+            true,
+            false
+          ],
+          "original": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 235,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "keys": {
+          "model": [
+            false,
+            true,
+            false
+          ],
+          "original": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 361,
+      "kind": "additional_native_cast_needs_binding",
+      "callbacks": [
+        2059,
+        2061,
+        2063
+      ],
+      "diagnosis": "Additional native callback needs physical binding."
+    }
+  ]
+}
