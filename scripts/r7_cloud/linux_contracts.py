@@ -17,6 +17,7 @@ from linux_hand_runtime import THREE, bindings, checked, check_host, import_elf,
 from linux_receipt import digest
 
 EXTRA = {
+    "_ordered_fish_box": "experiments/box_omamori193/kernel.cpp",
     "_settled_death_queue": "experiments/runtime_death_boundary/queue.cpp",
     "_ordinary_death_queue": "experiments/ordinary_death193/queue.cpp",
     "_death_semantics_queue": "experiments/death_semantics193/queue.cpp",
@@ -141,7 +142,7 @@ def stage_builds(runtime, profile, folder, registry, compiler, frontier):
             extras = [checked(new, witness)]
         _, result = compile_observer(runtime, command_dir, name, runtime / relative,
                                      ref["original_source_hashes"][relative], registry, compiler,
-                                     additional_sources=extras)
+                                     additional_sources=extras, variant_reference=ref if name=="_ordered_fish_box" else None)
         receipt = json.loads(result.read_bytes())
         records[name] = dict(path=receipt["file"], sha256=receipt["sha256"], compile_receipt_sha256=digest(result))
     pins, probes = {}, {}

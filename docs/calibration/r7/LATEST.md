@@ -2,6 +2,10 @@
 
 ## 12 月 3 日更新
 
+**同版重跑 367 个旧问题局，126 局全程通过，107 局自然结束但有缺项，134 局仍会中断。** 新版 `bd6bf3a5` 保住了上一版通过的 96 局。新增 30 局里，29 局消除了中途缺项，1 局解除了中断。126 局都复现了第一次出错前的原始操作。固定 704 局全部自然阵亡，已知心脏路线 837 步完整通过。余下的 241 局中，最集中的首个停点是死亡后的衔接（52 局）和领奖页（47 局）。[367 局独立复核](development_pairs/registered_inventory_controls/AUDIT_367.json) · [固定 704 局](development_pairs/registered_inventory_controls/FIXED_704.json) · [心脏路线](development_pairs/registered_inventory_controls/GYM_REPLAY.json)
+
+云端在 `5e7a210` 上实测通过 13/13 层基础接口。继续打开完整候选版时，缺了“大鱼事件”开盒奖励顺序的 Linux 模块。已补上构建入口和原始差异。下次回执分别核实两个新版开局、首奖四个动作、整条 837 步；本地的数据单独计数。[Linux 本轮原始回执](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7353172264)
+
 原版第 12 个留空种子走了 428 步，在第 16 层阵亡。修正绿钥匙奖励的对照程序后，模拟器复现到同一结局，双方都是 0/66 血、148 金。第 361 步的蒸馏混沌逐张核过三张自动打出的牌、实际目标和结算。该局首个会改变选择的差异在“又见面了”，原版进入地图后继续禁止操作药水，正在修复。[原版全程记录](development_pairs/registered_emerald_comparison/REPORT.md) · [蒸馏混沌逐张对照](development_pairs/registered_chaos_casts/REPORT.md)
 
 复制神龛在两个旧停点共验证 47 个可选位置，原版另实点 6 条分支。第 4865 局全程通过，第 1504 局多前进 106 步，下一处停点在第 25 层的精英战。选牌用药进一步复测了 34 局，33 局越过原来的首个缺项，31 局全程通过。两项均已进入下一轮统一版本复测。[复制神龛](development_pairs/registered_duplicator/REPORT.md) · [选牌用药结果](development_pairs/registered_hand_bottle_rules/advanced/RESULT.json)
