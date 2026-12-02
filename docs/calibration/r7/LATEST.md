@@ -2,6 +2,10 @@
 
 ## 12 月 3 日更新
 
+**新随机局揭出了两处全程回放才看得到的问题。** 第 18 局的真机种子是 2216956353112528563。首录在第 2 层翻牌事件第 39 步被录制器停止。同种子重开，前 39 步的指令和对照字段均一致。继续到第 16 层第 286 步，史莱姆分裂，敌人表含 3 个活体和 4 个已经离场的对象。角色尚余 1 血，旧采集器只接受 6 行。第 19 局由真机独立随机开种，运行 265 步，在第 16 层阵亡。模拟器也重放了全部 265 步，4,892 组字段核对中，第 151 步首次不同，弃牌期间少显示了第一只虱子的 10 层蜷缩。[第 18 局首次记录](development_pairs/registered_match_recording/ARCHIVE18_recording.json) · [第 18 局同种子重录](development_pairs/registered_match_recording/ARCHIVE18_match01.json) · [第 19 局逐步结果](development_pairs/registered_combat_and_merchant_gifts/originals/19.json)
+
+**浑天仪商店的 20 个可选位置全部实际领取过。** 原版与模拟器逐一核对了牌名、等级、牌组、金币和剩余四份奖励。15 个带陶瓷小鱼的选项均加 9 金。[20 次领牌结果](development_pairs/registered_shop_acquisitions/ORRERY_ALL_CLAIMS.json)
+
 **补回真菌死后的三张可出牌，第 17 局原版已完整对齐。** 新组合版逐步走完 120/120 次输入，2,373 组字段一致，最终双方第 4 层阵亡，0/66 血、143 金。另从头分别打出两张同名防御，确认进入弃牌堆的是不同实体。此前第 16 局的 78 步和已知心脏路线的 837 步在这个版本上也全程一致。[第 17 局原版和分叉](development_pairs/registered_spore_live_menu/REPORT.md) · [新组合版逐步核验](development_pairs/registered_combat_and_merchant_gifts/originals/17.json) · [心脏路线](development_pairs/registered_combat_and_merchant_gifts/GYM_REPLAY.json)
 
 **已定位上版三个回退的共同原因。** 窒息击杀带格挡的虱子时，两段代码先后处理了同一次格挡清除。修正版在三个旧种子中恢复到第 3、6、6 层自然阵亡，同时保住另外 6 个通用死亡用例。另外 3 局核对了跨回合毒杀时，号角的抽牌与标本的毒素传递。[三个回退的逐版对照](development_pairs/registered_death_settlement_ownership/REPORT.md) · [跨回合结算](development_pairs/registered_turn_casualties/REPORT.md)
