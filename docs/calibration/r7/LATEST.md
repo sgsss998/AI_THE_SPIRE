@@ -2,6 +2,18 @@
 
 ## 12 月 3 日更新
 
+**同一个开发版本重放了第 22 至 27 局。** 六局种子都由原版游戏开局时生成，模拟器跟随原版的 1,078 次输入，六局都走到了同一层阵亡，最终血量和金币一致。合计 20,146 组字段检查。第 22、24、25、26 局在已测字段和动作上全程相符。第 23 局有 4 条待核，第 27 局有 6 条，涉及死亡敌人的状态与等待动作。版本 `93793fab`，S 有 3,657 个值，A 有 224 个编号。[六局逐项结果与原始记录指纹](development_pairs/registered_wing_and_split/SIX_ORIGINALS.json)
+
+**第 25 局补上了原版能做的选择。** 离开金色神翼前，玩家可以喝下熵之酿、扔掉两瓶药中的任一瓶，或直接离开。喝下熵之酿后，两边同样得到攻击药水，精灵仍在原槽位。这一局现在从开局到第 16 层阵亡，329 次输入、6,278 组字段检查全程相符。[四个原版分支](development_pairs/registered_golden_wing_leave/REPORT.md) · [整局结果](development_pairs/registered_wing_and_split/originals/25.json)
+
+**三个史莱姆旧卡点在公共训练接口上走到了自然阵亡。** 第 3962、4704、6545 局分别走了 401、539、227 步。其中第 4704 局在第 33 层阵亡，上版在第 303 步卡住。另有两局越过原停点后，在第 201 步和 347 步遇到后续缺项。固定心脏路线在同版走完 837 步。全量复测仍在运行，最近完成的 367 局结果为 264 局全程通过。[史莱姆实物对照](development_pairs/registered_split_skill_discard/AUDIT.json) · [固定心脏路线](development_pairs/registered_wing_and_split/GYM_REPLAY.json) · [367 局已完成批次](development_pairs/registered_courier_and_combat_rewards/AUDIT_367.json)
+
+**第 22、23 局补做了改变操作的实测。** 第 22 局对照哨卫同一击打死玩家和玩家多 4 血存活，原版两条分支调用敌人随机数的次数相差一次。第 23 局从同一场战斗重开 11 个分支，分别选中弃牌堆里的 11 张牌。每次都核对了实际进入手牌的牌和费用，包括多张同名牌。[哨卫致死与存活](development_pairs/registered_round22_sentries/VERIFIED.json) · [11 个弃牌选择](development_pairs/registered_round23_liquid/VERIFIED.json)
+
+在单项修正版上，第 23 局剩余的四条差异也已清零。复打原版并故意改变出牌速度后，可以同时复现“牌已经落进弃牌堆、尸体的毒仍在”和“尸体的毒已经消失”。第 22 局还测了选牌时喝下第二瓶药，原版和模拟器都先选中后空翻，再给出预谋、秘密技法和致盲。第 25 局改换攻击目标后，仍存活的真菌保留了虚弱和孢子。[第 23 局单项修正版](development_pairs/registered_round23_corpse_clock/PUBLISH.json) · [两瓶药的顺序](development_pairs/registered_round22_offer/VERIFIED.json) · [真菌的三个原版分支](development_pairs/registered_round25_fungus/VERIFIED.json)
+
+**商人的一句话会改变后续补货。** 保持同一物品、价格、付款和选牌，单独改变决定商人台词的随机数。五句英文台词在精简特效下分别多用 1、0、2、0、0 次随机数。两遍原版实验均复现；用这条规则还能从付款前算出另外 8 次原版实验在拿牌后的随机数。这里记录游戏语言和特效设置，便于复现。[10 次对照和 8 次独立复核](development_pairs/registered_mirror_word_rule/VERIFIED.json)
+
 **新开两局原版随机游戏，模拟器都跟到了死亡。** 第 24 局共 77 次操作，1,301 组检查全部相符，双方第 7 层阵亡，剩 29 金。第 25 局共 329 次操作，双方第 16 层阵亡，剩 108 金。第 25 局的 6,278 组检查仍发现两处需要处理的局面。第 232 步选择离开金色神翼后，原版还停在可以操作药水的页面。第 263 步起，已经死亡的真菌身上的能力显示也有差异。[第 24 局逐步结果](development_pairs/registered_book_and_event_transforms/originals/24.json) · [第 25 局逐步结果](development_pairs/registered_book_and_event_transforms/originals/25.json)
 
 **第 23 局已经从 117 次实操推进到全部 132 次。** 原版和模拟器均在轮盘领奖时才扣 9 血，之后喝液态记忆时，可以在弃牌堆里选中指定的那张牌。双方第 7 层阵亡，均为 0/66 血、66 金。2,452 组检查仍有 4 条待核，涉及已死亡敌人的状态和一个额外的等待动作。第 22 局另用 8 个原版分支核对“预谋”选牌，两张同名打击分别被送到了牌堆底。[第 23 局整局](development_pairs/registered_turns_and_wheel/originals/23.json) · [轮盘原版分支](development_pairs/registered_wheel_damage_timing/RESULT.json) · [第 22 局选牌对照](development_pairs/registered_forethought_reselection/PAIRED.json)

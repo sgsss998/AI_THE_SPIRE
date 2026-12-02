@@ -1,0 +1,106 @@
+{
+  "index": 9980,
+  "job": {
+    "index": 9980,
+    "seed": 8090770200293630089,
+    "strategy": "survival",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        1341096273527287507,
+        17407654493853119052
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "8d35efe23e59c3872d395149c803ca7a5fba232540e16093b07d7f92b38dd784",
+  "original": "a542372ec7727ba1d5db056c5438b3b22a8d809b31dcb575a309deaf2d5b0f21",
+  "route": "431f9c4030e8089fa4ebc414edb326c44dc3c92e151c0691be502675313978ec",
+  "process_receipt": "334cdce3a2e502d2bc614cbc812b18e009f70dea9120e68755e392d4ea4ec3c7",
+  "first": [
+    105,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+  ],
+  "first_gaps": [],
+  "same_old_prefix": true,
+  "steps": 523,
+  "reason": "step_error",
+  "cause": [
+    "combat_selection_inventory_unverified",
+    "InterfaceMismatch: Secret Technique did not return the chosen physical card"
+  ],
+  "counts": {},
+  "first_partial": {
+    "step": 393,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act2/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 368,
+      "hp": 59,
+      "max_hp": 66,
+      "gold": 146,
+      "floor": 18,
+      "act": 2,
+      "event": null,
+      "legal": [
+        1,
+        70,
+        105,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "2e34f02d8e6bec19669bcf2ef999e3db6cfd266ac46f542a0f82548b0bccaea0"
+    },
+    "after": {
+      "page": "R7_SECRET_WEAPON_GRID",
+      "scene": "act2/MONSTER/BATTLE/R7_SECRET_WEAPON_GRID",
+      "engine_steps": 369,
+      "hp": 59,
+      "max_hp": 66,
+      "gold": 146,
+      "floor": 18,
+      "act": 2,
+      "event": null,
+      "legal": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "gaps": [
+        "combat_selection_inventory_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "49fb52cefa95020e5830317e68c56dbd245ba3126a05538ea12fe3a81d85f9e9"
+    }
+  },
+  "first_semantic": null,
+  "incomplete": 1
+}
