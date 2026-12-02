@@ -84,6 +84,7 @@ def prepare(runtime):
         if name != "LICENSE":
             target /= "verify"
         copied += place(toolkit / name, target / name, source_code=True)
+    copied += place(toolkit / "rewards.py", Path("vendor/sts-lightspeed-toolkit/bindings/sts_rl/rewards.py"), source_code=True)
     for src, relative in pool_inputs:
         copied += place(src, relative, source_code=True)
     for src, relative in sources:

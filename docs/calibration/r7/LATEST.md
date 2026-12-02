@@ -2,6 +2,13 @@
 
 ## 12 月 3 日更新
 
+**同一版本重跑全部 367 个旧问题局，189 局全程通过，比上一版多 47 局。** 上一版通过的 142 局全部保住。新增 47 局都按原操作走过原来的问题位置。189 局中有 8 个更早已通过的种子在抵达旧停点前改变了路线。余下 178 局中，74 局自然阵亡但中途仍有缺项，104 局中断。首个问题最多的是怪物死亡后菜单缺失（48 局），其次是战斗奖励（25 局）和商店（24 局）。同版固定 704 局全部自然阵亡，其中 11 局续跑了共 270 步。已知心脏路线在训练接口上走通 837 步。冻结版新万局仍待运行。[逐局独立复核](development_pairs/registered_reward_and_selection/AUDIT_367.json) · [367 条原始回放](development_pairs/registered_reward_and_selection/cohort) · [固定 704 局](development_pairs/registered_reward_and_selection/FIXED_704.json) · [心脏路线](development_pairs/registered_reward_and_selection/GYM_REPLAY.json)
+
+**原版实测又定位了三个战斗问题。** 死虱身上的格挡应当归零，修复后 6 局走过原停点，4 局自然阵亡。瓶装旋风和绿钥匙可按两种顺序领取，均能选中同一张毒雾。石头日历提前结束战斗时，手里的悔恨不会继续扣血。三个商店还实买了日晷、会员卡和战纹，逐项核对原价、折扣、删牌费和升级的牌。这些是单项结果，正在下一统一版本验证。[死亡清格挡](development_pairs/registered_death_queue_families/REPORT.md) · [瓶装旋风](development_pairs/registered_burning_bottle/REPORT.md) · [石头日历](development_pairs/registered_calendar_jaw_loot/REPORT.md) · [三笔商店购买](development_pairs/registered_shop_acquisitions/REPORT.md)
+
+云端首奖 4 个动作已第二次得到相同结果。完整路线第一次执行训练接口动作时缺少同版奖励定义，Linux 已补齐该文件重跑，本次把相同来源和文件校验补进运行入口。[云端原始回执](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7355435294)
+
+
 **Linux 已复现首场战斗和领奖。** Dot 在 f47ff96 上实际走了 23 次输入，首奖四个动作 4/4 一致。金币由 99 变为 119，返回地图时双方均为 53/66 血、13 张牌。独立 837 步入口首试缺少 Gymnasium，云端补齐后正在重跑。[Dot 的实测回执](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7355255738)
 
 **守护者最后一击已修正。** 原版第 14 个随机种子的 307 次操作在新版完整回放。同一回合分别以 3 血、7 血实测，两种结局的守护者能力都已对齐。原版对外数据同时带有本招伤害和下一招次数，原始差异保留，复核附上动作队列。11 个快递员商店里遗漏的 17 个无色牌购买动作也已打通，购买、扣款、补货物品和价格经过逐项实测，其中 3 家店菜单全部对齐，另外 8 家仍缺遗物选项。[守护者逐步对照](development_pairs/registered_guardian_terminal/REPORT.md) · [商店 17 次实买](development_pairs/registered_shop_frontiers/REPORT.md)
