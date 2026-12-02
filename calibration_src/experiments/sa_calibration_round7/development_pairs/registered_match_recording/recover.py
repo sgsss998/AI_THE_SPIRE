@@ -52,6 +52,8 @@ def archive(name):
     observer,=root.glob('native_oracle/*/native_oracle.jsonl')
     files={k:(root/k).read_bytes() for k in NAMES}
     files[str(observer.relative_to(root))]=observer.read_bytes()
+    if (root/'CORPSE_WAIT.jsonl').exists():
+        files['CORPSE_WAIT.jsonl']=(root/'CORPSE_WAIT.jsonl').read_bytes()
     for key in ('freeze','seed_inventory'):
         content=Path(declaration[key]).read_bytes()
         assert sha256(content).hexdigest()==declaration[key+'_sha256']

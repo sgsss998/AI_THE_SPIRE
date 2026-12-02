@@ -2,6 +2,12 @@
 
 ## 12 月 3 日更新
 
+**同一候选版复核第 18、19、20、21 局，803 个原版输入全部执行，14,743 组状态检查。** 每个输入的状态差异、可用操作、结局与分别经过原版对照的记录逐项相同。第 18 局的最后 15 处原始状态差异已修复。额外的“等待”操作能在原版通过停手重现。另行把最后一回合开始时的 1 血改成 15 血，原版和模型都在受击后剩 8 血，仍能继续打。第 19 局原版守护者临死一击的攻击图标和指令接口给出的下一招伤害各自保留。同期已知心脏路线仍是 837/837。独立模型的新种子训练胜率仍待验收与训练。[四局逐项对照](development_pairs/registered_slime_and_purge_effects/ORIGINAL_PROOFS.json) · [第 18 局原件与范围](development_pairs/registered_split_slime_terminal/REPORT.md) · [第 20 局](development_pairs/registered_mushroom_fruit/REPORT.md) · [第 21 局](development_pairs/registered_round21_wake/REPORT.md)
+
+**商店里，选同名牌和药水到账的时机都能实际验证。** 瓶装闪电的五张防御逐张选对；瓶装火焰的五张打击、两张不同升级状态的匕首投掷也逐张选对。在删牌窗口喝熵之酿，原版先显示两个空药栏，下一次更新两瓶一起到账。快选、等待、取消、确认、分别丢弃都已核对。固定问题局 #1004 和 #2859 在组合版上已分别自然走完 210 步和 133 步。组合版定向复测的 10 局中，9 局全程正常并自然阵亡，#5965 走到第 22 层出现下一处奖励差异。瓶装火焰与开心小花已完成单项校准，待下一版合跑。[同版十局明细](development_pairs/registered_slime_and_purge_effects/FOCUSED_TEN.json)[商店三局与操作记录](development_pairs/registered_remaining_shops/REPORT.md)
+
+**云端起步复核。** Dot 在 Linux 运行了同版 #493 和 #4925，两局都能复现 Mac 的操作和停点。另一个固定轮盘问题 #472 在 Linux 真实运行 182 步，第 10 层自然阵亡。跨平台整批仍在跑。[Linux 双局原始回执](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7358617571) · [轮盘局回执](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7358940029)
+
 **新版已经执行第 18 局全部 290 个原版输入，双方都在第 16 层阵亡，0/66 血、77 金。** 史莱姆首领分裂后喝能力药水，原版亮出的三张牌和跳过现已逐个验证。仍有 15 处状态差异，集中在死亡动画后遗留的能力和最后一回合怪物的位置、意图。已知心脏路线在同一新版也再次跑完 837 步。367 个旧问题局和固定 704 局的这轮复测仍在进行。[四个药水选项](development_pairs/registered_split_boss_offer/RESULT.json) · [第 18 局逐项原件](development_pairs/registered_courier_and_combat_rewards/REPLAY18_slimes02.json.gz) · [心脏路线](development_pairs/registered_courier_and_combat_rewards/GYM_REPLAY.json)
 
 **原版实测了出牌选项打开时能否喝药、丢药或等待。** 四个现场共做 40 个原版分支，比较 183 个状态，含 791 次不输入指令的游戏更新。第 19 个自然随机局另有一个会影响出牌判断的差异：匕首投掷击中虱子后，弃牌窗口内仍应显示蜷缩，等弃牌确认后才换成格挡。三只虱子均已分别用作原版目标。第 21 个留空种子的原版随机局也已归档。[四个现场](development_pairs/registered_battle_offer_belt/RESULT.json) · [虱子与守护者](development_pairs/registered_louse_dagger_turn/REPORT.md) · [第 21 局原始记录](development_pairs/registered_emerald_comparison/ARCHIVE_21.json)
