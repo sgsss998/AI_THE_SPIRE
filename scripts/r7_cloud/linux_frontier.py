@@ -2,7 +2,6 @@
 import argparse
 from dataclasses import replace
 import hashlib
-import importlib
 import json
 import os
 from pathlib import Path
@@ -31,7 +30,7 @@ def write(directory, name, record):
     return path
 
 
-def compile_observer(runtime, destination, name, source, source_sha, registry, compiler):
+def compile_observer(runtime, destination, name, source, source_sha, registry, compiler, *, additional_sources=()):
     _, _, core, log, sources = bindings(runtime)
     checked(source, source_sha)
     header = next(p for key, p in sources.items() if key.endswith("/include/env/Env.h"))
@@ -45,7 +44,7 @@ def compile_observer(runtime, destination, name, source, source_sha, registry, c
         includes[0] = include.parent
     out = destination / (name + sysconfig.get_config_var("EXT_SUFFIX"))
     cmd = [compiler, "-std=c++17", "-O3", "-DNDEBUG", "-fPIC", "-fvisibility=hidden", "-shared",
-           *["-I" + str(directory) for directory in includes], str(source), str(core), "-o", str(out)]
+           *["-I" + str(directory) for directory in includes], str(source), *map(str, additional_sources), str(core), "-o", str(out)]
     subprocess.run(cmd, check=True)
     sha = digest(out)
     loaded = import_elf(name, out, sha)
@@ -53,7 +52,7 @@ def compile_observer(runtime, destination, name, source, source_sha, registry, c
         kind="linux_compiled_observer", name=name, file=str(out), sha256=sha,
         source=source.relative_to(runtime).as_posix(), source_sha256=source_sha,
         hand_registry_sha256=digest(registry), core_sha256=digest(core), parent_log_sha256=digest(log),
-        env_header_sha256=digest(header), command=cmd,
+        env_header_sha256=digest(header), additional_sources={p.name: digest(p) for p in additional_sources}, command=cmd,
         compiler_version=subprocess.check_output([compiler, "--version"], text=True).splitlines()[0]))
 
 

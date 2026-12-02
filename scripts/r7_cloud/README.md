@@ -77,3 +77,5 @@ python -B scripts/r7_cloud/linux_frontier.py --runtime "$R7_TEMP_RUNTIME" \
 ```
 
 交回 `FRONTIER_EVIDENCE.json` 与生成的两份接口记录。该阶段的回执只覆盖一个开局。首奖及整局分别用后续候选回放结果计数。
+
+回放还会在游戏首次遇到对应场景时编译临时 C++ 观察器。Mac 的完整路线记录中出现了 16 种单文件观察器和一个单独的第四幕规则库。Linux 回放把每个单文件观察器实际使用的源码、编译命令、基础库和 ELF 摘要写到回执目录的 `on_demand_observers/`。第四幕库在 `fourth_act/` 单独留证，核对生成的绑定源码与四个修改过的模拟器源码，对比归档中每个目标文件。这里使用原始模拟器的串行接口。Mac 的源码对照已完成，Linux 加载情况按新回执填写。

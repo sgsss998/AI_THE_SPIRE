@@ -131,6 +131,10 @@ def run(runtime, evidence, replay, status, linux_hand=None):
         from linux_hand_runtime import install
         status["stage"] = "authenticate Linux hand-order build and probes"
         status["linux_hand_registry_sha256"] = install(runtime, linux_hand)
+        from linux_observers import install_observers
+        status["runtime_observer_receipts"] = str(install_observers(runtime, linux_hand, evidence, os.environ.get("CXX", "g++")))
+        from linux_fourth import install_fourth
+        status["fourth_act_receipts"] = str(install_fourth(runtime, linux_hand, evidence, os.environ.get("CXX", "g++")))
         status["stage"] = "import and compute Linux candidate signature"
     module = importlib.import_module(f"{PAIR}.{CANDIDATE}.edition")
     expected_path = REPORTS / "development_pairs" / CANDIDATE / "GYM_REPLAY.json"
