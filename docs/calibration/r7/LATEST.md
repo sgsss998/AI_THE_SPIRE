@@ -2,6 +2,10 @@
 
 ## 12 月 3 日更新
 
+**两类领奖页的 17 个原停点全部跨过。** 六局蘑菇事件全程走到阵亡。十一局黑星精英奖励另有七局全程走到阵亡，四局在更晚的位置遇到其他问题。两组共在原版实际操作 28 条领奖分支。原版从重建的房间开始验领奖，模拟器从原种子开局验整局。统一复测完成后再更新 367 局总数。[蘑菇事件的六局](development_pairs/registered_fungi_rewards/REPORT.md) · [黑星双遗物的十一局](development_pairs/registered_elite_generation/REPORT.md)
+
+云端已补齐回放所需的 Python 依赖，下一次实际运行停在第四幕模块编译。本次给两个编译单元补齐 GCC 需要的标准库声明。云端首奖与整局数字以 Linux 下次实际运行结果为准。[云端任务与原始回执](https://github.com/sgsss998/laoming-task-os/issues/23)
+
 **同版重跑 367 个旧问题局，126 局全程通过，107 局自然结束但有缺项，134 局仍会中断。** 新版 `bd6bf3a5` 保住了上一版通过的 96 局。新增 30 局里，29 局消除了中途缺项，1 局解除了中断。126 局都复现了第一次出错前的原始操作。固定 704 局全部自然阵亡，已知心脏路线 837 步完整通过。余下的 241 局中，最集中的首个停点是死亡后的衔接（52 局）和领奖页（47 局）。[367 局独立复核](development_pairs/registered_inventory_controls/AUDIT_367.json) · [固定 704 局](development_pairs/registered_inventory_controls/FIXED_704.json) · [心脏路线](development_pairs/registered_inventory_controls/GYM_REPLAY.json)
 
 云端已在 Linux 完成 13/13 个基础接口和 2/2 个新版开局。运行整局时还缺训练接口导入的 `verify.lightspeed_adapter`。截至此条回执，首奖四项及 837 步整局仍等待云端实际运行。[Dot 运行记录](https://github.com/sgsss998/laoming-task-os/issues/23)

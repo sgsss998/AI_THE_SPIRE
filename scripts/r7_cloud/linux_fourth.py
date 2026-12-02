@@ -71,7 +71,8 @@ def install_fourth(runtime, registry, evidence, compiler):
             source = folder / basename
             source.write_text(code)
             obj = folder / candidates[0]
-            run([*flags, "-c", str(source), "-o", str(obj)])
+            headers = ["-include", "algorithm"] if source.name in {"BattleContext.cpp", "MonsterSpecific.cpp"} else []
+            run([*flags, *headers, "-c", str(source), "-o", str(obj)])
             run(["ar", "rs", str(archive), str(obj)])
             replacements[obj.name] = obj
         if subprocess.check_output(["ar", "t", str(archive)], text=True).splitlines() != members:
