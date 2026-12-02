@@ -12,7 +12,11 @@
 | 领奖或选牌期间喝果汁、熵之药水 | 7 个种子、16 条原版操作分支，核对 39 个界面及药水随机数 | 34 个相关问题局中，27 局越过旧差异，其中 20 局随后全程通过。[原版与逐局记录](development_pairs/registered_reward_bottles/REPORT.md) |
 | 首领战选弃牌时操作烟雾弹 | 原版验证守护者和六火亡魂禁喝、可丢，普通敌人的对照可逃跑 | 5 个对应的原问题局均全程通过。[原始回放汇总](development_pairs/registered_hand_bottle_rules/SMOKE_RESULT.json) |
 
-三组合到 `a9d53c4f` 后，公共训练接口再次走通 837 步心脏路线，367 和 704 的同版回归另行统计。当前仍在开发校准。[合并版心脏路线](development_pairs/registered_family_candidate/GYM_REPLAY.json)
+**三组合到 `a9d53c4f` 后，367 个旧问题局中有 96 局全程通过，上版为 62 局。** 新通过的 34 局里，8 局原先走不下去，26 局原先能到结局但中途有缺项。其余 271 局中，136 局自然结束但仍有缺项，135 局中断。每局从相同的开局、打法与随机数重跑两遍。96 局都保留了抵达旧出错位置之前的原始操作。[逐局独立复核](development_pairs/registered_family_candidate/AUDIT_367.json)
+
+同版固定 704 局全部自然阵亡，沿途动作检查通过。11 局达到首轮步数上限，合计续走 269 步后到达结局。公共训练接口也走完已知心脏路线的全部 837 步。冻结验收的新一万局尚未开始。[704 局复核](development_pairs/registered_family_candidate/FIXED_704.json) · [心脏路线](development_pairs/registered_family_candidate/GYM_REPLAY.json)
+
+另有两组单项进展。变化之轮转出的药水腰带、墨水瓶和毒素之蛋，原版逐一实际领取，也逐一实际放弃，三个原问题局随后全程通过。手牌选择期间的药水又在 22 个种子做了 30 条原版分支，记录 164 个操作边界。手牌药水单独版本在 34 个关联问题局中有 25 局全程通过。这些局数独立列出，下一次同版回归再更新总数。[变化之轮](development_pairs/registered_wheel_prize_items/REPORT.md) · [选牌期间喝药](development_pairs/registered_hand_bottle_rules/deferred/RESULT.json)
 
 ## 12 月 2 日同版复测
 
