@@ -2,6 +2,14 @@
 
 ## 12 月 3 日更新
 
+**新开两局原版随机游戏，模拟器都跟到了死亡。** 第 24 局共 77 次操作，1,301 组检查全部相符，双方第 7 层阵亡，剩 29 金。第 25 局共 329 次操作，双方第 16 层阵亡，剩 108 金。第 25 局的 6,278 组检查仍发现两处需要处理的局面。第 232 步选择离开金色神翼后，原版还停在可以操作药水的页面。第 263 步起，已经死亡的真菌身上的能力显示也有差异。[第 24 局逐步结果](development_pairs/registered_book_and_event_transforms/originals/24.json) · [第 25 局逐步结果](development_pairs/registered_book_and_event_transforms/originals/25.json)
+
+**第 23 局已经从 117 次实操推进到全部 132 次。** 原版和模拟器均在轮盘领奖时才扣 9 血，之后喝液态记忆时，可以在弃牌堆里选中指定的那张牌。双方第 7 层阵亡，均为 0/66 血、66 金。2,452 组检查仍有 4 条待核，涉及已死亡敌人的状态和一个额外的等待动作。第 22 局另用 8 个原版分支核对“预谋”选牌，两张同名打击分别被送到了牌堆底。[第 23 局整局](development_pairs/registered_turns_and_wheel/originals/23.json) · [轮盘原版分支](development_pairs/registered_wheel_damage_timing/RESULT.json) · [第 22 局选牌对照](development_pairs/registered_forethought_reselection/PAIRED.json)
+
+**7 个因怪物死亡而卡住的历史局，都已越过原停点。** 原版逐局从怪物活着时打起，在下一回合核对敌人、手牌实体、资源、随机数和可选动作。7 个目标局面全部相符，另有 23 个较早的局面还差尸体能力图标。修正后，原策略在其中 1 局走到自然阵亡，其余 6 局遇到下一处问题。整合后的公共训练接口也重跑了 837 步的固定心脏路线。[7 局逐项记录](development_pairs/registered_retired_turns/AUDIT.json) · [原版真菌在出牌、选牌、确认时的计时](development_pairs/registered_round22_fungus/VERIFIED.json) · [固定心脏路线](development_pairs/registered_turns_and_wheel/GYM_REPLAY.json)
+
+**查明了一个同种子也会改变后续商店的原因。** 在 4 个原版商店重复付款、复制同一张牌，正常特效下每组两次消耗的随机数都不同。把这两种结果分别交给同一间原版商店，购买同一张牌，4 组都补出了不同的牌。切换游戏自带的精简特效后，4 组都补出了相同的牌。共 48 次原版定点实测，其中 8 次从付款连续追踪到拿牌。[实验数字和逐项证据](development_pairs/registered_mirror_presentation/REPORT.md)
+
 **367 个旧问题局，同版全程通过 264 局，上次为 248 局。** 原先通过的 248 局全部保住。新增 16 局沿上版操作都实际走到了旧问题位置，随后自然结束。剩余 103 局中，62 局中断，41 局虽走到结局，途中仍有不完整的动作。仍有 35 局的第一个问题出现在一只怪物死亡后。固定的另一批 704 局在同一版全部自然阵亡，11 局在原步数上限后又走了合计 270 步。当前仍在环境校准阶段，冻结新万局和模型训练尚待放行。[367 局独立复核](development_pairs/registered_courier_and_combat_rewards/AUDIT_367.json) · [16 局逐局比较旧操作](development_pairs/registered_courier_and_combat_rewards/GAIN_PATHS.json) · [固定 704 局](development_pairs/registered_courier_and_combat_rewards/FIXED_704.json)
 
 **又开了两局原版随机游戏。** 第 22 局的 255 次输入都能在模拟器执行，双方第 14 层阵亡，0/66 血、29 金。第 164 步首次观察到差异，原版死亡真菌的能力已经清空，模拟器仍显示力量和孢子。第 23 局原版打到第 132 步、第 7 层阵亡，当前模拟器核对到第 118 步。第 47 步转盘停下时，原版仍有 40 血，等玩家点开奖品才扣到 31 血。模拟器提前扣了这 9 血。第 118 步的抽牌堆选牌尚未接上。两局均由游戏留空种子开局。[第 22 局逐步结果](development_pairs/registered_courier_and_combat_rewards/originals/22.json) · [第 23 局逐步结果](development_pairs/registered_courier_and_combat_rewards/originals/23.json)
