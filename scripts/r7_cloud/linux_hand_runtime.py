@@ -19,6 +19,7 @@ from linux_neow_variants import VARIANTS, kernel
 
 TICKET = "https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7350385705"
 INVENTORY = "8a93c23f28711367b06528f778db41cee722eeba65aa4cee18315f969678685f"
+REGISTERED_FOUR = "d5193683877d23b3dc3bb3f3562582a6214a92ab7f9f0e2c68330cb5e22c2735"
 CORE = "521b47792bfc9336fa0f9b21cead0aab249780b2d49124edee39da4e0e65b9aa"
 LOG = "dcb525987307e5d8f18b6bf0d19b2a58833b088bbec3d0ed2c3f55baeec4cf1b"
 HAND = "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5"
@@ -51,9 +52,14 @@ def source_path(runtime, relative, expected):
     path = runtime / relative
     if path.is_file() and digest(path) == expected:
         return path
-    for other in sorted((runtime / "linux_runtime").rglob(path.name)):
-        if other.is_file() and digest(other) == expected:
-            return other
+    roots = [runtime / "linux_runtime"]
+    parts = Path(relative).parts
+    if "build" in parts:
+        roots.insert(0, runtime.joinpath(*parts[:parts.index("build") + 1]))
+    for root in roots:
+        for other in sorted(root.rglob(path.name)):
+            if other.is_file() and digest(other) == expected:
+                return other
     return checked(path, expected)
 
 
@@ -129,7 +135,7 @@ def pybind_headers(runtime):
     raise FileNotFoundError("pybind11 headers: set PYBIND11_INCLUDE_DIR to the path used by Dot's build")
 
 
-def registration(runtime, directory, compiler, inventory):
+def registration(runtime, directory, compiler, inventory, prior_hand):
     check_host()
     hand, ref, core, log, sources = bindings(runtime)
     output = Path(tempfile.mkdtemp(dir=directory, prefix="r7-hand-linux-"))
@@ -149,6 +155,21 @@ def registration(runtime, directory, compiler, inventory):
                 runtime / "vendor/json_include", Path(sysconfig.get_path("include")), pybind_headers(runtime)]
     commands = []
     build_sources = dict(FOUR)
+    if prior_hand:
+        previous = json.loads(checked(prior_hand, REGISTERED_FOUR).read_bytes())
+        if previous["linux_core_sha256"] != CORE or previous["parent_log_sha256"] != LOG:
+            raise ValueError("Previously compiled probes belong to another Linux build")
+        for name in FOUR:
+            item = previous["artifacts"][name]
+            original = Path(item["path"])
+            if not original.is_file():
+                original = prior_hand.parent / original.name
+            checked(original, item["sha256"])
+            target = output / (name + suffix)
+            shutil.copyfile(original, target)
+            import_elf(name, target, item["sha256"])
+            artifacts[name] = dict(item, path=str(target))
+        build_sources.clear()
     if inventory:
         artifacts.update(existing_artifacts(runtime, inventory, ref))
         build_sources.update(VARIANTS)
@@ -180,6 +201,7 @@ def registration(runtime, directory, compiler, inventory):
                   compiler_version=subprocess.check_output([compiler, "--version"], text=True).splitlines()[0],
                   compiler_commands=commands, parent_log_sha256=digest(log), artifacts=artifacts,
                   original_linux_inventory=str(inventory) if inventory else None,
+                  previous_four_registration=REGISTERED_FOUR if prior_hand else None,
                   source_checks={rel: digest(path) for rel, path in sources.items()}, full_replays=0)
     path = output / "LINUX_HAND.json"
     path.write_text(json.dumps(result, sort_keys=True, indent=2) + "\n")
@@ -265,7 +287,9 @@ if __name__ == "__main__":
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--cxx", default=os.environ.get("CXX", "g++"))
     parser.add_argument("--existing-inventory", type=Path, help="use the original 35234ab Linux inventory for the full 14-module route")
+    parser.add_argument("--registered-four", type=Path, help="reuse the independently confirmed ca23493 LINUX_HAND.json and its four ELF files")
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
     inventory = args.existing_inventory.resolve() if args.existing_inventory else None
-    registration(args.runtime.resolve(), args.output_dir.resolve(), shutil.which(args.cxx) or args.cxx, inventory)
+    prior = args.registered_four.resolve() if args.registered_four else None
+    registration(args.runtime.resolve(), args.output_dir.resolve(), shutil.which(args.cxx) or args.cxx, inventory, prior)

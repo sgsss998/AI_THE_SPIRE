@@ -62,3 +62,5 @@ python -B scripts/r7_cloud/probe_runtime.py --runtime "$R7_TEMP_RUNTIME" --linux
 第二行的 `$R7_LINUX_HAND_JSON` 指向第一行新输出的 `LINUX_HAND.json`。构建器按工单公布的独立摘要校验 Linux 静态库、原编译日志和三份 hand-order ELF，逐项核对手牌构建的 C++ 源、Python 适配器和实际使用的 Env.h。它从同份静态库编译并实际导入缺失的死亡队列、牌堆顶部、事件报价、茶具四个扩展。完整命令和产物摘要写入新目录。回放进程将已验证的 Linux 构建用于对应的手牌排序和四种探针调用，未登记的加载请求仍使用原校验器。Linux 首奖、终局和首次差异均以实际回执为准。
 
 如果要接入首奖实际加载的全部 14 个扩展，给第一条命令增加 `--existing-inventory <35234ab 的原始 LINUX_BUILD_INVENTORY.json>`。此模式会验证并复用该次 Linux 构建中另外四份通用 ELF。三个涅奥规则变体各自从 MIT 模拟器原始源码还原校准过的 GameContext.cpp，逐字节核对 Mac 记录，再用 Linux GCC 编译替换相应静态库中的一个目标文件，复查其余所有归档成员不变，最后链接并加载 Linux 模块。三个补丁的上游许可见 `calibration_src/patches/sts_lightspeed-LICENSE.md`。宽度、菜单、抽牌、状态流和终局均以实际回放结果判断。
+
+Dot 已在 Linux 实际编译和导入四个扩展，并在工单回传登记 SHA-256 `d5193683877d23b3dc3bb3f3562582a6214a92ab7f9f0e2c68330cb5e22c2735`。可追加 `--registered-four <ca23493 的 LINUX_HAND.json>` 以复用这四个产物。保留该登记文件及其四个 ELF，避免重复编译。Dot 此次使用 pybind11 2.13.6；有多份头文件时，用 `PYBIND11_INCLUDE_DIR` 指明同一份。生成的源码在不同构建编号目录中时，工具以文件字节摘要验证和定位。
