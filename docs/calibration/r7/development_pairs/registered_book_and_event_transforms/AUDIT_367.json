@@ -1,0 +1,186 @@
+{
+  "signature": "5e40dcc512a8e711315af45e15aa963d1b79b04c630f2acf35b220911e874653",
+  "runner": "b22094d3096a26e8527f1429eb14c34b8ce17e9a381befb91719d8fb1e566f70",
+  "report_sha256": "d862ee87cb7da377d3557f0df7cf2266d6c768ce34211498b36ea4d264694653",
+  "source_manifest": "398fdd7b2619bd56eb14e3fb6cb3fb82a1ad54d957ac9a8681ae2c266e272b03",
+  "unique_jobs": 367,
+  "counts": {
+    "clean": 282,
+    "hard+incomplete": 46,
+    "incomplete": 39
+  },
+  "clean_prefix_comparison": {
+    "same_old_action_prefix": 264,
+    "changed_before_original_problem": 18
+  },
+  "previous": "915bcc78a004fa4ba15448c72b0645876e06687061e52876699f14f264a01273",
+  "compared_to": "a39a3a7311e009bc4fe09b96fc168d5f288ec381253d7a8c9fd67caf0c2925a7",
+  "migrations": {
+    "clean -> clean": 264,
+    "hard+incomplete -> hard+incomplete": 46,
+    "incomplete -> clean": 3,
+    "hard+incomplete -> clean": 15,
+    "incomplete -> incomplete": 38,
+    "hard+incomplete -> incomplete": 1
+  },
+  "changed_games": [
+    {
+      "index": 1004,
+      "before": "incomplete",
+      "after": "clean",
+      "old_first": 72,
+      "original_prefix": 210
+    },
+    {
+      "index": 1165,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 254,
+      "original_prefix": 254
+    },
+    {
+      "index": 2687,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 120,
+      "original_prefix": 120
+    },
+    {
+      "index": 2859,
+      "before": "incomplete",
+      "after": "clean",
+      "old_first": 44,
+      "original_prefix": 44
+    },
+    {
+      "index": 3401,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 560,
+      "original_prefix": 249
+    },
+    {
+      "index": 3934,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 121,
+      "original_prefix": 121
+    },
+    {
+      "index": 4760,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 204,
+      "original_prefix": 204
+    },
+    {
+      "index": 4925,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 253,
+      "original_prefix": 253
+    },
+    {
+      "index": 5965,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 187,
+      "original_prefix": 187
+    },
+    {
+      "index": 6199,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 172,
+      "original_prefix": 172
+    },
+    {
+      "index": 6361,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 335,
+      "original_prefix": 335
+    },
+    {
+      "index": 6831,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 514,
+      "original_prefix": 514
+    },
+    {
+      "index": 8288,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 158,
+      "original_prefix": 158
+    },
+    {
+      "index": 8735,
+      "before": "incomplete",
+      "after": "clean",
+      "old_first": 73,
+      "original_prefix": 355
+    },
+    {
+      "index": 9091,
+      "before": "hard+incomplete",
+      "after": "incomplete",
+      "old_first": 135,
+      "original_prefix": 135
+    },
+    {
+      "index": 9102,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 227,
+      "original_prefix": 227
+    },
+    {
+      "index": 9627,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 294,
+      "original_prefix": 294
+    },
+    {
+      "index": 9734,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 123,
+      "original_prefix": 123
+    },
+    {
+      "index": 9822,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 225,
+      "original_prefix": 225
+    }
+  ],
+  "first_issues": {
+    "menu: death_boundary_unknown | end: death_boundary_unknown": 32,
+    "menu: native_reward_legal_oracle_partial": 7,
+    "menu: spore_full_mask_unverified": 5,
+    "menu: shop_potions_relics_cancel_and_full_native_mask_unverified": 5,
+    "menu: native_reward_legal_oracle_partial, inventory_or_claim_actions_unverified": 4,
+    "menu: additional_hand_replacement_unverified": 4,
+    "menu: gremlin_replaced_or_overflowed_rows | end: gremlin_replaced_or_overflowed_rows": 3,
+    "menu: real_reward_inventory_actions_lack_verified_transitions": 3,
+    "menu: occupied_smith_inventory_controls_not_exhaustively_checked": 3,
+    "menu: other_inputs_not_independently_enumerated": 2,
+    "menu: serpent_optional_potions_unverified": 2,
+    "menu: match_optional_inputs_unverified": 2,
+    "menu: hand_belt_effect_or_target_unverified": 2,
+    "menu: setup_optional_controls_outside_observed_scope, death_boundary_unknown | end: setup_optional_controls_outside_observed_scope, death_boundary_unknown": 2,
+    "menu: native_reward_legal_oracle_partial, inventory_or_claim_actions_unverified, source_bound_simple_chest": 1,
+    "menu: reward_page_semantics_unverified | end: reward_page_semantics_unverified": 1,
+    "menu: event_deck_choice_or_inventory_unverified": 1,
+    "menu: wheel_potion_choices_unverified": 1,
+    "menu: wall_potion_controls_unverified": 1,
+    "menu: unresolved_choice_boundary:NIGHTMARE, unmapped_simulator_ids:81,82,83,84,85,86,87 | end: unresolved_choice_boundary:NIGHTMARE, unmapped_simulator_ids:81,82,83,84,85,86,87": 1,
+    "menu: remaining_grid_inventory_actions_unverified, death_boundary_unknown | end: remaining_grid_inventory_actions_unverified, death_boundary_unknown": 1,
+    "menu: unresolved_choice_boundary:FORETHOUGHT, unmapped_simulator_ids:81,82,83 | end: unresolved_choice_boundary:FORETHOUGHT, unmapped_simulator_ids:81,82,83": 1,
+    "menu: combat_selection_inventory_unverified": 1
+  }
+}

@@ -1,5 +1,21 @@
 # 静默猎手 A20 校准进展 · 2026-12-03
 
+## 12 月 2 日晚至 3 日晨
+
+**367 个旧问题局，昨晚第一版 60 局通过，今早同一批 286 局通过。** 逐局核对种子和打法，净增 226 局，最早通过的 60 局都保住了。最终版 `93793fab` 还剩 81 局。其中 42 局走不下去，39 局能打到阵亡，但途中有玩家能选、模型还没核全的操作。重点集中在怪物死亡或离场、战后领奖和商店。286 局里，267 局沿原来的操作走到旧问题位置，19 局更早换了走法。这里的通过率只衡量这批已知问题局。[起点 60 局](development_pairs/registered_unified_candidate/AUDIT_367.json) · [中间版 282 局](development_pairs/registered_book_and_event_transforms/AUDIT_367.json) · [今早 286 局逐项复核](development_pairs/registered_wing_and_split/AUDIT_367.json)
+
+**固定 704 局在同一版全部自然阵亡，途中没有记录到缺操作。** 其中 11 局到了脚本原设的步数上限，沿同一路线继续走了合计 270 步才到结局。已知心脏胜路也按记录重放了全部 837 步，第 56 层获胜。两批结果回答的是环境能否走通。模型在新种子上的自主胜率仍待训练后实测。[704 局及续跑结果](development_pairs/registered_wing_and_split/FIXED_704.json) · [心脏路线](development_pairs/registered_wing_and_split/GYM_REPLAY.json)
+
+**最近在原版留空种子新开了 10 局（第 22 至 31 局）。** 其中 9 局自然阵亡，合计核对 1,434 次输入、26,843 组字段，九局最后的楼层、血量、金币和输赢全部对上。途中分版本看，第 22 至 27 局在统一版上 4 局全程相符，其余 2 局在后续专项修正版逐步通过。第 28 局在另一开发版上 118 步全对。第 29 局最后一击时哨卫的意图和伤害显示有差异。第 30 局第 12 步，玩家实际确认的是一张「防御」。逐张比对可改选的牌时，旧对照程序没对准第二张同名「打击」的位置，这条差异正在用原版逐张复核。第 31 局打过第一幕 Boss，到第 17 层还有 32 血，选星盘时脚本重复选中又取消同一张牌，录制停止。这局单独登记为未完成。[第 31 局最后两步](development_pairs/registered_emerald_comparison/PARTIAL_RANDOM31.json) · [六局同版结果](development_pairs/registered_wing_and_split/SIX_ORIGINALS.json) · [第 23 局修正版](development_pairs/registered_slime_corpse_animation/originals/23.json) · [第 27 局修正版](development_pairs/registered_slime_corpse_animation/originals/27.json) · [第 28 局](development_pairs/registered_combat_timing_and_retain/originals/28.json) · [第 29 局](development_pairs/registered_combat_timing_and_retain/originals/29.json) · [第 30 局](development_pairs/registered_combat_timing_and_retain/originals/30.json)
+
+**Dot 已交回 Linux 实跑结果。** 分三个构建核对固定 704 局，704 局与各自对应的 Mac 记录相符。旧问题 367 局中，299 局的云端结果和对照记录相符，68 局不同，待逐个判断是打法选择不同，还是游戏环境不同。Dot 还在已发布新版独立重放原版第 22、24、25 局，661 个操作位置的页面、楼层和可用动作均相符。[云端结项回执](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7361489017) · [三局逐步回执](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7361046269)
+
+**下一步先修影响玩家决策的漏洞。** 优先让模型在怪物死亡后继续出牌、能指定同名牌、能拿齐奖励。修好后在同一版重跑问题局和原版记录，再冻结版本，用全新一万局验收。当前仍在校准 S、A 和模拟器，大规模强化学习尚未开始。
+
+### 12 月 3 日补充复核
+
+原版四间商店的多莉之镜，共有 87 个可以点击的牌组位置。逐张复制后，目标牌、复制品、升级次数、扣款以及随机数都与对应测试结果相符。还原了两类容易算错的效果：带熔火之蛋时，4 张攻击牌的复制品自动升级；带黑石护符时，两次复制诅咒都增加了 6 点当前和最大生命。另测 3 次在选牌时丢药，原来的选项和复制结果都保住了。这是镜子场景的专项验证。[87 张牌与 3 次丢药的记录](development_pairs/registered_mirror_word_rule/CARD_RESULTS.json)
+
 ## 12 月 3 日更新
 
 **同一个开发版本重放了第 22 至 27 局。** 六局种子都由原版游戏开局时生成，模拟器跟随原版的 1,078 次输入，六局都走到了同一层阵亡，最终血量和金币一致。合计 20,146 组字段检查。第 22、24、25、26 局在已测字段和动作上全程相符。第 23 局有 4 条待核，第 27 局有 6 条，涉及死亡敌人的状态与等待动作。版本 `93793fab`，S 有 3,657 个值，A 有 224 个编号。[六局逐项结果与原始记录指纹](development_pairs/registered_wing_and_split/SIX_ORIGINALS.json)
