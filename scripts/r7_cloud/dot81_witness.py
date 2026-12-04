@@ -51,10 +51,39 @@ def compare_replay(runtime, signature, receipt, routes):
     return {"runtime_signature": signature, "mac_signature": published["signature"], "results": results}
 
 
+def compare_alternatives(runtime, signature, receipt, routes):
+    """Execute both reported choices from the one common Mac frame."""
+    from experiments.sa_calibration_round7 import episode
+    from experiments.sa_calibration_round7.development_pairs.following_combat.capture import replay, step
+
+    cases = read_json(RECEIPT_DIR / "MAC_FRAMES.json")["cases"]
+    reference = {case["index"]: case["before"] for case in cases}
+    results = []
+    for case in receipt["cases"]:
+        index = case["index"]
+        job, route = routes[index]
+        previous_inputs = case["first_different_input"] - 1
+        outcomes = {}
+        for label in ("mac_action", "linux_action"):
+            action = case[label]
+            _, session, before = replay(runtime, job, route["actions"][:previous_inputs])
+            if episode.fingerprint(before).hex() != reference[index] or not before.supported_actions[action]:
+                raise ValueError(f"Changed branch point at {index}/{previous_inputs}")
+            after = record(step(session, before, action), None, episode)
+            outcomes[label] = {
+                "action": action, "state_and_actions_sha256": after["frame"], "page": after["page"],
+                "supported": after["supported"], "done": after["done"],
+            }
+        results.append({"index": index, "after_common_inputs": previous_inputs, "before": reference[index], "outcomes": outcomes})
+    return {"runtime": "Mac", "signature": signature, "cases": results}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path, help="new witness directory, or a new JSON file with --compare")
-    parser.add_argument("--compare", action="store_true", help="replay the archived Mac inputs against a specified runtime")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--compare", action="store_true", help="replay the archived Mac inputs against a specified runtime")
+    mode.add_argument("--compare-alternatives", action="store_true", help="on Mac, check both choices at the reported branch point")
     parser.add_argument("--entry", default=EDITION, help="runtime module")
     options = parser.parse_args()
     receipt = read_json(RECEIPT_DIR / "RECEIPT.json")
@@ -76,6 +105,11 @@ def main():
         return
     if signature != receipt["mac_signature"]:
         raise ValueError("The runtime does not reproduce the signed Mac edition")
+    if options.compare_alternatives:
+        result = compare_alternatives(runtime, signature, receipt, routes)
+        with options.output.open("x") as file:
+            file.write(json.dumps(result, indent=2) + "\n")
+        return
     options.output.mkdir(parents=True)
     for index, (job, row) in sorted(routes.items()):
         path = options.output / f"{index:04}.jsonl.gz"

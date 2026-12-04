@@ -6,6 +6,8 @@
 
 [`MAC_FRAMES.json`](MAC_FRAMES.json) 登记八份本地重新执行得到的状态和可用操作，每局从初始界面保存到停点，轨迹指纹须与已发布的 Mac 原轨迹一致。八个分岔画面均支持两边报告的选择。
 
+[`MAC_ALTERNATIVE_ACTIONS.json`](MAC_ALTERNATIVE_ACTIONS.json) 从每个相同的 Mac 局面分别执行两个动作，八局的下一帧都不同。两台机器应从同一前缀执行同一动作后再比较结果。
+
 从项目仓库执行以下命令重新核对。
 
 ```sh

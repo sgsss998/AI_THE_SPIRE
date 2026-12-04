@@ -2,9 +2,19 @@
 
 ## 12 月 4 日 · Dot 云端复测
 
-**这批通过了复跑交付检查。** Dot 用 `84099bd` 跑完 81 个待修局，报告首奖 4 项、轮盘 2 个开局检查通过，81 局各跑两遍结果一致。与 Mac 相比，73 局走法和结果一致，8 局中途换了走法。两端都还有 41 局接口中断、1 局执行报错、39 局能打到阵亡但中途有操作没核全。环境放行仍待这些问题修好并用新一万局验收。[Dot 云端原回执](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7385011830)
+**云端回执已对账，Linux 原始包待回读。** Dot 报告用 `84099bd` 跑完 81 个待修局，首奖 4 项、轮盘 2 个开局检查通过，81 局各跑两遍结果一致。与 Mac 相比，73 局走法和结果一致，8 局中途换了走法。两端汇总都还有 41 局接口中断、1 局执行报错、39 局能打到阵亡但中途有操作没核全。环境放行仍待这些问题修好并用新一万局验收。[Dot 云端原回执](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7385011830)
 
 **本地把 81 份 Mac 原始轨迹逐份核过。** 8 处分岔的 Mac 动作和步号都能查到，按 Dot 报告的步数加总得到 20,934 次操作。重新执行了 8 条 Mac 路线，留下 2,988 个逐步状态和可用动作记录，两端各自选择的动作在对应的 Mac 画面都合法。Linux 原始包暂未在本地回读。下一步固定同一串动作比两端状态和按钮。28 局的第一个问题发生在怪物死亡之后，优先查梦魇选牌 #9266、史莱姆击杀后续 #2651、秘密技法结算 #9111。[核对结果与 28 局清单](dot_20261204/VERIFIED_MAC.json) · [8 局 Mac 逐步记录](dot_20261204/MAC_FRAMES.json) · [原版复现交接](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7383035003)
+
+**8 个分岔的两种动作都在 Mac 上实际执行。** 每局从同一个画面分别执行 Mac 与 Linux 当时选的动作，八局的下一帧都出现状态或可用操作差异。已把逐步记录和重放工具交给 Dot，请它验证 Linux 执行同一个动作时是否也得到相同状态。[两种出法的结果](dot_20261204/MAC_ALTERNATIVE_ACTIONS.json) · [给 Dot 的任务单](https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7399254402)
+
+### 三个优先原版停点
+
+- **#9266，梦魇选牌。** 12 条原版分支比对了 42 次操作。四张手牌都能分别选，包括两张同名打击，换选和撤销也能正常操作。原版红虱子死后，毒和尸体爆炸状态已清掉。旧训练接口在第 66 次操作把选牌按钮全盖掉。修正后沿原操作跑过第 66 步，第 116 步在第 4 层正常阵亡，中途检查通过。[12 条原版对照](development_pairs/registered_louse_nightmare/PAIRED.json) · [合并候选版定向复跑](development_pairs/registered_dot81_local_followup/TARGETED.json)
+- **#2651，史莱姆击杀后续。** 杀掉一只中型史莱姆后，小角补 1 能量、抽 1 张牌，另一只史莱姆剩 1 血。接口曾把分裂留下的空位当成非法目标，拦掉全局动作。原版核过存活目标的位置，修正后可选 6 个动作，下一步实际打击另一只活怪并到达奖励页。整局从第 10 层第 95 步推进到第 13 层第 166 步，遇到下一处死亡结算缺项。[原版站位和 27 张牌核对](development_pairs/registered_acid_horn_followup/VERIFIED.json) · [专项复跑](development_pairs/registered_acid_horn_followup/NATURAL.json)
+- **#9111，秘密技法。** 本地按原版还原第 5 层现场，五张牌逐张实选。第 116 步选第二张牌后，一只真菌兽死亡，另一只剩 16 血。五个选项都能在原版结束回合，旧接口却没有任何可用操作。实按结束回合后，原版进到下一回合，玩家 20 血、3 能量。已经定位漏掉的操作，待候选版修复后重放。[五个选项和对照](development_pairs/registered_secret_fungus/RESULT.json) · [结束回合原始记录](development_pairs/registered_secret_fungus/ORIGINAL_1_end.json.gz)
+
+梦魇和史莱姆两项修正合到同一候选版 `7a5de43a`，两个问题局都保住了原动作前缀，固定心脏路线仍走完 837 步。367 局全量结果沿用上一轮已审核记录，以这版的定向复跑结果登记新增修复。[两局定向复跑](development_pairs/registered_dot81_local_followup/TARGETED.json) · [同版心脏路线](development_pairs/registered_dot81_local_followup/GYM_REPLAY.json)
 
 **原版第 30 局补齐了验证。** 第 12 步实际确认的是第一张防御。旧对照程序认错了另一张同名打击的位置。修正比对后，原版的逐张选、换牌、撤回共七条分支均对齐。最后一回合的「疑虑」也实测了阵亡和存活两种结果，两边一致。全局核对 119 个输入、2,303 组字段。[第 30 局完整验证](development_pairs/registered_round30_nightmare/WHOLE_ORIGINAL.json)
 
