@@ -10,11 +10,11 @@
 
 ### 三个优先原版停点
 
-- **#9266，梦魇选牌。** 12 条原版分支比对了 42 次操作。四张手牌都能分别选，包括两张同名打击，换选和撤销也能正常操作。原版红虱子死后，毒和尸体爆炸状态已清掉。旧训练接口在第 66 次操作把选牌按钮全盖掉。修正后沿原操作跑过第 66 步，第 116 步在第 4 层正常阵亡，中途检查通过。[12 条原版对照](development_pairs/registered_louse_nightmare/PAIRED.json) · [合并候选版定向复跑](development_pairs/registered_dot81_local_followup/TARGETED.json)
-- **#2651，史莱姆击杀后续。** 杀掉一只中型史莱姆后，小角补 1 能量、抽 1 张牌，另一只史莱姆剩 1 血。接口曾把分裂留下的空位当成非法目标，拦掉全局动作。原版核过存活目标的位置，修正后可选 6 个动作，下一步实际打击另一只活怪并到达奖励页。整局从第 10 层第 95 步推进到第 13 层第 166 步，遇到下一处死亡结算缺项。[原版站位和 27 张牌核对](development_pairs/registered_acid_horn_followup/VERIFIED.json) · [专项复跑](development_pairs/registered_acid_horn_followup/NATURAL.json)
-- **#9111，秘密技法。** 本地按原版还原第 5 层现场，五张牌逐张实选。第 116 步选第二张牌后，一只真菌兽死亡，另一只剩 16 血。五个选项都能在原版结束回合，旧接口却没有任何可用操作。实按结束回合后，原版进到下一回合，玩家 20 血、3 能量。已经定位漏掉的操作，待候选版修复后重放。[五个选项和对照](development_pairs/registered_secret_fungus/RESULT.json) · [结束回合原始记录](development_pairs/registered_secret_fungus/ORIGINAL_1_end.json.gz)
+- **#9266，梦魇选牌。** 12 条原版分支比对了 42 次操作。四张手牌都能分别选，包括两张同名打击，换选和撤销也能正常操作。原版红虱子死后，毒和尸体爆炸状态已清掉。旧训练接口在第 66 次操作把选牌按钮全盖掉。修正后沿原操作跑过第 66 步，第 116 步在第 4 层正常阵亡，中途检查通过。[12 条原版对照](development_pairs/registered_louse_nightmare/PAIRED.json) · [合并候选版定向复跑](development_pairs/registered_dot81_three_fixes/TARGETED.json)
+- **#2651，史莱姆击杀后续。** 修复了第 95 步击杀一只史莱姆后其他操作消失，以及第 166 步给活怪施加虚弱后操作再次消失。新版用原策略从第 10 层走到了第二幕第 20 层第 317 步，比旧版多 222 步。新停点是杀掉三只飞鸟中的第三只后，接口缺少后续操作。[击杀原版对照](development_pairs/registered_acid_horn_followup/VERIFIED.json) · [虚弱原版对照与新停点](development_pairs/registered_acid_horn_weak/VERIFIED.json)
+- **#9111，秘密技法。** 本地在原版复核五张可选牌。选牌后，「扼杀」击杀一只真菌兽，原版仍可结束回合，旧接口漏掉了这个动作。新候选版恢复了五个分支结算后的结束回合，沿原打法执行了第 117 步。下一回合，模拟器还保留死怪身上的两项状态，已记录为新的停点。[五个原版选项](development_pairs/registered_secret_fungus/RESULT.json) · [新接口逐项对照](development_pairs/registered_secret_fungus/INTERFACE_CHECK.json) · [第 117 步后续](development_pairs/registered_secret_fungus/RECHECK.json)
 
-梦魇和史莱姆两项修正合到同一候选版 `7a5de43a`，两个问题局都保住了原动作前缀，固定心脏路线仍走完 837 步。367 局全量结果沿用上一轮已审核记录，以这版的定向复跑结果登记新增修复。[两局定向复跑](development_pairs/registered_dot81_local_followup/TARGETED.json) · [同版心脏路线](development_pairs/registered_dot81_local_followup/GYM_REPLAY.json)
+三项修正已合进同一候选版 `2d0631ae`，三局都保住了原动作前缀，固定心脏路线仍走完 837 步。367 局全量结果沿用上一轮已审核记录，本轮新增修复以三局的定向复跑为准。[三局定向复跑](development_pairs/registered_dot81_three_fixes/TARGETED.json) · [同版心脏路线](development_pairs/registered_dot81_three_fixes/GYM_REPLAY.json)
 
 **原版第 30 局补齐了验证。** 第 12 步实际确认的是第一张防御。旧对照程序认错了另一张同名打击的位置。修正比对后，原版的逐张选、换牌、撤回共七条分支均对齐。最后一回合的「疑虑」也实测了阵亡和存活两种结果，两边一致。全局核对 119 个输入、2,303 组字段。[第 30 局完整验证](development_pairs/registered_round30_nightmare/WHOLE_ORIGINAL.json)
 
