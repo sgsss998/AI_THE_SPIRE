@@ -1,0 +1,173 @@
+{
+  "signature": "3c902a7ad481ecf9c5f8d7c1851034ec8639e2c18346258d6a78d9a92244235a",
+  "original_seed": -3899454071143752290,
+  "unsigned_seed": 14547290002565799326,
+  "inputs": 117,
+  "groups": 2135,
+  "raw_remaining": 14,
+  "unexplained": 0,
+  "baseline_groups": 2135,
+  "repaired": [
+    [
+      73,
+      "after"
+    ],
+    [
+      74,
+      "before"
+    ],
+    [
+      74,
+      "after"
+    ],
+    [
+      75,
+      "before"
+    ]
+  ],
+  "branches": [
+    {
+      "shield": 0,
+      "target_id": 1331681809,
+      "states": [
+        {
+          "hp": 113,
+          "block": 5,
+          "intent": "SLEEP",
+          "metallicize": 8
+        },
+        {
+          "hp": 109,
+          "block": 0,
+          "intent": "STUN",
+          "metallicize": 8
+        },
+        {
+          "hp": 109,
+          "block": 0,
+          "intent": "STUN",
+          "metallicize": 8
+        },
+        {
+          "hp": 109,
+          "block": 0,
+          "intent": "STUN",
+          "metallicize": 0
+        }
+      ],
+      "selected_uuid": "e1374b04-c197-4d02-96f3-62d2c9036da2",
+      "matched_card_objects": 15,
+      "original_panel_frames": 2,
+      "pending_queues": [
+        [
+          "UseCardAction",
+          "ChangeStateAction"
+        ]
+      ]
+    },
+    {
+      "shield": 4,
+      "target_id": 798390348,
+      "states": [
+        {
+          "hp": 113,
+          "block": 9,
+          "intent": "SLEEP",
+          "metallicize": 8
+        },
+        {
+          "hp": 113,
+          "block": 0,
+          "intent": "SLEEP",
+          "metallicize": 8
+        },
+        {
+          "hp": 113,
+          "block": 0,
+          "intent": "SLEEP",
+          "metallicize": 8
+        },
+        {
+          "hp": 113,
+          "block": 0,
+          "intent": "SLEEP",
+          "metallicize": 8
+        }
+      ],
+      "selected_uuid": "79f86158-5703-4e9b-a746-df4cb9ad03a0",
+      "matched_card_objects": 15,
+      "original_panel_frames": 3,
+      "pending_queues": [
+        [
+          "UseCardAction"
+        ]
+      ]
+    }
+  ],
+  "model": "60dfd3d8d16f0b05e17f6565ec8fdd78090ee495be2045584d4a33de472610e0",
+  "originals": {
+    "ORIGINAL_shield_0.json.gz": "51029f9b01cdcc6419f27a987d1129762c197ec8baac8401e8090b47c2992e95",
+    "ORIGINAL_shield_4.json.gz": "685b3403afb7c65aed4d82b7ab43cdd6f5a34e6de848b473a8a6010a1032a8ce"
+  },
+  "source": "3db09b648c7f544951acf2153cd68949ca70b77f11f5bc41441d66dcc7508108",
+  "channels": {
+    "raw_state": 14,
+    "raw_action_findings": 2,
+    "raw_rights": [
+      {
+        "index": 35,
+        "kind": "unbound",
+        "evidence": [
+          {
+            "retail_action": 110,
+            "evidence": {
+              "reason": "different page",
+              "native": "EVENT",
+              "model": 5
+            }
+          }
+        ]
+      },
+      {
+        "index": 35,
+        "kind": "unmatched_model_actions",
+        "evidence": [
+          110,
+          111,
+          112
+        ]
+      }
+    ],
+    "combined_before_review": {
+      "state": 12,
+      "actions": 0,
+      "other": 0
+    },
+    "remaining": {
+      "state": 0,
+      "actions": 0,
+      "other": 0
+    },
+    "all_checks_pass": true
+  },
+  "reviewed": "4be74f1d8c1b7f6a53bfcfad7457218a0a2a1a78be4d2de302138ebe48a270d6",
+  "replay": "b9d15b401db628a912dd3943a19ee2b53b47de1d546eabf7f16559888c35a1a1",
+  "terminal": {
+    "native": {
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 10,
+      "floor": 8,
+      "act": 1,
+      "won": false
+    },
+    "model": {
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 10,
+      "floor": 8,
+      "act": 1,
+      "won": false
+    }
+  }
+}

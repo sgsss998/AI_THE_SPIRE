@@ -1,0 +1,20 @@
+{
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "on_equip": [
+    "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+    "3: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.chosenClass:Lcom/megacrit/cardcrawl/characters/AbstractPlayer$PlayerClass;",
+    "6: GETSTATIC com.megacrit.cardcrawl.characters.AbstractPlayer$PlayerClass.DEFECT:Lcom/megacrit/cardcrawl/characters/AbstractPlayer$PlayerClass;",
+    "9: IF_ACMPEQ ->28",
+    "12: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+    "15: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.masterMaxOrbs:I",
+    "18: IFNE ->28",
+    "21: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+    "24: ICONST_1",
+    "25: PUTFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.masterMaxOrbs:I",
+    "28: RETURN"
+  ],
+  "random_reward_uses": [
+    "173: LDC_W PrismaticShard"
+  ],
+  "scope": "Silent shop acquisition and subsequent empty orb slot. Random cross-class card rewards were not paired by this test."
+}

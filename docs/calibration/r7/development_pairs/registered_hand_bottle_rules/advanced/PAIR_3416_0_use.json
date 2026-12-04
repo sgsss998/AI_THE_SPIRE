@@ -1,0 +1,213 @@
+{
+  "index": 3416,
+  "signature": "036c9652337134d3d15ad8841e8285be97a8400f2a2b18d9b85e969d79a3da18",
+  "case": "7766fba7aa850c453f6d0096f4b2688ee4d3bbb00f11ccdc4f2b2329a5dd0caa",
+  "retail": "727fbdfb65c226ae62a7923314f88c00d1e23293c53e59a4d88fa6e8fb4d2fed",
+  "object_ids": {
+    "f7470c54-6d21-4300-9f58-cf8126050d8b": 11,
+    "448b5088-c3d6-4764-891b-5ed162473efd": 15,
+    "213a2af0-2682-40cc-9efa-78751fa7b84e": 18,
+    "e82f7317-4c2d-485b-99fa-2cb279dfe657": 21,
+    "53db830f-ee40-4ab4-86bb-064218bc127e": 22,
+    "f52eda84-c90a-4cc9-91c8-7b5a75b7d184": 23,
+    "06942bdc-d49c-444e-87f8-b222f273da27": 24,
+    "4f3d9918-3363-4e40-b471-ed6486cc251b": 25,
+    "bce28d23-45f6-433a-86b3-9294fa28a559": 26,
+    "3b5e87ed-55d2-4459-8519-623d01f716ff": 5,
+    "c9ba22e0-7f56-4080-a5c4-72b6e85eed0f": 9,
+    "9803c31f-cecd-428e-9841-9e243209efd2": 2,
+    "2b13daff-39a6-4f50-9e55-2a98a9e2958e": 4,
+    "79274550-aaaa-4a42-80de-563fc59b9ef3": 16,
+    "ac51a5d0-f246-452f-9ed0-8b9e10147eb2": 10,
+    "336aa3fb-0d2c-41ec-92c2-865b0d38f299": 3,
+    "8af41b4e-fee5-4a8c-b430-f1ae4a753046": 8,
+    "cf75c1df-b2fa-47c1-87ef-77ac4654fad2": 7,
+    "9c70774f-4b70-49bc-b2f7-e450867beaef": 14,
+    "c61741c3-f0f2-4eba-a5fc-f345109ac3cc": 20,
+    "03cc6173-c8c6-4d60-b159-875b38e10bd4": 0,
+    "dc4c6d32-3474-4a58-a654-bbbc0b4560c6": 13,
+    "bc46daf6-7612-4a0d-b946-cdd1e812bfaa": 6,
+    "df1dabaa-d401-49dc-84a6-8a1fa2f9498f": 12,
+    "73f691a9-16c7-4029-88bf-b454fc851528": 1,
+    "6e40085c-46fe-469f-be68-f26d7d607441": 19,
+    "1e40cf5f-ef0a-4d8c-a36f-d0626826757f": 17
+  },
+  "rows": [
+    {
+      "command": "play 1",
+      "action": 0,
+      "screen": "NONE",
+      "hp": 45,
+      "powers": {
+        "Buffer": 1,
+        "Thorns": 3
+      },
+      "selected": [],
+      "original_queue": [],
+      "model_queue": [],
+      "rights": [
+        0,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        70,
+        105,
+        170
+      ]
+    },
+    {
+      "command": "choose 0",
+      "action": 110,
+      "screen": "HAND_SELECT",
+      "hp": 45,
+      "powers": {
+        "Buffer": 1,
+        "Thorns": 3
+      },
+      "selected": [],
+      "original_queue": [
+        [
+          "UseCardAction",
+          1,
+          -1
+        ]
+      ],
+      "model_queue": [],
+      "rights": [
+        70,
+        105,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117
+      ]
+    },
+    {
+      "command": "potion use 0",
+      "action": 70,
+      "screen": "HAND_SELECT",
+      "hp": 45,
+      "powers": {
+        "Buffer": 1,
+        "Thorns": 3
+      },
+      "selected": [
+        15
+      ],
+      "original_queue": [
+        [
+          "UseCardAction",
+          1,
+          -1
+        ]
+      ],
+      "model_queue": [],
+      "rights": [
+        70,
+        105,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        172,
+        179
+      ]
+    },
+    {
+      "command": "confirm",
+      "action": 172,
+      "screen": "HAND_SELECT",
+      "hp": 45,
+      "powers": {
+        "Buffer": 1,
+        "Thorns": 3
+      },
+      "selected": [
+        15
+      ],
+      "original_queue": [
+        [
+          "UseCardAction",
+          1,
+          -1
+        ],
+        [
+          "ArmamentsAction",
+          0,
+          -1
+        ],
+        [
+          "RelicAboveCreatureAction",
+          0,
+          -1
+        ],
+        [
+          "HealAction",
+          5,
+          -1
+        ]
+      ],
+      "model_queue": [
+        36,
+        37
+      ],
+      "rights": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        172,
+        179
+      ]
+    },
+    {
+      "command": "stop_after",
+      "action": null,
+      "screen": "NONE",
+      "hp": 50,
+      "powers": {
+        "Buffer": 1,
+        "Thorns": 3
+      },
+      "selected": [],
+      "original_queue": [],
+      "model_queue": [],
+      "rights": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        170
+      ]
+    }
+  ]
+}

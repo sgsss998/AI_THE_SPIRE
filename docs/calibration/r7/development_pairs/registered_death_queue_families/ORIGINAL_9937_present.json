@@ -1,0 +1,979 @@
+{
+  "status": "settled",
+  "rows": [
+    {
+      "command": "play 1 0",
+      "rights": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "788082b6-53a8-4002-ba53-83d0e0b3a56f",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "e894af20-7589-415c-90f8-890658ad9491",
+            "Heel Hook",
+            0,
+            1,
+            false
+          ],
+          [
+            "5c1befa3-7bdd-45c9-85df-c1245c3193e3",
+            "Poisoned Stab",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "786d9777-aa1e-47f2-b146-5df8fbce004f",
+            "Caltrops",
+            0,
+            1,
+            false
+          ],
+          [
+            "94f598fa-5a71-4e6d-b73e-0090951d8a9d",
+            "Dash",
+            0,
+            2,
+            false
+          ],
+          [
+            "ef6f8b7b-c289-46b5-a83d-3fc790b208e6",
+            "Flechettes",
+            0,
+            1,
+            false
+          ],
+          [
+            "1de91bc6-2853-421c-9260-ad74ab9f4c2f",
+            "Poisoned Stab",
+            0,
+            1,
+            false
+          ],
+          [
+            "184e7661-e16c-4504-9471-b4b8f88137bb",
+            "Slice",
+            0,
+            0,
+            false
+          ],
+          [
+            "9104a076-39d5-468d-8aab-91e18c856630",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "1d41ac1e-58f3-45f2-a064-cc46b9ef27ab",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "0913e3ee-7301-4aec-bb2d-6550b28c7b29",
+            "Adrenaline",
+            0,
+            0,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "193f846d-6037-47c5-a50c-9b168c08640a",
+            "Choke",
+            0,
+            2,
+            false
+          ],
+          [
+            "18af9d43-6f1f-4a56-a716-fab15f457d84",
+            "Flechettes",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [],
+        "selected": [],
+        "powers": {},
+        "ui": "NONE",
+        "turn": 1,
+        "enemies": [
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 2,
+            "gone": false,
+            "powers": {
+              "Choked": 3
+            }
+          },
+          {
+            "id": "FuzzyLouseNormal",
+            "hp": 12,
+            "gone": false,
+            "powers": {
+              "Curl Up": 10
+            }
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [],
+        "ai": [
+          "5917629937877063196",
+          "2143904048073336233",
+          2
+        ],
+        "card": [
+          "3653098245371437267",
+          "16090219218447707198",
+          0
+        ],
+        "shuffle": [
+          "16090219218447707198",
+          "5917629937877063196",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 8,
+          "last_move_id": 3,
+          "half_dead": false,
+          "move_adjusted_damage": 8,
+          "max_hp": 17,
+          "intent": "ATTACK",
+          "move_id": 3,
+          "name": "Louse",
+          "current_hp": 2,
+          "block": 10,
+          "id": "FuzzyLouseDefensive",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Choked",
+              "id": "Choked"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "last_move_id": 3,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 12,
+          "intent": "BUFF",
+          "move_id": 4,
+          "name": "Louse",
+          "current_hp": 12,
+          "block": 0,
+          "id": "FuzzyLouseNormal",
+          "powers": [
+            {
+              "amount": 10,
+              "name": "Curl Up",
+              "id": "Curl Up"
+            }
+          ]
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 59,
+        "block": 0,
+        "max_hp": 66,
+        "powers": [],
+        "energy": 0
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 59,
+      "maximum": 66,
+      "gold": 99,
+      "turn": 1,
+      "act": 1,
+      "floor": 1,
+      "held": [
+        [
+          "Pandora's Box",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "play",
+          "end",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "NONE",
+          "screen_state": {},
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 0,
+                "name": "Neutralize",
+                "id": "Neutralize",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "788082b6-53a8-4002-ba53-83d0e0b3a56f",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Heel Hook",
+                "id": "Heel Hook",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "e894af20-7589-415c-90f8-890658ad9491",
+                "upgrades": 0,
+                "rarity": "UNCOMMON",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Poisoned Stab",
+                "id": "Poisoned Stab",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "5c1befa3-7bdd-45c9-85df-c1245c3193e3",
+                "upgrades": 0,
+                "rarity": "COMMON",
+                "has_target": true
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 8,
+                "last_move_id": 3,
+                "half_dead": false,
+                "move_adjusted_damage": 8,
+                "max_hp": 17,
+                "intent": "ATTACK",
+                "move_id": 3,
+                "name": "Louse",
+                "current_hp": 2,
+                "block": 10,
+                "id": "FuzzyLouseDefensive",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Choked",
+                    "id": "Choked"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": -1,
+                "last_move_id": 3,
+                "half_dead": false,
+                "move_adjusted_damage": -1,
+                "max_hp": 12,
+                "intent": "BUFF",
+                "move_id": 4,
+                "name": "Louse",
+                "current_hp": 12,
+                "block": 0,
+                "id": "FuzzyLouseNormal",
+                "powers": [
+                  {
+                    "amount": 10,
+                    "name": "Curl Up",
+                    "id": "Curl Up"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "command": "stop",
+      "rights": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "e894af20-7589-415c-90f8-890658ad9491",
+            "Heel Hook",
+            0,
+            1,
+            false
+          ],
+          [
+            "5c1befa3-7bdd-45c9-85df-c1245c3193e3",
+            "Poisoned Stab",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "786d9777-aa1e-47f2-b146-5df8fbce004f",
+            "Caltrops",
+            0,
+            1,
+            false
+          ],
+          [
+            "94f598fa-5a71-4e6d-b73e-0090951d8a9d",
+            "Dash",
+            0,
+            2,
+            false
+          ],
+          [
+            "ef6f8b7b-c289-46b5-a83d-3fc790b208e6",
+            "Flechettes",
+            0,
+            1,
+            false
+          ],
+          [
+            "1de91bc6-2853-421c-9260-ad74ab9f4c2f",
+            "Poisoned Stab",
+            0,
+            1,
+            false
+          ],
+          [
+            "184e7661-e16c-4504-9471-b4b8f88137bb",
+            "Slice",
+            0,
+            0,
+            false
+          ],
+          [
+            "9104a076-39d5-468d-8aab-91e18c856630",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "1d41ac1e-58f3-45f2-a064-cc46b9ef27ab",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "0913e3ee-7301-4aec-bb2d-6550b28c7b29",
+            "Adrenaline",
+            0,
+            0,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "193f846d-6037-47c5-a50c-9b168c08640a",
+            "Choke",
+            0,
+            2,
+            false
+          ],
+          [
+            "18af9d43-6f1f-4a56-a716-fab15f457d84",
+            "Flechettes",
+            0,
+            1,
+            false
+          ],
+          [
+            "788082b6-53a8-4002-ba53-83d0e0b3a56f",
+            "Neutralize",
+            0,
+            0,
+            false
+          ]
+        ],
+        "exhaust": [],
+        "selected": [],
+        "powers": {},
+        "ui": "NONE",
+        "turn": 1,
+        "enemies": [
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 0,
+            "gone": true,
+            "powers": {
+              "Choked": 3,
+              "Weakened": 1
+            }
+          },
+          {
+            "id": "FuzzyLouseNormal",
+            "hp": 12,
+            "gone": false,
+            "powers": {
+              "Curl Up": 10
+            }
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [],
+        "ai": [
+          "5917629937877063196",
+          "2143904048073336233",
+          2
+        ],
+        "card": [
+          "3653098245371437267",
+          "16090219218447707198",
+          0
+        ],
+        "shuffle": [
+          "16090219218447707198",
+          "5917629937877063196",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": 8,
+          "last_move_id": 3,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 17,
+          "intent": "ATTACK",
+          "move_id": 3,
+          "name": "Louse",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FuzzyLouseDefensive",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Choked",
+              "id": "Choked"
+            },
+            {
+              "amount": 1,
+              "just_applied": false,
+              "name": "Weakened",
+              "id": "Weakened"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "last_move_id": 3,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 12,
+          "intent": "BUFF",
+          "move_id": 4,
+          "name": "Louse",
+          "current_hp": 12,
+          "block": 0,
+          "id": "FuzzyLouseNormal",
+          "powers": [
+            {
+              "amount": 10,
+              "name": "Curl Up",
+              "id": "Curl Up"
+            }
+          ]
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 59,
+        "block": 0,
+        "max_hp": 66,
+        "powers": [],
+        "energy": 0
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 59,
+      "maximum": 66,
+      "gold": 99,
+      "turn": 1,
+      "act": 1,
+      "floor": 1,
+      "held": [
+        [
+          "Pandora's Box",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "end",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "NONE",
+          "screen_state": {},
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Heel Hook",
+                "id": "Heel Hook",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "e894af20-7589-415c-90f8-890658ad9491",
+                "upgrades": 0,
+                "rarity": "UNCOMMON",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Poisoned Stab",
+                "id": "Poisoned Stab",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "5c1befa3-7bdd-45c9-85df-c1245c3193e3",
+                "upgrades": 0,
+                "rarity": "COMMON",
+                "has_target": true
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": true,
+                "move_hits": 1,
+                "move_base_damage": 8,
+                "last_move_id": 3,
+                "half_dead": false,
+                "move_adjusted_damage": 6,
+                "max_hp": 17,
+                "intent": "ATTACK",
+                "move_id": 3,
+                "name": "Louse",
+                "current_hp": 0,
+                "block": 0,
+                "id": "FuzzyLouseDefensive",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Choked",
+                    "id": "Choked"
+                  },
+                  {
+                    "amount": 1,
+                    "just_applied": false,
+                    "name": "Weakened",
+                    "id": "Weakened"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": -1,
+                "last_move_id": 3,
+                "half_dead": false,
+                "move_adjusted_damage": -1,
+                "max_hp": 12,
+                "intent": "BUFF",
+                "move_id": 4,
+                "name": "Louse",
+                "current_hp": 12,
+                "block": 0,
+                "id": "FuzzyLouseNormal",
+                "powers": [
+                  {
+                    "amount": 10,
+                    "name": "Curl Up",
+                    "id": "Curl Up"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "barrier": [
+    {
+      "stage": "before_damage",
+      "slot": 0,
+      "amount": 3,
+      "hp": 2,
+      "block": 10,
+      "dying": false,
+      "dead": false,
+      "curl": 0
+    },
+    {
+      "stage": "after_damage",
+      "slot": 0,
+      "amount": 3,
+      "hp": 2,
+      "block": 7,
+      "dying": false,
+      "dead": false,
+      "curl": 0
+    },
+    {
+      "stage": "before_damage",
+      "slot": 0,
+      "amount": 3,
+      "hp": 2,
+      "block": 7,
+      "dying": false,
+      "dead": false,
+      "curl": 0
+    },
+    {
+      "stage": "after_damage",
+      "slot": 0,
+      "amount": 3,
+      "hp": 0,
+      "block": 0,
+      "dying": true,
+      "dead": false,
+      "curl": 0
+    }
+  ],
+  "horn": [],
+  "seed": 2323219482035579525,
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "fixture_sources": {
+    "CurlRoom.java": "7ec3b11dec66aca5a56ff3d5d6c300ec4436d8d9518d3869a80a983f4629e7a2",
+    "FixtureHand.java": "f43aa25ba964f48aa26b0549c1dbe9da8d4264bcc98cce9ae1f845c7ffbf81a1",
+    "PriorCasualty.java": "cbbc307c54e1accab198adbed1593e5eeddea433aa83526f3f8109b0f91ec4e7",
+    "Moves.java": "937e2f47210c690dfd4deefea6fbe245594424c1eee1188c2a77de3cea442c88",
+    "HornWatch.java": "3870b8da9a78777521ed264e3fda5c10e327520a121eed9a212ba3490ea64726",
+    "Barrier.java": "b9505fd3282aacbf1344ba1e2c2ce089cbd2d8b1037fa859a773a1843c432835"
+  },
+  "peer": "19def2d89f8fff539014584edce6769e700d936c3d4da49b55aa9524e8f00702",
+  "index": 9937,
+  "control": "present",
+  "setup": {
+    "index": 9937,
+    "seed": 2323219482035579525,
+    "floor": 1,
+    "act": 1,
+    "actors": [
+      {
+        "id": "GREEN_LOUSE",
+        "hp": 2,
+        "max": 17,
+        "block": 10,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {
+          "CHOKED": 3
+        },
+        "move": "GREEN_LOUSE_BITE",
+        "move_field": "BITE",
+        "misc": 8,
+        "intent": "ATTACK",
+        "displayed_damage": 8,
+        "hits": 1
+      },
+      {
+        "id": "RED_LOUSE",
+        "hp": 12,
+        "max": 12,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {
+          "CURL_UP": 10
+        },
+        "move": "RED_LOUSE_GROW",
+        "move_field": "STRENGTHEN",
+        "misc": 7,
+        "intent": "BUFF",
+        "displayed_damage": 0,
+        "hits": 0
+      }
+    ],
+    "stats": [
+      59.0,
+      66.0,
+      99.0
+    ],
+    "piles": [
+      [
+        [
+          "Neutralize",
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "Heel Hook",
+          7,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Poisoned Stab",
+          11,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          "Choke",
+          6,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          "Flechettes",
+          5,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          "Caltrops",
+          9,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Dash",
+          3,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          "Flechettes",
+          12,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Poisoned Stab",
+          8,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Slice",
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "Survivor",
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "AscendersBane",
+          0,
+          0,
+          -3,
+          -3,
+          0,
+          0
+        ],
+        [
+          "Adrenaline",
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "exhaust": [],
+    "held": [
+      [
+        "Pandora's Box",
+        -1
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "energy": 0,
+    "block": 0,
+    "turn": 1,
+    "powers": {},
+    "commands": [
+      "play 1 0",
+      "stop"
+    ],
+    "screens": [
+      "NONE",
+      "NONE"
+    ],
+    "ai": [
+      5917629937877063196,
+      2143904048073336233,
+      2
+    ],
+    "shuffle": [
+      16090219218447707198,
+      5917629937877063196,
+      1
+    ],
+    "card": [
+      3653098245371437267,
+      16090219218447707198,
+      0
+    ],
+    "display": "P26M2QCCV68K"
+  },
+  "case": "1f15d380db3f1e7bae681e488a486caae1bd55f96a26e7ac2146992a6feafd41"
+}

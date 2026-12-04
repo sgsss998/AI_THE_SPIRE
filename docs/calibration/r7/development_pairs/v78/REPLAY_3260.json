@@ -1,0 +1,78 @@
+{
+  "label": "3260",
+  "job": {
+    "index": 3260,
+    "seed": 7346725403137809641,
+    "strategy": "explore",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        5104093849763096883,
+        14202837715923809030
+      ],
+      "shop_pitch": true
+    }
+  },
+  "version": "c8f81e15560d2755fc853012195cb64e05cae73132130c80d2460367bdff8315",
+  "after": {
+    "seed": 7346725403137809641,
+    "strategy": "explore",
+    "reason": "loss",
+    "floor": 11,
+    "page": "DELEGATED",
+    "actions": 240,
+    "first_partial": {
+      "step": 74,
+      "before": {
+        "page": "COMBAT_REWARD",
+        "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+        "engine_steps": 77,
+        "hp": 66,
+        "max_hp": 66,
+        "gold": 63,
+        "floor": 8,
+        "act": 1,
+        "event": null,
+        "legal": [
+          110,
+          111,
+          112,
+          171
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "8fe92c32ab5498d644a57cd8cd302507425c1c9fe898bc7fa7f8480c45b44cfb"
+      },
+      "after": {
+        "page": "COMBAT_REWARD",
+        "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+        "engine_steps": 78,
+        "hp": 66,
+        "max_hp": 66,
+        "gold": 63,
+        "floor": 8,
+        "act": 1,
+        "event": null,
+        "legal": [
+          105,
+          110,
+          111,
+          171
+        ],
+        "gaps": [
+          "native_reward_legal_oracle_partial",
+          "inventory_or_claim_actions_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "25ea89c043bd2606d2c84c74090842055380969c09bfd5a8ed00f45168861553"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "8f5416c6b89a5d735f6902f588832bb61250b71177b7834e47b766c9fddac401",
+    "repeat": true,
+    "cause": []
+  }
+}

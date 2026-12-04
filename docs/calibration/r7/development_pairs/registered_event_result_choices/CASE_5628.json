@@ -1,0 +1,905 @@
+{
+  "index": 5628,
+  "job": {
+    "index": 5628,
+    "seed": 8061111156581614913,
+    "strategy": "survival",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        9370310414679814801,
+        13591347826845085615
+      ],
+      "shop_pitch": true
+    }
+  },
+  "prefix": [
+    110,
+    111,
+    110,
+    111,
+    5,
+    110,
+    172,
+    4,
+    12,
+    170,
+    12,
+    12,
+    2,
+    1,
+    170,
+    4,
+    113,
+    172,
+    0,
+    10,
+    170,
+    4,
+    0,
+    12,
+    170,
+    11,
+    3,
+    2,
+    10,
+    170,
+    14,
+    11,
+    1,
+    170,
+    1,
+    1,
+    2,
+    111,
+    172,
+    170,
+    1,
+    1,
+    1,
+    170,
+    11,
+    1,
+    1,
+    10,
+    170,
+    14,
+    12,
+    0,
+    170,
+    4,
+    2,
+    11,
+    170,
+    10,
+    110,
+    110,
+    110,
+    112,
+    171,
+    110,
+    70,
+    25,
+    14,
+    12,
+    170,
+    22,
+    22,
+    1,
+    0,
+    170,
+    12,
+    12,
+    110,
+    110,
+    110,
+    110,
+    171,
+    110,
+    70,
+    16,
+    12,
+    23,
+    170,
+    20,
+    1,
+    2,
+    21,
+    170,
+    4,
+    110,
+    172,
+    21,
+    20,
+    170,
+    24,
+    110,
+    110,
+    112,
+    171,
+    110,
+    112
+  ],
+  "source": "17690f6730459d00fa90b0f629c6c9df536443784e5a8f0d8cbdb13bc038dcd8",
+  "step": 105,
+  "event": "BIG_FISH",
+  "before": {
+    "page": "DELEGATED",
+    "resources": [
+      25.0,
+      66.0,
+      248.0,
+      4.0,
+      1.0,
+      20.0,
+      1.0,
+      0.0,
+      3.0,
+      11.0,
+      2.0,
+      3.0,
+      0.0,
+      0.0,
+      0.0,
+      21.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      16.0,
+      1.0,
+      2.0,
+      7.0
+    ],
+    "hp": 25,
+    "floor": 4,
+    "public": [
+      110,
+      111,
+      112
+    ],
+    "gaps": [],
+    "packet": "3972fa798f1059bc49dd02e049792a5d7e196cb94aefee43e7fd89a077664d95",
+    "physical": [
+      81,
+      82,
+      83
+    ],
+    "selection": {
+      "combat_select_active": false,
+      "multi_task": false,
+      "input_state": null,
+      "task_enum": null,
+      "task_name": null,
+      "pick_count": null,
+      "can_pick_zero": null,
+      "can_pick_any_number": null,
+      "candidate_hand_display_order": [],
+      "selected_original_slots_in_order": [],
+      "out_of_combat_select_active": false,
+      "reviewed_public_event": {
+        "options": [
+          {
+            "heal": 22
+          },
+          {
+            "max_hp_delta": 5
+          },
+          {}
+        ],
+        "phase": 0,
+        "choice_slots": [
+          0,
+          1,
+          2
+        ],
+        "event_id": 10
+      }
+    },
+    "choices": [
+      {
+        "slot": 0,
+        "sim_action": 81,
+        "kind": 8,
+        "kind_name": "EVENT_OPTION",
+        "described": true,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 0,
+          "base_offset": 322,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 1,
+        "sim_action": 82,
+        "kind": 8,
+        "kind_name": "EVENT_OPTION",
+        "described": true,
+        "parameters": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 1,
+          "base_offset": 328,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 2,
+        "sim_action": 83,
+        "kind": 8,
+        "kind_name": "EVENT_OPTION",
+        "described": true,
+        "parameters": [
+          2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 2,
+          "base_offset": 334,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 3,
+        "sim_action": 84,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 3,
+          "base_offset": 340,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 4,
+        "sim_action": 85,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 4,
+          "base_offset": 346,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 5,
+        "sim_action": 86,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 5,
+          "base_offset": 352,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 6,
+        "sim_action": 87,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 6,
+          "base_offset": 358,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 7,
+        "sim_action": 88,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 7,
+          "base_offset": 364,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 8,
+        "sim_action": 89,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 8,
+          "base_offset": 370,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 9,
+        "sim_action": 90,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 9,
+          "base_offset": 376,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 10,
+        "sim_action": 91,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 10,
+          "base_offset": 382,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 11,
+        "sim_action": 92,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 11,
+          "base_offset": 388,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 12,
+        "sim_action": 93,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 12,
+          "base_offset": 394,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 13,
+        "sim_action": 94,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 13,
+          "base_offset": 400,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 14,
+        "sim_action": 95,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 14,
+          "base_offset": 406,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      },
+      {
+        "slot": 15,
+        "sim_action": 96,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 15,
+          "base_offset": 412,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_event_options"
+        }
+      }
+    ],
+    "deck": [
+      [
+        "AscendersBane",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Survivor",
+        0
+      ],
+      [
+        "Neutralize",
+        0
+      ],
+      [
+        "Sucker Punch",
+        0
+      ],
+      [
+        "Heel Hook",
+        0
+      ],
+      [
+        "Catalyst",
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "RING_OF_THE_SNAKE",
+        0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ]
+  },
+  "after": {
+    "page": "EVENT_RESULT_UNVERIFIED",
+    "resources": [
+      25.0,
+      66.0,
+      248.0,
+      4.0,
+      1.0,
+      20.0,
+      5.0,
+      0.0,
+      3.0,
+      0.0,
+      2.0,
+      3.0,
+      0.0,
+      0.0,
+      0.0,
+      21.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      17.0,
+      2.0,
+      2.0,
+      7.0
+    ],
+    "hp": 25,
+    "floor": 4,
+    "public": [],
+    "gaps": [
+      "event_outcome_page_unverified"
+    ],
+    "packet": "41d8aa713439caffae28cd9e37fbe2e2c30bfb18347b7432c33baec921653a7d",
+    "physical": [
+      82,
+      83
+    ],
+    "selection": {
+      "combat_select_active": false,
+      "multi_task": false,
+      "input_state": null,
+      "task_enum": null,
+      "task_name": null,
+      "pick_count": null,
+      "can_pick_zero": null,
+      "can_pick_any_number": null,
+      "candidate_hand_display_order": [],
+      "selected_original_slots_in_order": [],
+      "out_of_combat_select_active": false
+    },
+    "choices": [
+      {
+        "slot": 0,
+        "sim_action": 81,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 0,
+          "base_offset": 322,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_map_options"
+        }
+      },
+      {
+        "slot": 1,
+        "sim_action": 82,
+        "kind": 7,
+        "kind_name": "MAP_NODE",
+        "described": true,
+        "parameters": [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 1,
+          "base_offset": 328,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_map_options"
+        }
+      },
+      {
+        "slot": 2,
+        "sim_action": 83,
+        "kind": 7,
+        "kind_name": "MAP_NODE",
+        "described": true,
+        "parameters": [
+          2.0,
+          5.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 2,
+          "base_offset": 334,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_map_options"
+        }
+      },
+      {
+        "slot": 3,
+        "sim_action": 84,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 3,
+          "base_offset": 340,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_map_options"
+        }
+      },
+      {
+        "slot": 4,
+        "sim_action": 85,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 4,
+          "base_offset": 346,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_map_options"
+        }
+      },
+      {
+        "slot": 5,
+        "sim_action": 86,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 5,
+          "base_offset": 352,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_map_options"
+        }
+      },
+      {
+        "slot": 6,
+        "sim_action": 87,
+        "kind": 0,
+        "kind_name": "NONE",
+        "described": false,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": false,
+        "source_ref": {
+          "public_slot": 6,
+          "base_offset": 358,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_map_options"
+        }
+      }
+    ],
+    "deck": [
+      [
+        "AscendersBane",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Survivor",
+        0
+      ],
+      [
+        "Neutralize",
+        0
+      ],
+      [
+        "Sucker Punch",
+        0
+      ],
+      [
+        "Heel Hook",
+        0
+      ],
+      [
+        "Catalyst",
+        0
+      ],
+      [
+        "Regret",
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "RING_OF_THE_SNAKE",
+        0
+      ],
+      [
+        "MATRYOSHKA",
+        3
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ]
+  },
+  "parent": "d28b63087211c6e457d1a719209e08ad6421eb625032f5828e486e77cd010f95"
+}

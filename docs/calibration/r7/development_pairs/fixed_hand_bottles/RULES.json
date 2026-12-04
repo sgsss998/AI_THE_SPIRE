@@ -1,0 +1,140 @@
+{
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "methods": {
+    "potions.GamblersBrew.use": {
+      "CardGroup.isEmpty": [
+        "6: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.isEmpty()Z"
+      ],
+      "GamblingChipAction.<init>": [
+        "21: INVOKESPECIAL com.megacrit.cardcrawl.actions.unique.GamblingChipAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Z)V"
+      ],
+      "addToBot": [
+        "24: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.GamblersBrew.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ]
+    },
+    "actions.unique.GamblingChipAction.update": {
+      "HandCardSelectScreen.open": [
+        "29: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.select.HandCardSelectScreen.open(Ljava/lang/String;IZZ)V",
+        "47: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.select.HandCardSelectScreen.open(Ljava/lang/String;IZZ)V"
+      ],
+      "DrawCardAction.<init>": [
+        "113: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DrawCardAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V"
+      ],
+      "moveToDiscardPile": [
+        "158: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.moveToDiscardPile(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V"
+      ]
+    },
+    "potions.EntropicBrew.use": {
+      "potionSlots": [
+        "18: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potionSlots:I",
+        "79: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potionSlots:I"
+      ],
+      "returnRandomPotion(Z)": [
+        "30: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.returnRandomPotion(Z)Lcom/megacrit/cardcrawl/potions/AbstractPotion;"
+      ],
+      "ObtainPotionAction.<init>": [
+        "33: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ObtainPotionAction.<init>(Lcom/megacrit/cardcrawl/potions/AbstractPotion;)V"
+      ],
+      "addToBot": [
+        "36: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.EntropicBrew.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ]
+    },
+    "actions.common.ObtainPotionAction.update": {
+      "AbstractPlayer.obtainPotion": [
+        "43: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.obtainPotion(Lcom/megacrit/cardcrawl/potions/AbstractPotion;)Z"
+      ]
+    },
+    "potions.PoisonPotion.use": {
+      "PoisonPower.<init>": [
+        "21: INVOKESPECIAL com.megacrit.cardcrawl.powers.PoisonPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V"
+      ],
+      "ApplyPowerAction.<init>": [
+        "28: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V"
+      ],
+      "addToBot": [
+        "31: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.PoisonPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ]
+    },
+    "potions.RegenPotion.use": {
+      "RegenPower.<init>": [
+        "34: INVOKESPECIAL com.megacrit.cardcrawl.powers.RegenPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V"
+      ],
+      "ApplyPowerAction.<init>": [
+        "41: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V"
+      ],
+      "addToBot": [
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.RegenPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ]
+    },
+    "cards.green.Survivor.use": {
+      "DiscardAction.<init>": [
+        "26: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DiscardAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;IZ)V"
+      ]
+    },
+    "cards.colorless.Purity.use": {
+      "ExhaustAction.<init>": [
+        "12: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ExhaustAction.<init>(IZZZ)V"
+      ]
+    },
+    "cards.green.WellLaidPlans.use": {
+      "RetainCardPower.<init>": [
+        "16: INVOKESPECIAL com.megacrit.cardcrawl.powers.RetainCardPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V"
+      ]
+    },
+    "powers.RetainCardPower.atEndOfTurn": {
+      "RetainCardsAction.<init>": [
+        "51: INVOKESPECIAL com.megacrit.cardcrawl.actions.unique.RetainCardsAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V"
+      ]
+    },
+    "actions.unique.RetainCardsAction.update": {
+      "HandCardSelectScreen.open": [
+        "27: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.select.HandCardSelectScreen.open(Ljava/lang/String;IZZZZZ)V"
+      ],
+      "selectedCards": [
+        "60: GETFIELD com.megacrit.cardcrawl.screens.select.HandCardSelectScreen.selectedCards:Lcom/megacrit/cardcrawl/cards/CardGroup;"
+      ],
+      "addToTop": [
+        "108: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.addToTop(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V"
+      ]
+    },
+    "powers.RegenPower.atEndOfTurn": {
+      "RegenAction.<init>": [
+        "17: INVOKESPECIAL com.megacrit.cardcrawl.actions.unique.RegenAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V"
+      ],
+      "addToTop": [
+        "20: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.RegenPower.addToTop(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ]
+    },
+    "actions.unique.RegenAction.update": {
+      "AbstractCreature.heal": [
+        "80: INVOKEVIRTUAL com.megacrit.cardcrawl.core.AbstractCreature.heal(IZ)V"
+      ],
+      "AbstractPower.amount": [
+        "109: GETFIELD com.megacrit.cardcrawl.powers.AbstractPower.amount:I",
+        "114: PUTFIELD com.megacrit.cardcrawl.powers.AbstractPower.amount:I",
+        "118: GETFIELD com.megacrit.cardcrawl.powers.AbstractPower.amount:I"
+      ]
+    },
+    "screens.select.HandCardSelectScreen.selectHoveredCard": {
+      "removeCard": [
+        "38: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.removeCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+        "127: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.removeCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V"
+      ],
+      "selectedCards": [
+        "5: GETFIELD com.megacrit.cardcrawl.screens.select.HandCardSelectScreen.selectedCards:Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "58: GETFIELD com.megacrit.cardcrawl.screens.select.HandCardSelectScreen.selectedCards:Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "93: GETFIELD com.megacrit.cardcrawl.screens.select.HandCardSelectScreen.selectedCards:Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "140: GETFIELD com.megacrit.cardcrawl.screens.select.HandCardSelectScreen.selectedCards:Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "166: GETFIELD com.megacrit.cardcrawl.screens.select.HandCardSelectScreen.selectedCards:Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "176: GETFIELD com.megacrit.cardcrawl.screens.select.HandCardSelectScreen.selectedCards:Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "201: GETFIELD com.megacrit.cardcrawl.screens.select.HandCardSelectScreen.selectedCards:Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "213: GETFIELD com.megacrit.cardcrawl.screens.select.HandCardSelectScreen.selectedCards:Lcom/megacrit/cardcrawl/cards/CardGroup;"
+      ]
+    },
+    "monsters.AbstractMonster.applyPowers": {
+      "DamageInfo.applyPowers": [
+        "74: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.DamageInfo.applyPowers(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;)V"
+      ]
+    }
+  }
+}

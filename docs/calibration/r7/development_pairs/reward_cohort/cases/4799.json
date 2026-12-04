@@ -1,0 +1,608 @@
+{
+  "index": 4799,
+  "job": {
+    "index": 4799,
+    "seed": 5572628900450707851,
+    "strategy": "survival",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        16723726847848337717,
+        6576865629970619419
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "c8f81e15560d2755fc853012195cb64e05cae73132130c80d2460367bdff8315",
+  "source_trace": "821ed7e4fa8ef48cbdfb1d67769a113485a6398afdaf3bd5beab31a23a57625e",
+  "actions": [
+    110,
+    113,
+    172,
+    112,
+    110,
+    110,
+    171,
+    110,
+    12,
+    1,
+    1,
+    11,
+    170,
+    10,
+    13,
+    2,
+    111,
+    172,
+    170,
+    0,
+    2,
+    10,
+    170,
+    12,
+    11,
+    1,
+    170,
+    12,
+    2,
+    112,
+    172,
+    1,
+    10,
+    170,
+    11,
+    10,
+    110,
+    110,
+    110,
+    110,
+    112,
+    171,
+    112,
+    110,
+    115,
+    178,
+    110,
+    178,
+    171,
+    110,
+    1,
+    12,
+    24,
+    10,
+    13,
+    12,
+    170,
+    1,
+    0,
+    22,
+    170,
+    110,
+    110
+  ],
+  "source_status": "loss",
+  "previous_scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+  "original_problem": {
+    "step": 63,
+    "before": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+      "engine_steps": 54,
+      "hp": 51,
+      "max_hp": 66,
+      "gold": 39,
+      "floor": 3,
+      "act": 1,
+      "event": null,
+      "legal": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "3f9030d363da9222fdfa63519ccfd598acba629a12757ffd35226e103330aae9"
+    },
+    "after": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+      "engine_steps": 55,
+      "hp": 51,
+      "max_hp": 66,
+      "gold": 39,
+      "floor": 3,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111,
+        171
+      ],
+      "gaps": [
+        "native_reward_legal_oracle_partial",
+        "inventory_or_claim_actions_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "9dbab7e61f0a9f83c50dcd8552ce264c222344321bc5ebfcd3620e187636f994"
+    }
+  },
+  "previous_page": "COMBAT_REWARD",
+  "page": "COMBAT_REWARD",
+  "before": {
+    "resources": [
+      51.0,
+      66.0,
+      39.0,
+      3.0,
+      1.0,
+      20.0
+    ],
+    "floor": 3.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      5.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        89,
+        0
+      ],
+      [
+        273,
+        0
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        234,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "CALLING_BELL",
+        0
+      ],
+      [
+        "PRAYER_WHEEL",
+        0
+      ],
+      [
+        "BRONZE_SCALES",
+        0
+      ],
+      [
+        "ORNAMENTAL_FAN",
+        0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        1.0,
+        261.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        69.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        19.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        69.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        307.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        98.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        3.0,
+        18.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 54,
+    "packet": "4ac3119cab243780e3888299f0d6615d257f0e74464f9d31d98ce3d35cc33a53"
+  },
+  "after": {
+    "resources": [
+      51.0,
+      66.0,
+      39.0,
+      3.0,
+      1.0,
+      20.0
+    ],
+    "floor": 3.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      5.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        89,
+        0
+      ],
+      [
+        273,
+        0
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        234,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "CALLING_BELL",
+        0
+      ],
+      [
+        "PRAYER_WHEEL",
+        0
+      ],
+      [
+        "BRONZE_SCALES",
+        0
+      ],
+      [
+        "ORNAMENTAL_FAN",
+        0
+      ]
+    ],
+    "belt": [
+      "ENTROPIC_BREW",
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        1.0,
+        261.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        69.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        19.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        69.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        307.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        98.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 55,
+    "packet": "e893b831ab89234066e3f0e298a04ad01aaaa542b0b02da5daa624941d11f486"
+  },
+  "owner": "experiments.sa_calibration_round7.special_loot.session.SpecialLoot",
+  "public_actions": [
+    105,
+    110,
+    111,
+    171
+  ],
+  "public_rewards": [
+    [
+      15,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      15,
+      0,
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "underlying": [
+    {
+      "slot": 0,
+      "kind": "CARD",
+      "legal": true,
+      "attributes": [
+        261.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 1,
+      "kind": "CARD",
+      "legal": true,
+      "attributes": [
+        69.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "CARD",
+      "legal": true,
+      "attributes": [
+        19.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "CARD",
+      "legal": true,
+      "attributes": [
+        69.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "CARD",
+      "legal": true,
+      "attributes": [
+        307.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "CARD",
+      "legal": true,
+      "attributes": [
+        98.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 6,
+      "kind": "SKIP",
+      "legal": true,
+      "attributes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "original_rights": [
+    50,
+    75,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "job": {
+    "index": 5923,
+    "seed": 3992749551628882061,
+    "strategy": "boss_relic_and_poison",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        17077483107194788145,
+        3314879071934231456
+      ],
+      "shop_pitch": true
+    }
+  },
+  "result": {
+    "seed": 3992749551628882061,
+    "strategy": "boss_relic_and_poison",
+    "reason": "unsupported",
+    "floor": 12,
+    "page": "DELEGATED",
+    "actions": 122,
+    "first_partial": {
+      "step": 122,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 107,
+        "hp": 45,
+        "max_hp": 66,
+        "gold": 229,
+        "floor": 12,
+        "act": 1,
+        "event": null,
+        "legal": [
+          11,
+          12,
+          13,
+          31,
+          32,
+          33,
+          41,
+          42,
+          43,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "a0e2a92b1c8ef4bce96ded254808e18a04e6f3e914c7f9e20f54b74170f32815"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 108,
+        "hp": 45,
+        "max_hp": 66,
+        "gold": 229,
+        "floor": 12,
+        "act": 1,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "death_boundary_unknown"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "c4e3206d4234be6d1733259622665beb7aaa7799b4b690c4ab38685714c4b41c"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "fb1025199e1c6f198af554c790638f86d63de707c2d1eab14601311bd9d22f38",
+    "repeat": true,
+    "cause": [
+      "death_boundary_unknown"
+    ]
+  }
+}

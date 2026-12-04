@@ -1,0 +1,135 @@
+{
+  "job": {
+    "index": 184,
+    "seed": 7200920478373047171,
+    "strategy": "supplies",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        18068297115305266386,
+        12766443941302684611
+      ],
+      "shop_pitch": true
+    }
+  },
+  "before": {
+    "seed": 7200920478373047171,
+    "strategy": "supplies",
+    "reason": "unsupported",
+    "floor": 21,
+    "page": "DELEGATED",
+    "actions": 280,
+    "first_partial": {
+      "step": 279,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act2/SHOP/MAP_SCREEN/DELEGATED",
+        "engine_steps": 260,
+        "hp": 43,
+        "max_hp": 73,
+        "gold": 37,
+        "floor": 20,
+        "act": 2,
+        "event": null,
+        "legal": [
+          105,
+          110,
+          111
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "7829fa48bc98f3d8306d9e0d9e541e4cd83834652a193b39050772a9f8a11352"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+        "engine_steps": 261,
+        "hp": 43,
+        "max_hp": 73,
+        "gold": 37,
+        "floor": 21,
+        "act": 2,
+        "event": "MATCH_AND_KEEP",
+        "legal": [
+          105
+        ],
+        "gaps": [
+          "unresolved_choice_boundary:Env.matchSeen.public_grid",
+          "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "3e969213cc845349a0b098d13993d3b6512a81f7e5260ed64aa37a6a47388273"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "447dc21480003013a6ef17ddd4c2ef80c89a7bf74a7b7c9f3e20aeacd22af9ae",
+    "repeat": true,
+    "cause": [
+      "unresolved_choice_boundary:Env.matchSeen.public_grid",
+      "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92"
+    ]
+  },
+  "after": {
+    "seed": 7200920478373047171,
+    "strategy": "supplies",
+    "reason": "unsupported",
+    "floor": 21,
+    "page": "DELEGATED",
+    "actions": 280,
+    "first_partial": {
+      "step": 279,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act2/SHOP/MAP_SCREEN/DELEGATED",
+        "engine_steps": 260,
+        "hp": 43,
+        "max_hp": 73,
+        "gold": 37,
+        "floor": 20,
+        "act": 2,
+        "event": null,
+        "legal": [
+          105,
+          110,
+          111
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "0a11bee570c0064d5ee79c5d0776713c1b30e50aef5bda419986dcb9e68138d2"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+        "engine_steps": 261,
+        "hp": 43,
+        "max_hp": 73,
+        "gold": 37,
+        "floor": 21,
+        "act": 2,
+        "event": "MATCH_AND_KEEP",
+        "legal": [
+          105
+        ],
+        "gaps": [
+          "unresolved_choice_boundary:Env.matchSeen.public_grid",
+          "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "5f20e563e7aca23c49942e6c344d84a6856f6a88ab9bc1ba1ee33d4e5befc686"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "00fbb5f979f64861c6b28d569d9993007596f18d9e6f40463441a826ccbbc3f6",
+    "repeat": true,
+    "cause": [
+      "unresolved_choice_boundary:Env.matchSeen.public_grid",
+      "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92"
+    ]
+  }
+}

@@ -1,0 +1,997 @@
+{
+  "label": "drop_first_then_defend",
+  "script": [
+    "play 6 0",
+    "potion discard 0",
+    "choose 5",
+    "confirm",
+    "stop"
+  ],
+  "status": "settled",
+  "rows": [
+    {
+      "object_state": {
+        "hand": [
+          [
+            "a7db9029-f5bf-49d8-93cf-6308713516fe",
+            "Strike_G",
+            0,
+            1
+          ],
+          [
+            "9087d144-9588-4cd5-96ed-a4d4db6b4edd",
+            "Doubt",
+            0,
+            15
+          ],
+          [
+            "32978cc2-4e3c-4304-b01a-8a122810ded6",
+            "Strike_G",
+            0,
+            4
+          ],
+          [
+            "32f6507a-679a-48e5-aadc-4505e02b1a3b",
+            "Strike_G",
+            0,
+            2
+          ],
+          [
+            "b9a95895-036d-45f2-8368-9b617348b0e0",
+            "Masterful Stab",
+            0,
+            14
+          ],
+          [
+            "a0498bfc-4f6e-45bd-b3c3-920f9887ea52",
+            "Dagger Throw",
+            0,
+            16
+          ]
+        ],
+        "draw": [
+          [
+            "c3627497-c9c1-46d9-a4fd-c2569283f6d6",
+            "AscendersBane",
+            0,
+            0
+          ],
+          [
+            "51c477f0-bbab-40f4-8744-33f14e910f88",
+            "Strike_G",
+            0,
+            3
+          ],
+          [
+            "30fc6565-e439-434f-bdc2-a415bcb44d4d",
+            "Neutralize",
+            0,
+            12
+          ],
+          [
+            "f48466a3-a477-4054-84d0-afcfaac1d338",
+            "Defend_G",
+            0,
+            6
+          ],
+          [
+            "0365ff4a-d662-4599-92ca-d04c642a657d",
+            "Defend_G",
+            0,
+            10
+          ],
+          [
+            "958d081c-22c3-4b83-b649-d11998ad80f6",
+            "Strike_G",
+            0,
+            5
+          ],
+          [
+            "a787a278-3623-4bf4-9665-d043c782a62f",
+            "Survivor",
+            0,
+            11
+          ],
+          [
+            "7f644255-c4d4-477e-8f93-1fbe03645917",
+            "Defend_G",
+            0,
+            7
+          ],
+          [
+            "a6b3337c-d7fd-4667-b697-1de6f43eee15",
+            "Flechettes",
+            0,
+            13
+          ],
+          [
+            "13db5d12-9aa6-489f-bf81-24310343afce",
+            "Defend_G",
+            0,
+            8
+          ]
+        ],
+        "discard": [
+          [
+            "ef579ef8-daf4-4b61-847d-7bed965368b1",
+            "Defend_G",
+            0,
+            9
+          ]
+        ],
+        "exhaust": [],
+        "selected": [],
+        "powers": {},
+        "ui": "NONE",
+        "turn": 1,
+        "hp": 59,
+        "block": 5,
+        "gold": 298,
+        "enemies": [
+          {
+            "id": "SlaverRed",
+            "hp": 49,
+            "targetable": true,
+            "powers": {}
+          }
+        ],
+        "queue": [],
+        "belt": [
+          "BlessingOfTheForge",
+          "Potion Slot"
+        ],
+        "rng": [
+          "18148225765794293566",
+          "1669292372380623426",
+          "11"
+        ]
+      },
+      "available": [
+        "play",
+        "end",
+        "potion",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "belt": [
+        [
+          "BlessingOfTheForge",
+          true,
+          true,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false,
+          false
+        ]
+      ],
+      "command": "play 6 0"
+    },
+    {
+      "object_state": {
+        "hand": [
+          [
+            "a7db9029-f5bf-49d8-93cf-6308713516fe",
+            "Strike_G",
+            0,
+            1
+          ],
+          [
+            "9087d144-9588-4cd5-96ed-a4d4db6b4edd",
+            "Doubt",
+            0,
+            15
+          ],
+          [
+            "32978cc2-4e3c-4304-b01a-8a122810ded6",
+            "Strike_G",
+            0,
+            4
+          ],
+          [
+            "32f6507a-679a-48e5-aadc-4505e02b1a3b",
+            "Strike_G",
+            0,
+            2
+          ],
+          [
+            "b9a95895-036d-45f2-8368-9b617348b0e0",
+            "Masterful Stab",
+            0,
+            14
+          ],
+          [
+            "13db5d12-9aa6-489f-bf81-24310343afce",
+            "Defend_G",
+            0,
+            8
+          ]
+        ],
+        "draw": [
+          [
+            "c3627497-c9c1-46d9-a4fd-c2569283f6d6",
+            "AscendersBane",
+            0,
+            0
+          ],
+          [
+            "51c477f0-bbab-40f4-8744-33f14e910f88",
+            "Strike_G",
+            0,
+            3
+          ],
+          [
+            "30fc6565-e439-434f-bdc2-a415bcb44d4d",
+            "Neutralize",
+            0,
+            12
+          ],
+          [
+            "f48466a3-a477-4054-84d0-afcfaac1d338",
+            "Defend_G",
+            0,
+            6
+          ],
+          [
+            "0365ff4a-d662-4599-92ca-d04c642a657d",
+            "Defend_G",
+            0,
+            10
+          ],
+          [
+            "958d081c-22c3-4b83-b649-d11998ad80f6",
+            "Strike_G",
+            0,
+            5
+          ],
+          [
+            "a787a278-3623-4bf4-9665-d043c782a62f",
+            "Survivor",
+            0,
+            11
+          ],
+          [
+            "7f644255-c4d4-477e-8f93-1fbe03645917",
+            "Defend_G",
+            0,
+            7
+          ],
+          [
+            "a6b3337c-d7fd-4667-b697-1de6f43eee15",
+            "Flechettes",
+            0,
+            13
+          ]
+        ],
+        "discard": [
+          [
+            "ef579ef8-daf4-4b61-847d-7bed965368b1",
+            "Defend_G",
+            0,
+            9
+          ]
+        ],
+        "exhaust": [],
+        "selected": [],
+        "powers": {},
+        "ui": "HAND_SELECT",
+        "turn": 1,
+        "hp": 59,
+        "block": 5,
+        "gold": 298,
+        "enemies": [
+          {
+            "id": "SlaverRed",
+            "hp": 40,
+            "targetable": true,
+            "powers": {}
+          }
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ],
+        "belt": [
+          "BlessingOfTheForge",
+          "Potion Slot"
+        ],
+        "rng": [
+          "18148225765794293566",
+          "1669292372380623426",
+          "11"
+        ]
+      },
+      "available": [
+        "choose",
+        "potion",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "belt": [
+        [
+          "BlessingOfTheForge",
+          true,
+          true,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false,
+          false
+        ]
+      ],
+      "command": "potion discard 0"
+    },
+    {
+      "object_state": {
+        "hand": [
+          [
+            "a7db9029-f5bf-49d8-93cf-6308713516fe",
+            "Strike_G",
+            0,
+            1
+          ],
+          [
+            "9087d144-9588-4cd5-96ed-a4d4db6b4edd",
+            "Doubt",
+            0,
+            15
+          ],
+          [
+            "32978cc2-4e3c-4304-b01a-8a122810ded6",
+            "Strike_G",
+            0,
+            4
+          ],
+          [
+            "32f6507a-679a-48e5-aadc-4505e02b1a3b",
+            "Strike_G",
+            0,
+            2
+          ],
+          [
+            "b9a95895-036d-45f2-8368-9b617348b0e0",
+            "Masterful Stab",
+            0,
+            14
+          ],
+          [
+            "13db5d12-9aa6-489f-bf81-24310343afce",
+            "Defend_G",
+            0,
+            8
+          ]
+        ],
+        "draw": [
+          [
+            "c3627497-c9c1-46d9-a4fd-c2569283f6d6",
+            "AscendersBane",
+            0,
+            0
+          ],
+          [
+            "51c477f0-bbab-40f4-8744-33f14e910f88",
+            "Strike_G",
+            0,
+            3
+          ],
+          [
+            "30fc6565-e439-434f-bdc2-a415bcb44d4d",
+            "Neutralize",
+            0,
+            12
+          ],
+          [
+            "f48466a3-a477-4054-84d0-afcfaac1d338",
+            "Defend_G",
+            0,
+            6
+          ],
+          [
+            "0365ff4a-d662-4599-92ca-d04c642a657d",
+            "Defend_G",
+            0,
+            10
+          ],
+          [
+            "958d081c-22c3-4b83-b649-d11998ad80f6",
+            "Strike_G",
+            0,
+            5
+          ],
+          [
+            "a787a278-3623-4bf4-9665-d043c782a62f",
+            "Survivor",
+            0,
+            11
+          ],
+          [
+            "7f644255-c4d4-477e-8f93-1fbe03645917",
+            "Defend_G",
+            0,
+            7
+          ],
+          [
+            "a6b3337c-d7fd-4667-b697-1de6f43eee15",
+            "Flechettes",
+            0,
+            13
+          ]
+        ],
+        "discard": [
+          [
+            "ef579ef8-daf4-4b61-847d-7bed965368b1",
+            "Defend_G",
+            0,
+            9
+          ]
+        ],
+        "exhaust": [],
+        "selected": [],
+        "powers": {},
+        "ui": "HAND_SELECT",
+        "turn": 1,
+        "hp": 59,
+        "block": 5,
+        "gold": 298,
+        "enemies": [
+          {
+            "id": "SlaverRed",
+            "hp": 40,
+            "targetable": true,
+            "powers": {}
+          }
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "rng": [
+          "18148225765794293566",
+          "1669292372380623426",
+          "11"
+        ]
+      },
+      "available": [
+        "choose",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false,
+          false
+        ]
+      ],
+      "command": "choose 5"
+    },
+    {
+      "object_state": {
+        "hand": [
+          [
+            "a7db9029-f5bf-49d8-93cf-6308713516fe",
+            "Strike_G",
+            0,
+            1
+          ],
+          [
+            "9087d144-9588-4cd5-96ed-a4d4db6b4edd",
+            "Doubt",
+            0,
+            15
+          ],
+          [
+            "32978cc2-4e3c-4304-b01a-8a122810ded6",
+            "Strike_G",
+            0,
+            4
+          ],
+          [
+            "32f6507a-679a-48e5-aadc-4505e02b1a3b",
+            "Strike_G",
+            0,
+            2
+          ],
+          [
+            "b9a95895-036d-45f2-8368-9b617348b0e0",
+            "Masterful Stab",
+            0,
+            14
+          ]
+        ],
+        "draw": [
+          [
+            "c3627497-c9c1-46d9-a4fd-c2569283f6d6",
+            "AscendersBane",
+            0,
+            0
+          ],
+          [
+            "51c477f0-bbab-40f4-8744-33f14e910f88",
+            "Strike_G",
+            0,
+            3
+          ],
+          [
+            "30fc6565-e439-434f-bdc2-a415bcb44d4d",
+            "Neutralize",
+            0,
+            12
+          ],
+          [
+            "f48466a3-a477-4054-84d0-afcfaac1d338",
+            "Defend_G",
+            0,
+            6
+          ],
+          [
+            "0365ff4a-d662-4599-92ca-d04c642a657d",
+            "Defend_G",
+            0,
+            10
+          ],
+          [
+            "958d081c-22c3-4b83-b649-d11998ad80f6",
+            "Strike_G",
+            0,
+            5
+          ],
+          [
+            "a787a278-3623-4bf4-9665-d043c782a62f",
+            "Survivor",
+            0,
+            11
+          ],
+          [
+            "7f644255-c4d4-477e-8f93-1fbe03645917",
+            "Defend_G",
+            0,
+            7
+          ],
+          [
+            "a6b3337c-d7fd-4667-b697-1de6f43eee15",
+            "Flechettes",
+            0,
+            13
+          ]
+        ],
+        "discard": [
+          [
+            "ef579ef8-daf4-4b61-847d-7bed965368b1",
+            "Defend_G",
+            0,
+            9
+          ]
+        ],
+        "exhaust": [],
+        "selected": [
+          [
+            "13db5d12-9aa6-489f-bf81-24310343afce",
+            "Defend_G",
+            0,
+            8
+          ]
+        ],
+        "powers": {},
+        "ui": "HAND_SELECT",
+        "turn": 1,
+        "hp": 59,
+        "block": 5,
+        "gold": 298,
+        "enemies": [
+          {
+            "id": "SlaverRed",
+            "hp": 40,
+            "targetable": true,
+            "powers": {}
+          }
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "rng": [
+          "18148225765794293566",
+          "1669292372380623426",
+          "11"
+        ]
+      },
+      "available": [
+        "confirm",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false,
+          false
+        ]
+      ],
+      "command": "confirm"
+    },
+    {
+      "object_state": {
+        "hand": [
+          [
+            "a7db9029-f5bf-49d8-93cf-6308713516fe",
+            "Strike_G",
+            0,
+            1
+          ],
+          [
+            "9087d144-9588-4cd5-96ed-a4d4db6b4edd",
+            "Doubt",
+            0,
+            15
+          ],
+          [
+            "32978cc2-4e3c-4304-b01a-8a122810ded6",
+            "Strike_G",
+            0,
+            4
+          ],
+          [
+            "32f6507a-679a-48e5-aadc-4505e02b1a3b",
+            "Strike_G",
+            0,
+            2
+          ],
+          [
+            "b9a95895-036d-45f2-8368-9b617348b0e0",
+            "Masterful Stab",
+            0,
+            14
+          ]
+        ],
+        "draw": [
+          [
+            "c3627497-c9c1-46d9-a4fd-c2569283f6d6",
+            "AscendersBane",
+            0,
+            0
+          ],
+          [
+            "51c477f0-bbab-40f4-8744-33f14e910f88",
+            "Strike_G",
+            0,
+            3
+          ],
+          [
+            "30fc6565-e439-434f-bdc2-a415bcb44d4d",
+            "Neutralize",
+            0,
+            12
+          ],
+          [
+            "f48466a3-a477-4054-84d0-afcfaac1d338",
+            "Defend_G",
+            0,
+            6
+          ],
+          [
+            "0365ff4a-d662-4599-92ca-d04c642a657d",
+            "Defend_G",
+            0,
+            10
+          ],
+          [
+            "958d081c-22c3-4b83-b649-d11998ad80f6",
+            "Strike_G",
+            0,
+            5
+          ],
+          [
+            "a787a278-3623-4bf4-9665-d043c782a62f",
+            "Survivor",
+            0,
+            11
+          ],
+          [
+            "7f644255-c4d4-477e-8f93-1fbe03645917",
+            "Defend_G",
+            0,
+            7
+          ],
+          [
+            "a6b3337c-d7fd-4667-b697-1de6f43eee15",
+            "Flechettes",
+            0,
+            13
+          ]
+        ],
+        "discard": [
+          [
+            "ef579ef8-daf4-4b61-847d-7bed965368b1",
+            "Defend_G",
+            0,
+            9
+          ],
+          [
+            "13db5d12-9aa6-489f-bf81-24310343afce",
+            "Defend_G",
+            0,
+            8
+          ],
+          [
+            "a0498bfc-4f6e-45bd-b3c3-920f9887ea52",
+            "Dagger Throw",
+            0,
+            16
+          ]
+        ],
+        "exhaust": [],
+        "selected": [
+          [
+            "13db5d12-9aa6-489f-bf81-24310343afce",
+            "Defend_G",
+            0,
+            8
+          ]
+        ],
+        "powers": {},
+        "ui": "NONE",
+        "turn": 1,
+        "hp": 59,
+        "block": 5,
+        "gold": 298,
+        "enemies": [
+          {
+            "id": "SlaverRed",
+            "hp": 40,
+            "targetable": true,
+            "powers": {}
+          }
+        ],
+        "queue": [],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "rng": [
+          "18148225765794293566",
+          "1669292372380623426",
+          "11"
+        ]
+      },
+      "available": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false,
+          false
+        ]
+      ]
+    }
+  ],
+  "last": {
+    "object_state": {
+      "hand": [
+        [
+          "a7db9029-f5bf-49d8-93cf-6308713516fe",
+          "Strike_G",
+          0,
+          1
+        ],
+        [
+          "9087d144-9588-4cd5-96ed-a4d4db6b4edd",
+          "Doubt",
+          0,
+          15
+        ],
+        [
+          "32978cc2-4e3c-4304-b01a-8a122810ded6",
+          "Strike_G",
+          0,
+          4
+        ],
+        [
+          "32f6507a-679a-48e5-aadc-4505e02b1a3b",
+          "Strike_G",
+          0,
+          2
+        ],
+        [
+          "b9a95895-036d-45f2-8368-9b617348b0e0",
+          "Masterful Stab",
+          0,
+          14
+        ]
+      ],
+      "draw": [
+        [
+          "c3627497-c9c1-46d9-a4fd-c2569283f6d6",
+          "AscendersBane",
+          0,
+          0
+        ],
+        [
+          "51c477f0-bbab-40f4-8744-33f14e910f88",
+          "Strike_G",
+          0,
+          3
+        ],
+        [
+          "30fc6565-e439-434f-bdc2-a415bcb44d4d",
+          "Neutralize",
+          0,
+          12
+        ],
+        [
+          "f48466a3-a477-4054-84d0-afcfaac1d338",
+          "Defend_G",
+          0,
+          6
+        ],
+        [
+          "0365ff4a-d662-4599-92ca-d04c642a657d",
+          "Defend_G",
+          0,
+          10
+        ],
+        [
+          "958d081c-22c3-4b83-b649-d11998ad80f6",
+          "Strike_G",
+          0,
+          5
+        ],
+        [
+          "a787a278-3623-4bf4-9665-d043c782a62f",
+          "Survivor",
+          0,
+          11
+        ],
+        [
+          "7f644255-c4d4-477e-8f93-1fbe03645917",
+          "Defend_G",
+          0,
+          7
+        ],
+        [
+          "a6b3337c-d7fd-4667-b697-1de6f43eee15",
+          "Flechettes",
+          0,
+          13
+        ]
+      ],
+      "discard": [
+        [
+          "ef579ef8-daf4-4b61-847d-7bed965368b1",
+          "Defend_G",
+          0,
+          9
+        ],
+        [
+          "13db5d12-9aa6-489f-bf81-24310343afce",
+          "Defend_G",
+          0,
+          8
+        ],
+        [
+          "a0498bfc-4f6e-45bd-b3c3-920f9887ea52",
+          "Dagger Throw",
+          0,
+          16
+        ]
+      ],
+      "exhaust": [],
+      "selected": [
+        [
+          "13db5d12-9aa6-489f-bf81-24310343afce",
+          "Defend_G",
+          0,
+          8
+        ]
+      ],
+      "powers": {},
+      "ui": "NONE",
+      "turn": 1,
+      "hp": 59,
+      "block": 5,
+      "gold": 298,
+      "enemies": [
+        {
+          "id": "SlaverRed",
+          "hp": 40,
+          "targetable": true,
+          "powers": {}
+        }
+      ],
+      "queue": [],
+      "belt": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "rng": [
+        "18148225765794293566",
+        "1669292372380623426",
+        "11"
+      ]
+    },
+    "available": [
+      "play",
+      "end",
+      "key",
+      "click",
+      "wait",
+      "state"
+    ],
+    "belt": [
+      [
+        "Potion Slot",
+        false,
+        false,
+        false
+      ],
+      [
+        "Potion Slot",
+        false,
+        false,
+        false
+      ]
+    ]
+  },
+  "errors": [],
+  "seed": 5978837183291817967,
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "fixture_sources": {
+    "PickerPosition.java": "af977cd17feab88ee54353ddb5577375b6c48ed11dbc2c4629c2b267ff76ece3"
+  }
+}

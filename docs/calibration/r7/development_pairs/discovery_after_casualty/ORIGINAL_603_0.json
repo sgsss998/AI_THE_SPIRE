@@ -1,0 +1,169 @@
+{
+  "status": "settled",
+  "rows": [
+    {
+      "screen": "NONE",
+      "hp": [
+        4,
+        33
+      ],
+      "hand": [
+        [
+          "Strike_G",
+          "f6bac7f4-e76d-4cf2-9314-52c6b342df96",
+          1
+        ],
+        [
+          "Defend_G",
+          "73b42702-2db9-4068-aab4-68282be34f93",
+          1
+        ]
+      ],
+      "belt": [
+        "PowerPotion",
+        "Potion Slot"
+      ],
+      "options": [],
+      "offered": [],
+      "controls": [
+        "play",
+        "end",
+        "potion",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "command": "play 1 0"
+    },
+    {
+      "screen": "NONE",
+      "hp": [
+        0,
+        33
+      ],
+      "hand": [
+        [
+          "Defend_G",
+          "73b42702-2db9-4068-aab4-68282be34f93",
+          1
+        ]
+      ],
+      "belt": [
+        "PowerPotion",
+        "Potion Slot"
+      ],
+      "options": [],
+      "offered": [],
+      "controls": [
+        "play",
+        "end",
+        "potion",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "command": "potion use 0"
+    },
+    {
+      "screen": "CARD_REWARD",
+      "hp": [
+        0,
+        33
+      ],
+      "hand": [
+        [
+          "Defend_G",
+          "73b42702-2db9-4068-aab4-68282be34f93",
+          1
+        ]
+      ],
+      "belt": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "options": [
+        "caltrops",
+        "noxious fumes",
+        "well-laid plans"
+      ],
+      "offered": [
+        [
+          "Caltrops",
+          "277ca869-1851-428f-a630-38e9264f8a69"
+        ],
+        [
+          "Noxious Fumes",
+          "548bd17e-1fcb-4838-9fe7-3f277bf933c2"
+        ],
+        [
+          "Well Laid Plans",
+          "975dd6b3-c398-4323-a9f1-521a35e4d21f"
+        ]
+      ],
+      "controls": [
+        "choose",
+        "skip",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "command": "choose 0"
+    },
+    {
+      "screen": "NONE",
+      "hp": [
+        0,
+        33
+      ],
+      "hand": [
+        [
+          "Defend_G",
+          "73b42702-2db9-4068-aab4-68282be34f93",
+          1
+        ],
+        [
+          "Caltrops",
+          "bf4ebac9-3e5c-4464-a678-ac1ac09541a0",
+          0
+        ]
+      ],
+      "belt": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "options": [],
+      "offered": [],
+      "controls": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ]
+    }
+  ],
+  "last": null,
+  "seed": 4731576890696562202,
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "fixture_sources": {
+    "SlimeOffer.java": "e5ae7aa2bb6935de867e7b72fd3b0ddb78789df78086572957ac5d4fba18a996"
+  },
+  "plan": {
+    "seed": 4731576890696562202,
+    "rng": [
+      "4370056114878497914",
+      "14197587687676272160",
+      "0"
+    ],
+    "offers": [
+      "Caltrops",
+      "Noxious Fumes",
+      "Well Laid Plans"
+    ],
+    "pick": 0
+  }
+}

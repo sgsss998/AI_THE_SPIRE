@@ -1,0 +1,2096 @@
+{
+  "development_only": true,
+  "environment": "experiments.sa_calibration_round7.development_pairs.joint_discovery_replay.edition",
+  "signature": "fcf933f1a1a6638e3f71faa74a518ef0f47ed03c48de0b49dc52005c1089870d",
+  "source_manifest": "398fdd7b2619bd56eb14e3fb6cb3fb82a1ad54d957ac9a8681ae2c266e272b03",
+  "scope": 10000,
+  "shards": {
+    "shard-0000.jsonl.gz": "525150fc82f30090526b77ac1dac6cfb15bee5ffef692e6580129c97423cc759",
+    "shard-0001.jsonl.gz": "fb7202db01794a6e6be8793a5c0762c81ec649e050056ec80915c0623f790370",
+    "shard-0002.jsonl.gz": "48a88fb46c5c1392f5ae84ce7680f01b0ecab9daec4bdce30afc1d1375c132f0",
+    "shard-0003.jsonl.gz": "1e0cfbfb6dda9c3d5fc45044de20a4038608c700b063e7280319c2b3b240011d",
+    "shard-0004.jsonl.gz": "928f7939b20086e303dd1fa9e1fc227c57b380661bb51b169fb27b305d254c85",
+    "shard-0005.jsonl.gz": "40cc2075bebf98e982c12da957bad9e6d9d3987bea15157df16e48fc2fdda1f3",
+    "shard-0006.jsonl.gz": "448b979e8f284f4e23fe9d75f660b539350ab40fedb79a8ff9a16f18da3183bd",
+    "shard-0007.jsonl.gz": "2d277ec94b9aa785b6016e70a2033f0213b237ea98ae9787d7a9f74507001b69",
+    "shard-0008.jsonl.gz": "39e28ec4b59967c438bb407adb922864820a50546703c8325e843e8c92b3a07e",
+    "shard-0009.jsonl.gz": "7efe0da997a9aea307c41cf002b4f6a7e40d4e3370f0d52b078609e74465d37b",
+    "shard-0010.jsonl.gz": "698a2262f0dcd3a3924c415bf2f1a60e9864cc2329a180d8ca228d44497fbe31",
+    "shard-0011.jsonl.gz": "ecd0b53426153a34739637efb05018f0c05f17f7b11af702f09d6e1f3e48d0e0",
+    "shard-0012.jsonl.gz": "0de61ca2da779a8f29eb4cb3a6b2f4320d16724610224619e6344b69797079a4",
+    "shard-0013.jsonl.gz": "c19736a712b9a8ad53d5eb50c092b45bed7ff45c8e3af64aeeaeec0385dc5d52",
+    "shard-0014.jsonl.gz": "f3d88ff8f265289a5e67256b70fa68474ce498fef1359cca09e80498a1bfe662",
+    "shard-0015.jsonl.gz": "8ab4e70331b1047f649d76641f872ee72b23ea98415840c3157f461271182005",
+    "shard-0016.jsonl.gz": "916e2f1b29f8332dd47a7aefb54d00b28e0da72e776b96854161d139555c8e87",
+    "shard-0017.jsonl.gz": "29bdcc2d6e6b583c0f0c34db442c60c3f15d4a8ddcde4bfb3d6a77c3b4b55306",
+    "shard-0018.jsonl.gz": "1d26d18cb67e1cb6bc5a362de444ca25760d3ee6150dc8c499a891533f636cfb",
+    "shard-0019.jsonl.gz": "1e6e4ce0681e7893301baa9df0e096f0bde662d8df52a0df98147d2acdb4ddc2",
+    "shard-0020.jsonl.gz": "4773ad5bab29e3a630cb3eb0bab2855317782688a3bb7d311541bbff6e33dd3d",
+    "shard-0021.jsonl.gz": "f12d2ae055564cf4a37d74fb0783b23c8cd87b3bfea0e6f3485d42e77a47d8db",
+    "shard-0022.jsonl.gz": "707b98f6513a6219488b428de123d531a86287ff3098c545761b16cc21ed52fd",
+    "shard-0023.jsonl.gz": "3be31780dd1b3342ebe0cd8f152ffb050648c1493773bcf2a9b0c4cef465b327",
+    "shard-0024.jsonl.gz": "4ba4bb64282c9199901d55970ecb6acf1d4ab46992b20460292465f1e00d40bd",
+    "shard-0025.jsonl.gz": "6683508a6913ba38928411bbf520b09f1cb5ce6dd5e6381c5fb505cfeb78a5d8",
+    "shard-0026.jsonl.gz": "b384d165ea5824d0ab8422f348927e898788b80287f863685918ee02a0c33d7c",
+    "shard-0027.jsonl.gz": "b4d366345f5612128ff768da2183512dd5314cc94b0b6f3853b9ae2ec908e4cb",
+    "shard-0028.jsonl.gz": "5390fda8460f4699164e5183218c0da4a2531109c762deb9127f1fd154ca0d95",
+    "shard-0029.jsonl.gz": "31bda87e6e1f6ee56d52c7078dc4664aa7280f59f908f0f8e706355236465894",
+    "shard-0030.jsonl.gz": "28fb2ffeeb2387ff224967b92c4f91949960b4f92f06b14f271a4f6eaf0a3b3d",
+    "shard-0031.jsonl.gz": "eafc30f3d5f0b1a0decbc5ba4152a31093f02c41fb41381b7343b8b8eca3882e",
+    "shard-0032.jsonl.gz": "e8e2b1956e3aa5c03500fd333b46f4c36c5695dce8ab59744a26979c9923cab7",
+    "shard-0033.jsonl.gz": "13c4272e6680e5d0c6d544bf646eefabe013d69ac53a1baee337f72cc2362c6c",
+    "shard-0034.jsonl.gz": "7c4f32bf7e979daaf8907c587c1c814985c601e9c3286d7702a3cd0dada91366",
+    "shard-0035.jsonl.gz": "a8fa43018a68fe610676ef561da162c70db7684768c8353e9696d9fb67303ec0",
+    "shard-0036.jsonl.gz": "8b08978c414aa4de1c72a049d744f73b68338fd5063bcd4dae465facd0e3efa8",
+    "shard-0037.jsonl.gz": "a8818e007c92099b3fdd7d9287a2de5e18bec65f917517e7cf50a1ca1db9e9d6",
+    "shard-0038.jsonl.gz": "64a4a9b2771356f9f4e72b815d972f7a61be387cf152afe82e6bffb7889e0c9c",
+    "shard-0039.jsonl.gz": "967b21553f513420591e52e3db38676284bf4cd3e1b2e1f64665b129bc0fe6b8",
+    "shard-0040.jsonl.gz": "ce971f0101661a6bac986f1aaa0737677ed77313edf1a9ad1a9bf15e67087d80",
+    "shard-0041.jsonl.gz": "1762e6e189d6a8b9251aeb24ac4a321ddd4811cf5d75290bf86395d7aec6150d",
+    "shard-0042.jsonl.gz": "cbcf8d5c38024384903509cb94dda472fbc5724e5e9ee9cdaf72008d3f7ce7a0",
+    "shard-0043.jsonl.gz": "9c5680451f38577771eaf8c02345ed0198a1252c7e9d4286c38382c54229cd89",
+    "shard-0044.jsonl.gz": "a4b36fb5af6fc147bf245edbe46de51e3d07aa37543060a245b189982a3a9d04",
+    "shard-0045.jsonl.gz": "25a858ee899614bdbb0ff7631713f6d397d65a5d6194e1f299a328cc6a869c97",
+    "shard-0046.jsonl.gz": "5b1923037a770b8fc11be0804e534a7be36c7bd5ed9e2cf3fd86e47f0dab79a7",
+    "shard-0047.jsonl.gz": "9b0cd59f26bcb0ce04087cc1e88158661a8066f81d289879c8b91259f0d52f43",
+    "shard-0048.jsonl.gz": "b72c33eddec0e774b88fe52891d1dc4054764ad195351bd4ef2428aa707f56c0",
+    "shard-0049.jsonl.gz": "323d2804346354fd99c2613d3be2e30cb38a7ca16b1eb9c29b8b6bddf435496d",
+    "shard-0050.jsonl.gz": "820f605cc6f7c769a97b521c0af43c4e59b64f147c66a805ce24849848c524fd",
+    "shard-0051.jsonl.gz": "6f97b012bffd749d40e2825274d5742a6b0b229e3513fd3c56987aaacb172c7a",
+    "shard-0052.jsonl.gz": "6df0c0a823ab86f86955d25e64c9b269f13a64251dd2650f5a808a7eb7f17274",
+    "shard-0053.jsonl.gz": "dc8cbd887bcd8a290422aa117bdc7492e0d70ce1a5882a9a508f8f25b3a806a8",
+    "shard-0054.jsonl.gz": "855e0523f9febcb4a57d2df7d7c0840b6feb84a3cba73cb5120a2add26bf9552",
+    "shard-0055.jsonl.gz": "111b35c453477e9f00e4c834e5e4ef6cfc2993fa829896c7de715cfa4d35a9b9",
+    "shard-0056.jsonl.gz": "a481ddea3e5da12e7a056e70f19ce01ebf769f757e460c173a956a7cc2d0c12f",
+    "shard-0057.jsonl.gz": "b6398eee2c0d5ff2ad5901c7286613cb8c659670dca61eecaf516e1d94c67e8d",
+    "shard-0058.jsonl.gz": "4bbbd5813d661ba3182b989b1f6799623d79941504b7df8f497b1bfe8f010c3d",
+    "shard-0059.jsonl.gz": "d0b808db35890df07dd7f060b7f747715ddc3cb28efcc677f1234bdb7ca7643e",
+    "shard-0060.jsonl.gz": "433adf4ab1f01bb6a39b10258620fde266939a6836138e5fb9effb33af4baeca",
+    "shard-0061.jsonl.gz": "dc42794afb2d0dd304f988ce8f0bdeb01046fbd5d1b7d0a16ed2c85ef13a622e",
+    "shard-0062.jsonl.gz": "a6149186ff6a927f929126040df7083a93ea859a75049c466b536a9ee9e2b2b9",
+    "shard-0063.jsonl.gz": "53c2f3e31d1a5ef6eed8751968ae85a17968b5f2026c4ac22132052df72d7be7",
+    "shard-0064.jsonl.gz": "0c8b277489401f7e80d83b2c655b50c6e587d2a1a6faa979d3e01e6c3f9c81a1",
+    "shard-0065.jsonl.gz": "d9a5bad9976622afa9887772d9c6ca2d058540bee845f487572443b425f412d7",
+    "shard-0066.jsonl.gz": "b553d41fcfe033605e953aa86d6b7742f0c6afbb1d2969133bcbdc7f3fac6714",
+    "shard-0067.jsonl.gz": "5425425f74e76a847894daacb0ebc43dd1482dced2565784d689edd3892ce1b2",
+    "shard-0068.jsonl.gz": "d5ab29e9b796b2db98ef3b892f30bff270147c7275c21d0ca2fe65d621c4c786",
+    "shard-0069.jsonl.gz": "1b912fcdde7e2dace101d1a53d6f1895bb77138f461f5e81080b8e028d538ebf",
+    "shard-0070.jsonl.gz": "a707d5c7879bf01008af774256613ddabceae5ed35f1ac1814055cb8ee43428d",
+    "shard-0071.jsonl.gz": "3ff089dbe10474792f9ff69ba4c026b3736b5c584bda80171eca6a8babef663c",
+    "shard-0072.jsonl.gz": "f35090b2adc4481d0b1b47a406ddd0640d760335d97ae2c6f740321890817a16",
+    "shard-0073.jsonl.gz": "4ebccb06b9c87cf67a17cd5b4b95e494e5703220f2cbfbfe2fa4edc67b1ca06b",
+    "shard-0074.jsonl.gz": "0bceb2e797fff94c1e51a2d29d1666a98e3c2bc5702d8c69405106f730b145a2",
+    "shard-0075.jsonl.gz": "24d6c5e7ce5adca1eba7c9ff07fbf35d22e50b40fb61e3eced1805bb59825b44",
+    "shard-0076.jsonl.gz": "50896ed133ceea5ca942e40fb61fac2aa67d8ac73511cd4b6de2cbcdf960d025",
+    "shard-0077.jsonl.gz": "593493ce2092a999e7ce99240ff7a9d33a0155d726fe088b08807856c48b0c88",
+    "shard-0078.jsonl.gz": "86cae595d4b496e2b6d9173953c95a9646aaa3b97a8587e25ec7bcf2f33e1985",
+    "shard-0079.jsonl.gz": "ae3160c0dab53e75ecef78f75686068ecd3c9824f9d392e5a6dc6808ec613849",
+    "shard-0080.jsonl.gz": "ca55774cb8c5218a7ef15a387e349473c5d3ca76af93db277df75f1e31e5f5f6",
+    "shard-0081.jsonl.gz": "e7435e6d8d97663917a5fea2db6d1c3458cd0167c370c1a3d524cf245b4f85f2",
+    "shard-0082.jsonl.gz": "09f1f76c90bf308f68106e91ec91da8388ca2fb116d22e8adf84a867d4e466ca",
+    "shard-0083.jsonl.gz": "77ea105739b064fcc314e2c4d21f61d143fa7753549072565cfac25e0ebfb848",
+    "shard-0084.jsonl.gz": "101c3a3b5d598fd3cd536a3d90323be1d55eec9cfdfe4b3c99279ff9a85d6f82",
+    "shard-0085.jsonl.gz": "eb1160b3fed3ab04d784481ffb0568bb0a5486955d2cd82e8ec701d745fe8b44",
+    "shard-0086.jsonl.gz": "b72d3b622200022d02e074766add5b28a984f264080928401b06aa8cc1f10944",
+    "shard-0087.jsonl.gz": "b08f75b55ee6c357e949d121342e9a5127188723face0596ccebbce83f5be9f6",
+    "shard-0088.jsonl.gz": "4a08b672a1a332285bac1e566a3ccac35488b913f75e2f3741d76748c3481767",
+    "shard-0089.jsonl.gz": "df52ed49b62d6ea6ffc97e796c22934612506e6790f26a595670e9dbe493ce36",
+    "shard-0090.jsonl.gz": "2a5eac247d828aa3c22c8fefd28bdc40725b41471e731431272cb4231d4a367b",
+    "shard-0091.jsonl.gz": "e45e3d10586ffeae8ca13a02d405e4d60564d01b0f820978c62c17ceaecc68ed",
+    "shard-0092.jsonl.gz": "9ea09c28020bfa307733119702b542185cbc198fbd8c90c72314cd6e6e25ebd7",
+    "shard-0093.jsonl.gz": "b12bf1d412e2f9494b9dc04ba2604517ae3abea7e2a437f617b538ceae4db2b4",
+    "shard-0094.jsonl.gz": "dfe3a731c33546091788fc64eef3e0753746a679b864137adaa4afd1015fd8a9",
+    "shard-0095.jsonl.gz": "d8e6046ec3df66051193fadf7689b386747ac7fed21129e35ddb668913d4f780",
+    "shard-0096.jsonl.gz": "3333c6f272f568e9419e600e261d37b4e97417ed4e30cd87d6ce5755434d107c",
+    "shard-0097.jsonl.gz": "3e54cd66e24e406c63a160ea1db05149745de08e986b3ef06d4832fc0a6ed228",
+    "shard-0098.jsonl.gz": "20aba86d7aac8069000a74e706b94e21063d9d48daead4b5fd92fec91cc7d3a0",
+    "shard-0099.jsonl.gz": "940f8966db46bc1753935ebfdcce9d1b44e8299163594001fb0443d446153ba2"
+  },
+  "outcomes": {
+    "loss": 9788,
+    "unsupported": 212
+  },
+  "strategy_counts": {
+    "fixed": 4000,
+    "survival": 3500,
+    "explore": 2000,
+    "supplies": 125,
+    "early_burning_elite": 84,
+    "attacks": 125,
+    "act3_keys": 80,
+    "boss_relic_and_poison": 86
+  },
+  "decisions": 1583503,
+  "max_floor": 42,
+  "unique_flagged": 367,
+  "unflagged": 9633,
+  "unseen_in_historical_170": 197,
+  "in_historical_170": 170,
+  "indices": [
+    493,
+    524,
+    566,
+    738,
+    759,
+    804,
+    844,
+    857,
+    868,
+    886,
+    939,
+    986,
+    1004,
+    1008,
+    1026,
+    1034,
+    1037,
+    1047,
+    1050,
+    1052,
+    1054,
+    1096,
+    1114,
+    1165,
+    1166,
+    1178,
+    1187,
+    1194,
+    1242,
+    1251,
+    1279,
+    1280,
+    1301,
+    1319,
+    1410,
+    1471,
+    1504,
+    1552,
+    1561,
+    1581,
+    1699,
+    1739,
+    1750,
+    1823,
+    1824,
+    1826,
+    1858,
+    1892,
+    1896,
+    1955,
+    1956,
+    1981,
+    1998,
+    2069,
+    2071,
+    2076,
+    2099,
+    2151,
+    2166,
+    2177,
+    2207,
+    2261,
+    2267,
+    2285,
+    2299,
+    2353,
+    2362,
+    2427,
+    2469,
+    2484,
+    2499,
+    2501,
+    2505,
+    2548,
+    2553,
+    2564,
+    2571,
+    2601,
+    2618,
+    2625,
+    2627,
+    2634,
+    2635,
+    2651,
+    2687,
+    2692,
+    2712,
+    2741,
+    2744,
+    2802,
+    2831,
+    2845,
+    2859,
+    2949,
+    2956,
+    2968,
+    2975,
+    3064,
+    3080,
+    3086,
+    3096,
+    3130,
+    3176,
+    3186,
+    3207,
+    3211,
+    3245,
+    3250,
+    3252,
+    3311,
+    3335,
+    3401,
+    3416,
+    3441,
+    3494,
+    3515,
+    3555,
+    3567,
+    3588,
+    3631,
+    3637,
+    3736,
+    3779,
+    3792,
+    3839,
+    3875,
+    3881,
+    3916,
+    3934,
+    3962,
+    4010,
+    4023,
+    4025,
+    4028,
+    4048,
+    4066,
+    4089,
+    4100,
+    4101,
+    4118,
+    4126,
+    4151,
+    4166,
+    4177,
+    4207,
+    4210,
+    4236,
+    4249,
+    4255,
+    4303,
+    4336,
+    4368,
+    4372,
+    4398,
+    4425,
+    4461,
+    4506,
+    4522,
+    4556,
+    4568,
+    4586,
+    4656,
+    4704,
+    4726,
+    4741,
+    4759,
+    4760,
+    4767,
+    4785,
+    4799,
+    4806,
+    4847,
+    4865,
+    4869,
+    4900,
+    4925,
+    4939,
+    4948,
+    4970,
+    4985,
+    4990,
+    5030,
+    5065,
+    5103,
+    5176,
+    5192,
+    5199,
+    5205,
+    5229,
+    5265,
+    5266,
+    5308,
+    5367,
+    5386,
+    5442,
+    5500,
+    5522,
+    5524,
+    5536,
+    5562,
+    5577,
+    5604,
+    5608,
+    5619,
+    5628,
+    5690,
+    5691,
+    5700,
+    5715,
+    5748,
+    5754,
+    5767,
+    5798,
+    5809,
+    5810,
+    5886,
+    5887,
+    5889,
+    5900,
+    5904,
+    5945,
+    5965,
+    5976,
+    5980,
+    6008,
+    6058,
+    6102,
+    6115,
+    6122,
+    6136,
+    6170,
+    6199,
+    6213,
+    6226,
+    6243,
+    6248,
+    6255,
+    6303,
+    6335,
+    6361,
+    6362,
+    6382,
+    6456,
+    6500,
+    6545,
+    6546,
+    6566,
+    6585,
+    6638,
+    6682,
+    6701,
+    6709,
+    6711,
+    6732,
+    6742,
+    6743,
+    6760,
+    6806,
+    6830,
+    6831,
+    6908,
+    6997,
+    7038,
+    7039,
+    7054,
+    7133,
+    7156,
+    7264,
+    7291,
+    7306,
+    7314,
+    7408,
+    7427,
+    7462,
+    7465,
+    7623,
+    7710,
+    7723,
+    7749,
+    7767,
+    7809,
+    7815,
+    7858,
+    7896,
+    7900,
+    7970,
+    8003,
+    8011,
+    8049,
+    8077,
+    8081,
+    8100,
+    8105,
+    8112,
+    8123,
+    8148,
+    8229,
+    8274,
+    8288,
+    8313,
+    8335,
+    8440,
+    8466,
+    8508,
+    8513,
+    8566,
+    8603,
+    8610,
+    8670,
+    8696,
+    8720,
+    8735,
+    8810,
+    8846,
+    8853,
+    8854,
+    8876,
+    8895,
+    8896,
+    8971,
+    8979,
+    9005,
+    9029,
+    9059,
+    9065,
+    9091,
+    9102,
+    9103,
+    9106,
+    9111,
+    9119,
+    9148,
+    9152,
+    9163,
+    9215,
+    9218,
+    9260,
+    9266,
+    9269,
+    9300,
+    9363,
+    9384,
+    9405,
+    9420,
+    9438,
+    9449,
+    9461,
+    9479,
+    9485,
+    9509,
+    9623,
+    9627,
+    9673,
+    9732,
+    9734,
+    9743,
+    9777,
+    9789,
+    9822,
+    9901,
+    9923,
+    9929,
+    9937,
+    9962,
+    9963,
+    9980,
+    9985
+  ],
+  "first_incomplete": [
+    {
+      "label": [
+        "DELEGATED",
+        [
+          "death_boundary_unknown"
+        ]
+      ],
+      "count": 75,
+      "example": {
+        "index": 759,
+        "seed": 4228429271455015554,
+        "trace": "257f7383e329a264cfb2276729c9c9cca830dc3666314bf3f74627adc0681150",
+        "process": "7fb851dd1a937e0a8e412bd890f115cea9684c1500c2cb93b39cb2b2980e1fb4",
+        "step": 309,
+        "floor": 16,
+        "scene": "act1/BOSS/BATTLE/DELEGATED"
+      },
+      "indices": [
+        759,
+        939,
+        1008,
+        1034,
+        1047,
+        1054,
+        1114,
+        1165,
+        1187,
+        1194,
+        1301,
+        1581,
+        1826,
+        2076,
+        2261,
+        2267,
+        2484,
+        2601,
+        2651,
+        2687,
+        2949,
+        3086,
+        3176,
+        3311,
+        3401,
+        3736,
+        3962,
+        4066,
+        4089,
+        4210,
+        4568,
+        4704,
+        4741,
+        4759,
+        4939,
+        5103,
+        5442,
+        5524,
+        5577,
+        5608,
+        5691,
+        5798,
+        5809,
+        5886,
+        5889,
+        5945,
+        6058,
+        6115,
+        6226,
+        6361,
+        6362,
+        6382,
+        6545,
+        6743,
+        6830,
+        7156,
+        7723,
+        7749,
+        8105,
+        8112,
+        8810,
+        8846,
+        8853,
+        9059,
+        9065,
+        9091,
+        9103,
+        9111,
+        9269,
+        9300,
+        9420,
+        9485,
+        9822,
+        9937,
+        9962
+      ]
+    },
+    {
+      "label": [
+        "REWARD_UNVERIFIED",
+        [
+          "reward_page_semantics_unverified"
+        ]
+      ],
+      "count": 61,
+      "example": {
+        "index": 804,
+        "seed": 5822168038127664740,
+        "trace": "7732766aa23ad980ede3ef5bce8b412086bc30a097652d220421cdbe1655c47d",
+        "process": "cc93401506ec842c4a198a7d1c33e33db1e3b1575096283e4816ebeeca8568d9",
+        "step": 176,
+        "floor": 13,
+        "scene": "act1/EVENT/REWARDS/REWARD_UNVERIFIED"
+      },
+      "indices": [
+        804,
+        1026,
+        1096,
+        1251,
+        1750,
+        1998,
+        2285,
+        2499,
+        2505,
+        2571,
+        2618,
+        2744,
+        2831,
+        2975,
+        3245,
+        3252,
+        3515,
+        3588,
+        3779,
+        3792,
+        3916,
+        3934,
+        4025,
+        4100,
+        4151,
+        4207,
+        4236,
+        4372,
+        4785,
+        5192,
+        5522,
+        5619,
+        5810,
+        5887,
+        5965,
+        5976,
+        6102,
+        6170,
+        6199,
+        6243,
+        6546,
+        6638,
+        6682,
+        6709,
+        7039,
+        7054,
+        7462,
+        8003,
+        8274,
+        8335,
+        8513,
+        8670,
+        8895,
+        9102,
+        9163,
+        9260,
+        9438,
+        9449,
+        9734,
+        9901,
+        9963
+      ]
+    },
+    {
+      "label": [
+        "DELEGATED",
+        [
+          "hand_belt_effect_or_target_unverified"
+        ]
+      ],
+      "count": 31,
+      "example": {
+        "index": 524,
+        "seed": 1272760281086782733,
+        "trace": "f3bffead6c8518069673848ab60068b0c3c23a4f207aba22301c645db1648b9b",
+        "process": "20daf55a8874ee3d0bf06725c69cd2c9eb75828b973c6b776d49446e37fd754a",
+        "step": 56,
+        "floor": 4,
+        "scene": "act1/MONSTER/BATTLE/DELEGATED"
+      },
+      "indices": [
+        524,
+        1050,
+        1242,
+        1471,
+        1739,
+        1892,
+        2553,
+        2627,
+        2712,
+        3416,
+        3567,
+        4028,
+        4506,
+        4726,
+        4847,
+        5205,
+        5229,
+        5266,
+        6732,
+        6908,
+        8081,
+        8123,
+        8566,
+        8610,
+        9005,
+        9119,
+        9363,
+        9405,
+        9461,
+        9623,
+        9743
+      ]
+    },
+    {
+      "label": [
+        "GRID_UNVERIFIED",
+        [
+          "permanent_grid_task_origin_or_occurrence_binding_unverified"
+        ]
+      ],
+      "count": 31,
+      "example": {
+        "index": 1052,
+        "seed": 6455312402876757230,
+        "trace": "bcec2ed7866b763754585daf17c94885a2f5709aeab2a364eaeafcef2b97bfb2",
+        "process": "5bda6ce366005f8d8bd8d09c5c54da8cd4cd63065058b1fbd2de1b92be1508a6",
+        "step": 601,
+        "floor": 30,
+        "scene": "act2/EVENT/CARD_SELECT/GRID_UNVERIFIED"
+      },
+      "indices": [
+        1052,
+        1178,
+        2069,
+        2166,
+        2353,
+        2741,
+        3064,
+        3080,
+        3335,
+        3441,
+        3637,
+        4303,
+        4425,
+        4556,
+        4760,
+        4806,
+        4865,
+        4900,
+        5030,
+        5199,
+        5500,
+        5536,
+        5604,
+        5754,
+        6303,
+        6742,
+        6831,
+        6997,
+        7408,
+        8288,
+        9627
+      ]
+    },
+    {
+      "label": [
+        "COMBAT_REWARD",
+        [
+          "inventory_or_claim_actions_unverified",
+          "native_reward_legal_oracle_partial"
+        ]
+      ],
+      "count": 30,
+      "example": {
+        "index": 566,
+        "seed": 4702356537067780413,
+        "trace": "fc5a06cd0974c488f2ec1ab3bbe143907e57493773aa36dce7d86ef74e1fc215",
+        "process": "c946c54aae9c8d6eff8d1d9730c6b3b5c723b012f3b6eefd24e477c4226014d9",
+        "step": 268,
+        "floor": 13,
+        "scene": "act1/ELITE/REWARDS/COMBAT_REWARD"
+      },
+      "indices": [
+        566,
+        986,
+        1824,
+        1858,
+        2099,
+        2151,
+        2177,
+        2362,
+        2501,
+        2548,
+        2634,
+        2692,
+        2845,
+        3207,
+        3555,
+        3631,
+        4010,
+        4048,
+        4336,
+        4461,
+        4799,
+        6255,
+        6335,
+        7465,
+        8100,
+        8313,
+        8971,
+        9148,
+        9218,
+        9923
+      ]
+    },
+    {
+      "label": [
+        "SHOP_SCREEN",
+        [
+          "shop_potions_relics_cancel_and_full_native_mask_unverified"
+        ]
+      ],
+      "count": 21,
+      "example": {
+        "index": 493,
+        "seed": 6970783215755153654,
+        "trace": "ab8d29eac274aa681d5ebafcabfd6586e7a80abb4248dbe952139dd3dbdae52d",
+        "process": "4758ec7d05ccc392bcd51902a96e5ec4dccb9cc52567ac1ac5f875ee2d342e5f",
+        "step": 144,
+        "floor": 10,
+        "scene": "act1/SHOP/SHOP_ROOM/SHOP_SCREEN"
+      },
+      "indices": [
+        493,
+        1037,
+        1166,
+        1279,
+        2299,
+        2635,
+        4101,
+        4177,
+        4255,
+        4398,
+        4522,
+        4767,
+        4925,
+        5265,
+        5748,
+        5904,
+        5980,
+        7970,
+        8466,
+        8735,
+        9929
+      ]
+    },
+    {
+      "label": [
+        "R7_COMBAT_SINGLE_HAND",
+        [
+          "combat_selection_inventory_unverified"
+        ]
+      ],
+      "count": 17,
+      "example": {
+        "index": 868,
+        "seed": 4103473320666056179,
+        "trace": "7a7a0d1d844c159730680e7f461f837288417e28685133c48625d6d27b252762",
+        "process": "d325be60b02b46d765a8454df54049aeb0d7c2669ed28899006bafe9230f6756",
+        "step": 66,
+        "floor": 4,
+        "scene": "act1/MONSTER/BATTLE/R7_COMBAT_SINGLE_HAND"
+      },
+      "indices": [
+        868,
+        1319,
+        1561,
+        1955,
+        1981,
+        2427,
+        2625,
+        4126,
+        5065,
+        5767,
+        6248,
+        6701,
+        6806,
+        7038,
+        7291,
+        9673,
+        9985
+      ]
+    },
+    {
+      "label": [
+        "LIQUID_MEMORIES_DISCARD",
+        [
+          "remaining_grid_inventory_actions_unverified"
+        ]
+      ],
+      "count": 13,
+      "example": {
+        "index": 1823,
+        "seed": 9014975133528851967,
+        "trace": "51a61193bcfe934118f19ac867f2aac0e474ffa58bd427ab709acaa6553df5cb",
+        "process": "cf04ca8ed7452541800c1215fe8416dceec16acd4ee5d47e9ee9ead09c871e3e",
+        "step": 32,
+        "floor": 4,
+        "scene": "act1/MONSTER/BATTLE/LIQUID_MEMORIES_DISCARD"
+      },
+      "indices": [
+        1823,
+        2071,
+        2469,
+        2564,
+        2968,
+        3250,
+        4118,
+        4948,
+        4970,
+        5690,
+        7710,
+        7896,
+        9215
+      ]
+    },
+    {
+      "label": [
+        "EVENT_RESULT_UNVERIFIED",
+        [
+          "event_outcome_page_unverified"
+        ]
+      ],
+      "count": 12,
+      "example": {
+        "index": 3494,
+        "seed": 8745881114411912710,
+        "trace": "15eda745ac2bfef8f2b9d94ad254ef559ccdcfb24e16c015020400f706c0b8b4",
+        "process": "f9cfed15fa65bc40a40223b207e376839157b1f5580b148259d1a0e8a2d19ede",
+        "step": 57,
+        "floor": 5,
+        "scene": "act1/EVENT/INVALID/EVENT_RESULT_UNVERIFIED"
+      },
+      "indices": [
+        3494,
+        3839,
+        4586,
+        5386,
+        5628,
+        5715,
+        7264,
+        7900,
+        8148,
+        8229,
+        8440,
+        9106
+      ]
+    },
+    {
+      "label": [
+        "DELEGATED",
+        [
+          "spore_full_mask_unverified"
+        ]
+      ],
+      "count": 8,
+      "example": {
+        "index": 1896,
+        "seed": 7849177387399382921,
+        "trace": "788a0aceff5f30475e37892288fa5bc013b6f30518ecde21a59bb714cdaafdaa",
+        "process": "3fbec813cb39a2a20fe26742ac5a32e659024dafd5d12311214e675e3f7b4f16",
+        "step": 96,
+        "floor": 4,
+        "scene": "act1/MONSTER/BATTLE/DELEGATED"
+      },
+      "indices": [
+        1896,
+        1956,
+        3881,
+        5700,
+        8603,
+        8854,
+        8876,
+        9384
+      ]
+    },
+    {
+      "label": [
+        "R7_SECRET_WEAPON_GRID",
+        [
+          "combat_selection_inventory_unverified"
+        ]
+      ],
+      "count": 8,
+      "example": {
+        "index": 857,
+        "seed": 8574395068396678552,
+        "trace": "09e88c8af7796842fd4d8de72f5e9d1a5f52673c06000639a67f02ba0b8ea70d",
+        "process": "b58b32a8db1b6f847067607bfd2643b56ee082158d3eddbb5f7dc90405910b55",
+        "step": 54,
+        "floor": 2,
+        "scene": "act1/MONSTER/BATTLE/R7_SECRET_WEAPON_GRID"
+      },
+      "indices": [
+        857,
+        2956,
+        5176,
+        6456,
+        6711,
+        7623,
+        8896,
+        9980
+      ]
+    },
+    {
+      "label": [
+        "SETUP_HAND",
+        [
+          "death_boundary_unknown",
+          "setup_optional_controls_outside_observed_scope"
+        ]
+      ],
+      "count": 8,
+      "example": {
+        "index": 738,
+        "seed": 7246793647518116,
+        "trace": "5ed7c0541656ed779648bb390bc59d01c2b82c3bccebb38499809f7f564a4357",
+        "process": "f8081cd677d3f18bcbf9e9b34e8e9c6300dee3949fbe17ca30d3dcce9f737cbd",
+        "step": 165,
+        "floor": 11,
+        "scene": "act1/MONSTER/BATTLE/SETUP_HAND"
+      },
+      "indices": [
+        738,
+        1552,
+        2207,
+        4656,
+        6500,
+        7767,
+        8720,
+        9152
+      ]
+    },
+    {
+      "label": [
+        "R7_SECRET_TECHNIQUE_GRID",
+        [
+          "combat_selection_inventory_unverified"
+        ]
+      ],
+      "count": 7,
+      "example": {
+        "index": 844,
+        "seed": 2666928127374709345,
+        "trace": "ae5647f2ac1f0a73a7745e683e8035c081ccaa64f33ec202523db63d4f6629e6",
+        "process": "d8d963ecc8c1c9c8a5029d70a6bc518a4f5d71de73f557b1593291ac4aa624f4",
+        "step": 54,
+        "floor": 4,
+        "scene": "act1/MONSTER/BATTLE/R7_SECRET_TECHNIQUE_GRID"
+      },
+      "indices": [
+        844,
+        1280,
+        3211,
+        3875,
+        7427,
+        7815,
+        8011
+      ]
+    },
+    {
+      "label": [
+        "COMBAT_REWARD",
+        [
+          "native_reward_legal_oracle_partial"
+        ]
+      ],
+      "count": 6,
+      "example": {
+        "index": 3186,
+        "seed": 6347508543834201451,
+        "trace": "fe275daf4bc534d5faf54457361a6cad43c7ed2dd3e7010866854869ef159389",
+        "process": "0b78142a76e389f43ac53582f772f695ad6bb496da3f341e986e3161e5c3bccd",
+        "step": 137,
+        "floor": 7,
+        "scene": "act1/ELITE/REWARDS/COMBAT_REWARD"
+      },
+      "indices": [
+        3186,
+        5367,
+        6008,
+        7133,
+        7809,
+        9732
+      ]
+    },
+    {
+      "label": [
+        "COMBAT_REWARD",
+        [
+          "real_reward_inventory_actions_lack_verified_transitions"
+        ]
+      ],
+      "count": 4,
+      "example": {
+        "index": 1410,
+        "seed": 6969281920803944745,
+        "trace": "e4e3cb5d3f8834b53b18c885010508678e0e36f766054d42469187ea060d8bd4",
+        "process": "1c1f5a180a21221a916197d3e9eb8515c96d96c98f32c24514065b1805fced93",
+        "step": 89,
+        "floor": 4,
+        "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD"
+      },
+      "indices": [
+        1410,
+        3130,
+        6760,
+        8979
+      ]
+    },
+    {
+      "label": [
+        "DELEGATED",
+        [
+          "additional_hand_replacement_unverified"
+        ]
+      ],
+      "count": 4,
+      "example": {
+        "index": 4023,
+        "seed": 4155932396589188946,
+        "trace": "617e18290d4797170a9902590feaf411543a0bb7f22542993cb5845ac6ce6079",
+        "process": "6b118fe08a29240f4cfc3f2759683d29b2ef04414afb7cb4cd12c985c121bfc7",
+        "step": 170,
+        "floor": 10,
+        "scene": "act1/MONSTER/BATTLE/DELEGATED"
+      },
+      "indices": [
+        4023,
+        6566,
+        7306,
+        9029
+      ]
+    },
+    {
+      "label": [
+        "DELEGATED",
+        [
+          "combat_offer_inventory_actions_unverified"
+        ]
+      ],
+      "count": 4,
+      "example": {
+        "index": 3096,
+        "seed": 8290407429781520416,
+        "trace": "2ebf4c83e934e82975db2180ebab18ec631c33e13801ee01ec52249596a29c67",
+        "process": "28228a389be2cf7ee93e26e1b053fbd827bcfd7d1812b2ddc7a78756c895b064",
+        "step": 103,
+        "floor": 10,
+        "scene": "act1/MONSTER/BATTLE/DELEGATED"
+      },
+      "indices": [
+        3096,
+        4166,
+        6213,
+        8508
+      ]
+    },
+    {
+      "label": [
+        "DELEGATED",
+        [
+          "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92",
+          "unresolved_choice_boundary:Env.matchSeen.public_grid"
+        ]
+      ],
+      "count": 3,
+      "example": {
+        "index": 4368,
+        "seed": 4422380036466987457,
+        "trace": "2f5026f03c8ba7d4734afc9c6caa2630e16c148c85b52ed2ab76505ccba1eeb7",
+        "process": "6e6aa11069eea2649c605c766e4cd239c10015cf42e8e63e84f276d0f103b8ac",
+        "step": 119,
+        "floor": 12,
+        "scene": "act1/EVENT/EVENT_SCREEN/DELEGATED"
+      },
+      "indices": [
+        4368,
+        8077,
+        9789
+      ]
+    },
+    {
+      "label": [
+        "PERMANENT_CARD_GRID",
+        [
+          "occupied_smith_inventory_controls_not_exhaustively_checked"
+        ]
+      ],
+      "count": 3,
+      "example": {
+        "index": 886,
+        "seed": 8402859238642324683,
+        "trace": "ee99e072bedcd674cbce3f7d47780150ae807e9b5e8a5ed851cfb3efe3efc43f",
+        "process": "dfd7d8639816cde7c0b8c425020db0fbcc84be2861e8856eed7ae4338788e51c",
+        "step": 436,
+        "floor": 23,
+        "scene": "act2/REST/CARD_SELECT/PERMANENT_CARD_GRID"
+      },
+      "indices": [
+        886,
+        6585,
+        8049
+      ]
+    },
+    {
+      "label": [
+        "SETUP_HAND",
+        [
+          "hand_belt_effect_or_target_unverified"
+        ]
+      ],
+      "count": 3,
+      "example": {
+        "index": 5308,
+        "seed": 6369216181063080058,
+        "trace": "9786f4990290f3a35430320d3e89659763e857b250d5cffc8cecadc06030e479",
+        "process": "ed1e5aaaa2ee65e9a37cf527715d0e114aa561c24bb398a7ccfd660bcc4134f8",
+        "step": 312,
+        "floor": 21,
+        "scene": "act2/MONSTER/BATTLE/SETUP_HAND"
+      },
+      "indices": [
+        5308,
+        5900,
+        9479
+      ]
+    },
+    {
+      "label": [
+        "DELEGATED",
+        [
+          "unmapped_simulator_ids:81,82,83",
+          "unresolved_choice_boundary:FORETHOUGHT"
+        ]
+      ],
+      "count": 2,
+      "example": {
+        "index": 4249,
+        "seed": 1699441170942693253,
+        "trace": "4fddbd8d146dcde8cd274371fcb43922448e704db76cb75609a4551ff79b8b10",
+        "process": "e3ecc26871ce1f0aac332ac65697d51cb521f32fd01086f080920b4fab719ede",
+        "step": 158,
+        "floor": 6,
+        "scene": "act1/ELITE/BATTLE/DELEGATED"
+      },
+      "indices": [
+        4249,
+        9777
+      ]
+    },
+    {
+      "label": [
+        "BOSS_EMPTY_CAGE_GRID",
+        [
+          "other_inputs_not_independently_enumerated"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 2802,
+        "seed": 5874477756524879155,
+        "trace": "b8f3bb1942da2909f1b58ce40c6d3c651c93e14d68a0ce5357a9e52704240e25",
+        "process": "db63b122238fe6b9fc5595bd3d870c3432a6810e3545bec4ab3164c10ad198bb",
+        "step": 269,
+        "floor": 17,
+        "scene": "act1/BOSS_TREASURE/CARD_SELECT/BOSS_EMPTY_CAGE_GRID"
+      },
+      "indices": [
+        2802
+      ]
+    },
+    {
+      "label": [
+        "COMBAT_REWARD",
+        [
+          "inventory_or_claim_actions_unverified",
+          "native_reward_legal_oracle_partial",
+          "source_bound_simple_chest"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 4869,
+        "seed": 7741953745414280566,
+        "trace": "107c0f0f9670f53f0ba4cc89a4b353e1855af4d600905f2b3c14f6ba454abbe3",
+        "process": "e6e00e8478424c985e8db983b7e29bad84001d466c055b678539d883cdbad447",
+        "step": 114,
+        "floor": 9,
+        "scene": "act1/TREASURE/REWARDS/COMBAT_REWARD"
+      },
+      "indices": [
+        4869
+      ]
+    },
+    {
+      "label": [
+        "DELEGATED",
+        [
+          "gremlin_replaced_or_overflowed_rows"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 4990,
+        "seed": 8423225526316050944,
+        "trace": "0a5c1132e43dac2f97106f69ee32f36999c04370ffb465ac2abbba607b5846da",
+        "process": "cbf9efb62cfeade32077122b61ef9c729556adad9e08d7fcdff58c07ce933790",
+        "step": 336,
+        "floor": 23,
+        "scene": "act2/ELITE/BATTLE/DELEGATED"
+      },
+      "indices": [
+        4990
+      ]
+    },
+    {
+      "label": [
+        "DELEGATED",
+        [
+          "unmapped_simulator_ids:81,82,83,84,85,86,87",
+          "unresolved_choice_boundary:NIGHTMARE"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 7858,
+        "seed": 7648434331235785599,
+        "trace": "135d04b88073f1606f6b3b534dff11f39a9e87770e487ce7b751ae27bf5d81bb",
+        "process": "b742e1ce31f57b2ab1b645f20cf85aa8330f742db6d100678db1ab4972977096",
+        "step": 110,
+        "floor": 4,
+        "scene": "act1/MONSTER/BATTLE/DELEGATED"
+      },
+      "indices": [
+        7858
+      ]
+    },
+    {
+      "label": [
+        "LIQUID_MEMORIES_DISCARD",
+        [
+          "death_boundary_unknown"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 1504,
+        "seed": 8462074131283152562,
+        "trace": "6513a54783de2e424643d510e71a3c11a5d9bb245d2f45d0031e38cc2a054454",
+        "process": "3020f11d50c60b07a3b6b76177599bc5d7ae3d10b8efc005176abe3790186271",
+        "step": 18,
+        "floor": 2,
+        "scene": "act1/MONSTER/BATTLE/LIQUID_MEMORIES_DISCARD"
+      },
+      "indices": [
+        1504
+      ]
+    },
+    {
+      "label": [
+        "LIQUID_MEMORIES_DISCARD",
+        [
+          "death_boundary_unknown",
+          "remaining_grid_inventory_actions_unverified"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 9509,
+        "seed": 3031684867742802390,
+        "trace": "ba1d96bcef4be078fae5f3b9f74831ca4abc8e4a21d1908fc84737d2f48f7fbb",
+        "process": "beda44e874861204a746713fafd18c4996cd911d052b03214f93b37bdcc4796b",
+        "step": 12,
+        "floor": 1,
+        "scene": "act1/MONSTER/BATTLE/LIQUID_MEMORIES_DISCARD"
+      },
+      "indices": [
+        9509
+      ]
+    },
+    {
+      "label": [
+        "MATCH_COMPLETE",
+        [
+          "match_optional_inputs_unverified"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 6122,
+        "seed": 5964225334431875857,
+        "trace": "554886ca5ead7df0687b5ffe38587d8cffd472efbe2159be955005b972a5b0ed",
+        "process": "b72e96df48ad143cba8d8ce44202d63f8e8e83dff6a0a14a27277c31317411a7",
+        "step": 72,
+        "floor": 3,
+        "scene": "act1/EVENT/EVENT_SCREEN/MATCH_COMPLETE"
+      },
+      "indices": [
+        6122
+      ]
+    },
+    {
+      "label": [
+        "R7_COMBAT_SINGLE_HAND",
+        [
+          "death_boundary_unknown"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 9266,
+        "seed": 1500686080558368821,
+        "trace": "5000f19d1c795959391fa0e3e6d064b591695af0c2035bbbab04731f2623af82",
+        "process": "85bfb36087e4043ed0e72919d9bfbafd904ea65a4d55a45e0031628492177551",
+        "step": 66,
+        "floor": 3,
+        "scene": "act1/MONSTER/BATTLE/R7_COMBAT_SINGLE_HAND"
+      },
+      "indices": [
+        9266
+      ]
+    },
+    {
+      "label": [
+        "R7_SECRET_TECHNIQUE_GRID",
+        [
+          "death_boundary_unknown"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 8696,
+        "seed": 6505375264460800778,
+        "trace": "2a04539557aaf34acc8f86f3bc6e68a88c465b9abe6b703a2ce3bc23ba228a70",
+        "process": "397a1ea939b48e0bc4e0bf7dca9920f0a8931e294d54622ad86b227b692ac9e9",
+        "step": 106,
+        "floor": 5,
+        "scene": "act1/MONSTER/BATTLE/R7_SECRET_TECHNIQUE_GRID"
+      },
+      "indices": [
+        8696
+      ]
+    },
+    {
+      "label": [
+        "SERPENT_ACCEPTED_CONTINUE",
+        [
+          "serpent_optional_potions_unverified"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 6136,
+        "seed": 259096408930293153,
+        "trace": "b86237a9c5bf0eb2bd782cdf3a1877a90e24bc5dbdf04b189e908b237fba308d",
+        "process": "b52287431738e8e1a13177c938e4260ca3c056825a9fd07dbbe7fe5c29b8b2a5",
+        "step": 49,
+        "floor": 3,
+        "scene": "act1/EVENT/EVENT_SCREEN/SERPENT_ACCEPTED_CONTINUE"
+      },
+      "indices": [
+        6136
+      ]
+    },
+    {
+      "label": [
+        "SERPENT_LEAVE",
+        [
+          "serpent_optional_potions_unverified"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 1699,
+        "seed": 4082958140907307395,
+        "trace": "db2b0b5cff7d04228dd9435e5a0e5042dd4b46b4af2ec85f0e3fa8c62373471e",
+        "process": "6039629a6976ec1d50beddb0d40b9a28bff069edd7c42048a8d478b9759edfb8",
+        "step": 56,
+        "floor": 3,
+        "scene": "act1/EVENT/EVENT_SCREEN/SERPENT_LEAVE"
+      },
+      "indices": [
+        1699
+      ]
+    },
+    {
+      "label": [
+        "SHOP_BOTTLE_SKILL",
+        [
+          "shop_potions_relics_cancel_and_full_native_mask_unverified"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 1004,
+        "seed": 2537364976239134461,
+        "trace": "7dc1b618600e7cf63975c209c47c72508193cf4c2729d56e348cf392c40bc4b6",
+        "process": "2860876484717f1d5b76aa660a5af3d4d311c2c4899f42642dd52ab69b5852bd",
+        "step": 72,
+        "floor": 5,
+        "scene": "act1/SHOP/CARD_SELECT/SHOP_BOTTLE_SKILL"
+      },
+      "indices": [
+        1004
+      ]
+    },
+    {
+      "label": [
+        "SHOP_GRID",
+        [
+          "shop_potions_relics_cancel_and_full_native_mask_unverified"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 2859,
+        "seed": 3978508072285653748,
+        "trace": "aab577e716eb9903530f27b261f8873375a6da2c52240a584f355f79a37fe5f7",
+        "process": "e4012418d152ee6de99e5a9e98482fc717d4e29d7dbd4103423addac7a71f9f2",
+        "step": 44,
+        "floor": 4,
+        "scene": "act1/SHOP/CARD_SELECT/SHOP_GRID"
+      },
+      "indices": [
+        2859
+      ]
+    },
+    {
+      "label": [
+        "WHEEL_HEAL_PRIZE",
+        [
+          "wheel_potion_choices_unverified"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 7314,
+        "seed": 8123056046663965788,
+        "trace": "99a848add30183ee86efdef50d07e62227ef418067dfc6caad35d1dce4360af3",
+        "process": "4a518166bf2f4dfb804eaebb9fe78ff053aca3daeb2cfb06c56c1f9d34be702e",
+        "step": 19,
+        "floor": 2,
+        "scene": "act1/EVENT/EVENT_SCREEN/WHEEL_HEAL_PRIZE"
+      },
+      "indices": [
+        7314
+      ]
+    }
+  ],
+  "first_semantic": [
+    {
+      "label": [
+        "DELEGATED",
+        [
+          "held_card_potion_queue"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 4985,
+        "seed": 8216956446853847801,
+        "trace": "98e4a27e969805d9a8975926e8f0cd398610f05840d9f95f30da2bf6aff04ee0",
+        "process": "46fb9c140b2e0633a8e6098efbf397bfbc8545a5be98c090fdfd74bcb1edc8fc",
+        "step": 47,
+        "floor": 7
+      },
+      "indices": [
+        4985
+      ]
+    },
+    {
+      "label": [
+        "DELEGATED",
+        [
+          "held_potion_effect_binding"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 5562,
+        "seed": 609500920663812998,
+        "trace": "2554fb4cb79fd4dd9d01f6f12a99679e25731bfa5807c4e38668a5ead6a808fd",
+        "process": "f2d50e1db64554353dbbc079131cc87afba37476cee2b92d2d73fcc4c3579c78",
+        "step": 169,
+        "floor": 5
+      },
+      "indices": [
+        5562
+      ]
+    }
+  ],
+  "hard_stops": [
+    {
+      "label": [
+        "unsupported",
+        "DELEGATED",
+        [
+          "death_boundary_unknown"
+        ]
+      ],
+      "count": 82,
+      "example": {
+        "index": 566,
+        "seed": 4702356537067780413,
+        "trace": "fc5a06cd0974c488f2ec1ab3bbe143907e57493773aa36dce7d86ef74e1fc215",
+        "process": "c946c54aae9c8d6eff8d1d9730c6b3b5c723b012f3b6eefd24e477c4226014d9",
+        "step": 303,
+        "floor": 16
+      },
+      "indices": [
+        566,
+        759,
+        939,
+        1008,
+        1034,
+        1047,
+        1054,
+        1114,
+        1165,
+        1187,
+        1194,
+        1301,
+        1581,
+        1826,
+        2076,
+        2261,
+        2267,
+        2484,
+        2601,
+        2651,
+        2687,
+        2949,
+        3086,
+        3176,
+        3311,
+        3401,
+        3555,
+        3736,
+        3962,
+        4010,
+        4066,
+        4089,
+        4210,
+        4568,
+        4704,
+        4741,
+        4759,
+        4939,
+        5103,
+        5442,
+        5524,
+        5577,
+        5608,
+        5691,
+        5798,
+        5809,
+        5886,
+        5889,
+        5945,
+        6058,
+        6115,
+        6226,
+        6361,
+        6362,
+        6382,
+        6545,
+        6743,
+        6830,
+        7156,
+        7306,
+        7723,
+        7749,
+        8011,
+        8100,
+        8105,
+        8112,
+        8313,
+        8810,
+        8846,
+        8853,
+        9059,
+        9065,
+        9091,
+        9103,
+        9111,
+        9269,
+        9300,
+        9420,
+        9485,
+        9822,
+        9937,
+        9962
+      ]
+    },
+    {
+      "label": [
+        "unsupported",
+        "REWARD_UNVERIFIED",
+        [
+          "reward_page_semantics_unverified"
+        ]
+      ],
+      "count": 65,
+      "example": {
+        "index": 493,
+        "seed": 6970783215755153654,
+        "trace": "ab8d29eac274aa681d5ebafcabfd6586e7a80abb4248dbe952139dd3dbdae52d",
+        "process": "4758ec7d05ccc392bcd51902a96e5ec4dccb9cc52567ac1ac5f875ee2d342e5f",
+        "step": 160,
+        "floor": 11
+      },
+      "indices": [
+        493,
+        804,
+        1026,
+        1096,
+        1251,
+        1750,
+        1998,
+        2285,
+        2499,
+        2505,
+        2571,
+        2618,
+        2744,
+        2831,
+        2975,
+        3245,
+        3252,
+        3515,
+        3588,
+        3779,
+        3792,
+        3916,
+        3934,
+        4025,
+        4100,
+        4151,
+        4207,
+        4236,
+        4372,
+        4767,
+        4785,
+        4925,
+        5192,
+        5522,
+        5619,
+        5810,
+        5887,
+        5965,
+        5976,
+        5980,
+        6102,
+        6170,
+        6199,
+        6243,
+        6546,
+        6638,
+        6682,
+        6709,
+        7039,
+        7054,
+        7462,
+        8003,
+        8274,
+        8335,
+        8513,
+        8670,
+        8895,
+        9102,
+        9163,
+        9260,
+        9438,
+        9449,
+        9734,
+        9901,
+        9963
+      ]
+    },
+    {
+      "label": [
+        "unsupported",
+        "GRID_UNVERIFIED",
+        [
+          "permanent_grid_task_origin_or_occurrence_binding_unverified"
+        ]
+      ],
+      "count": 33,
+      "example": {
+        "index": 1052,
+        "seed": 6455312402876757230,
+        "trace": "bcec2ed7866b763754585daf17c94885a2f5709aeab2a364eaeafcef2b97bfb2",
+        "process": "5bda6ce366005f8d8bd8d09c5c54da8cd4cd63065058b1fbd2de1b92be1508a6",
+        "step": 601,
+        "floor": 30
+      },
+      "indices": [
+        1052,
+        1178,
+        2069,
+        2166,
+        2353,
+        2741,
+        3064,
+        3080,
+        3335,
+        3441,
+        3637,
+        4303,
+        4425,
+        4556,
+        4760,
+        4806,
+        4865,
+        4900,
+        5030,
+        5199,
+        5500,
+        5536,
+        5604,
+        5754,
+        6303,
+        6742,
+        6831,
+        6997,
+        7408,
+        8288,
+        9005,
+        9627,
+        9980
+      ]
+    },
+    {
+      "label": [
+        "unsupported",
+        "EVENT_RESULT_UNVERIFIED",
+        [
+          "event_outcome_page_unverified"
+        ]
+      ],
+      "count": 12,
+      "example": {
+        "index": 3494,
+        "seed": 8745881114411912710,
+        "trace": "15eda745ac2bfef8f2b9d94ad254ef559ccdcfb24e16c015020400f706c0b8b4",
+        "process": "f9cfed15fa65bc40a40223b207e376839157b1f5580b148259d1a0e8a2d19ede",
+        "step": 57,
+        "floor": 5
+      },
+      "indices": [
+        3494,
+        3839,
+        4586,
+        5386,
+        5628,
+        5715,
+        7264,
+        7900,
+        8148,
+        8229,
+        8440,
+        9106
+      ]
+    },
+    {
+      "label": [
+        "unsupported",
+        "SETUP_HAND",
+        [
+          "death_boundary_unknown",
+          "setup_optional_controls_outside_observed_scope"
+        ]
+      ],
+      "count": 8,
+      "example": {
+        "index": 738,
+        "seed": 7246793647518116,
+        "trace": "5ed7c0541656ed779648bb390bc59d01c2b82c3bccebb38499809f7f564a4357",
+        "process": "f8081cd677d3f18bcbf9e9b34e8e9c6300dee3949fbe17ca30d3dcce9f737cbd",
+        "step": 165,
+        "floor": 11
+      },
+      "indices": [
+        738,
+        1552,
+        2207,
+        4656,
+        6500,
+        7767,
+        8720,
+        9152
+      ]
+    },
+    {
+      "label": [
+        "unsupported",
+        "DELEGATED",
+        [
+          "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92",
+          "unresolved_choice_boundary:Env.matchSeen.public_grid"
+        ]
+      ],
+      "count": 3,
+      "example": {
+        "index": 4368,
+        "seed": 4422380036466987457,
+        "trace": "2f5026f03c8ba7d4734afc9c6caa2630e16c148c85b52ed2ab76505ccba1eeb7",
+        "process": "6e6aa11069eea2649c605c766e4cd239c10015cf42e8e63e84f276d0f103b8ac",
+        "step": 120,
+        "floor": 12
+      },
+      "indices": [
+        4368,
+        8077,
+        9789
+      ]
+    },
+    {
+      "label": [
+        "unsupported",
+        "DELEGATED",
+        [
+          "gremlin_replaced_or_overflowed_rows"
+        ]
+      ],
+      "count": 2,
+      "example": {
+        "index": 4990,
+        "seed": 8423225526316050944,
+        "trace": "0a5c1132e43dac2f97106f69ee32f36999c04370ffb465ac2abbba607b5846da",
+        "process": "cbf9efb62cfeade32077122b61ef9c729556adad9e08d7fcdff58c07ce933790",
+        "step": 336,
+        "floor": 23
+      },
+      "indices": [
+        4990,
+        7809
+      ]
+    },
+    {
+      "label": [
+        "unsupported",
+        "DELEGATED",
+        [
+          "unmapped_simulator_ids:81,82,83",
+          "unresolved_choice_boundary:FORETHOUGHT"
+        ]
+      ],
+      "count": 2,
+      "example": {
+        "index": 4249,
+        "seed": 1699441170942693253,
+        "trace": "4fddbd8d146dcde8cd274371fcb43922448e704db76cb75609a4551ff79b8b10",
+        "process": "e3ecc26871ce1f0aac332ac65697d51cb521f32fd01086f080920b4fab719ede",
+        "step": 158,
+        "floor": 6
+      },
+      "indices": [
+        4249,
+        9777
+      ]
+    },
+    {
+      "label": [
+        "unsupported",
+        "DELEGATED",
+        [
+          "unmapped_simulator_ids:81,82,83,84,85,86,87",
+          "unresolved_choice_boundary:NIGHTMARE"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 7858,
+        "seed": 7648434331235785599,
+        "trace": "135d04b88073f1606f6b3b534dff11f39a9e87770e487ce7b751ae27bf5d81bb",
+        "process": "b742e1ce31f57b2ab1b645f20cf85aa8330f742db6d100678db1ab4972977096",
+        "step": 110,
+        "floor": 4
+      },
+      "indices": [
+        7858
+      ]
+    },
+    {
+      "label": [
+        "unsupported",
+        "LIQUID_MEMORIES_DISCARD",
+        [
+          "death_boundary_unknown"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 1504,
+        "seed": 8462074131283152562,
+        "trace": "6513a54783de2e424643d510e71a3c11a5d9bb245d2f45d0031e38cc2a054454",
+        "process": "3020f11d50c60b07a3b6b76177599bc5d7ae3d10b8efc005176abe3790186271",
+        "step": 18,
+        "floor": 2
+      },
+      "indices": [
+        1504
+      ]
+    },
+    {
+      "label": [
+        "unsupported",
+        "LIQUID_MEMORIES_DISCARD",
+        [
+          "death_boundary_unknown",
+          "remaining_grid_inventory_actions_unverified"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 9509,
+        "seed": 3031684867742802390,
+        "trace": "ba1d96bcef4be078fae5f3b9f74831ca4abc8e4a21d1908fc84737d2f48f7fbb",
+        "process": "beda44e874861204a746713fafd18c4996cd911d052b03214f93b37bdcc4796b",
+        "step": 12,
+        "floor": 1
+      },
+      "indices": [
+        9509
+      ]
+    },
+    {
+      "label": [
+        "unsupported",
+        "R7_COMBAT_SINGLE_HAND",
+        [
+          "death_boundary_unknown"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 9266,
+        "seed": 1500686080558368821,
+        "trace": "5000f19d1c795959391fa0e3e6d064b591695af0c2035bbbab04731f2623af82",
+        "process": "85bfb36087e4043ed0e72919d9bfbafd904ea65a4d55a45e0031628492177551",
+        "step": 66,
+        "floor": 3
+      },
+      "indices": [
+        9266
+      ]
+    },
+    {
+      "label": [
+        "unsupported",
+        "R7_SECRET_TECHNIQUE_GRID",
+        [
+          "death_boundary_unknown"
+        ]
+      ],
+      "count": 1,
+      "example": {
+        "index": 8696,
+        "seed": 6505375264460800778,
+        "trace": "2a04539557aaf34acc8f86f3bc6e68a88c465b9abe6b703a2ce3bc23ba228a70",
+        "process": "397a1ea939b48e0bc4e0bf7dca9920f0a8931e294d54622ad86b227b692ac9e9",
+        "step": 106,
+        "floor": 5
+      },
+      "indices": [
+        8696
+      ]
+    }
+  ],
+  "determinism_mismatches": [],
+  "complete_source_result": "b2cfa4158e2fa0f0259f7af183caddd800f305fe07aef7e004dcbc99cdfffa9d"
+}

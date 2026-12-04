@@ -1,0 +1,3733 @@
+{
+  "status": "settled",
+  "rows": [
+    {
+      "command": "play 4",
+      "rights": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "a46e0e54-93f4-4e04-b9f0-56a667b74b04",
+            "Setup",
+            0,
+            1,
+            false
+          ],
+          [
+            "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "Survivor",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ec4a5c0b-f75d-4fb9-b034-c0cf94e91139",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "92ec4358-ca84-43b8-91a1-2659af0f0486",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "01acb0fd-c9fa-4f29-bfd3-59996ae40530",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "65cb8723-30ce-4406-b3e8-b229ff7ea06e",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a1ebb731-1ff5-41cf-9d9c-bf2eefba6191",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "aa70242b-7f62-4bbc-96a4-5fb2c1e536ff",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e3bae4d4-daa4-4ce9-baa0-6d31035968b1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f74bb27d-6f9e-4a3c-af96-30fa831d39ac",
+            "Masterful Stab",
+            0,
+            7,
+            false
+          ],
+          [
+            "8b86eeb4-e953-4be9-9006-cc8218d2f351",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [],
+        "exhaust": [
+          [
+            "3b617d90-4a24-4125-8684-62dfb6dd6ca1",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "6627f1b5-c334-473a-a31a-dd2ddc5a11a7",
+            "Slimed",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {
+          "Vulnerable": 1
+        },
+        "ui": "NONE",
+        "turn": 6,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_M",
+            "hp": 5,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": []
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 28,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 12,
+          "half_dead": false,
+          "move_adjusted_damage": 12,
+          "max_hp": 34,
+          "intent": "ATTACK",
+          "move_id": 2,
+          "name": "Acid Slime (M)",
+          "current_hp": 5,
+          "block": 0,
+          "id": "AcidSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 20,
+        "block": 0,
+        "max_hp": 72,
+        "powers": [
+          {
+            "amount": 1,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 3
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 20,
+      "gold": 116
+    },
+    {
+      "command": "choose 0",
+      "rights": [
+        "choose",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Survivor",
+            "id": "Survivor",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "Survivor",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ec4a5c0b-f75d-4fb9-b034-c0cf94e91139",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "92ec4358-ca84-43b8-91a1-2659af0f0486",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "01acb0fd-c9fa-4f29-bfd3-59996ae40530",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "65cb8723-30ce-4406-b3e8-b229ff7ea06e",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a1ebb731-1ff5-41cf-9d9c-bf2eefba6191",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "aa70242b-7f62-4bbc-96a4-5fb2c1e536ff",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e3bae4d4-daa4-4ce9-baa0-6d31035968b1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f74bb27d-6f9e-4a3c-af96-30fa831d39ac",
+            "Masterful Stab",
+            0,
+            7,
+            false
+          ],
+          [
+            "8b86eeb4-e953-4be9-9006-cc8218d2f351",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [],
+        "exhaust": [
+          [
+            "3b617d90-4a24-4125-8684-62dfb6dd6ca1",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "6627f1b5-c334-473a-a31a-dd2ddc5a11a7",
+            "Slimed",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {
+          "Vulnerable": 1
+        },
+        "ui": "HAND_SELECT",
+        "turn": 6,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_M",
+            "hp": 5,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 28,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 12,
+          "half_dead": false,
+          "move_adjusted_damage": 12,
+          "max_hp": 34,
+          "intent": "ATTACK",
+          "move_id": 2,
+          "name": "Acid Slime (M)",
+          "current_hp": 5,
+          "block": 0,
+          "id": "AcidSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 20,
+        "block": 0,
+        "max_hp": 72,
+        "powers": [
+          {
+            "amount": 1,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 20,
+      "gold": 116
+    },
+    {
+      "command": "undo",
+      "rights": [
+        "confirm",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Survivor",
+            "id": "Survivor",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "Survivor",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ec4a5c0b-f75d-4fb9-b034-c0cf94e91139",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "92ec4358-ca84-43b8-91a1-2659af0f0486",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "01acb0fd-c9fa-4f29-bfd3-59996ae40530",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "65cb8723-30ce-4406-b3e8-b229ff7ea06e",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a1ebb731-1ff5-41cf-9d9c-bf2eefba6191",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "aa70242b-7f62-4bbc-96a4-5fb2c1e536ff",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e3bae4d4-daa4-4ce9-baa0-6d31035968b1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f74bb27d-6f9e-4a3c-af96-30fa831d39ac",
+            "Masterful Stab",
+            0,
+            7,
+            false
+          ],
+          [
+            "8b86eeb4-e953-4be9-9006-cc8218d2f351",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [],
+        "exhaust": [
+          [
+            "3b617d90-4a24-4125-8684-62dfb6dd6ca1",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "6627f1b5-c334-473a-a31a-dd2ddc5a11a7",
+            "Slimed",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [
+          [
+            "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "powers": {
+          "Vulnerable": 1
+        },
+        "ui": "HAND_SELECT",
+        "turn": 6,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_M",
+            "hp": 5,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 28,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 12,
+          "half_dead": false,
+          "move_adjusted_damage": 12,
+          "max_hp": 34,
+          "intent": "ATTACK",
+          "move_id": 2,
+          "name": "Acid Slime (M)",
+          "current_hp": 5,
+          "block": 0,
+          "id": "AcidSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 20,
+        "block": 0,
+        "max_hp": 72,
+        "powers": [
+          {
+            "amount": 1,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 20,
+      "gold": 116
+    },
+    {
+      "command": "choose 0",
+      "rights": [
+        "choose",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Survivor",
+            "id": "Survivor",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ec4a5c0b-f75d-4fb9-b034-c0cf94e91139",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "92ec4358-ca84-43b8-91a1-2659af0f0486",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "01acb0fd-c9fa-4f29-bfd3-59996ae40530",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "65cb8723-30ce-4406-b3e8-b229ff7ea06e",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a1ebb731-1ff5-41cf-9d9c-bf2eefba6191",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "aa70242b-7f62-4bbc-96a4-5fb2c1e536ff",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e3bae4d4-daa4-4ce9-baa0-6d31035968b1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f74bb27d-6f9e-4a3c-af96-30fa831d39ac",
+            "Masterful Stab",
+            0,
+            7,
+            false
+          ],
+          [
+            "8b86eeb4-e953-4be9-9006-cc8218d2f351",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [],
+        "exhaust": [
+          [
+            "3b617d90-4a24-4125-8684-62dfb6dd6ca1",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "6627f1b5-c334-473a-a31a-dd2ddc5a11a7",
+            "Slimed",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {
+          "Vulnerable": 1
+        },
+        "ui": "HAND_SELECT",
+        "turn": 6,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_M",
+            "hp": 5,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 28,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 12,
+          "half_dead": false,
+          "move_adjusted_damage": 12,
+          "max_hp": 34,
+          "intent": "ATTACK",
+          "move_id": 2,
+          "name": "Acid Slime (M)",
+          "current_hp": 5,
+          "block": 0,
+          "id": "AcidSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 20,
+        "block": 0,
+        "max_hp": 72,
+        "powers": [
+          {
+            "amount": 1,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 20,
+      "gold": 116
+    },
+    {
+      "command": "undo",
+      "rights": [
+        "confirm",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Survivor",
+            "id": "Survivor",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ec4a5c0b-f75d-4fb9-b034-c0cf94e91139",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "92ec4358-ca84-43b8-91a1-2659af0f0486",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "01acb0fd-c9fa-4f29-bfd3-59996ae40530",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "65cb8723-30ce-4406-b3e8-b229ff7ea06e",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a1ebb731-1ff5-41cf-9d9c-bf2eefba6191",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "aa70242b-7f62-4bbc-96a4-5fb2c1e536ff",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e3bae4d4-daa4-4ce9-baa0-6d31035968b1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f74bb27d-6f9e-4a3c-af96-30fa831d39ac",
+            "Masterful Stab",
+            0,
+            7,
+            false
+          ],
+          [
+            "8b86eeb4-e953-4be9-9006-cc8218d2f351",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [],
+        "exhaust": [
+          [
+            "3b617d90-4a24-4125-8684-62dfb6dd6ca1",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "6627f1b5-c334-473a-a31a-dd2ddc5a11a7",
+            "Slimed",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [
+          [
+            "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "powers": {
+          "Vulnerable": 1
+        },
+        "ui": "HAND_SELECT",
+        "turn": 6,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_M",
+            "hp": 5,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 28,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 12,
+          "half_dead": false,
+          "move_adjusted_damage": 12,
+          "max_hp": 34,
+          "intent": "ATTACK",
+          "move_id": 2,
+          "name": "Acid Slime (M)",
+          "current_hp": 5,
+          "block": 0,
+          "id": "AcidSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 20,
+        "block": 0,
+        "max_hp": 72,
+        "powers": [
+          {
+            "amount": 1,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 20,
+      "gold": 116
+    },
+    {
+      "command": "choose 0",
+      "rights": [
+        "choose",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Survivor",
+            "id": "Survivor",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ec4a5c0b-f75d-4fb9-b034-c0cf94e91139",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "92ec4358-ca84-43b8-91a1-2659af0f0486",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "01acb0fd-c9fa-4f29-bfd3-59996ae40530",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "65cb8723-30ce-4406-b3e8-b229ff7ea06e",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a1ebb731-1ff5-41cf-9d9c-bf2eefba6191",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "aa70242b-7f62-4bbc-96a4-5fb2c1e536ff",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e3bae4d4-daa4-4ce9-baa0-6d31035968b1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f74bb27d-6f9e-4a3c-af96-30fa831d39ac",
+            "Masterful Stab",
+            0,
+            7,
+            false
+          ],
+          [
+            "8b86eeb4-e953-4be9-9006-cc8218d2f351",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [],
+        "exhaust": [
+          [
+            "3b617d90-4a24-4125-8684-62dfb6dd6ca1",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "6627f1b5-c334-473a-a31a-dd2ddc5a11a7",
+            "Slimed",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {
+          "Vulnerable": 1
+        },
+        "ui": "HAND_SELECT",
+        "turn": 6,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_M",
+            "hp": 5,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 28,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 12,
+          "half_dead": false,
+          "move_adjusted_damage": 12,
+          "max_hp": 34,
+          "intent": "ATTACK",
+          "move_id": 2,
+          "name": "Acid Slime (M)",
+          "current_hp": 5,
+          "block": 0,
+          "id": "AcidSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 20,
+        "block": 0,
+        "max_hp": 72,
+        "powers": [
+          {
+            "amount": 1,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 20,
+      "gold": 116
+    },
+    {
+      "command": "undo",
+      "rights": [
+        "confirm",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Survivor",
+            "id": "Survivor",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ec4a5c0b-f75d-4fb9-b034-c0cf94e91139",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "92ec4358-ca84-43b8-91a1-2659af0f0486",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "01acb0fd-c9fa-4f29-bfd3-59996ae40530",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "65cb8723-30ce-4406-b3e8-b229ff7ea06e",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a1ebb731-1ff5-41cf-9d9c-bf2eefba6191",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "aa70242b-7f62-4bbc-96a4-5fb2c1e536ff",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e3bae4d4-daa4-4ce9-baa0-6d31035968b1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f74bb27d-6f9e-4a3c-af96-30fa831d39ac",
+            "Masterful Stab",
+            0,
+            7,
+            false
+          ],
+          [
+            "8b86eeb4-e953-4be9-9006-cc8218d2f351",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [],
+        "exhaust": [
+          [
+            "3b617d90-4a24-4125-8684-62dfb6dd6ca1",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "6627f1b5-c334-473a-a31a-dd2ddc5a11a7",
+            "Slimed",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [
+          [
+            "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "powers": {
+          "Vulnerable": 1
+        },
+        "ui": "HAND_SELECT",
+        "turn": 6,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_M",
+            "hp": 5,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 28,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 12,
+          "half_dead": false,
+          "move_adjusted_damage": 12,
+          "max_hp": 34,
+          "intent": "ATTACK",
+          "move_id": 2,
+          "name": "Acid Slime (M)",
+          "current_hp": 5,
+          "block": 0,
+          "id": "AcidSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 20,
+        "block": 0,
+        "max_hp": 72,
+        "powers": [
+          {
+            "amount": 1,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 20,
+      "gold": 116
+    },
+    {
+      "command": "choose 0",
+      "rights": [
+        "choose",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Survivor",
+            "id": "Survivor",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ec4a5c0b-f75d-4fb9-b034-c0cf94e91139",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "92ec4358-ca84-43b8-91a1-2659af0f0486",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "01acb0fd-c9fa-4f29-bfd3-59996ae40530",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "65cb8723-30ce-4406-b3e8-b229ff7ea06e",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a1ebb731-1ff5-41cf-9d9c-bf2eefba6191",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "aa70242b-7f62-4bbc-96a4-5fb2c1e536ff",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e3bae4d4-daa4-4ce9-baa0-6d31035968b1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f74bb27d-6f9e-4a3c-af96-30fa831d39ac",
+            "Masterful Stab",
+            0,
+            7,
+            false
+          ],
+          [
+            "8b86eeb4-e953-4be9-9006-cc8218d2f351",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [],
+        "exhaust": [
+          [
+            "3b617d90-4a24-4125-8684-62dfb6dd6ca1",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "6627f1b5-c334-473a-a31a-dd2ddc5a11a7",
+            "Slimed",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {
+          "Vulnerable": 1
+        },
+        "ui": "HAND_SELECT",
+        "turn": 6,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_M",
+            "hp": 5,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 28,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 12,
+          "half_dead": false,
+          "move_adjusted_damage": 12,
+          "max_hp": 34,
+          "intent": "ATTACK",
+          "move_id": 2,
+          "name": "Acid Slime (M)",
+          "current_hp": 5,
+          "block": 0,
+          "id": "AcidSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 20,
+        "block": 0,
+        "max_hp": 72,
+        "powers": [
+          {
+            "amount": 1,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 20,
+      "gold": 116
+    },
+    {
+      "command": "undo",
+      "rights": [
+        "confirm",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Survivor",
+            "id": "Survivor",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ec4a5c0b-f75d-4fb9-b034-c0cf94e91139",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "92ec4358-ca84-43b8-91a1-2659af0f0486",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "01acb0fd-c9fa-4f29-bfd3-59996ae40530",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "65cb8723-30ce-4406-b3e8-b229ff7ea06e",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a1ebb731-1ff5-41cf-9d9c-bf2eefba6191",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "aa70242b-7f62-4bbc-96a4-5fb2c1e536ff",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e3bae4d4-daa4-4ce9-baa0-6d31035968b1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f74bb27d-6f9e-4a3c-af96-30fa831d39ac",
+            "Masterful Stab",
+            0,
+            7,
+            false
+          ],
+          [
+            "8b86eeb4-e953-4be9-9006-cc8218d2f351",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [],
+        "exhaust": [
+          [
+            "3b617d90-4a24-4125-8684-62dfb6dd6ca1",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "6627f1b5-c334-473a-a31a-dd2ddc5a11a7",
+            "Slimed",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [
+          [
+            "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "Survivor",
+            0,
+            1,
+            false
+          ]
+        ],
+        "powers": {
+          "Vulnerable": 1
+        },
+        "ui": "HAND_SELECT",
+        "turn": 6,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_M",
+            "hp": 5,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 28,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 12,
+          "half_dead": false,
+          "move_adjusted_damage": 12,
+          "max_hp": 34,
+          "intent": "ATTACK",
+          "move_id": 2,
+          "name": "Acid Slime (M)",
+          "current_hp": 5,
+          "block": 0,
+          "id": "AcidSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 20,
+        "block": 0,
+        "max_hp": 72,
+        "powers": [
+          {
+            "amount": 1,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 20,
+      "gold": 116
+    },
+    {
+      "command": "choose 0",
+      "rights": [
+        "choose",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Survivor",
+            "id": "Survivor",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "Survivor",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ec4a5c0b-f75d-4fb9-b034-c0cf94e91139",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "92ec4358-ca84-43b8-91a1-2659af0f0486",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "01acb0fd-c9fa-4f29-bfd3-59996ae40530",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "65cb8723-30ce-4406-b3e8-b229ff7ea06e",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a1ebb731-1ff5-41cf-9d9c-bf2eefba6191",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "aa70242b-7f62-4bbc-96a4-5fb2c1e536ff",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e3bae4d4-daa4-4ce9-baa0-6d31035968b1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f74bb27d-6f9e-4a3c-af96-30fa831d39ac",
+            "Masterful Stab",
+            0,
+            7,
+            false
+          ],
+          [
+            "8b86eeb4-e953-4be9-9006-cc8218d2f351",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [],
+        "exhaust": [
+          [
+            "3b617d90-4a24-4125-8684-62dfb6dd6ca1",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "6627f1b5-c334-473a-a31a-dd2ddc5a11a7",
+            "Slimed",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {
+          "Vulnerable": 1
+        },
+        "ui": "HAND_SELECT",
+        "turn": 6,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_M",
+            "hp": 5,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 28,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 12,
+          "half_dead": false,
+          "move_adjusted_damage": 12,
+          "max_hp": 34,
+          "intent": "ATTACK",
+          "move_id": 2,
+          "name": "Acid Slime (M)",
+          "current_hp": 5,
+          "block": 0,
+          "id": "AcidSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 20,
+        "block": 0,
+        "max_hp": 72,
+        "powers": [
+          {
+            "amount": 1,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 20,
+      "gold": 116
+    },
+    {
+      "command": "replace 0",
+      "rights": [
+        "confirm",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Survivor",
+            "id": "Survivor",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "Survivor",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ec4a5c0b-f75d-4fb9-b034-c0cf94e91139",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "92ec4358-ca84-43b8-91a1-2659af0f0486",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "01acb0fd-c9fa-4f29-bfd3-59996ae40530",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "65cb8723-30ce-4406-b3e8-b229ff7ea06e",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a1ebb731-1ff5-41cf-9d9c-bf2eefba6191",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "aa70242b-7f62-4bbc-96a4-5fb2c1e536ff",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e3bae4d4-daa4-4ce9-baa0-6d31035968b1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f74bb27d-6f9e-4a3c-af96-30fa831d39ac",
+            "Masterful Stab",
+            0,
+            7,
+            false
+          ],
+          [
+            "8b86eeb4-e953-4be9-9006-cc8218d2f351",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [],
+        "exhaust": [
+          [
+            "3b617d90-4a24-4125-8684-62dfb6dd6ca1",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "6627f1b5-c334-473a-a31a-dd2ddc5a11a7",
+            "Slimed",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [
+          [
+            "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "powers": {
+          "Vulnerable": 1
+        },
+        "ui": "HAND_SELECT",
+        "turn": 6,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_M",
+            "hp": 5,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 28,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 12,
+          "half_dead": false,
+          "move_adjusted_damage": 12,
+          "max_hp": 34,
+          "intent": "ATTACK",
+          "move_id": 2,
+          "name": "Acid Slime (M)",
+          "current_hp": 5,
+          "block": 0,
+          "id": "AcidSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 20,
+        "block": 0,
+        "max_hp": 72,
+        "powers": [
+          {
+            "amount": 1,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 20,
+      "gold": 116
+    },
+    {
+      "command": "confirm",
+      "rights": [
+        "confirm",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Survivor",
+            "id": "Survivor",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ec4a5c0b-f75d-4fb9-b034-c0cf94e91139",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "92ec4358-ca84-43b8-91a1-2659af0f0486",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "01acb0fd-c9fa-4f29-bfd3-59996ae40530",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "65cb8723-30ce-4406-b3e8-b229ff7ea06e",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a1ebb731-1ff5-41cf-9d9c-bf2eefba6191",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "aa70242b-7f62-4bbc-96a4-5fb2c1e536ff",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e3bae4d4-daa4-4ce9-baa0-6d31035968b1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f74bb27d-6f9e-4a3c-af96-30fa831d39ac",
+            "Masterful Stab",
+            0,
+            7,
+            false
+          ],
+          [
+            "8b86eeb4-e953-4be9-9006-cc8218d2f351",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [],
+        "exhaust": [
+          [
+            "3b617d90-4a24-4125-8684-62dfb6dd6ca1",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "6627f1b5-c334-473a-a31a-dd2ddc5a11a7",
+            "Slimed",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [
+          [
+            "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "powers": {
+          "Vulnerable": 1
+        },
+        "ui": "HAND_SELECT",
+        "turn": 6,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_M",
+            "hp": 5,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 28,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 12,
+          "half_dead": false,
+          "move_adjusted_damage": 12,
+          "max_hp": 34,
+          "intent": "ATTACK",
+          "move_id": 2,
+          "name": "Acid Slime (M)",
+          "current_hp": 5,
+          "block": 0,
+          "id": "AcidSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 20,
+        "block": 0,
+        "max_hp": 72,
+        "powers": [
+          {
+            "amount": 1,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 20,
+      "gold": 116
+    },
+    {
+      "command": "stop",
+      "rights": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "ecf0ec5f-fd7b-4100-b120-73fef230899a",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e6526ab5-6a1e-4b01-bb6c-d869ad8871be",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "61ed06c8-4614-4ce0-9e65-9b9970e36016",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ec4a5c0b-f75d-4fb9-b034-c0cf94e91139",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "92ec4358-ca84-43b8-91a1-2659af0f0486",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "01acb0fd-c9fa-4f29-bfd3-59996ae40530",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "65cb8723-30ce-4406-b3e8-b229ff7ea06e",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a1ebb731-1ff5-41cf-9d9c-bf2eefba6191",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "aa70242b-7f62-4bbc-96a4-5fb2c1e536ff",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e3bae4d4-daa4-4ce9-baa0-6d31035968b1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f74bb27d-6f9e-4a3c-af96-30fa831d39ac",
+            "Masterful Stab",
+            0,
+            7,
+            false
+          ],
+          [
+            "8b86eeb4-e953-4be9-9006-cc8218d2f351",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "Defend_G",
+            0,
+            1,
+            true
+          ]
+        ],
+        "discard": [
+          [
+            "a46e0e54-93f4-4e04-b9f0-56a667b74b04",
+            "Setup",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "3b617d90-4a24-4125-8684-62dfb6dd6ca1",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "6627f1b5-c334-473a-a31a-dd2ddc5a11a7",
+            "Slimed",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [
+          [
+            "cf433872-5af6-4b9f-b6a3-0eae58885717",
+            "Defend_G",
+            0,
+            1,
+            true
+          ]
+        ],
+        "powers": {
+          "Vulnerable": 1
+        },
+        "ui": "NONE",
+        "turn": 6,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_M",
+            "hp": 5,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": []
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 28,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 12,
+          "half_dead": false,
+          "move_adjusted_damage": 12,
+          "max_hp": 34,
+          "intent": "ATTACK",
+          "move_id": 2,
+          "name": "Acid Slime (M)",
+          "current_hp": 5,
+          "block": 0,
+          "id": "AcidSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 20,
+        "block": 0,
+        "max_hp": 72,
+        "powers": [
+          {
+            "amount": 1,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 20,
+      "gold": 116
+    }
+  ],
+  "seed": 7906009416043645843,
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "fixture_sources": {
+    "CurlRoom.java": "5052f75efaeb59fe112f93be9fc8c18532e5377473ef8082eeeb0a53494cceae",
+    "FixtureHand.java": "7d266b7af841020cf94e604af841736626dfaa571f87cc9068c64d1a42b4534e",
+    "PriorCasualty.java": "cbbc307c54e1accab198adbed1593e5eeddea433aa83526f3f8109b0f91ec4e7",
+    "PickerClick.java": "7aa340244e7893b1d700a159d04ff54c9437f8446a80025ba69df77e5a238e4c"
+  },
+  "cfg": {
+    "index": 1552,
+    "seed": 7906009416043645843,
+    "floor": 4,
+    "actors": [
+      {
+        "id": "FUNGI_BEAST",
+        "hp": 0,
+        "max": 28,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": false,
+        "powers": {
+          "SPORE_CLOUD": 2,
+          "STRENGTH": 5
+        }
+      },
+      {
+        "id": "ACID_SLIME_M",
+        "hp": 5,
+        "max": 34,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {}
+      }
+    ],
+    "stats": [
+      20.0,
+      72.0,
+      116.0
+    ],
+    "held": [
+      [
+        "Ring of the Snake",
+        -1.0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "piles": [
+      [
+        [
+          "Defend_G",
+          9,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          6,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          8,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Setup",
+          14,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Survivor",
+          11,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      [],
+      [
+        [
+          "Defend_G",
+          10,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          7,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          2,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Neutralize",
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          4,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          3,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Masterful Stab",
+          13,
+          0,
+          7,
+          7,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          5,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ]
+    ],
+    "exhaust": [
+      [
+        "AscendersBane",
+        0,
+        0,
+        -3,
+        -3,
+        0,
+        0
+      ],
+      [
+        "Slimed",
+        15,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "energy": 3,
+    "block": 0,
+    "turn": 6,
+    "powers": {
+      "VULNERABLE": 1
+    },
+    "commands": [
+      "play 4",
+      "choose 0",
+      "undo",
+      "choose 0",
+      "undo",
+      "choose 0",
+      "undo",
+      "choose 0",
+      "undo",
+      "choose 0",
+      "replace 0",
+      "confirm",
+      "stop"
+    ]
+  },
+  "peer": "898697b6a80cd530a4aa6d8839f41c4a6d80ae61be0c2c2aadb605b361923b1a",
+  "case": "5d0af3b30e8036d513b3d3b8d386f6fa37558e73fcf8e593adccab0f22f30da4"
+}

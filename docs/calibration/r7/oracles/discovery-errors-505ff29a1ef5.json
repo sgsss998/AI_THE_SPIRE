@@ -1,0 +1,118 @@
+{
+  "interface": {
+    "state_version": "silent-compact-neow-black-star-v7+settled-neow-curse-and-all-gold-purge-v1+candidate-chest-flex-discard-v1+golden-wing-instance-removal-v1+neow-potion-reward-v1+settled-ordinary-acid-slime-v1+ordinary-zero-power-death-v1+ordinary-death-settlement-and-discard-v1+spore-public-history-and-terminal-v1+ordinary-death-targets-v1+settled-poisoned-ordinary-target-v1+r3-spore-receipts-v1+neow-direct-results-v1+neow-transform-two-grid-v1+neow-free-maxhp-leave-v1+neow-common-relic-leave-v1+permanent-removals-v1+opening-map-visible-choice-count-v1+first-fight-public-turn-counters-v1+ordinary-reward-source-v1+shining-light-ordinary-survivable-v1+public-paid-event-receipts-v1+public-hand-cost-icons-v1+neow-checked-direct-rules-v1+ordinary-reward-inventory-v1+ordinary-map-route-count-v1+ordinary-shop-affordable-rows-v1+visible-map-exits-v1+targeted-gold-row-v1+ending-map-visible-route-v1+neow-paid-250-gold-v1+public-permanent-upgrade-v1+neow-paid-rare-cards-v1+visible-match-board-v1+resource-events-shining-and-passive-boss-swap-v1+boss-combat-loot-and-wrist-discard-v1+linked-treasure-rewards-v1+r2-event-quotes-v1+public-hand-cost-icons-v1+privileged-draw-top-v1+tea-pending-v1+silent-a20-round4-v1+silent-a20-round5-v1+silent-a20-round6-v1+silent-a20-round7-v1+r7-combat-events-rewards-v2+r7-opening-shop-potions-v3+r7-casualties-hand-pandora-v4+r7-opening-thief-rewards-v5+privileged-thief-purses-v1+event-defeat-v1+r7-events-and-grids-v6+r7-native-choices-v7+r7-opening-inventory-v8+r7-gifts-and-combat-v9+r7-shrine-choices-v10+r7-physical-rewards-v11+r7-board-and-campfire-v12+r7-physical-board-and-facing-v13+r7-guardian-and-slime-boss-v14",
+    "state_sha256": "505ff29a1ef5f93d746bb9169cc3d2aaa7dea66f34d1f59676b197488b2978a8",
+    "card_registry_sha256": "cc7dd2446135675ad273bbdc09914909f8ab1c0aca854a8c00dd3d8b6f91a26a",
+    "action_version": "silent-canonical-row-a193-v1",
+    "action_adapter_version": "canonical-row-choice64-v1+frontier-settled+compact-decisions-v2+public-transitions-v1+ordinary-events-rewards-v1+shop-reward-discard-gold-and-death-settlement-v1+ending-route-paid-neow-permanent-upgrade-cancel-and-complete-card-masks-v2+ordinary-targets-and-victory-loot-v1+match-poison-and-idol-v1+resource-events-shining-and-passive-boss-swap-v1+boss-combat-loot-and-wrist-discard-v1+settled-neow-and-linked-chest-rewards-v1+round1-flex-chest-v1+round2-v1+round3-calibration-v1+silent-a20-round4-v1+silent-a20-round5-v1+silent-a20-round6-v1+silent-a20-round7-v1+r7-combat-events-rewards-v2+r7-opening-shop-potions-v3+r7-casualties-hand-pandora-v4+r7-opening-thief-rewards-v5+r7-events-and-grids-v6+r7-native-choices-v7+r7-opening-inventory-v8+r7-gifts-and-combat-v9+r7-shrine-choices-v10+r7-physical-rewards-v11+r7-board-and-campfire-v12+r7-guardian-and-slime-boss-v14",
+    "action_contract_sha256": "0ae8ba53dfdde48ad0f4a4ae03cfd045fc2677ac50df3cae9a6ed7558962b78e",
+    "action_coordinates": "observation_monster_row",
+    "action_source_sha256": "7e13648dd053c57d4547479bd4f8a7845e67f526179b7ee273273b37d8648e62",
+    "state_decoder_sha256": "4069646f99c252ec6804fec2876bbf63fe864a72e09036e0b9b23cb4faedd9aa",
+    "backend_build_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+    "backend_commit": "482b3ef29c93746ada7d6fd0fd16885d7cc30b1f",
+    "backend_observation_version": 4,
+    "backend_observation_dimension": 1761,
+    "backend_actions": 146,
+    "observation_dimension": 3152,
+    "actions": 193
+  },
+  "cases": [
+    {
+      "seed": 598504477636615223,
+      "shard": "shard-0017.jsonl.gz",
+      "old_exception": "A terminal cannot have pending decisions",
+      "accepted_prefix": 60,
+      "correction": {
+        "result": "loss",
+        "floor": 3.0,
+        "hp": 0.0
+      }
+    },
+    {
+      "seed": 8235732755234015996,
+      "shard": "shard-0027.jsonl.gz",
+      "old_exception": "InterfaceMismatch: Discard should change only the occupied player slot",
+      "accepted_prefix": 66,
+      "correction": {
+        "result": "discard_then_leave_merchant",
+        "slots_before": [
+          21.0,
+          44.0
+        ],
+        "slots_after": [
+          21.0,
+          0.0
+        ],
+        "next_page": "SHOP_ROOM",
+        "gold": 65.0
+      }
+    },
+    {
+      "seed": 8815039772634796053,
+      "shard": "shard-0043.jsonl.gz",
+      "old_exception": "A terminal cannot have pending decisions",
+      "accepted_prefix": 85,
+      "correction": {
+        "result": "loss",
+        "floor": 3.0,
+        "hp": 0.0
+      }
+    },
+    {
+      "seed": 6875073440556007899,
+      "shard": "shard-0056.jsonl.gz",
+      "old_exception": "A terminal cannot have pending decisions",
+      "accepted_prefix": 147,
+      "correction": {
+        "result": "loss",
+        "floor": 5.0,
+        "hp": 0.0
+      }
+    },
+    {
+      "seed": 4454547139646314238,
+      "shard": "shard-0057.jsonl.gz",
+      "old_exception": "A terminal cannot have pending decisions",
+      "accepted_prefix": 108,
+      "correction": {
+        "result": "loss",
+        "floor": 5.0,
+        "hp": 0.0
+      }
+    },
+    {
+      "seed": 7283385779029372078,
+      "shard": "shard-0059.jsonl.gz",
+      "old_exception": "A terminal cannot have pending decisions",
+      "accepted_prefix": 88,
+      "correction": {
+        "result": "loss",
+        "floor": 3.0,
+        "hp": 0.0
+      }
+    },
+    {
+      "seed": 5552045071055905869,
+      "shard": "shard-0078.jsonl.gz",
+      "old_exception": "A terminal cannot have pending decisions",
+      "accepted_prefix": 98,
+      "correction": {
+        "result": "loss",
+        "floor": 2.0,
+        "hp": 0.0
+      }
+    },
+    {
+      "seed": 1863458441053887813,
+      "shard": "shard-0084.jsonl.gz",
+      "old_exception": "A terminal cannot have pending decisions",
+      "accepted_prefix": 97,
+      "correction": {
+        "result": "loss",
+        "floor": 4.0,
+        "hp": 0.0
+      }
+    }
+  ]
+}

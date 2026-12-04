@@ -1,0 +1,713 @@
+{
+  "original": {
+    "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "methods": {
+      "relics.CallingBell#onEquip()V": [
+        "20: INVOKESPECIAL com.megacrit.cardcrawl.cards.curses.CurseOfTheBell.<init>()V",
+        "49: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.openConfirmationGrid(Lcom/megacrit/cardcrawl/cards/CardGroup;Ljava/lang/String;)V"
+      ],
+      "relics.CallingBell#update()V": [
+        "20: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.CombatRewardScreen.open()V",
+        "29: INVOKEVIRTUAL java.util.ArrayList.clear()V",
+        "42: GETSTATIC com.megacrit.cardcrawl.relics.AbstractRelic$RelicTier.COMMON:Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;",
+        "51: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "65: GETSTATIC com.megacrit.cardcrawl.relics.AbstractRelic$RelicTier.UNCOMMON:Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;",
+        "74: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "88: GETSTATIC com.megacrit.cardcrawl.relics.AbstractRelic$RelicTier.RARE:Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;",
+        "97: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z"
+      ]
+    },
+    "observed_original_screen_sequence": [
+      {
+        "stage": "curse_confirm",
+        "screen": "GRID",
+        "buttons": [
+          "confirm",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "digest": "a792facda6f04ce42f39f7b564807fd0775f9332b8967cd5e5d08ff7b8c8f241"
+      },
+      {
+        "stage": "three",
+        "screen": "COMBAT_REWARD",
+        "buttons": [
+          "choose",
+          "proceed",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "digest": "97241d7d85ad83b644efcdc9205d58b3664615369d0ecfe40c6ae5baa06ef905"
+      },
+      {
+        "stage": "two",
+        "screen": "COMBAT_REWARD",
+        "buttons": [
+          "choose",
+          "proceed",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "digest": "c00f33c5111ebd99e1cdce57759e7dd85f4721bcc45df5fbf1871c6dfbceb315"
+      },
+      {
+        "stage": "one",
+        "screen": "COMBAT_REWARD",
+        "buttons": [
+          "choose",
+          "proceed",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "digest": "f87aa4a6d2c421c0033b4f735ff2984309de2ee81971b9ecdf9fecebdb2deb30"
+      },
+      {
+        "stage": "proceed",
+        "screen": "COMBAT_REWARD",
+        "buttons": [
+          "proceed",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "digest": "4eb6f869ba68df708ffe1fd69bb5359f093103560b34ad8c9f23d48f09f29fda"
+      },
+      {
+        "stage": "after_proceed",
+        "screen": "MAP",
+        "buttons": [
+          "choose",
+          "return",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "digest": "cf2e5870ee646313d5b07bc3a575f3be0b20d7e641c96ae73e491400d00de4b8"
+      }
+    ]
+  },
+  "seed": 4067202897210149387,
+  "public_prefix": [
+    110,
+    112,
+    110,
+    112,
+    6,
+    110,
+    172,
+    11,
+    12,
+    22,
+    170,
+    20,
+    2,
+    2,
+    170,
+    23,
+    21,
+    21,
+    1,
+    170,
+    20,
+    110,
+    111,
+    110,
+    110,
+    171,
+    110,
+    110,
+    120,
+    111,
+    178,
+    171,
+    111,
+    110,
+    110,
+    110,
+    75,
+    6,
+    11,
+    12,
+    110,
+    110,
+    111,
+    171,
+    110,
+    13,
+    5,
+    0,
+    110,
+    172,
+    15,
+    170,
+    20,
+    110,
+    110,
+    111,
+    171,
+    110,
+    111,
+    123,
+    172,
+    171,
+    110,
+    11,
+    0,
+    11,
+    170,
+    3,
+    12,
+    170,
+    30,
+    3,
+    110,
+    172,
+    4,
+    33,
+    170,
+    10,
+    11,
+    110,
+    110,
+    112,
+    171,
+    111,
+    111,
+    122,
+    172,
+    171,
+    110,
+    110,
+    112,
+    110,
+    171,
+    111,
+    110,
+    110,
+    0,
+    5,
+    34,
+    30,
+    170,
+    24,
+    170,
+    3,
+    1,
+    10,
+    170,
+    2,
+    13,
+    110,
+    110,
+    110,
+    110,
+    171,
+    111,
+    110,
+    110,
+    5,
+    110,
+    172,
+    3,
+    4,
+    170,
+    4,
+    1,
+    1,
+    0,
+    70,
+    170,
+    21,
+    11,
+    170,
+    2,
+    3,
+    0,
+    110,
+    172,
+    170,
+    10,
+    2,
+    110,
+    172,
+    12,
+    12,
+    170,
+    10,
+    0,
+    1,
+    170,
+    0,
+    30,
+    31,
+    31,
+    110,
+    110,
+    111,
+    171,
+    110,
+    0,
+    10,
+    10,
+    12,
+    21,
+    170,
+    21,
+    110,
+    111,
+    110,
+    110,
+    171,
+    110,
+    22,
+    170,
+    11,
+    10,
+    0,
+    71,
+    111,
+    12,
+    110,
+    111,
+    112,
+    110,
+    171,
+    110,
+    111,
+    124,
+    172,
+    171,
+    110,
+    71,
+    5,
+    14,
+    10,
+    12,
+    12,
+    170,
+    14,
+    170,
+    10,
+    12,
+    13,
+    0,
+    0,
+    170,
+    14,
+    2,
+    170,
+    14,
+    13,
+    170,
+    0,
+    13,
+    0,
+    70,
+    170,
+    10,
+    10,
+    11,
+    110,
+    111,
+    110,
+    110,
+    171,
+    110,
+    110
+  ],
+  "actual_human_relics": [
+    "Ancient Tea Set",
+    "Meat on the Bone",
+    "Tough Bandages"
+  ],
+  "public_branch_relics": [
+    "Anchor",
+    "The Courier",
+    "Bird-Faced Urn"
+  ],
+  "branches": [
+    {
+      "order": [],
+      "public_moves": [],
+      "discard": "preview",
+      "post_gold": 403.0,
+      "post_hp": 53.0,
+      "post_held_relics": [
+        [
+          126,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          164,
+          0
+        ],
+        [
+          136,
+          0
+        ]
+      ],
+      "post_belt": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "order": [
+        90,
+        171,
+        3
+      ],
+      "public_moves": [
+        110,
+        110,
+        110
+      ],
+      "discard": "reward",
+      "post_gold": 403.0,
+      "post_hp": 53.0,
+      "post_held_relics": [
+        [
+          126,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          164,
+          0
+        ],
+        [
+          136,
+          0
+        ],
+        [
+          90,
+          0
+        ],
+        [
+          171,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "post_belt": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "order": [
+        90,
+        3,
+        171
+      ],
+      "public_moves": [
+        110,
+        111,
+        110
+      ],
+      "discard": null,
+      "post_gold": 403.0,
+      "post_hp": 53.0,
+      "post_held_relics": [
+        [
+          126,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          164,
+          0
+        ],
+        [
+          136,
+          0
+        ],
+        [
+          90,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          171,
+          0
+        ]
+      ],
+      "post_belt": [
+        44.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "order": [
+        171,
+        90,
+        3
+      ],
+      "public_moves": [
+        111,
+        110,
+        110
+      ],
+      "discard": "preview",
+      "post_gold": 403.0,
+      "post_hp": 53.0,
+      "post_held_relics": [
+        [
+          126,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          164,
+          0
+        ],
+        [
+          136,
+          0
+        ],
+        [
+          171,
+          0
+        ],
+        [
+          90,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "post_belt": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "order": [
+        171,
+        3,
+        90
+      ],
+      "public_moves": [
+        111,
+        111,
+        110
+      ],
+      "discard": "reward",
+      "post_gold": 403.0,
+      "post_hp": 53.0,
+      "post_held_relics": [
+        [
+          126,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          164,
+          0
+        ],
+        [
+          136,
+          0
+        ],
+        [
+          171,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          90,
+          0
+        ]
+      ],
+      "post_belt": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "order": [
+        3,
+        90,
+        171
+      ],
+      "public_moves": [
+        112,
+        110,
+        110
+      ],
+      "discard": null,
+      "post_gold": 403.0,
+      "post_hp": 53.0,
+      "post_held_relics": [
+        [
+          126,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          164,
+          0
+        ],
+        [
+          136,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          90,
+          0
+        ],
+        [
+          171,
+          0
+        ]
+      ],
+      "post_belt": [
+        44.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "order": [
+        3,
+        171,
+        90
+      ],
+      "public_moves": [
+        112,
+        111,
+        110
+      ],
+      "discard": "preview",
+      "post_gold": 403.0,
+      "post_hp": 53.0,
+      "post_held_relics": [
+        [
+          126,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          164,
+          0
+        ],
+        [
+          136,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          171,
+          0
+        ],
+        [
+          90,
+          0
+        ]
+      ],
+      "post_belt": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "session_hash": "f98ed36ce472772889cd04562c6330c30c05bb7f7e0e3c3547422288ae330a6c"
+}
