@@ -1,4 +1,20 @@
-# 静默猎手 A20 校准进展 · 2026-12-04
+# 静默猎手 A20 校准进展 · 2026-12-06
+
+## 12 月 6 日 · 领奖、分裂和死亡后续
+
+合并候选 `c8a42e58` 保留七局的原操作前缀。五个本轮目标局和已修的 #9266 均自然结束，途中动作及状态检查通过。#2651 仍在第 20 层第 317 步遇到死亡结算缺口。固定心脏路线同版跑完 837 步，第 56 层击败心脏。以下原版实测从受控现场开始，整局步数来自同种子、同打法的模拟器复跑。[同版七局](development_pairs/registered_reward_calibration_1206/targeted/c8a42e58bd8acb6d1e83d0b3d8f93f391120f094ca5cb7ed94d77671a0a25a66/TARGETED.json) · [837 步](development_pairs/registered_reward_calibration_1206/GYM_REPLAY.json)
+
+| 对局 | 实测及修复 |
+| --- | --- |
+| #322 普通精英 | 歌唱碗会给现有奖励新增加 2 点最大生命的按钮。原版实点加血、领快斩、跳过再返回，12 个画面对上。旧第 303 步报错，新第 14 层第 336 步自然阵亡。[原版](development_pairs/registered_crown_bowl_claim/VERIFIED.json) |
+| #419 燃烧精英 | 原版核对钥匙、金币、歌唱碗、三张候选牌、药水和剩余动作。5 条分支、37 个状态相符。旧第 178 步报错，新第 12 层第 240 步自然阵亡。[原版](development_pairs/registered_burning_elite_bowl/PAIRED.json) |
+| #282 二次分裂 | 原版从史莱姆老大尚存活的现场开始实走，留牌后核对 7 个站位，其中四只存活者分别实际选中并击打。旧第 244 步动作全空，新第 16 层第 255 步自然阵亡。[原版站位与两端比对](development_pairs/registered_double_retain_split/PAIRED_282.json) |
+| #334 真菌死亡后 | 原版实打刀刃之舞与两张不同的防御，也实按结束回合。旧路线只给结束回合，新版按原打法实际打出了两张防御，第 291 步正常阵亡，沿途无缺动作记录。[五条原版分支](development_pairs/registered_blade_spore_menu/PAIRED.json) |
+| #9111 秘密技法后续 | 第 118 步后恢复原版的四个可用动作，逐项实测通过。模拟器沿用原策略跑到第 6 层第 154 步自然阵亡。[四个原版动作](development_pairs/registered_spent_fungus_inputs/VERIFIED.json) |
+
+**等待动作的检查已补齐。** 旧入口把 #524 的部分落位与 #4970 的全部落位按逃跑时钟检查，两局均复现误判。新的回归入口使用当前版本的分场景校验，#524 和 #4970 分别跑到第 109、150 步自然阵亡，同时实跑两种梦魇动画、真实烟雾逃跑。故意传入没有发生变化的状态，五个样本均拒绝。记录保留每次等待实际处理的牌和前后状态。[五局正反验证](development_pairs/registered_contextual_wait_audit/VERIFIED.json)
+
+**全量回归已开始。** 本地按同一候选重跑 367 个旧问题局和固定 704 局。全量尚未出结果，最近完整的旧版仍是 286/367 和 704/704。冻结新一万局和正式训练仍待准入。[前一完整 367 局](development_pairs/registered_wing_and_split/AUDIT_367.json) · [前一完整 704 局](development_pairs/registered_wing_and_split/FIXED_704.json)
 
 ## 12 月 4 日 · Dot 云端复测
 

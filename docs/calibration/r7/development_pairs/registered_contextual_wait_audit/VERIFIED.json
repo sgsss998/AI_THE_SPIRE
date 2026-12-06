@@ -1,0 +1,222 @@
+{
+  "source": "https://github.com/sgsss998/AI_THE_SPIRE/blob/5579439742a987df8073c8e0a18905c925e46586/docs/calibration/r7/DOT_LINUX_PROGRESS_2026-12-05.md",
+  "signature": "2d0631ae8e9a9cdee1c1adab74588a5d76260dfd284607a858b64af41c31f339",
+  "results": [
+    {
+      "job": {
+        "index": 524,
+        "seed": 1272760281086782733,
+        "strategy": "fixed",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            2412209405725156782,
+            337577208019522110
+          ],
+          "shop_pitch": true
+        }
+      },
+      "steps": 109,
+      "floor": 4,
+      "ending": "loss",
+      "first_partial": null,
+      "first_semantic": null,
+      "original_audit_error": "Courier source overlapped the escape clock",
+      "checked_wait": {
+        "index": 64,
+        "action": 223,
+        "source": "ddb5bf74a464ca481b1d4cac8f56b764f8800619ff740ec43412b6eb83a207b6",
+        "after": "f90683a83d28b6fc9aca29c40f37e4cbbd344b3224aa38455ac4d3761bd33427",
+        "operation": "wait_discard_landing",
+        "pending": [
+          5,
+          11
+        ],
+        "remaining": [
+          11
+        ],
+        "selected": -1
+      },
+      "rejected_no_progress": true,
+      "route_sha256": "4f51cbadaea4681f7e0c42e96d631493af4d15fdfcfce1c14002d7e19e342bea"
+    },
+    {
+      "job": {
+        "index": 4970,
+        "seed": 2311723897421401058,
+        "strategy": "fixed",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            9605887522440524177,
+            5943220718454095276
+          ],
+          "shop_pitch": true
+        }
+      },
+      "steps": 150,
+      "floor": 7,
+      "ending": "loss",
+      "first_partial": null,
+      "first_semantic": null,
+      "original_audit_error": "Courier source overlapped the escape clock",
+      "checked_wait": {
+        "index": 110,
+        "action": 223,
+        "source": "114b59d203866c79ca729859ff6438ee7e2ab6218cd2e120ac80929be165661a",
+        "after": "6d591402c8bb57b5be029040d679ff07fc4efc736fe0be636b31b2eeb83b2370",
+        "operation": "wait_discard_landing",
+        "pending": [
+          4
+        ],
+        "remaining": [],
+        "selected": -1
+      },
+      "rejected_no_progress": true,
+      "route_sha256": "16af5ef361bb0dd5bca14feac63d9945917dca757675a3a5922b967994072b8c"
+    },
+    {
+      "job": {
+        "index": 8979,
+        "seed": 6550947722287120345,
+        "strategy": "fixed",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            1203093535146744142,
+            13150331312271730152
+          ],
+          "shop_pitch": true
+        }
+      },
+      "steps": 127,
+      "floor": 7,
+      "ending": "loss",
+      "first_partial": {
+        "step": 59,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 58,
+          "hp": 38,
+          "max_hp": 78,
+          "gold": 34,
+          "floor": 4,
+          "act": 1,
+          "event": null,
+          "legal": [
+            71,
+            106,
+            170,
+            223
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "6878a917c5b612fd8a5a1fb0daef3369b713a6f404f4f61e00488efe565eae77"
+        },
+        "after": {
+          "page": "COMBAT_REWARD",
+          "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+          "engine_steps": 59,
+          "hp": 38,
+          "max_hp": 78,
+          "gold": 34,
+          "floor": 4,
+          "act": 1,
+          "event": null,
+          "legal": [
+            171
+          ],
+          "gaps": [
+            "real_reward_inventory_actions_lack_verified_transitions"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "760abf2e8f00b0c9b7f9e70ed44510684b9077679a5d0fb72a98a5158fa4d8d0"
+        }
+      },
+      "first_semantic": null,
+      "original_audit_error": null,
+      "checked_wait": {
+        "index": 58,
+        "action": 223,
+        "source": "6878a917c5b612fd8a5a1fb0daef3369b713a6f404f4f61e00488efe565eae77",
+        "after": "760abf2e8f00b0c9b7f9e70ed44510684b9077679a5d0fb72a98a5158fa4d8d0",
+        "operation": "wait_escape",
+        "ticks": 139,
+        "next_ticks": 0
+      },
+      "rejected_no_progress": true,
+      "route_sha256": "1f36b063b55a9c14a91bd69f797eb2cb6d763e214f6ad150c4f4ae9bd89c5f15"
+    },
+    {
+      "job": {
+        "index": 140,
+        "seed": 4630114834837661254,
+        "strategy": "explore",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            1570792848182520820,
+            1521171106246065575
+          ],
+          "shop_pitch": true
+        }
+      },
+      "steps": 107,
+      "floor": 4,
+      "ending": "loss",
+      "first_partial": null,
+      "first_semantic": null,
+      "original_audit_error": null,
+      "checked_wait": {
+        "index": 50,
+        "action": 223,
+        "source": "745541203d069c2ad9eef56e0ab4a9fbb91deb3783431dd7dced6e8b56ad2d78",
+        "after": "d0f9d9f1526cdd878637e5cce48eee15cbdb8e4d80e75afd01acd41afcdaf7c6",
+        "operation": "wait_exhaust_cost_reset",
+        "instance": 13,
+        "card": 231,
+        "before_cost": 0,
+        "after_cost": 3
+      },
+      "rejected_no_progress": true,
+      "route_sha256": "f4f225f14dadc50ed4f2b30ca08d6feb7725db9802dbd72a5275da7048558fac"
+    },
+    {
+      "job": {
+        "index": 183,
+        "seed": 4488555439950262461,
+        "strategy": "survival",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            1439455515775800416,
+            5202198363843483753
+          ],
+          "shop_pitch": true
+        }
+      },
+      "steps": 156,
+      "floor": 7,
+      "ending": "loss",
+      "first_partial": null,
+      "first_semantic": null,
+      "original_audit_error": null,
+      "checked_wait": {
+        "index": 86,
+        "action": 223,
+        "source": "321fa179a2a530b06cc7baddcf85d1dd87ef9520da0e0fb08f94eed75b72e109",
+        "after": "14d548c63ea2301833bf2dda044b49596eef32d9948bcc588bb85c4e1e496034",
+        "operation": "wait_exhaust_cost_reset",
+        "instance": 16,
+        "card": 231,
+        "before_cost": 0,
+        "after_cost": 3
+      },
+      "rejected_no_progress": true,
+      "route_sha256": "f2d9d9d624e9d35f2e4607e5c00d19d180c3607042af60454bc881e2ca7e25cd"
+    }
+  ]
+}
