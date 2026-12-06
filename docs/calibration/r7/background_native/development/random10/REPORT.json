@@ -1,0 +1,80 @@
+{
+  "edition": "experiments.sa_calibration_round7.development_pairs.combined_shop_bandits.edition",
+  "seed": 3031831059401513777,
+  "generated_by_original": true,
+  "original_seed_set": false,
+  "floor": 6,
+  "hp": 0,
+  "gold": 85,
+  "native_steps": 117,
+  "paired": 117,
+  "field_checks": 2214,
+  "first_difference": {
+    "index": 117,
+    "phase": "after",
+    "kind": "state",
+    "fields": {
+      "enemy_intents": {
+        "model": [
+          [
+            "sentry",
+            6
+          ]
+        ],
+        "original": [
+          [
+            "sentry",
+            1
+          ]
+        ]
+      },
+      "incoming": {
+        "original": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "model": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "corpse_powers": {
+        "original": [
+          {},
+          {}
+        ],
+        "model": [
+          {
+            "poison": 4
+          },
+          {}
+        ]
+      }
+    },
+    "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+  },
+  "passed": false,
+  "comparison_sha256": "68028ba6a4e6063a9033d8a1610b6ad325846d6154c280523360e43b091f2c4a",
+  "trace_sha256": "1da5ffcc31bf09bbc608b85658b55931566ff1bad811f081440322db167a28ba",
+  "official_holdout": false
+}

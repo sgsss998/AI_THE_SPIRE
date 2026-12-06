@@ -1,0 +1,658 @@
+{
+  "edition": {
+    "state_version": "silent-compact-neow-black-star-v7+settled-neow-curse-and-all-gold-purge-v1+candidate-chest-flex-discard-v1+golden-wing-instance-removal-v1+neow-potion-reward-v1+settled-ordinary-acid-slime-v1+ordinary-zero-power-death-v1+ordinary-death-settlement-and-discard-v1+spore-public-history-and-terminal-v1+ordinary-death-targets-v1+settled-poisoned-ordinary-target-v1+r3-spore-receipts-v1+neow-direct-results-v1+neow-transform-two-grid-v1+neow-free-maxhp-leave-v1+neow-common-relic-leave-v1+permanent-removals-v1+opening-map-visible-choice-count-v1+first-fight-public-turn-counters-v1+ordinary-reward-source-v1+shining-light-ordinary-survivable-v1+public-paid-event-receipts-v1+public-hand-cost-icons-v1+neow-checked-direct-rules-v1+ordinary-reward-inventory-v1+ordinary-map-route-count-v1+ordinary-shop-affordable-rows-v1+visible-map-exits-v1+targeted-gold-row-v1+ending-map-visible-route-v1+neow-paid-250-gold-v1+public-permanent-upgrade-v1+neow-paid-rare-cards-v1+visible-match-board-v1+resource-events-shining-and-passive-boss-swap-v1+boss-combat-loot-and-wrist-discard-v1+linked-treasure-rewards-v1+r2-event-quotes-v1+public-hand-cost-icons-v1+privileged-draw-top-v1+tea-pending-v1+silent-a20-round4-v1+silent-a20-round5-v1+silent-a20-round6-v1+silent-a20-round7-v1+r7-combat-events-rewards-v2+r7-opening-shop-potions-v3+r7-casualties-hand-pandora-v4+r7-opening-thief-rewards-v5+privileged-thief-purses-v1+event-defeat-v1+r7-events-and-grids-v6+r7-native-choices-v7+r7-opening-inventory-v8+r7-gifts-and-combat-v9+r7-shrine-choices-v10+r7-physical-rewards-v11+r7-board-and-campfire-v12+r7-physical-board-and-facing-v13+r7-guardian-and-slime-boss-v14+r7-reward-recovery-v15+r7-boss-passage-v16+r7-linked-treasures-v17+r7-boss-astrolabe-v18+r7-combat-instances-v19+r7-original-relic-pickups-v20+r7-shops-and-purses-v21+r7-physical-selections-v22+r7-city-rewards-v23+r7-physical-draw-and-shop-v24+r7-belt-and-hand-v25+r7-grid-and-treasure-v26+r7-boxes-and-discovery-v27+r7-elite-and-campfire-v28+r7-bronze-orb-cards-v29+r7-city-claims-v30+r7-bonfire-offerings-v31+r7-combat-and-opening-v32+r7-books-and-gifts-v33+r7-combat-targets-and-loot-v34+r7-hidden-enemy-moves-v35+r7-city-and-shrines-v36+r7-followup-routes-v37+r7-full-treasures-v38+r7-city-inventory-v39+r7-card-screen-inventory-v40+r7-physical-city-choices-v41+r7-queued-hand-effects-v42+r7-hand-potions-and-rewards-v43+r7-writing-and-card-potions-v44+r7-skull-decisions-v45+r7-targeted-hand-and-cage-v46+r7-living-relics-v47+r7-event-relic-balances-v48+r7-sources-and-offers-v49",
+    "state_sha256": "a5f9e8d5d8e423cfaa5f64a542291e82f40ac433e4ed9596ce847308dfd4340d",
+    "card_registry_sha256": "cc7dd2446135675ad273bbdc09914909f8ab1c0aca854a8c00dd3d8b6f91a26a",
+    "action_version": "silent-canonical-row-a193-v1",
+    "action_adapter_version": "canonical-row-choice64-v1+frontier-settled+compact-decisions-v2+public-transitions-v1+ordinary-events-rewards-v1+shop-reward-discard-gold-and-death-settlement-v1+ending-route-paid-neow-permanent-upgrade-cancel-and-complete-card-masks-v2+ordinary-targets-and-victory-loot-v1+match-poison-and-idol-v1+resource-events-shining-and-passive-boss-swap-v1+boss-combat-loot-and-wrist-discard-v1+settled-neow-and-linked-chest-rewards-v1+round1-flex-chest-v1+round2-v1+round3-calibration-v1+silent-a20-round4-v1+silent-a20-round5-v1+silent-a20-round6-v1+silent-a20-round7-v1+r7-combat-events-rewards-v2+r7-opening-shop-potions-v3+r7-casualties-hand-pandora-v4+r7-opening-thief-rewards-v5+r7-events-and-grids-v6+r7-native-choices-v7+r7-opening-inventory-v8+r7-gifts-and-combat-v9+r7-shrine-choices-v10+r7-physical-rewards-v11+r7-board-and-campfire-v12+r7-guardian-and-slime-boss-v14+r7-reward-recovery-v15+r7-boss-passage-v16+r7-linked-treasures-v17+r7-boss-astrolabe-v18+r7-combat-instances-v19+r7-original-relic-pickups-v20+r7-shops-and-purses-v21+r7-physical-selections-v22+r7-city-rewards-v23+r7-physical-draw-and-shop-v24+r7-belt-and-hand-v25+r7-grid-and-treasure-v26+r7-boxes-and-discovery-v27+r7-elite-and-campfire-v28+r7-city-claims-v30+r7-bonfire-offerings-v31+r7-combat-and-opening-v32+r7-books-and-gifts-v33+r7-combat-targets-and-loot-v34+r7-city-and-shrines-v36+r7-followup-routes-v37+r7-full-treasures-v38+r7-city-inventory-v39+r7-card-screen-inventory-v40+r7-physical-city-choices-v41+r7-queued-hand-effects-v42+r7-hand-potions-and-rewards-v43+r7-writing-and-card-potions-v44+r7-skull-decisions-v45+r7-targeted-hand-and-cage-v46+r7-living-relics-v47+r7-event-relic-balances-v48+r7-sources-and-offers-v49",
+    "action_contract_sha256": "0ae8ba53dfdde48ad0f4a4ae03cfd045fc2677ac50df3cae9a6ed7558962b78e",
+    "action_coordinates": "observation_monster_row",
+    "action_source_sha256": "bf95afced0c23a6bc33a21e9494124c4e36b8fd82b117df1c6d4a8d6d2f5e0ef",
+    "state_decoder_sha256": "005224c2dc93123f8edfd97d3dcc13e268bfa3288168493b6617b2c9e0301f32",
+    "backend_build_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+    "backend_commit": "482b3ef29c93746ada7d6fd0fd16885d7cc30b1f",
+    "backend_observation_version": 4,
+    "backend_observation_dimension": 1761,
+    "backend_actions": 146,
+    "observation_dimension": 3323,
+    "actions": 193
+  },
+  "samples": [
+    {
+      "seed": 6494578533077833401,
+      "offset": 71,
+      "event": "WORLD_OF_GOOP",
+      "legal": [
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 1495232531364015022,
+      "offset": 53,
+      "event": "WORLD_OF_GOOP",
+      "legal": [
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 1056591395715609970,
+      "offset": 180,
+      "event": "WORLD_OF_GOOP",
+      "legal": [
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 1444035959810958837,
+      "offset": 30,
+      "event": "THE_CLERIC",
+      "legal": [
+        110,
+        111,
+        112
+      ],
+      "physical": [
+        0,
+        1,
+        2
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 4963285894029671703,
+      "offset": 29,
+      "event": "THE_CLERIC",
+      "legal": [
+        110,
+        111,
+        112
+      ],
+      "physical": [
+        0,
+        1,
+        2
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 8073000914014537053,
+      "offset": 58,
+      "event": "WORLD_OF_GOOP",
+      "legal": [
+        105,
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 7159531077815251826,
+      "offset": 35,
+      "event": "WORLD_OF_GOOP",
+      "legal": [
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 1424866556992652976,
+      "offset": 47,
+      "event": "THE_CLERIC",
+      "legal": [
+        105,
+        110,
+        111,
+        112
+      ],
+      "physical": [
+        0,
+        1,
+        2
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 4695990764965921769,
+      "offset": 80,
+      "event": "WORLD_OF_GOOP",
+      "legal": [
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 2949100429257035534,
+      "offset": 23,
+      "event": "THE_CLERIC",
+      "legal": [
+        110,
+        111,
+        112
+      ],
+      "physical": [
+        0,
+        1,
+        2
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 6896808510988111531,
+      "offset": 142,
+      "event": "THE_CLERIC",
+      "legal": [
+        110,
+        111,
+        112
+      ],
+      "physical": [
+        0,
+        1,
+        2
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 8441868194248329047,
+      "offset": 49,
+      "event": "SHINING_LIGHT",
+      "legal": [
+        105,
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 5186900250428908628,
+      "offset": 129,
+      "event": "WORLD_OF_GOOP",
+      "legal": [
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 3509021876486094485,
+      "offset": 78,
+      "event": "WORLD_OF_GOOP",
+      "legal": [
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 6225157274178509506,
+      "offset": 33,
+      "event": "THE_CLERIC",
+      "legal": [
+        105,
+        110,
+        111,
+        112
+      ],
+      "physical": [
+        0,
+        1,
+        2
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 983492775465905875,
+      "offset": 28,
+      "event": "WORLD_OF_GOOP",
+      "legal": [
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 6003363635352479919,
+      "offset": 112,
+      "event": "WORLD_OF_GOOP",
+      "legal": [
+        105,
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 5106940414218747071,
+      "offset": 67,
+      "event": "THE_CLERIC",
+      "legal": [
+        110,
+        111,
+        112
+      ],
+      "physical": [
+        0,
+        1,
+        2
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 5350403734968580796,
+      "offset": 109,
+      "event": "WORLD_OF_GOOP",
+      "legal": [
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 5148787310191655521,
+      "offset": 84,
+      "event": "THE_CLERIC",
+      "legal": [
+        110,
+        111,
+        112
+      ],
+      "physical": [
+        0,
+        1,
+        2
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 5819577323579095035,
+      "offset": 63,
+      "event": "WORLD_OF_GOOP",
+      "legal": [
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 6239591314022567352,
+      "offset": 72,
+      "event": "WORLD_OF_GOOP",
+      "legal": [
+        105,
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    },
+    {
+      "seed": 4373357082543699656,
+      "offset": 75,
+      "event": "WORLD_OF_GOOP",
+      "legal": [
+        110,
+        111
+      ],
+      "physical": [
+        0,
+        1
+      ],
+      "full_before": false,
+      "full_after": true
+    }
+  ],
+  "examined_actions": [
+    {
+      "seed": 6494578533077833401,
+      "action": 110,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        43.0,
+        66.0,
+        98.0
+      ]
+    },
+    {
+      "seed": 6494578533077833401,
+      "action": 111,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        54.0,
+        66.0,
+        0.0
+      ]
+    },
+    {
+      "seed": 1444035959810958837,
+      "action": 110,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        66.0,
+        66.0,
+        76.0
+      ]
+    },
+    {
+      "seed": 1444035959810958837,
+      "action": 111,
+      "next": "PERMANENT_CARD_GRID",
+      "next_resources": [
+        52.0,
+        66.0,
+        36.0
+      ]
+    },
+    {
+      "seed": 1444035959810958837,
+      "action": 112,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        52.0,
+        66.0,
+        111.0
+      ]
+    },
+    {
+      "seed": 8073000914014537053,
+      "action": 105,
+      "next": "DELEGATED",
+      "next_resources": [
+        33.0,
+        66.0,
+        117.0
+      ]
+    },
+    {
+      "seed": 8073000914014537053,
+      "action": 110,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        22.0,
+        66.0,
+        192.0
+      ]
+    },
+    {
+      "seed": 8073000914014537053,
+      "action": 111,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        33.0,
+        66.0,
+        81.0
+      ]
+    },
+    {
+      "seed": 1424866556992652976,
+      "action": 105,
+      "next": "DELEGATED",
+      "next_resources": [
+        47.0,
+        66.0,
+        111.0
+      ]
+    },
+    {
+      "seed": 1424866556992652976,
+      "action": 110,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        63.0,
+        66.0,
+        76.0
+      ]
+    },
+    {
+      "seed": 1424866556992652976,
+      "action": 111,
+      "next": "PERMANENT_CARD_GRID",
+      "next_resources": [
+        47.0,
+        66.0,
+        36.0
+      ]
+    },
+    {
+      "seed": 1424866556992652976,
+      "action": 112,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        47.0,
+        66.0,
+        111.0
+      ]
+    },
+    {
+      "seed": 8441868194248329047,
+      "action": 105,
+      "next": "DELEGATED",
+      "next_resources": [
+        25.0,
+        66.0,
+        99.0
+      ]
+    },
+    {
+      "seed": 8441868194248329047,
+      "action": 110,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        5.0,
+        66.0,
+        99.0
+      ]
+    },
+    {
+      "seed": 8441868194248329047,
+      "action": 111,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        25.0,
+        66.0,
+        99.0
+      ]
+    },
+    {
+      "seed": 6225157274178509506,
+      "action": 105,
+      "next": "DELEGATED",
+      "next_resources": [
+        59.0,
+        66.0,
+        267.0
+      ]
+    },
+    {
+      "seed": 6225157274178509506,
+      "action": 110,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        66.0,
+        66.0,
+        232.0
+      ]
+    },
+    {
+      "seed": 6225157274178509506,
+      "action": 111,
+      "next": "PERMANENT_CARD_GRID",
+      "next_resources": [
+        59.0,
+        66.0,
+        192.0
+      ]
+    },
+    {
+      "seed": 6225157274178509506,
+      "action": 112,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        59.0,
+        66.0,
+        267.0
+      ]
+    },
+    {
+      "seed": 6003363635352479919,
+      "action": 105,
+      "next": "DELEGATED",
+      "next_resources": [
+        44.0,
+        66.0,
+        115.0
+      ]
+    },
+    {
+      "seed": 6003363635352479919,
+      "action": 110,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        33.0,
+        66.0,
+        190.0
+      ]
+    },
+    {
+      "seed": 6003363635352479919,
+      "action": 111,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        44.0,
+        66.0,
+        61.0
+      ]
+    },
+    {
+      "seed": 6239591314022567352,
+      "action": 105,
+      "next": "DELEGATED",
+      "next_resources": [
+        44.0,
+        66.0,
+        133.0
+      ]
+    },
+    {
+      "seed": 6239591314022567352,
+      "action": 110,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        33.0,
+        66.0,
+        208.0
+      ]
+    },
+    {
+      "seed": 6239591314022567352,
+      "action": 111,
+      "next": "EVENT_RESULT",
+      "next_resources": [
+        44.0,
+        66.0,
+        87.0
+      ]
+    }
+  ],
+  "missed_option_prevents_passing": true,
+  "retail_game": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "native_runs": {
+    "event_result_frontiers193/RETAIL_WORLD_OF_GOOP.json": "ceaa47bcce74f82aba67c8e0b730c658a9bd46314bae40c86d2059c92b231f45",
+    "event_result_frontiers193/RETAIL_THE_CLERIC.json": "4e4ef891b618b1161e598f233f911dac8ce994b01f1964d9a4d18eaa101a9ef9",
+    "shining_result_frontiers193/RETAIL.json": "b94de630b74fde894e8b39062f0195b0b31735b0aa52947c9df3662b196fb169"
+  },
+  "original_constructors": {
+    "events.exordium.GoopPuddle": "b94a9f9c7694d3c8a04b419ecfffebd46b23873693520d756a8cafcc194bf1be",
+    "events.exordium.Cleric": "67753aff899ff4b21147f5c5bb8d77e33c0a12ac25a0ffd9fc041019551358dc",
+    "events.exordium.ShiningLight": "75c48e89ead69a2bb28f2cf0b90aed90d11cbe2cea216d5e6e14ddf4af662374"
+  },
+  "class_counts": {
+    "WORLD_OF_GOOP": 14,
+    "THE_CLERIC": 8,
+    "SHINING_LIGHT": 1
+  }
+}

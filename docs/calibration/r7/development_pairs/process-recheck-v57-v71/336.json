@@ -1,0 +1,88 @@
+{
+  "job": {
+    "index": 336,
+    "seed": 6070376786040205710,
+    "strategy": "fixed",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        8056052217391332028,
+        17833990408335684420
+      ],
+      "shop_pitch": true
+    }
+  },
+  "before": {
+    "seed": 6070376786040205710,
+    "strategy": "fixed",
+    "reason": "loss",
+    "floor": 7,
+    "page": "DELEGATED",
+    "actions": 142,
+    "first_partial": {
+      "step": 116,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/ELITE/BATTLE/DELEGATED",
+        "engine_steps": 111,
+        "hp": 41,
+        "max_hp": 66,
+        "gold": 53,
+        "floor": 7,
+        "act": 1,
+        "event": null,
+        "legal": [
+          1,
+          70,
+          105,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "52b98ef51db2625ecfe87071940a371db63347df0115fad721b619f243bdb343"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act1/ELITE/BATTLE/DELEGATED",
+        "engine_steps": 112,
+        "hp": 41,
+        "max_hp": 66,
+        "gold": 53,
+        "floor": 7,
+        "act": 1,
+        "event": null,
+        "legal": [
+          105,
+          110,
+          111
+        ],
+        "gaps": [
+          "hand_belt_effect_or_target_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "f94b993de72aa41552d25b69db36e103932cf2f198323fcc9c84d34591168f81"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "9846dc2ed1582bfcbe242d9f3661009722b148742f6916ea7fa6f0d8cafc4292",
+    "repeat": true,
+    "cause": []
+  },
+  "after": {
+    "seed": 6070376786040205710,
+    "strategy": "fixed",
+    "reason": "loss",
+    "floor": 7,
+    "page": "DELEGATED",
+    "actions": 158,
+    "first_partial": null,
+    "first_semantic": null,
+    "flagged": false,
+    "trace": "0a397f35204789d8615196ea60bf261acd056460e17cf03b46ad884aa0d57d67",
+    "repeat": true,
+    "cause": []
+  }
+}

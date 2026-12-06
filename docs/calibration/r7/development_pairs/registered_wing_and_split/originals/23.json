@@ -1,0 +1,98 @@
+{
+  "seed": 3827361769267720133,
+  "original_inputs": 132,
+  "checked_original_inputs": 132,
+  "field_group_checks": 2452,
+  "first_problem": {
+    "index": 92,
+    "phase": "after",
+    "kind": "uncertain_corpse_powers",
+    "evidence": {
+      "index": 92,
+      "phase": "after",
+      "floor": 5,
+      "actors": [
+        {
+          "id": "FuzzyLouseNormal",
+          "hp": 0,
+          "dying": true,
+          "dead": false,
+          "native": {
+            "poison": 3
+          },
+          "model": {}
+        }
+      ]
+    }
+  },
+  "passing_in_measured_scope": false,
+  "timer_mismatches": 0,
+  "terminal_pairs": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 66,
+        "floor": 7,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 66,
+        "floor": 7,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "last_decision_pair": {
+    "before": {
+      "done": false,
+      "legal_actions": [
+        170
+      ],
+      "hp": 4,
+      "max_hp": 66,
+      "gold": 66,
+      "floor": 7,
+      "act": 1,
+      "original_screen": "NONE",
+      "original_commands": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    },
+    "after": {
+      "done": true,
+      "legal_actions": [],
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 66,
+      "floor": 7,
+      "act": 1,
+      "original_screen": "GAME_OVER",
+      "original_commands": [
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    }
+  },
+  "version": "93793fab03357da2978babe0df14a8dfe19d66996cb15543bff8ae47b201f606",
+  "seed_set": false,
+  "terminal": {
+    "score": 82,
+    "victory": false
+  },
+  "source_sha256": "40009c11a2eab1b477272a0be29f9fdeb9eb3275a91290e8c31373ac74870916",
+  "full_sha256": "1377573666d16b366613c4a4220e87703ee6547ac6d1c01885986099071af52c"
+}

@@ -1,0 +1,135 @@
+{
+  "job": {
+    "index": 18,
+    "seed": 7701612588646641355,
+    "strategy": "supplies",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        5747393864198743076,
+        1952526535427864892
+      ],
+      "shop_pitch": true
+    }
+  },
+  "before": {
+    "seed": 7701612588646641355,
+    "strategy": "supplies",
+    "reason": "unsupported",
+    "floor": 10,
+    "page": "EVENT_RESULT_UNVERIFIED",
+    "actions": 94,
+    "first_partial": {
+      "step": 38,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/TREASURE/TREASURE_ROOM/DELEGATED",
+        "engine_steps": 32,
+        "hp": 46,
+        "max_hp": 66,
+        "gold": 47,
+        "floor": 4,
+        "act": 1,
+        "event": null,
+        "legal": [
+          110,
+          171
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "19c6672f953393309c4d02ff50d6e91edb873d747a59a1f39f9faeb641c9a150"
+      },
+      "after": {
+        "page": "COMBAT_REWARD",
+        "scene": "act1/TREASURE/REWARDS/COMBAT_REWARD",
+        "engine_steps": 33,
+        "hp": 46,
+        "max_hp": 66,
+        "gold": 47,
+        "floor": 4,
+        "act": 1,
+        "event": null,
+        "legal": [
+          111,
+          112,
+          171
+        ],
+        "gaps": [
+          "native_reward_legal_oracle_partial",
+          "inventory_or_claim_actions_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "4c82418a7a9835d919e6f60542f22be311907f3b9f1c69588f842566021ebcdb"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "d28c5dcbf8cf9dc8b98dbd5f214ccf5772b5286fcb6a88441b1888ebfa6cab26",
+    "repeat": true,
+    "cause": [
+      "event_outcome_page_unverified"
+    ]
+  },
+  "after": {
+    "seed": 7701612588646641355,
+    "strategy": "supplies",
+    "reason": "unsupported",
+    "floor": 10,
+    "page": "EVENT_RESULT_UNVERIFIED",
+    "actions": 94,
+    "first_partial": {
+      "step": 38,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/TREASURE/TREASURE_ROOM/DELEGATED",
+        "engine_steps": 32,
+        "hp": 46,
+        "max_hp": 66,
+        "gold": 47,
+        "floor": 4,
+        "act": 1,
+        "event": null,
+        "legal": [
+          110,
+          171
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "5b50935e04cae707c2453e191833dc374862577d6849e256bbccf5fd28a8551d"
+      },
+      "after": {
+        "page": "COMBAT_REWARD",
+        "scene": "act1/TREASURE/REWARDS/COMBAT_REWARD",
+        "engine_steps": 33,
+        "hp": 46,
+        "max_hp": 66,
+        "gold": 47,
+        "floor": 4,
+        "act": 1,
+        "event": null,
+        "legal": [
+          111,
+          112,
+          171
+        ],
+        "gaps": [
+          "native_reward_legal_oracle_partial",
+          "inventory_or_claim_actions_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "e6133335cb75952f1190dbde40c69b14ae593eea3af2be2b748449aac0035ff4"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "6c6a7f6ac1bf6598cd521e12df9a58fd9126299f73a6c7fb0e1cd7561177c135",
+    "repeat": true,
+    "cause": [
+      "event_outcome_page_unverified"
+    ]
+  }
+}

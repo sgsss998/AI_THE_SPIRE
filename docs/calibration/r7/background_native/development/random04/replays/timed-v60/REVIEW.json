@@ -1,0 +1,40 @@
+{
+  "edition": "experiments.sa_calibration_round7.timed_payment",
+  "seed": 16289822888592037007,
+  "original_inputs": 318,
+  "checked_original_inputs": 138,
+  "field_group_checks": 2675,
+  "naturally_replayed": false,
+  "first_problem": {
+    "index": 44,
+    "kind": "unbound",
+    "evidence": [
+      {
+        "retail_action": 116,
+        "evidence": {
+          "reason": "shop selection lacks unique physical card",
+          "native_choice": "skill potion"
+        }
+      },
+      {
+        "retail_action": 117,
+        "evidence": {
+          "reason": "shop selection lacks unique physical card",
+          "native_choice": "skill potion"
+        }
+      }
+    ],
+    "diagnosis": "Native-to-model object binding lacks evidence."
+  },
+  "passing_in_measured_scope": false,
+  "original_sleep_state": [],
+  "automatic_end_of_turn": [],
+  "reviewed_corpse_display": [],
+  "acknowledged_only": [],
+  "raw_difference_types": {
+    "unbound": 3,
+    "unmatched_model_actions": 3,
+    "state": 2,
+    "replay_stopped": 1
+  }
+}

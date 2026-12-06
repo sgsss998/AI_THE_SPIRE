@@ -1,0 +1,96 @@
+{
+  "index": 6585,
+  "seed": 8519542179590132809,
+  "signature": "97f0454c0eb0bee974970f4b34f77a1fc9b80a56b1d40206d436ba64d81e1bc3",
+  "observations": 3446,
+  "actions": 224,
+  "natural_inputs": 387,
+  "same_narrow_sequence": true,
+  "source_narrow_sha256": "3fe002e6cc2757150e530644fcbdc5fcfd7381026e0cafeeda5930b28b6f8e64",
+  "ending": "loss",
+  "floor": 29,
+  "process": {
+    "game_seed": 8519542179590132809,
+    "source": "synthetic_process",
+    "process_initial_words": [
+      9305877528638901314,
+      110909226296116302
+    ],
+    "audible_purchase": true,
+    "seed_only_exact_original": false,
+    "purchases": [],
+    "fixture_unknown": false
+  },
+  "audited_process_sha256": "62df742fb24a295914b1ff07489cf5d194bc0d2b67c7442f03329fb17afd75c8",
+  "deterministic": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "loss",
+    "repeat_trace_sha256": "379a143c86747515d71d500069cb50c745a0ec4dba15918efea5c7f97f82b17b"
+  },
+  "trace": "379a143c86747515d71d500069cb50c745a0ec4dba15918efea5c7f97f82b17b",
+  "first_partial": {
+    "step": 303,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act2/REST/REST_ROOM/DELEGATED",
+      "engine_steps": 263,
+      "hp": 45,
+      "max_hp": 66,
+      "gold": 151,
+      "floor": 25,
+      "act": 2,
+      "event": null,
+      "legal": [
+        105,
+        106,
+        110,
+        111,
+        112
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "72e5a3946c1a96f78f6cd6af1cdfead5b7f9e880a6eae69fb6b91d1731044f52"
+    },
+    "after": {
+      "page": "PERMANENT_CARD_GRID",
+      "scene": "act2/REST/CARD_SELECT/PERMANENT_CARD_GRID",
+      "engine_steps": 264,
+      "hp": 45,
+      "max_hp": 66,
+      "gold": 151,
+      "floor": 25,
+      "act": 2,
+      "event": null,
+      "legal": [
+        105,
+        106,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        173
+      ],
+      "gaps": [
+        "occupied_smith_inventory_controls_not_exhaustively_checked"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "e585354ae16d5221b334a9a038c631d3c0c9f7cc8e5d25feae3ca0d1bb3c038b"
+    }
+  },
+  "semantic": null,
+  "semantic_counts": {}
+}

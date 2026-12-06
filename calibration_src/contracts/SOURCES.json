@@ -1,0 +1,29 @@
+{
+  "upstream": {
+    "url": "https://github.com/bpblakely/sts_lightspeed",
+    "commit": "482b3ef29c93746ada7d6fd0fd16885d7cc30b1f",
+    "local_overlays": [
+      {
+        "file": "patches/0001-map-boss-edges.patch",
+        "sha256": "43f73ec72d724dbb644c2bdd87b4f0190e93b59329ed679ea77e5a20b4337e7c",
+        "observation_version_before": 3,
+        "observation_version_after": 4,
+        "dimension_unchanged": 1761
+      }
+    ]
+  },
+  "json": {
+    "commit": "0b345b20c888f7dc8888485768e4bf9a6be29de0",
+    "file": "vendor/json_include/nlohmann/json.hpp",
+    "sha256": "10fd207ad0b4ad823a6fec69a4764d564a24692e617b893dd6d789c8273d47d6"
+  },
+  "build": {
+    "openmp": false,
+    "purpose": "isolated portability and correctness probe; not fidelity certification"
+  },
+  "toolkit": {
+    "url": "https://github.com/bpblakely/sts-lightspeed-toolkit",
+    "commit": "f46fed59175646254b284c27e677a9b32ca5b748",
+    "status": "read-only reference; Windows launcher not invoked"
+  }
+}

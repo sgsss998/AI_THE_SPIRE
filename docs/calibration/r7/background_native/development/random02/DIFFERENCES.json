@@ -1,0 +1,338 @@
+{
+  "seed": 8130793661617264497,
+  "original_inputs": 395,
+  "paired": 101,
+  "executed": 100,
+  "presentation_ack_indices": [],
+  "substantive_findings": [
+    {
+      "index": 48,
+      "kind": "missing",
+      "evidence": [
+        {
+          "retail_action": 70,
+          "model_action": 70,
+          "evidence": {
+            "binding": "same explicit control/potion slot",
+            "control": 70
+          }
+        }
+      ],
+      "diagnosis": "An original action has no executable public model option."
+    },
+    {
+      "index": 49,
+      "kind": "missing",
+      "evidence": [
+        {
+          "retail_action": 70,
+          "model_action": 70,
+          "evidence": {
+            "binding": "same explicit control/potion slot",
+            "control": 70
+          }
+        }
+      ],
+      "diagnosis": "An original action has no executable public model option."
+    },
+    {
+      "index": 71,
+      "kind": "unbound",
+      "evidence": [
+        {
+          "retail_action": 105,
+          "evidence": {
+            "reason": "different page",
+            "native": "EVENT",
+            "model": 5
+          }
+        },
+        {
+          "retail_action": 110,
+          "evidence": {
+            "reason": "different page",
+            "native": "EVENT",
+            "model": 5
+          }
+        }
+      ],
+      "diagnosis": "Native-to-model object binding lacks evidence."
+    },
+    {
+      "index": 71,
+      "kind": "unmatched_model_actions",
+      "evidence": [
+        105,
+        110
+      ],
+      "diagnosis": "The model offers an action not yet bound to original evidence."
+    },
+    {
+      "index": 96,
+      "kind": "missing",
+      "evidence": [
+        {
+          "retail_action": 70,
+          "model_action": 70,
+          "evidence": {
+            "binding": "same explicit control/potion slot",
+            "control": 70
+          }
+        }
+      ],
+      "diagnosis": "An original action has no executable public model option."
+    },
+    {
+      "index": 97,
+      "kind": "missing",
+      "evidence": [
+        {
+          "retail_action": 70,
+          "model_action": 70,
+          "evidence": {
+            "binding": "same explicit control/potion slot",
+            "control": 70
+          }
+        }
+      ],
+      "diagnosis": "An original action has no executable public model option."
+    },
+    {
+      "index": 100,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "rewards": {
+          "model": [
+            [
+              "GOLD",
+              20
+            ],
+            [
+              "POTION",
+              "fairypotion"
+            ],
+            [
+              "CARD",
+              null
+            ]
+          ],
+          "original": [
+            [
+              "GOLD",
+              20
+            ],
+            [
+              "POTION",
+              "fairyinabottle"
+            ],
+            [
+              "CARD",
+              null
+            ]
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 101,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "rewards": {
+          "model": [
+            [
+              "GOLD",
+              20
+            ],
+            [
+              "POTION",
+              "fairypotion"
+            ],
+            [
+              "CARD",
+              null
+            ]
+          ],
+          "original": [
+            [
+              "GOLD",
+              20
+            ],
+            [
+              "POTION",
+              "fairyinabottle"
+            ],
+            [
+              "CARD",
+              null
+            ]
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 101,
+      "kind": "unbound",
+      "evidence": [
+        {
+          "retail_action": 111,
+          "evidence": {
+            "reward": [
+              "POTION",
+              "fairyinabottle"
+            ],
+            "candidates": []
+          }
+        }
+      ],
+      "diagnosis": "Native-to-model object binding lacks evidence."
+    },
+    {
+      "index": 101,
+      "kind": "unmatched_model_actions",
+      "evidence": [
+        111
+      ],
+      "diagnosis": "The model offers an action not yet bound to original evidence."
+    },
+    {
+      "index": 101,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "rewards": {
+          "model": [
+            [
+              "POTION",
+              "fairypotion"
+            ],
+            [
+              "CARD",
+              null
+            ]
+          ],
+          "original": [
+            [
+              "POTION",
+              "fairyinabottle"
+            ],
+            [
+              "CARD",
+              null
+            ]
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 102,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "rewards": {
+          "model": [
+            [
+              "POTION",
+              "fairypotion"
+            ],
+            [
+              "CARD",
+              null
+            ]
+          ],
+          "original": [
+            [
+              "POTION",
+              "fairyinabottle"
+            ],
+            [
+              "CARD",
+              null
+            ]
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 102,
+      "kind": "unbound",
+      "evidence": [
+        {
+          "retail_action": 110,
+          "evidence": {
+            "reward": [
+              "POTION",
+              "fairyinabottle"
+            ],
+            "candidates": []
+          }
+        }
+      ],
+      "diagnosis": "Native-to-model object binding lacks evidence."
+    },
+    {
+      "index": 102,
+      "kind": "unmatched_model_actions",
+      "evidence": [
+        110
+      ],
+      "diagnosis": "The model offers an action not yet bound to original evidence."
+    },
+    {
+      "kind": "replay_stopped",
+      "index": 102,
+      "reason": "unmapped_retail_input",
+      "binding": {
+        "reward": [
+          "POTION",
+          "fairyinabottle"
+        ],
+        "candidates": []
+      },
+      "floor": 7,
+      "page": "COMBAT_REWARD",
+      "offered": [
+        105,
+        110,
+        111,
+        171
+      ],
+      "gaps": [],
+      "diagnosis": "See operation, public mask and real object identities."
+    }
+  ],
+  "first_field_or_action_difference": {
+    "index": 48,
+    "kind": "missing",
+    "evidence": [
+      {
+        "retail_action": 70,
+        "model_action": 70,
+        "evidence": {
+          "binding": "same explicit control/potion slot",
+          "control": 70
+        }
+      }
+    ],
+    "diagnosis": "An original action has no executable public model option."
+  },
+  "field_group_checks": 1782,
+  "naturally_replayed": false,
+  "mechanisms": {
+    "shuffle": 6,
+    "targeted_in_multi_enemy_fight": 7,
+    "simultaneous_multi_enemy_damage": 0,
+    "boss": 0,
+    "relic_counter": 0,
+    "random_event": 6,
+    "reward": 10,
+    "potion": 0
+  },
+  "passed": false,
+  "comparison_digest": "ae32245be6020f0a08f9d313d4f04360bb73ec82aa59ff96d829a85d45347730"
+}

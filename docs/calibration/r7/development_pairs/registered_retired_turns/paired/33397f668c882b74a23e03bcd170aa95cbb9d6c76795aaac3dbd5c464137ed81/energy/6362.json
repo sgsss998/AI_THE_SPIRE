@@ -1,0 +1,732 @@
+{
+  "index": 6362,
+  "signature": "33397f668c882b74a23e03bcd170aa95cbb9d6c76795aaac3dbd5c464137ed81",
+  "source": "ce35e1c114fc51b2bf88ce66a0d985934898ed386dec426066ac2a02397bfa4f",
+  "route": "d047afc34911f2d472ff96b778de5b8cc286f5f545cbdb80ba22bf43ad476dfb",
+  "initial": "6ae78747293487f68b9a210c53ce53652db200862484bfe44992f1ef4cdfca4e",
+  "status": "settled",
+  "expected": 12,
+  "original_decisions": 12,
+  "actual": 12,
+  "rows": [
+    {
+      "step": 133,
+      "command": "play 2 0",
+      "rights": [
+        0,
+        11,
+        12,
+        13,
+        21,
+        22,
+        23,
+        31,
+        32,
+        33,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 134,
+      "command": "play 1",
+      "rights": [
+        0,
+        21,
+        22,
+        23,
+        31,
+        32,
+        33,
+        170
+      ],
+      "differences": {
+        "enemy_slots": {
+          "sim": [
+            [
+              "FungiBeast",
+              0.0,
+              27.0,
+              0.0,
+              false,
+              null,
+              0,
+              0,
+              {
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ],
+            [
+              "FungiBeast",
+              26.0,
+              26.0,
+              0.0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ],
+            [
+              "FungiBeast",
+              24.0,
+              24.0,
+              0.0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ]
+          ],
+          "original": [
+            [
+              "FungiBeast",
+              0,
+              27,
+              0,
+              false,
+              null,
+              0,
+              0,
+              {}
+            ],
+            [
+              "FungiBeast",
+              26,
+              26,
+              0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "SPORECLOUD": 2,
+                "STRENGTH": 1
+              }
+            ],
+            [
+              "FungiBeast",
+              24,
+              24,
+              0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "SPORECLOUD": 2,
+                "STRENGTH": 1
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "step": 135,
+      "command": "play 2 1",
+      "rights": [
+        21,
+        31,
+        170
+      ],
+      "differences": {
+        "enemy_slots": {
+          "sim": [
+            [
+              "FungiBeast",
+              0.0,
+              27.0,
+              0.0,
+              false,
+              null,
+              0,
+              0,
+              {
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ],
+            [
+              "FungiBeast",
+              26.0,
+              26.0,
+              0.0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "POISON": 3.0,
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ],
+            [
+              "FungiBeast",
+              24.0,
+              24.0,
+              0.0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "POISON": 6.0,
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ]
+          ],
+          "original": [
+            [
+              "FungiBeast",
+              0,
+              27,
+              0,
+              false,
+              null,
+              0,
+              0,
+              {}
+            ],
+            [
+              "FungiBeast",
+              26,
+              26,
+              0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "SPORECLOUD": 2,
+                "STRENGTH": 1,
+                "POISON": 3
+              }
+            ],
+            [
+              "FungiBeast",
+              24,
+              24,
+              0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "SPORECLOUD": 2,
+                "STRENGTH": 1,
+                "POISON": 6
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "step": 136,
+      "command": "end",
+      "rights": [
+        170
+      ],
+      "differences": {
+        "enemy_slots": {
+          "sim": [
+            [
+              "FungiBeast",
+              0.0,
+              27.0,
+              0.0,
+              false,
+              null,
+              0,
+              0,
+              {
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ],
+            [
+              "FungiBeast",
+              23.0,
+              26.0,
+              0.0,
+              true,
+              "ATTACK",
+              7,
+              1,
+              {
+                "POISON": 3.0,
+                "STRENGTH": 1.0,
+                "WEAK": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ],
+            [
+              "FungiBeast",
+              24.0,
+              24.0,
+              0.0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "POISON": 6.0,
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ]
+          ],
+          "original": [
+            [
+              "FungiBeast",
+              0,
+              27,
+              0,
+              false,
+              null,
+              0,
+              0,
+              {}
+            ],
+            [
+              "FungiBeast",
+              23,
+              26,
+              0,
+              true,
+              "ATTACK",
+              7,
+              1,
+              {
+                "SPORECLOUD": 2,
+                "STRENGTH": 1,
+                "POISON": 3,
+                "WEAK": 1
+              }
+            ],
+            [
+              "FungiBeast",
+              24,
+              24,
+              0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "SPORECLOUD": 2,
+                "STRENGTH": 1,
+                "POISON": 6
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "step": 137,
+      "command": "play 3",
+      "rights": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        21,
+        31,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 138,
+      "command": "play 3",
+      "rights": [
+        0,
+        2,
+        4,
+        5,
+        21,
+        31,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 139,
+      "command": "play 2 1",
+      "rights": [
+        0,
+        3,
+        4,
+        21,
+        31,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 140,
+      "command": "play 1",
+      "rights": [
+        0,
+        2,
+        3,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 141,
+      "command": "choose 0",
+      "rights": [
+        110,
+        111,
+        112
+      ],
+      "differences": {
+        "enemy_slots": {
+          "sim": [
+            [
+              "FungiBeast",
+              0.0,
+              27.0,
+              0.0,
+              false,
+              null,
+              0,
+              0,
+              {
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ],
+            [
+              "FungiBeast",
+              14.0,
+              26.0,
+              0.0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "POISON": 2.0,
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ],
+            [
+              "FungiBeast",
+              18.0,
+              24.0,
+              0.0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "POISON": 5.0,
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ]
+          ],
+          "original": [
+            [
+              "FungiBeast",
+              0,
+              27,
+              0,
+              false,
+              null,
+              0,
+              0,
+              {}
+            ],
+            [
+              "FungiBeast",
+              14,
+              26,
+              0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "SPORECLOUD": 2,
+                "STRENGTH": 1,
+                "POISON": 2
+              }
+            ],
+            [
+              "FungiBeast",
+              18,
+              24,
+              0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "SPORECLOUD": 2,
+                "STRENGTH": 1,
+                "POISON": 5
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "step": 142,
+      "command": "confirm",
+      "rights": [
+        110,
+        111,
+        172,
+        179
+      ],
+      "differences": {
+        "enemy_slots": {
+          "sim": [
+            [
+              "FungiBeast",
+              0.0,
+              27.0,
+              0.0,
+              false,
+              null,
+              0,
+              0,
+              {
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ],
+            [
+              "FungiBeast",
+              14.0,
+              26.0,
+              0.0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "POISON": 2.0,
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ],
+            [
+              "FungiBeast",
+              18.0,
+              24.0,
+              0.0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "POISON": 5.0,
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ]
+          ],
+          "original": [
+            [
+              "FungiBeast",
+              0,
+              27,
+              0,
+              false,
+              null,
+              0,
+              0,
+              {}
+            ],
+            [
+              "FungiBeast",
+              14,
+              26,
+              0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "SPORECLOUD": 2,
+                "STRENGTH": 1,
+                "POISON": 2
+              }
+            ],
+            [
+              "FungiBeast",
+              18,
+              24,
+              0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "SPORECLOUD": 2,
+                "STRENGTH": 1,
+                "POISON": 5
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "step": 143,
+      "command": "end",
+      "rights": [
+        170
+      ],
+      "differences": {
+        "enemy_slots": {
+          "sim": [
+            [
+              "FungiBeast",
+              0.0,
+              27.0,
+              0.0,
+              false,
+              null,
+              0,
+              0,
+              {
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ],
+            [
+              "FungiBeast",
+              14.0,
+              26.0,
+              0.0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "POISON": 2.0,
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ],
+            [
+              "FungiBeast",
+              18.0,
+              24.0,
+              0.0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "POISON": 5.0,
+                "STRENGTH": 1.0,
+                "SPORECLOUD": 2.0
+              }
+            ]
+          ],
+          "original": [
+            [
+              "FungiBeast",
+              0,
+              27,
+              0,
+              false,
+              null,
+              0,
+              0,
+              {}
+            ],
+            [
+              "FungiBeast",
+              14,
+              26,
+              0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "SPORECLOUD": 2,
+                "STRENGTH": 1,
+                "POISON": 2
+              }
+            ],
+            [
+              "FungiBeast",
+              18,
+              24,
+              0,
+              true,
+              "ATTACK",
+              10,
+              1,
+              {
+                "SPORECLOUD": 2,
+                "STRENGTH": 1,
+                "POISON": 5
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "step": 144,
+      "command": "stop",
+      "rights": [
+        2,
+        3,
+        4,
+        20,
+        21,
+        30,
+        31,
+        170
+      ],
+      "differences": {}
+    }
+  ],
+  "instances": {
+    "e4c9960b-f7ca-4e50-9324-b70d96b1012e": 15,
+    "a1d340af-59aa-4d11-9a70-3a52dfaa0296": 17,
+    "e26982b6-5424-49da-a576-26b68f998f70": 4,
+    "18f2bf08-e2e5-4e3a-8cc3-6e6df085f807": 12,
+    "03fa4fc1-869b-4f78-be37-081ee1bc2418": 18,
+    "4d373219-4af8-487c-807d-0e6010aa5694": 13,
+    "e83d93c0-c9fb-474f-82b0-252bc667a160": 7,
+    "5637d0f3-69c1-4307-b47f-cd11aeac71a6": 16,
+    "494ba3f5-b05a-4cce-85d8-230212274981": 14,
+    "34e5a96f-96e9-4714-86d2-ecbb8461a886": 3,
+    "7121df76-e7d1-4805-ace9-fd53b6d10102": 5,
+    "a22d6083-6352-4ec5-b177-85e06856c993": 10,
+    "5b88f50c-c96a-4379-9a6e-5697a3c1e30b": 8,
+    "0769a40c-65d1-42c7-aa57-33b679a41513": 0,
+    "511b08bc-c76d-4a59-81df-4f3dd6fbe221": 9,
+    "dcdfa5a1-b254-4786-a46b-0faa1ea46cbd": 6,
+    "e9ffe802-6352-4714-a742-0048acb34065": 1,
+    "7bf0364e-00ae-4227-bc25-31038c51717e": 11,
+    "8aa33110-d8b8-4da3-b795-c9923f3c0605": 2
+  }
+}

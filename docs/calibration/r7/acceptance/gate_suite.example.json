@@ -1,0 +1,16 @@
+{
+  "schema": "r7-training-gate-v1",
+  "acceptance_games": 10000,
+  "native_slots": [
+    {"index": 0, "folder": "experiments/sa_calibration_round7/acceptance/original-01"},
+    {"index": 3333, "folder": "experiments/sa_calibration_round7/acceptance/original-02"},
+    {"index": 9999, "folder": "experiments/sa_calibration_round7/acceptance/original-03"}
+  ],
+  "minimum_natural_episodes_by_act": {"act1": 10, "act2": 10, "act3": 10, "act4": 1},
+  "minimum_native_mechanisms": {"act1_boss": 1, "act2_boss": 1, "act3_boss": 1, "act4_heart": 1, "shuffle": 1, "multi_target": 1, "combined_relics": 1},
+  "required_strategies": ["fixed", "survival", "explore", "native_transcript"],
+  "known_cases": ["example-tea-charge"],
+  "issue_ids": ["example-tea-state-collision"],
+  "development_seed_sources": [{"path": "replace-with-real-pre-freeze-inventory.json","sha256":"replace-with-actual-digest","pointer":"/seeds_u64"}],
+  "evidence_case_ids": ["example-tea-charge", "replace-with-complete-original-evidence-registry"]
+}

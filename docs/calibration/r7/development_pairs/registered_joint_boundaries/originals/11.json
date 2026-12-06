@@ -1,0 +1,92 @@
+{
+  "seed": 14884052790034469362,
+  "original_inputs": 199,
+  "checked_original_inputs": 199,
+  "field_group_checks": 3585,
+  "first_problem": {
+    "index": 7,
+    "phase": "after",
+    "kind": "state",
+    "fields": {
+      "all_player_powers": {
+        "original": {
+          "drawcard": 2
+        },
+        "model": {
+          "drawcardnextturn": 2
+        }
+      }
+    },
+    "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+  },
+  "passing_in_measured_scope": false,
+  "timer_mismatches": 0,
+  "terminal_pairs": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 188,
+        "floor": 13,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 188,
+        "floor": 13,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "last_decision_pair": {
+    "before": {
+      "done": false,
+      "legal_actions": [
+        170
+      ],
+      "hp": 5,
+      "max_hp": 66,
+      "gold": 188,
+      "floor": 13,
+      "act": 1,
+      "original_screen": "NONE",
+      "original_commands": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    },
+    "after": {
+      "done": true,
+      "legal_actions": [],
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 188,
+      "floor": 13,
+      "act": 1,
+      "original_screen": "GAME_OVER",
+      "original_commands": [
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    }
+  },
+  "version": "ad82f850fe82f06f397f942c1b686004f8506c53fd31d31909a2414858951bbd",
+  "seed_set": false,
+  "terminal": {
+    "score": 150,
+    "victory": false
+  },
+  "source_sha256": "d6ce0b6ce18ddc6269bca08a37005293a2319c7b9691026d6ee424697a8bb786",
+  "full_sha256": "9c1de309d4db7747bcd09a665ab8ca5ad8b102bd617f367246766cc55b7acd0c"
+}

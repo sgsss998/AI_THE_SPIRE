@@ -1,0 +1,135 @@
+{
+  "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "original_methods": {
+    "rooms.AbstractRoom#update()V": {
+      "digest": "d16589568b03c523b0deef9bb42fa4a782fedc9de1d12cd5ca75fc4495301b19",
+      "ops": [
+        "614: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+        "650: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+        "658: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+        "913: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+        "930: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+        "946: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.haveMonstersEscaped()Z",
+        "998: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+        "1015: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+        "1087: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.mugged:Z",
+        "1101: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.CombatRewardScreen.openCombat(Ljava/lang/String;)V",
+        "1123: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.CombatRewardScreen.openCombat(Ljava/lang/String;Z)V"
+      ]
+    },
+    "monsters.MonsterGroup#haveMonstersEscaped()Z": {
+      "digest": "bc1d2027536bff4a970b2d953d0fafc1a10739d6ff2c12bbdf5a6e998f376850",
+      "ops": [
+        "28: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.escaped:Z",
+        "34: ICONST_0",
+        "39: ICONST_1"
+      ]
+    },
+    "monsters.exordium.Looter#die()V": {
+      "digest": "f617d0d0d1799f579e86c08c713c3a8536926223b211e089456ba20a319abbdc",
+      "ops": [
+        "88: GETFIELD com.megacrit.cardcrawl.monsters.exordium.Looter.stolenGold:I",
+        "98: GETFIELD com.megacrit.cardcrawl.monsters.exordium.Looter.stolenGold:I",
+        "101: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addStolenGoldToRewards(I)V"
+      ]
+    },
+    "monsters.exordium.Looter#takeTurn()V": {
+      "digest": "ad2b721d762c71c7802224b72c92ab1d4c5d3342f1f7fa49e8e6017fdbe979ef",
+      "ops": [
+        "427: PUTFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.mugged:Z",
+        "467: NEW com.megacrit.cardcrawl.actions.common.EscapeAction",
+        "472: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.EscapeAction.<init>(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V"
+      ]
+    },
+    "screens.CombatRewardScreen#openCombat(Ljava/lang/String;)V": {
+      "digest": "a77ee0382cc37d450d5a8c8b5603e8df97f9027372b0354634ee50d8bb062c5c",
+      "ops": [
+        "2: ICONST_0",
+        "3: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.CombatRewardScreen.openCombat(Ljava/lang/String;Z)V"
+      ]
+    },
+    "screens.CombatRewardScreen#setupItemReward()V": {
+      "digest": "947f775c2d73bbaf1f7467178b0eaa9c5c09dd69a4d3d1b046f713559d725fce",
+      "ops": [
+        "114: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>()V",
+        "119: GETFIELD com.megacrit.cardcrawl.rewards.RewardItem.cards:Ljava/util/ArrayList;",
+        "133: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "144: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>()V",
+        "149: GETFIELD com.megacrit.cardcrawl.rewards.RewardItem.cards:Ljava/util/ArrayList;",
+        "163: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "209: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>()V",
+        "214: GETFIELD com.megacrit.cardcrawl.rewards.RewardItem.cards:Ljava/util/ArrayList;",
+        "228: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z"
+      ]
+    },
+    "relics.DarkstonePeriapt#onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": {
+      "digest": "eb1f91699392ae561f36b967bdd442c65e264f93fa1a435fb7bcb5adcac2bb1e",
+      "ops": [
+        "4: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardColor.CURSE:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardColor;",
+        "7: IF_ACMPNE ->45",
+        "24: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+        "33: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+        "42: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V"
+      ]
+    },
+    "rooms.AbstractRoom#endBattle()V": {
+      "digest": "0fdca8ec6222d1e4eeea83f3985693b62978f9585fa857f23a41cf6c7f515af9",
+      "ops": [
+        "23: LDC Meat on the Bone",
+        "34: LDC Meat on the Bone",
+        "39: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.onTrigger()V"
+      ]
+    },
+    "events.exordium.GoldenWing#buttonEffect(I)V": {
+      "digest": "1caa863c3055c0a300f432860598a0c69d69036abbd4d635117b4d201b284331",
+      "ops": [
+        "91: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.damage(Lcom/megacrit/cardcrawl/cards/DamageInfo;)V",
+        "343: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "360: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.open(Lcom/megacrit/cardcrawl/cards/CardGroup;ILjava/lang/String;ZZZZ)V"
+      ]
+    },
+    "events.exordium.GoldenWing#purgeLogic()V": {
+      "digest": "f15ca1b1b04cd8054c6ed4df3f877e88f60ef0f4092c43e720d0033d3a97f1bb",
+      "ops": [
+        "85: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.removeCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V"
+      ]
+    },
+    "events.shrines.Transmogrifier#buttonEffect(I)V": {
+      "digest": "b424430364378da7b75a87e16c140652bc2b74dd54eeb8219861ef5e657f67cc",
+      "ops": [
+        "90: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "106: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.open(Lcom/megacrit/cardcrawl/cards/CardGroup;ILjava/lang/String;ZZZZ)V"
+      ]
+    },
+    "events.shrines.Transmogrifier#update()V": {
+      "digest": "3146197ca11d6c2d1b50ffb15bb5b9c13362c06d82f55c8980c8eeb93fa83a55",
+      "ops": [
+        "43: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.removeCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+        "48: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.miscRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "51: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.transformCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;ZLcom/megacrit/cardcrawl/random/Random;)V"
+      ]
+    },
+    "relics.BottledTornado#update()V": {
+      "digest": "caba62536bbb40ba34b377a7cf763e3e2c2c309b3910ce582955e1862a5eb3de",
+      "ops": [
+        "50: PUTFIELD com.megacrit.cardcrawl.cards.AbstractCard.inBottleTornado:Z"
+      ]
+    }
+  },
+  "dream_catcher_no_pickup_effect": true,
+  "meat_on_the_bone_event_has_no_damage_hook": true,
+  "molten_egg_preview_and_receipt": {
+    "FrozenEgg2": [
+      "0,0,1",
+      "0,0,1"
+    ],
+    "ToxicEgg2": [
+      "0,1,0",
+      "0,1,0"
+    ],
+    "MoltenEgg2": [
+      "1,0,0",
+      "1,0,0"
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "seed": 6051314170203450659,
+  "original_inputs": 119,
+  "checked_original_inputs": 119,
+  "field_group_checks": 2303,
+  "first_problem": {
+    "index": 12,
+    "kind": "missing",
+    "evidence": [
+      {
+        "retail_action": 112,
+        "model_action": 113,
+        "evidence": {
+          "face": [
+            "Strike_G",
+            0
+          ],
+          "occurrence": 1,
+          "choices": [
+            [
+              0,
+              [
+                "Defend_G",
+                0
+              ]
+            ],
+            [
+              1,
+              [
+                "Defend_G",
+                0
+              ]
+            ],
+            [
+              2,
+              [
+                "Strike_G",
+                0
+              ]
+            ],
+            [
+              3,
+              [
+                "Strike_G",
+                0
+              ]
+            ]
+          ]
+        }
+      }
+    ],
+    "diagnosis": "An original action has no executable public model option."
+  },
+  "passing_in_measured_scope": false,
+  "timer_mismatches": 0,
+  "terminal_pairs": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 156,
+        "floor": 5,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 156,
+        "floor": 5,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "last_decision_pair": {
+    "before": {
+      "done": false,
+      "legal_actions": [
+        170
+      ],
+      "hp": 4,
+      "max_hp": 66,
+      "gold": 156,
+      "floor": 5,
+      "act": 1,
+      "original_screen": "NONE",
+      "original_commands": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    },
+    "after": {
+      "done": true,
+      "legal_actions": [],
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 156,
+      "floor": 5,
+      "act": 1,
+      "original_screen": "GAME_OVER",
+      "original_commands": [
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    }
+  },
+  "version": "b373c5a64cb26e435f41775aec0ad00d273424136fe0e657aa6017239da6a765",
+  "seed_set": false,
+  "terminal": {
+    "score": 58,
+    "victory": false
+  },
+  "source_sha256": "d499f0bd7fbe19ca18a76128e7520ebd0ae398dd8fea22d6d2d466f45ca3c9c5",
+  "full_sha256": "08ec2839ad8ebb76fdba8a581e2e69cf4a41457128b9c255173aef223a90a791"
+}

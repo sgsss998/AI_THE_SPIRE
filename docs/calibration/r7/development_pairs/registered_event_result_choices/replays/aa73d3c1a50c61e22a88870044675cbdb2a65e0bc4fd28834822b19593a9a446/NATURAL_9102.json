@@ -1,0 +1,77 @@
+{
+  "index": 9102,
+  "job": {
+    "index": 9102,
+    "seed": 32167851651384206,
+    "strategy": "survival",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        17536236398633116819,
+        9424006394324577426
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "aa73d3c1a50c61e22a88870044675cbdb2a65e0bc4fd28834822b19593a9a446",
+  "original": "679ded4ce905963e3b2ce621cfe7727afcf9ef28f628b536298eb73a8c0017de",
+  "route": "5891e379bb051a6c77e91624445d6ee44c8055c43f356371fd41e41787e72b8b",
+  "process_receipt": "3ab170559717ffb04f15de12fff79e2466d04eee73276103b73963937afde814",
+  "first": [
+    105,
+    110
+  ],
+  "first_gaps": [],
+  "same_old_prefix": true,
+  "steps": 357,
+  "reason": "unsupported",
+  "cause": [
+    "reward_page_semantics_unverified"
+  ],
+  "counts": {},
+  "first_partial": {
+    "step": 357,
+    "before": {
+      "page": "BOSS_RELIC_PICKER",
+      "scene": "act1/BOSS_TREASURE/BOSS_RELIC_REWARDS/BOSS_RELIC_PICKER",
+      "engine_steps": 337,
+      "hp": 11,
+      "max_hp": 66,
+      "gold": 440,
+      "floor": 17,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111,
+        112,
+        177
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "09ebcf478d6bdd8b2c478106dac4ea1aade3b16ced1deb876f9d3aab9495a9ff"
+    },
+    "after": {
+      "page": "REWARD_UNVERIFIED",
+      "scene": "act1/BOSS_TREASURE/REWARDS/REWARD_UNVERIFIED",
+      "engine_steps": 338,
+      "hp": 11,
+      "max_hp": 66,
+      "gold": 440,
+      "floor": 17,
+      "act": 1,
+      "event": null,
+      "legal": [],
+      "gaps": [
+        "reward_page_semantics_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "cc12cb09c7da6c3783bc3ac0f67fd544554ed6a42eebcc0ea390d64bfe22c6c0"
+    }
+  },
+  "first_semantic": null,
+  "incomplete": 0
+}

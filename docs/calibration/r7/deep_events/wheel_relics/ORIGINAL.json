@@ -1,0 +1,54 @@
+{
+  "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "count": 60,
+  "original_random_draws": [
+    [
+      1,
+      5528788647564682927,
+      12519231124954211935,
+      1
+    ],
+    [
+      73,
+      9541802429712761919,
+      13903132960153595243,
+      4
+    ]
+  ],
+  "spawn_rule_for_eggs": [
+    "0: GETSTATIC com.megacrit.cardcrawl.core.Settings.isEndless:Z",
+    "3: IFNE ->14",
+    "6: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.floorNum:I",
+    "9: BIPUSH 48",
+    "11: IF_ICMPGT ->18",
+    "14: ICONST_1",
+    "15: GOTO ->19",
+    "18: ICONST_0",
+    "19: IRETURN"
+  ],
+  "original_equipment_hook": [
+    "0: RETURN"
+  ],
+  "default_spawn": [
+    "0: ICONST_1",
+    "1: IRETURN"
+  ],
+  "excluded_by_original_selector": [
+    "Bottled Flame",
+    "Bottled Lightning",
+    "Bottled Tornado",
+    "Whetstone"
+  ],
+  "spin": [
+    "44: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.miscRng:Lcom/megacrit/cardcrawl/random/Random;",
+    "49: INVOKEVIRTUAL com.megacrit.cardcrawl.random.Random.random(II)I",
+    "52: PUTFIELD com.megacrit.cardcrawl.events.shrines.GremlinWheelGame.result:I",
+    "57: GETFIELD com.megacrit.cardcrawl.events.shrines.GremlinWheelGame.result:I"
+  ],
+  "reward": [
+    "68: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.returnRandomRelicTier()Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;",
+    "71: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.returnRandomScreenlessRelic(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+    "79: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addRelicToRewards(Lcom/megacrit/cardcrawl/relics/AbstractRelic;)V",
+    "94: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.CombatRewardScreen.open()V"
+  ]
+}

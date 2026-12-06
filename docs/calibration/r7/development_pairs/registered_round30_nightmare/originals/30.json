@@ -1,0 +1,84 @@
+{
+  "seed": 6051314170203450659,
+  "original_inputs": 119,
+  "checked_original_inputs": 119,
+  "field_group_checks": 2303,
+  "first_problem": {
+    "index": 119,
+    "kind": "additional_native_cast_needs_binding",
+    "callbacks": [
+      721
+    ],
+    "diagnosis": "Additional native callback needs physical binding."
+  },
+  "passing_in_measured_scope": false,
+  "timer_mismatches": 0,
+  "terminal_pairs": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 156,
+        "floor": 5,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 156,
+        "floor": 5,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "last_decision_pair": {
+    "before": {
+      "done": false,
+      "legal_actions": [
+        170
+      ],
+      "hp": 4,
+      "max_hp": 66,
+      "gold": 156,
+      "floor": 5,
+      "act": 1,
+      "original_screen": "NONE",
+      "original_commands": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    },
+    "after": {
+      "done": true,
+      "legal_actions": [],
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 156,
+      "floor": 5,
+      "act": 1,
+      "original_screen": "GAME_OVER",
+      "original_commands": [
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    }
+  },
+  "version": "93793fab03357da2978babe0df14a8dfe19d66996cb15543bff8ae47b201f606",
+  "seed_set": false,
+  "terminal": {
+    "score": 58,
+    "victory": false
+  },
+  "source_sha256": "d499f0bd7fbe19ca18a76128e7520ebd0ae398dd8fea22d6d2d466f45ca3c9c5",
+  "full_sha256": "415a80e1dee78a3a8e205bdff00d6436f30aeeed112d9c159e346b8b3fd344df"
+}

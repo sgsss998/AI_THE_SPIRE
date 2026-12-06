@@ -1,0 +1,55 @@
+{
+  "parent": "20073e58e26c1ab5c4c9a295cbd658181c79e5d5e6b372da6f579615791bf560",
+  "signature": "976b0b2010d80e2c7acfbcae6b6c20838b3ad15acf819975013437359221a174",
+  "source_masks": {
+    "parent": [
+      105,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "candidate": [
+      70,
+      105,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ]
+  },
+  "physical_source": {
+    "valid": true,
+    "wrong_step": false,
+    "wrong_slot": false,
+    "already_empty": false,
+    "return_5_health": false,
+    "gain_5_block": false
+  },
+  "stale_rejected": true,
+  "second_drink_or_discard_publicly_masked": true,
+  "corrupt_queue": {
+    "orphan": [
+      {
+        "kind": "forge_ornithopter_queue",
+        "expected": "a Forge upgrade immediately followed by its 5 HP heal"
+      }
+    ],
+    "missing": [
+      {
+        "kind": "forge_ornithopter_queue",
+        "expected": "a Forge upgrade immediately followed by its 5 HP heal"
+      }
+    ],
+    "reversed": [
+      {
+        "kind": "forge_ornithopter_queue",
+        "expected": "a Forge upgrade immediately followed by its 5 HP heal"
+      }
+    ]
+  }
+}

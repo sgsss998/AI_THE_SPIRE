@@ -1,0 +1,190 @@
+{
+  "edition": "experiments.sa_calibration_round7.skull_decisions",
+  "seed": 8130793661617264497,
+  "natural": true,
+  "original_inputs": 395,
+  "paired": 395,
+  "field_groups": 7061,
+  "mechanisms": {
+    "shuffle": 16,
+    "targeted_in_multi_enemy_fight": 38,
+    "simultaneous_multi_enemy_damage": 1,
+    "boss": 76,
+    "relic_counter": 0,
+    "random_event": 13,
+    "reward": 41,
+    "potion": 2
+  },
+  "exact_numeric_differences": [
+    {
+      "index": 117,
+      "phase": "after",
+      "floor": 10,
+      "actors": [
+        {
+          "id": "SpikeSlime_S",
+          "hp": 0,
+          "dying": true,
+          "dead": false,
+          "native": {
+            "weakened": 2
+          },
+          "model": {}
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "phase": "before",
+      "floor": 10,
+      "actors": [
+        {
+          "id": "SpikeSlime_S",
+          "hp": 0,
+          "dying": true,
+          "dead": false,
+          "native": {
+            "weakened": 2
+          },
+          "model": {}
+        }
+      ]
+    },
+    {
+      "index": 147,
+      "phase": "after",
+      "floor": 10,
+      "actors": [
+        {
+          "id": "SpikeSlime_S",
+          "hp": 0,
+          "dying": true,
+          "dead": false,
+          "native": {
+            "weakened": 1
+          },
+          "model": {}
+        }
+      ]
+    },
+    {
+      "index": 148,
+      "phase": "before",
+      "floor": 10,
+      "actors": [
+        {
+          "id": "SpikeSlime_S",
+          "hp": 0,
+          "dying": true,
+          "dead": false,
+          "native": {
+            "weakened": 1
+          },
+          "model": {}
+        }
+      ]
+    },
+    {
+      "index": 351,
+      "phase": "after",
+      "floor": 18,
+      "actors": [
+        {
+          "id": "Looter",
+          "hp": 0,
+          "dying": true,
+          "dead": true,
+          "native": {},
+          "model": {
+            "poison": 2,
+            "thievery": 20
+          }
+        }
+      ]
+    },
+    {
+      "index": 352,
+      "phase": "before",
+      "floor": 18,
+      "actors": [
+        {
+          "id": "Looter",
+          "hp": 0,
+          "dying": true,
+          "dead": true,
+          "native": {},
+          "model": {
+            "poison": 2,
+            "thievery": 20
+          }
+        }
+      ]
+    }
+  ],
+  "acknowledgements": [
+    {
+      "index": 71,
+      "original_command": "choose 0",
+      "potion_slots": [
+        {
+          "action": 105,
+          "slot": 0,
+          "before": 25,
+          "after": 0
+        }
+      ],
+      "next_decisions": [
+        105,
+        110
+      ]
+    },
+    {
+      "index": 193,
+      "original_command": "proceed",
+      "potion_slots": [],
+      "next_decisions": [
+        110
+      ]
+    },
+    {
+      "index": 245,
+      "original_command": "proceed",
+      "potion_slots": [
+        {
+          "action": 105,
+          "slot": 0,
+          "before": 28,
+          "after": 0
+        }
+      ],
+      "next_decisions": [
+        105,
+        110
+      ]
+    },
+    {
+      "index": 381,
+      "original_command": "choose 0",
+      "potion_slots": [
+        {
+          "action": 105,
+          "slot": 0,
+          "before": 23,
+          "after": 0
+        }
+      ],
+      "next_decisions": [
+        105,
+        110,
+        111
+      ]
+    }
+  ],
+  "remaining_findings": [],
+  "all_exact_values_match": false,
+  "cleanup": {
+    "retail_game_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "method": "AbstractMonster.updateDeathAnimation",
+    "sha256": "b338adc4d18b1005a7a70aeeb802d9a6db4deab2f69cb3176a1837d3970255bf"
+  }
+}

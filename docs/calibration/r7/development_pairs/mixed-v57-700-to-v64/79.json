@@ -1,0 +1,123 @@
+{
+  "index": 79,
+  "before": {
+    "seed": 737176917969872360,
+    "strategy": "act3_keys",
+    "reason": "unsupported",
+    "floor": 14,
+    "page": "DELEGATED",
+    "actions": 232,
+    "first_partial": {
+      "step": 231,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/MAP_SCREEN/DELEGATED",
+        "engine_steps": 205,
+        "hp": 56,
+        "max_hp": 66,
+        "gold": 272,
+        "floor": 13,
+        "act": 1,
+        "event": null,
+        "legal": [
+          105,
+          110,
+          111
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "b35346e488b1c35e1f2e12d6d2daeb8a9db6e16b553bf243acdb809db58f415d"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act1/EVENT/EVENT_SCREEN/DELEGATED",
+        "engine_steps": 206,
+        "hp": 56,
+        "max_hp": 66,
+        "gold": 272,
+        "floor": 14,
+        "act": 1,
+        "event": "MATCH_AND_KEEP",
+        "legal": [
+          105
+        ],
+        "gaps": [
+          "unresolved_choice_boundary:Env.matchSeen.public_grid",
+          "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "30cfac9e07e6c0ce690634a9c6f08af6742769761b1df3057ae6a7aa4df69a6e"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "6e6fe74e7b583a7ecf6fca0217529447f04c56ae9919b974a2679f084be53773",
+    "repeat": true,
+    "cause": [
+      "unresolved_choice_boundary:Env.matchSeen.public_grid",
+      "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92"
+    ]
+  },
+  "after": {
+    "seed": 737176917969872360,
+    "strategy": "act3_keys",
+    "reason": "unsupported",
+    "floor": 14,
+    "page": "DELEGATED",
+    "actions": 232,
+    "first_partial": {
+      "step": 231,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/MAP_SCREEN/DELEGATED",
+        "engine_steps": 205,
+        "hp": 56,
+        "max_hp": 66,
+        "gold": 272,
+        "floor": 13,
+        "act": 1,
+        "event": null,
+        "legal": [
+          105,
+          110,
+          111
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "d70bf19e5ecc3dec5ee865e69f32313ae6ab859099e3e6215f92605f55c95074"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act1/EVENT/EVENT_SCREEN/DELEGATED",
+        "engine_steps": 206,
+        "hp": 56,
+        "max_hp": 66,
+        "gold": 272,
+        "floor": 14,
+        "act": 1,
+        "event": "MATCH_AND_KEEP",
+        "legal": [
+          105
+        ],
+        "gaps": [
+          "unresolved_choice_boundary:Env.matchSeen.public_grid",
+          "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "34ada338b535b37ac7575a0f875ec1e47c2dc585c07069d6a66458178fa2a3db"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "718625cd06d84b263d4344a251b6e16d42ab1a70baccabd5b309782b9e5743d0",
+    "repeat": true,
+    "cause": [
+      "unresolved_choice_boundary:Env.matchSeen.public_grid",
+      "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "source_archive": {
+    "archive": "ORIGINAL31_stopped.tar.gz",
+    "sha256": "946f40ffeb03dbea8ca31256a7ae2d60833b2a757016cabd3c006e40f9f42e49",
+    "actions": "57f37a7cb2fc17c06c2e8a5560eabaa6e9a6fa84060fd0c30ad62816adafe95d",
+    "seed_set": false
+  },
+  "retry_archive": {
+    "archive": "ORIGINAL31_attempt01.tar.gz",
+    "sha256": "a91397299169b7bb79c45a7f5db8ae7699f67606c9fc274ed8dda9beb6d94a38",
+    "actions": "a2a0d36a2f17173373bec32d82235abfbc26559ca5befaececa148eb5c4e99de",
+    "seed_set": true
+  },
+  "seed": 9006460076486562974,
+  "actions": 408,
+  "old_actions": 330,
+  "prefix_commands": 330,
+  "first_different_command": null,
+  "first_different_state": {
+    "index": 48,
+    "phase": "after",
+    "fields": [
+      "combat_state"
+    ]
+  },
+  "prefix_differences": {
+    "combat_state": {
+      "first_step": 48,
+      "snapshots": 2
+    }
+  },
+  "first_new_policy_step": 331,
+  "original_grid_card": "Neutralize",
+  "selected": [
+    {
+      "step": 331,
+      "uuid": "f74cbb83-0e5e-4403-a4c7-a62354e88472",
+      "id": "Strike_G",
+      "slot": 0
+    },
+    {
+      "step": 332,
+      "uuid": "23b6ac3e-1acf-4c43-b652-e9fb3dec81e9",
+      "id": "Neutralize",
+      "slot": 10
+    },
+    {
+      "step": 333,
+      "uuid": "da4422e4-f80a-4a06-b232-b7cf1e9bf0d8",
+      "id": "Strike_G",
+      "slot": 1
+    }
+  ],
+  "gained": [
+    {
+      "uuid": "70db8ddd-a23b-4294-8987-98d6561ca338",
+      "id": "A Thousand Cuts",
+      "upgrades": 1
+    },
+    {
+      "uuid": "b0197e44-4f60-4199-8aa7-a795827d025e",
+      "id": "Predator",
+      "upgrades": 1
+    },
+    {
+      "uuid": "db6d8a49-a0b0-4ec3-bd18-acb888b85d4d",
+      "id": "Bane",
+      "upgrades": 1
+    }
+  ],
+  "terminal": {
+    "floor": 20,
+    "act": 2,
+    "current_hp": 0,
+    "max_hp": 66,
+    "gold": 92,
+    "screen_state": {
+      "score": 320,
+      "victory": false
+    }
+  }
+}

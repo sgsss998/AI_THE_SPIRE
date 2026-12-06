@@ -1,0 +1,171 @@
+{
+  "seed": 16544079593803825481,
+  "edition": "experiments.sa_calibration_round7.late_shops.candidate",
+  "paired": 105,
+  "natural": true,
+  "original": 105,
+  "original_sha": "01ea9b3520b5e41d26d3eea025dc74e20ced513463d815f84554fe61c35c7c13",
+  "compared_fields": 1905,
+  "shops": [
+    {
+      "index": 33,
+      "command": "choose 2",
+      "offered": [
+        105,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        178
+      ],
+      "before": {
+        "missing": [
+          {
+            "retail_action": 118,
+            "model_action": 118,
+            "evidence": {
+              "binding": "same typed shop row, object and price",
+              "retail_id": "Art of War",
+              "price": 171
+            }
+          }
+        ]
+      },
+      "after": {}
+    },
+    {
+      "index": 34,
+      "command": "leave",
+      "offered": [
+        105,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        178
+      ],
+      "before": {
+        "missing": [
+          {
+            "retail_action": 116,
+            "model_action": 116,
+            "evidence": {
+              "binding": "same typed shop row, object and price",
+              "retail_id": "Art of War",
+              "price": 171
+            }
+          }
+        ]
+      },
+      "after": {}
+    },
+    {
+      "index": 57,
+      "command": "choose 3",
+      "offered": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        178
+      ],
+      "before": {
+        "missing": [
+          {
+            "retail_action": 119,
+            "model_action": 119,
+            "evidence": {
+              "binding": "same typed shop row, object and price",
+              "retail_id": "Ancient Tea Set",
+              "price": 158
+            }
+          }
+        ]
+      },
+      "after": {}
+    },
+    {
+      "index": 58,
+      "command": "choose 3",
+      "offered": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        178
+      ],
+      "before": {
+        "missing": [
+          {
+            "retail_action": 118,
+            "model_action": 118,
+            "evidence": {
+              "binding": "same typed shop row, object and price",
+              "retail_id": "Ancient Tea Set",
+              "price": 158
+            }
+          }
+        ]
+      },
+      "after": {}
+    },
+    {
+      "index": 59,
+      "command": "leave",
+      "offered": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        178
+      ],
+      "before": {},
+      "after": {}
+    }
+  ],
+  "nonshop_findings": {
+    "unbound": 1,
+    "unmatched_model_actions": 1,
+    "additional_native_cast_needs_binding": 4,
+    "state": 8
+  }
+}
