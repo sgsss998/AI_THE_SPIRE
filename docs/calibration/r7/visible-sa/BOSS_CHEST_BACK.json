@@ -1,0 +1,52 @@
+{
+  "original_game_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "development_original_journal_sha256": "ae79a879c922491823e7bd317d14666e06ea58d25b19a9138ed829d0e71c75ae",
+  "decision": 286,
+  "original_native_log_sha256": "fd9ce658da3bd2e38378f0caecb7d8e7cee0e50b99d5339ba97e0ce6c3d96e42",
+  "original_command_log_sha256": "02c1556f11d043e8c0e3322a60e1b1b07a94a748bf0f3d17db523dd4224e9cde",
+  "recorded_prefix": 285,
+  "issued_commands": [
+    {
+      "phase": 285,
+      "command": "proceed",
+      "time": 506.299
+    },
+    {
+      "phase": 286,
+      "command": "key CANCEL",
+      "time": 507.265
+    }
+  ],
+  "original_native_sequences": [
+    1791,
+    1792,
+    1797,
+    1798,
+    1799
+  ],
+  "observations": [
+    {
+      "screen": "CHEST",
+      "act": 1,
+      "floor": 17,
+      "chest_open": false
+    },
+    {
+      "screen": "MAP",
+      "act": 2,
+      "floor": 17,
+      "return_visible": false
+    },
+    {
+      "screen": "SETTINGS",
+      "act": 2,
+      "floor": 17,
+      "room": "EmptyRoom",
+      "gold": 228,
+      "deck_cards": 21
+    }
+  ],
+  "after_cancel_independent_witness": "native_state",
+  "after_cancel_communication_reply": false,
+  "same_act_floor_deck_and_inventory_through_cancel": true
+}
