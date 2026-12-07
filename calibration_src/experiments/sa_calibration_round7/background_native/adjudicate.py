@@ -91,8 +91,15 @@ def check_original(folder, dev=False):
             if (game['seed'],game['class'],game['ascension_level'])!=(signed,'THE_SILENT',20):
                 raise ValueError('Original seed, class, or difficulty changed')
     inputs=[(r['index'],r['command']) for r in wire if r['command'].split()[0] not in ('state','ready','start')]
-    if inputs!=[(r['index']-1,r['command']) for r in journal]:
-        raise ValueError('Every issued original input must have one witnessed transition')
+    expected=[]
+    for row in journal:
+        expected.append((row['index']-1,row['command']))
+        if extra:=row.get('cursor_settlement'):
+            if not start.get('original_cursor_rules_sha256'):
+                raise ValueError('An original cursor operation has no capture rule declaration')
+            expected.append((row['index']-1,extra['command']))
+    if inputs!=expected:
+        raise ValueError('Every issued original input must have a witnessed transition or cursor receipt')
     packets={(r['session'],r['sequence']):r for r in packet_rows}
     if len(packets)!=len(packet_rows):raise ValueError('Duplicate original packet')
     calls=bind_native(journal,packets,[folder/p for p in result['native_logs']],start['launch_id'])
@@ -103,6 +110,7 @@ def check_original(folder, dev=False):
 def bind_native(journal,packets,logs,launch):
     from experiments.sa_calibration_round3.fresh import replay as view
     from silent_env.native_compare import verify_capture_record
+    from .cursor_controls import verifies
     native={};calls=[]
     if len(logs)!=1:raise ValueError('Expected one uninterrupted original JVM and native callback stream')
     for path in logs:
@@ -117,8 +125,10 @@ def bind_native(journal,packets,logs,launch):
             elif row['kind']=='native_card_invoked':calls.append((row['seq'],row['data']))
     view.NATIVE.clear()
     for row in journal:
-        for phase in ('before','after'):
-            snap=row[phase];key=snap['session'],snap['sequence']
+        settlement=row.get('cursor_settlement')
+        snapshots=[row['before'],row['after']] if not settlement else [row['before'],settlement['before'],row['after']]
+        for snap in snapshots:
+            key=snap['session'],snap['sequence']
             if key in view.NATIVE:continue
             record=packets[key]
             if record['raw']!=snap['raw'] or record['raw_hash']!=snap['raw_hash']:raise ValueError('Original snapshot changed')
@@ -127,6 +137,19 @@ def bind_native(journal,packets,logs,launch):
                 bridge_session=key[0],bridge_sequence=key[1],native_after_sequence=0,native_through_sequence=tag['native_record_sequence']))
             if not cap.evidence['exact_capture_binding']:raise ValueError('Unbound native snapshot')
             view.NATIVE[key]=cap.payload
+        if settlement:
+            before,after=settlement['before'],row['after']
+            initial=row['before']
+            lo,hi=[snap['raw']['capture_alignment']['native_record_sequence'] for snap in (before,after)]
+            witnessed=(initial['session']==before['session'] and initial['sequence']<before['sequence']
+                       and all(before['raw']['game_state'][field]==initial['raw']['game_state'][field]
+                               for field in ('seed','class','ascension_level'))
+                       and not any(lo<sequence<=hi for sequence,_ in calls))
+            if not witnessed or not verifies(
+                settlement['command'],before,after,view.NATIVE[before['session'],before['sequence']],
+                view.NATIVE[after['session'],after['sequence']]
+            ):
+                raise ValueError('Original cursor operation lacks an unchanged and released game state')
     return calls
 
 
@@ -170,12 +193,16 @@ def canonical_power_names(game,native):
 
 
 def adjudicate(folder,edition,dev=False):
+    interface=importlib.import_module(edition)
+    sig=interface.interface_signature()
+    if sig.actions!=193:
+        from ..seven_runner import native
+        return native.adjudicate(folder,edition,dev)
     from experiments.sa_calibration_round7 import retail
     from experiments.sa_calibration_round6.fresh.replay import mechanics
     from experiments.sa_calibration_round3.fresh import replay as view
     journal,calls,meta=check_original(folder,dev)
-    interface=importlib.import_module(edition)
-    sig=interface.interface_signature().metadata()
+    sig=sig.metadata()
     check=retail.make_comparator(sig)
     groups=Counter();snapshots=set();casts=[];problems=[]
     for row in journal:

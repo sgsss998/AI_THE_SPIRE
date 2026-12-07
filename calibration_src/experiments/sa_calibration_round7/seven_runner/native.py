@@ -9,22 +9,57 @@ def check_original(folder,dev):
     return [dict(r,before=potion_identity.canonical(r['before'],seen),after=potion_identity.canonical(r['after'],seen)) for r in rows],calls,meta
 native_hand_actions=hand_replay.hand_actions
 canonical_power_names=base.canonical_power_names
+
+def observed_sleep_marker(diff, game, capture):
+    if not diff:
+        return False
+    monsters=game['combat_state']['monsters']
+    if len(monsters)!=len(capture['monsters']):
+        return False
+    observed=[p for m,p in zip(monsters,capture['monsters'],strict=True)
+              if m['current_hp']>0 and not m.get('is_gone')]
+    old,new=diff['original'],diff['model']
+    if len(observed)!=len(old) or len(old)!=len(new):
+        return False
+    expected=[]
+    for status,monster,candidate in zip(old,observed,new,strict=True):
+        shown_asleep=(monster['class']=='com.megacrit.cardcrawl.monsters.exordium.Lagavulin'
+                     and monster.get('intent_visible') is True and monster.get('intent')=='SLEEP')
+        if shown_asleep and candidate.get('asleep')==1 and 'asleep' not in status:
+            expected.append(dict(status,asleep=1))
+        else:
+            expected.append(status)
+    return expected==new
+
+
 def adjudicate(folder,edition,dev=False):
-    sig=geometry.signature(importlib.import_module(edition))
+    interface=importlib.import_module(edition)
+    sig=geometry.signature(interface)
     if sig.actions==193:return base.adjudicate(folder,edition,dev)
+    layout=getattr(interface,'geometry',None)
+    if layout is not None:
+        with layout.for_runtime(interface),layout.using(sig):
+            return _paired(folder,edition,dev)
     with geometry.using(sig):return _paired(folder,edition,dev)
 def _paired(folder,edition,dev=False):
     from . import native_retail as retail
     from experiments.sa_calibration_round6.fresh.replay import mechanics
     from experiments.sa_calibration_round3.fresh import replay as view
+    from ..background_native import automatic_end_turn,death_animation_display,draw_order,map_return_scope,original_visible_menu,presentation_review
+    from ..background_native.hand_wire import upgrade_cancel_receipt
+    from ..development_pairs.registered_combat_timing_and_retain.powers import equivalent as same_draw_power
     journal,calls,meta=check_original(folder,dev)
     interface=importlib.import_module(edition)
     sig=interface.interface_signature().metadata()
     check=retail.make_comparator(sig)
-    groups=Counter();snapshots=set();casts=[];problems=[]
+    groups=Counter();snapshots=set();casts=[];problems=[];equivalent_fields={};extra_casts={}
     for row in journal:
         snap=row['before']
-        native_legal=native_hand_actions(snap,view.NATIVE[snap['session'],snap['sequence']])
+        if row['wire_type']=='private_upgrade_cancel':
+            receipt=upgrade_cancel_receipt(snap,row['after'])
+            if receipt is None or row['command']!='key CANCEL' or row['aid']!=173 or row['grid_receipt']!=receipt:
+                raise ValueError('Original upgrade cancellation is missing its physical receipt')
+        native_legal=native_hand_actions(snap,view.NATIVE[snap['session'],snap['sequence']],row['legal'])
         if native_legal is not None:
             if row['aid'] not in native_legal:raise ValueError('Selected hand operation was not allowed by the original game')
             row['legal']=native_legal
@@ -36,7 +71,7 @@ def _paired(folder,edition,dev=False):
         if row['wire_type']=='private_hand_key' and hit:
             row['wire_type']='physical_hand_key'
         elif hit and (len(hit)>1 or row['command'].split()[0]!='play'):
-            problems.append(dict(index=row['index'],kind='additional_native_cast_needs_binding',callbacks=[n for n,_ in hit]))
+            extra_casts[row['index']]=hit
         physical=retail.coordinates.parse_command(row['command'])
         if physical and physical.kind=='play' and retail.actual_seven(snap['raw']['game_state']):
             # An actual original card call names the exact MonsterGroup object, independently of the command text.
@@ -55,6 +90,7 @@ def _paired(folder,edition,dev=False):
             native=canonical_power_names(original,native)
             for label in ('draw_multiset','discard_multiset','exhaust_multiset','incoming','all_player_powers','all_living_monster_powers','corpse_powers'):
                 if label in native:extra[label]=(native[label],model[label])
+            extra.update(draw_order.compare(snap,capture,frame,engine))
         if key not in snapshots:
             measured=set(view.original(snap))
             if original['screen_type']=='HAND_SELECT':measured.discard('hand_cost_playable_target')
@@ -62,11 +98,124 @@ def _paired(folder,edition,dev=False):
         differences=check(engine,frame,snap)
         for label,(actual,model) in extra.items():
             if actual!=model:differences[label]=dict(original=actual,model=model)
+        aliases={}
+        if same_draw_power(differences.get('all_player_powers'),snap,frame):
+            aliases['draw_next_turn_power_id']=differences.pop('all_player_powers')
+        if original.get('combat_state') and observed_sleep_marker(
+                differences.get('all_living_monster_powers'),original,capture):
+            aliases['lagavulin_visible_sleep_marker']=differences.pop('all_living_monster_powers')
+        if set(differences)=={'corpse_powers'}:
+            animation=death_animation_display.equivalence(differences['corpse_powers'],original,capture,frame)
+            if animation is not None:
+                aliases['expired_corpse_status_display']=animation
+                differences.pop('corpse_powers')
+        rewards=differences.get('rewards')
+        original_controls=capture['public_ui'].get('visible_controls_v1',{})
+        if (rewards and original['screen_type']=='COMBAT_REWARD' and frame.page=='COMBAT_REWARD'
+                and original_controls.get('reward_proceed_hidden') is False and frame.supported_actions[171]
+                and rewards['model']==rewards['original']+[['UNKNOWN',[6,0,0,0,0,1]]]):
+            aliases['separate_reward_continue_control']=differences.pop('rewards')
+        if (original['screen_type']=='GAME_OVER' and frame.done and not any(frame.supported_actions)
+                and not (set(differences)&{'resources','terminal','won'})):
+            terminal_display={key:differences.pop(key) for key in ('incoming','enemy_intents','corpse_powers')
+                              if key in differences}
+            if terminal_display:
+                aliases['terminal_enemy_display']=terminal_display
+        if aliases:
+            equivalent_fields[key]=dict(sequence=snap['sequence'],floor=original['floor'],fields=aliases)
         return differences
+    previous_shop=None
+    previous_shop_discard_only=False
+    def inspect(frame, engine, row):
+        nonlocal previous_shop, previous_shop_discard_only
+        review=retail.inspect(frame,engine,row)
+        snap=row['before']
+        raw=snap['raw'];game=raw['game_state']
+        capture=view.NATIVE[snap['session'],snap['sequence']]
+        evidence=original_visible_menu.extract(raw,capture)
+        if game['screen_type']=='REST' and game['room_phase']=='COMPLETE':
+            evidence=original_visible_menu.completed_rest_evidence(row,capture) or evidence
+        if game['screen_type']=='MAP' and game['screen_state'].get('boss_available'):
+            evidence=original_visible_menu.entered_first_act_boss(row,capture) or evidence
+        index=row['index']
+        previous=journal[index-2] if index>1 else None
+        if game['screen_type']=='SHOP_SCREEN' and row['command']=='leave':
+            previous_shop=raw
+            previous_shop_discard_only=bool(evidence and evidence.get('complete_screen')
+                and original_visible_menu.discard_only_belt_complete(capture,evidence['actions'],evidence['domains']))
+        if evidence and game['screen_type']=='MAP' and any(a['type']=='return' for a in evidence['actions']):
+            discard_matched=False
+            empty_reward_observed=False
+            if previous:
+                origin=previous['before']
+                prior_game=origin['raw']['game_state']
+                prior_capture=view.NATIVE[origin['session'],origin['sequence']]
+                ui=prior_capture['public_ui']
+                empty_reward_observed=(prior_capture['stable_decision'] and ui['kind']=='COMBAT_REWARD'
+                    and ui['decision_boundary'] and ui['status']=='captured' and not ui['coverage_gaps']
+                    and ui['fields'].get('has_taken_all') is True and ui['fields']['rewards']==[]
+                    and prior_capture['public_run_keys']==capture['public_run_keys'])
+                if any(a['type']=='potion_discard' for a in evidence['actions']):
+                    if prior_game['screen_type']=='REST':
+                        prior_evidence=original_visible_menu.completed_rest_evidence(previous,prior_capture)
+                    elif prior_game['screen_type'] in ('COMBAT_REWARD','EVENT'):
+                        prior_evidence=original_visible_menu.extract(origin['raw'],prior_capture)
+                    else:
+                        prior_evidence=None
+                    if prior_evidence:
+                        discard_matched=all(original_visible_menu.discard_only_belt_complete(c,e['actions'],e['domains'])
+                                            for c,e in ((prior_capture,prior_evidence),(capture,evidence)))
+            form=map_return_scope.presentation_only(previous,row,discard_control_matched=discard_matched,
+                empty_reward_observed=empty_reward_observed)
+            prize=original_visible_menu.ordinary_prize_can_be_reopened(previous,row,evidence)
+            chest=map_return_scope.unopened_chest_return(previous,row)
+            shop_discard_matched=(previous_shop_discard_only and
+                original_visible_menu.discard_only_belt_complete(capture,evidence['actions'],evidence['domains']))
+            shop_scope=map_return_scope.shop_return_scope(previous,row,previous_shop,
+                discard_control_matched=shop_discard_matched)
+            shop=shop_scope=='shop_with_remaining_choices'
+            if shop_scope=='map_return_to_unaffordable_shop':
+                form=shop_scope
+            if not evidence['gaps']:
+                if form:
+                    evidence['complete_screen']=form
+                elif prize:
+                    evidence['complete_screen']='map_return_to_unclaimed_ordinary_prize'
+                elif chest:
+                    evidence['complete_screen']='map_return_to_unopened_chest'
+                elif shop:
+                    evidence['complete_screen']='map_return_to_actionable_shop'
+            if prize or shop or chest:
+                scope=('pending_prize' if prize else 'unopened_chest' if chest else 'shop_with_remaining_choices')
+                review['map_return_scope']=scope
+                if review.get('map_return_only_control'):
+                    review['map_return_only_control']=False
+                    review['missing'].append(dict(retail_action=176,model_action=176,evidence=review['map_return_scope']))
+            elif form:
+                review['map_return_scope']=form
+            elif not evidence.get('complete_screen'):
+                evidence['disputed_domains']=sorted(set(evidence.get('disputed_domains', ()))|{'return'})
+                review['map_return_scope']='unverified_underlying_room'
+        if evidence is not None:
+            review['independent_visible_menu']=original_visible_menu.compare_candidate(
+                evidence,row,frame,engine,retail.original_action)
+        return review
     result,_=retail.wall.retail_replay(journal,calls,seed=meta['seed'],session_factory=interface.make_session,
-        engine_factory=interface.make_engine,compare_frame=compare,map_input=retail.original_action,inspect_before=retail.inspect)
+        engine_factory=interface.make_engine,compare_frame=compare,map_input=retail.original_action,inspect_before=inspect)
+    acknowledgements=presentation_review.acknowledgements(journal,result['rows'])
+    action_coverage=original_visible_menu.coverage(journal,view.NATIVE,result['rows'],acknowledgements)
+    automatic=[]
+    paired={r['index']:r for r in result['rows']}
+    for index,callbacks in extra_casts.items():
+        receipt=automatic_end_turn.receipt(journal[index-1],callbacks,paired.get(index,{}))
+        if receipt is not None:
+            automatic.append(receipt)
+        else:
+            problems.append(dict(index=index,kind='additional_native_cast_needs_binding',callbacks=[n for n,_ in callbacks]))
     for row in result['rows']:
         review=row['action_review']
+        if row['index'] in acknowledgements:
+            continue
         for kind in ('missing','unbound','unmatched_model_actions'):
             if review[kind]:problems.append(dict(index=row['index'],kind=kind,evidence=review[kind]))
     for row in result['rows']:
@@ -88,12 +237,15 @@ def _paired(folder,edition,dev=False):
                 naturally_replayed=reached and not result['stop'],measured_fields=dict(sorted(groups.items())),
                 distinct_checked_native_states=len(snapshots),field_group_checks=sum(groups.values()),unbound_or_different=problems,
                 first_problem=next(iter(problems),None),observed_card_invocations=casts,
+                verified_automatic_end_turn=automatic,
                 mechanisms=mechanics(journal,[dict(index=r['index'],status='public_action') for r in result['rows'] if r['status']=='executed']),
+                original_action_coverage=action_coverage,
+                presentation_ack_indices=acknowledgements,
                 representation_only=[dict(index=r['index'],phase=k,fields=r[k]) for r in result['rows'] for k in ('before','after') if r.get(k) and set(r[k])=={'page'}],
                 passing_in_measured_scope=reached and not problems,
-                measurement_limits=['The independent capture exposes a draw-pile multiset; the next hidden card is not directly measured here.',
+                measurement_limits=['Ordered draw states are compared only when the independent observer supplies the physical pile.',
                                     'Hit rates describe these states, fields and actually encountered mechanics.'],
-                rows=result['rows'])
+                equivalent_state_fields=list(equivalent_fields.values()),rows=result['rows'])
 
 
 

@@ -2,7 +2,7 @@
 from __future__ import annotations
 from pathlib import Path
 import hashlib,importlib.util,json,os,selectors,sys,time,uuid
-from hand_wire import encode,verified,hand_receipt
+from hand_wire import encode,verified,hand_receipt,use_grid_cancel_key,grid_cancel_evidence
 
 
 def record(path,data):
@@ -48,6 +48,8 @@ def _five(snapshot,previous,tools):
         else:
             j=aid-110;c=view['hand'][j];proof=dict(type='choose',choice_index=j,object_id=c['id'],object_uuid=c['uuid'])
         key=encode(snapshot,aid,proof);cmd=key.command
+    elif use_grid_cancel_key(aid,raw):
+        cmd='key CANCEL'
     else:cmd=action.to_command()
     if cmd.split()[0] not in raw['available_commands']:raise ValueError('Unavailable native command')
     return aid,cmd,key,action,legal,reason
@@ -59,6 +61,11 @@ def select_action(snapshot,previous,tools):
 
 def main(root):
     cfg=json.loads((root/'instructions.json').read_text());out=Path(cfg['output'])
+    cursor=None
+    if cfg.get('original_cursor_controls'):
+        from cursor_controls import CursorObserver, operation, verifies
+        cursor=CursorObserver(out/'native_oracle')
+    settlement=None
     tools=native_tools(cfg);started=False;seed=None;pending=None;previous=None;seq=0;index=0;recent=[];session=str(uuid.uuid4())
     incoming=selectors.DefaultSelector();incoming.register(sys.stdin,selectors.EVENT_READ);buf=bytearray()
     def issue(cmd):
@@ -100,10 +107,34 @@ def main(root):
                     before,aid,cmd,key,action,legal,reason=pending;witness=tools[3](action,before['raw'],raw)
                     receipt=hand_receipt(before,key,snapshot) if key else None
                     if key and receipt is None:continue
-                    if not witness and not key:continue
+                    cancel_wire,grid_receipt=grid_cancel_evidence(before,snapshot) if cmd=='key CANCEL' else (None,None)
+                    if cmd=='key CANCEL' and grid_receipt is None:continue
+                    if not witness and not key and grid_receipt is None:continue
+                    if cursor is not None and ui=='NONE':
+                        captured=cursor.read(snapshot)
+                        if settlement is None:
+                            command=operation(raw,captured)
+                            if command:
+                                settlement=(snapshot,captured,command)
+                                issue(command);query=time.monotonic()+1
+                                continue
+                        else:
+                            intermediate,pre,command=settlement
+                            if intermediate['raw']['game_state']!=raw['game_state']:
+                                raise ValueError('Original cursor operation changed the game state')
+                            if not verifies(command,intermediate,snapshot,pre,captured):
+                                continue
+                    elif settlement is not None:
+                        raise ValueError('Original cursor operation changed the screen')
                     index+=1;previous=dict(index=index,aid=aid,command=cmd,before=before,after=snapshot,witness=witness,hand_receipt=receipt,reason=reason,legal=legal,
                                         wire_type='private_hand_key' if key else 'communication_command',
                                         model_free_decision=True)
+                    if settlement is not None:
+                        intermediate,_,command=settlement
+                        previous['cursor_settlement']=dict(command=command,before=intermediate)
+                        settlement=None
+                    if grid_receipt is not None:
+                        previous.update(wire_type=cancel_wire,grid_receipt=grid_receipt)
                     record(out/'ACTIONS.jsonl',previous);pending=None
                 if ui=='GAME_OVER':
                     finish('natural_terminal',terminal=snapshot);return

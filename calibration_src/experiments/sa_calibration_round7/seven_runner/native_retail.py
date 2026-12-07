@@ -7,7 +7,8 @@ from experiments.sa_calibration_round3.fresh import replay as view
 from experiments.sa_calibration_round2.diagnostic_slime.probe import powers
 from verify.lightspeed_adapter import monster_id
 from .. import retail as previous,boss_receipts
-from ..background_native import after_boss
+from ..background_native import after_boss,shop_evidence
+from ..background_native.original_visible_menu import REST_OPTIONS
 from experiments.sa_calibration_round2.frontiers.session import _local_dependencies as bind
 from ..background_native import verify_fresh_offline as original
 from ..double_split import coordinates,session
@@ -40,8 +41,48 @@ def inventory(raw,legacy_rules=None,old_action=None):
     if old_action is None or legacy_rules is None:old_action,legacy_rules,*_=tools()
     return native_menu.inventory(raw,legacy_rules,old_action)
 
+def combat_offers(snap,frame,engine):
+    game=snap['raw']['game_state']
+    if game['screen_type']!='CARD_REWARD' or game.get('room_phase')!='COMBAT':
+        return None
+    from ..original_offers.compare import binding
+    return binding({'before':snap},frame,engine,view.NATIVE)
+
 def original_action(row,frame,engine):
-    native=row['before']['raw']['game_state'];cmd=row['command']
+    snap=row['before']
+    native=snap['raw']['game_state'];cmd=row['command']
+    if native['screen_type']=='SHOP_SCREEN' and frame.page=='SHOP_SCREEN' and 110<=row['aid']<170:
+        capture=view.NATIVE.get((snap['session'],snap['sequence']))
+        if capture:
+            try:
+                menu=shop_evidence.original_shop_evidence(snap['raw'],capture)
+                choices=[a for a in menu['actions'] if a['type']=='choose'] if menu else []
+                slot=row['aid']-110
+                if slot<len(choices):
+                    item=choices[slot]['merchandise']
+                    model=shop_evidence.model_shelf(frame,engine)
+                    aid=shop_evidence.bind_merchandise(item,engine,model)
+                    if aid is not None:
+                        return aid,dict(binding='Original physical merchant slot and price',merchandise=item)
+            except (KeyError,TypeError,ValueError):
+                pass
+    if native['screen_type']=='REST' and native['screen_state']['has_rested'] is False and 110<=row['aid']<170:
+        options=native['screen_state']['rest_options']
+        slot=row['aid']-110
+        if not 0<=slot<len(options) or options[slot] not in REST_OPTIONS or frame.state.vector[6]!=7:
+            return None,dict(reason='Original campfire option or candidate page is absent')
+        wanted=REST_OPTIONS.index(options[slot])
+        candidates=[]
+        for i in range(60):
+            begin=322+6*i
+            choice=frame.state.vector[begin:begin+6]
+            if choice[:2]==(10,wanted) and choice[5] and frame.supported_actions[110+i]:
+                candidates.append(110+i)
+        evidence=dict(rest_option=options[slot],native_slot=slot,candidate_choices=candidates)
+        return (candidates[0] if len(candidates)==1 else None),evidence
+    offer=combat_offers(row['before'],frame,engine)
+    if offer and row['aid'] in offer[0]:
+        return row['aid'],offer[0][row['aid']]
     if not actual_seven(native):return after_boss.action(row,old_coordinates(frame),engine)
     addr=coordinates.parse_command(cmd)
     if addr is not None:
@@ -81,6 +122,12 @@ def make_comparator(sig):
     check=previous.make_comparator(sig)
     def examine(engine,frame,snap):
         d=check(engine,old_coordinates(frame),snap);g=snap['raw']['game_state']
+        offer=combat_offers(snap,frame,engine)
+        if offer:
+            if d.get('offered_cards')=={'model':None,'original':offer[1]}:
+                del d['offered_cards']
+            if d.get('page')=={'model':9,'original':10}:
+                del d['page']
         if not actual_seven(g):return d
         if not geometry.current().seven or frame.state.vector[1770]!=7:
             d['seven_monster_count']=dict(original=7,model=frame.state.vector[1770]);return d

@@ -1,13 +1,37 @@
 """Boot the retail program in an unused, temporary offscreen instance and stop at the main menu."""
 from pathlib import Path
 import hashlib,json,os,shutil,signal,subprocess,tempfile,time,zipfile
-from .offscreen_probe import compile_sources,R6,HERE,RETAIL,digest
+from .offscreen_probe import compile_sources,R6,HERE,ROOT,RETAIL,digest
 from .runtime_probe import native
 
 PATCHED={'com/megacrit/cardcrawl/desktop/DesktopLauncher.class','org/lwjgl/opengl/Display.class','org/lwjgl/input/Mouse.class','org/lwjgl/input/Keyboard.class'}
+MENU_OBSERVER_SOURCE=HERE/'NativeVisibleMenu.java'
 
 
-def stage(root):
+def frozen_menu_observer(freeze):
+    """Enable the extra original-only observer when its source belongs to this freeze."""
+    relative=MENU_OBSERVER_SOURCE.relative_to(ROOT).as_posix()
+    sources=json.loads(freeze.read_bytes())['input_hashes']
+    return sources.get(relative)==digest(MENU_OBSERVER_SOURCE)
+
+
+def stage_menu_observer(root, game):
+    classes=root/'menu-observer';classes.mkdir()
+    compile_sources(classes,MENU_OBSERVER_SOURCE)
+    mod=game/'mods'/'NativeVisibleMenu.jar'
+    metadata={
+        'modid':'r7visiblemenu', 'name':'R7 Original Menu Observer', 'author_list':['AI_THE_SPIRE'],
+        'description':'Read-only original menu capture', 'version':'0.1.0',
+        'dependencies':['nativegameoracle'],
+    }
+    with zipfile.ZipFile(mod,'w',zipfile.ZIP_DEFLATED) as jar:
+        jar.writestr(zipfile.ZipInfo('ModTheSpire.json'),json.dumps(metadata,sort_keys=True))
+        for file in sorted(classes.rglob('*.class')):
+            jar.writestr(zipfile.ZipInfo(file.relative_to(classes).as_posix()),file.read_bytes())
+    return mod
+
+
+def stage(root, *, menu_observer=False):
     game=root/'game';game.mkdir()
     app=R6/'game';source=app/'desktop-1.0.jar'
     assert digest(source)==RETAIL
@@ -18,6 +42,8 @@ def stage(root):
             if f.is_file():shutil.copyfile(f,game/prefs/f.name)
     mods=('BaseMod.jar','CommunicationMod.jar','NativeGameOracle.jar','SettledStateExtension.jar')
     for f in mods:os.symlink(app/'mods'/f,game/'mods'/f)
+    if menu_observer:
+        mods+=(stage_menu_observer(root,game).name,)
     os.symlink(app/'ModTheSpire.jar',game/'ModTheSpire.jar')
     classes=root/'classes';classes.mkdir();changed=root/'changes';changed.mkdir()
     lib=native(root)

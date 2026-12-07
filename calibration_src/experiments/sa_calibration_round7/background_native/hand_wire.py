@@ -75,15 +75,26 @@ def event_purge_preview(raw):
             and {'confirm', 'cancel', 'key'} <= commands)
 
 
-def purge_cancel_receipt(before, after):
+def neow_upgrade_preview(raw):
+    game = raw.get('game_state', {})
+    grid = game.get('screen_state', {})
+    commands = set(raw.get('available_commands', ()))
+    return (raw.get('ready_for_command') and raw.get('in_game') and game.get('room_type') == 'NeowRoom'
+            and game.get('floor') == 0 and game.get('screen_type') == 'GRID'
+            and grid.get('num_cards') == 1 and grid.get('confirm_up') is True
+            and grid.get('for_upgrade') is True and not grid.get('for_purge') and not grid.get('for_transform')
+            and {'confirm', 'cancel', 'key'} <= commands)
+
+
+def _grid_cancel_receipt(before, after, preview, required_flag):
     prior, current = before['raw'], after['raw']
     if (before['session'] != after['session'] or after['sequence'] <= before['sequence']
-            or not event_purge_preview(prior) or not current.get('in_game') or not current.get('ready_for_command')):
+            or not preview(prior) or not current.get('in_game') or not current.get('ready_for_command')):
         return None
     a, b = prior['game_state'], current['game_state']
     first, second = a['screen_state'], b.get('screen_state', {})
     if (any(a.get(k) != b.get(k) for k in ('seed','act','floor','room_type','screen_type','gold','current_hp','max_hp'))
-            or second.get('confirm_up') is not False or second.get('for_purge') is not True
+            or second.get('confirm_up') is not False or second.get(required_flag) is not True
             or second.get('num_cards') != 1 or second.get('selected_cards') != []
             or 'choose' not in current.get('available_commands', ())):
         return None
@@ -99,3 +110,21 @@ def purge_cancel_receipt(before, after):
     except (KeyError, TypeError, ValueError, AttributeError):
         return None
     return {'restored_rows': [c[0] for c in shown], 'unchanged_deck': [c[0] for c in deck]}
+
+
+def purge_cancel_receipt(before, after):
+    return _grid_cancel_receipt(before, after, event_purge_preview, 'for_purge')
+
+
+def upgrade_cancel_receipt(before, after):
+    return _grid_cancel_receipt(before, after, neow_upgrade_preview, 'for_upgrade')
+
+
+def use_grid_cancel_key(aid, raw):
+    return aid == 173 and (event_purge_preview(raw) or neow_upgrade_preview(raw))
+
+
+def grid_cancel_evidence(before, after):
+    if neow_upgrade_preview(before['raw']):
+        return 'private_upgrade_cancel', upgrade_cancel_receipt(before, after)
+    return 'private_purge_cancel', purge_cancel_receipt(before, after)

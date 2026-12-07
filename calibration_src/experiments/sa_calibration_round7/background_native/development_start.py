@@ -10,7 +10,7 @@ from . import adjudicate, collect_fresh as collect
 from .offscreen_probe import HERE, digest
 
 
-def run(edition,name):
+def run(edition,name,*,menu_observer=False):
     if not name.isalnum():
         raise ValueError("The development recording needs a new alphanumeric name")
     parent=HERE/"development"/name
@@ -26,6 +26,8 @@ def run(edition,name):
         seed_inventory_sha256=digest(prior),seed_argument=None,begun=time.time(),launch_id=str(uuid4()),
         purpose="pre-freeze development; permanently retire this seed",
         renderer=dict(pixel_divisor=4,raster_every=60,fixed_clock_hz=60))
+    if menu_observer:
+        info['original_menu_observer']=True
     collect.write_json(dest/"START_INPUT.json",info)
     collect.worker(dest)
     report=adjudicate.adjudicate(dest,edition,False)
@@ -46,5 +48,6 @@ if __name__=="__main__":
     cmd=ArgumentParser(description=__doc__)
     cmd.add_argument("name")
     cmd.add_argument("--edition",required=True)
+    cmd.add_argument("--menu-observer",action="store_true")
     args=cmd.parse_args()
-    print(run(args.edition,args.name),flush=True)
+    print(run(args.edition,args.name,menu_observer=args.menu_observer),flush=True)

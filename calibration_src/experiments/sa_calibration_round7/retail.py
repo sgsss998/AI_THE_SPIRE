@@ -17,6 +17,11 @@ from .shop_extra.ledger import bind as bind_merchandise
 HERE = Path(__file__).resolve().parent
 
 def original_action(row,frame,engine):
+    if row["before"]["raw"]["game_state"]["screen_type"]=="SHOP_SCREEN":
+        from .late_shops.duplicate_potions.adapter import bind as duplicate_potion
+        bound=duplicate_potion(row,frame,engine)
+        if bound is not None:
+            return bound
     return bind_hand(row,frame,engine) or bind_merchandise(row,frame,engine) or shop.map_input(row,frame,engine)
 
 

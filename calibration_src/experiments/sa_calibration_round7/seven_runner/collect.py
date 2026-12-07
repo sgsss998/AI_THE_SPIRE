@@ -53,6 +53,8 @@ def reserve(freeze,inventory,destination,dev_archive=None):
     else:
         from ..background_native.adjudicate import validate_freeze
         validate_freeze(freeze,check_runtime=False)
+        if menu_probe.frozen_menu_observer(freeze):
+            declaration['original_menu_observer']=True
     destination.mkdir(parents=True,exist_ok=False)
     write_json(destination/'START_INPUT.json',declaration)
     return declaration
@@ -64,12 +66,18 @@ def collect_owned(destination,declaration):
         raise ValueError('Reservation inputs changed')
     previous=validate_inputs(freeze,inventory)
     with tempfile.TemporaryDirectory(prefix='r7-fresh-retail-',dir='/private/tmp') as temporary:
-        root=Path(temporary);game,args=menu_probe.stage(root);initial_profile(game)
+        root=Path(temporary);observer=declaration.get('original_menu_observer',False)
+        game,args=menu_probe.stage(root,menu_observer=observer);initial_profile(game)
         oracle=destination/'native_oracle';oracle.mkdir()
         shutil.copyfile(Path(__file__).with_name('native_menu.py'),root/'native_menu.py')
         shutil.copyfile(Path(__file__).with_name('native_peer.py'),root/'peer.py');shutil.copyfile(HERE/'hand_wire.py',root/'hand_wire.py')
         launch=declaration['launch_id'];driver=Path(__file__).with_name('native_peer.py')
         policy=dict(**config(),output=str(destination),prior_seeds=previous)
+        if observer:
+            rules=HERE/'cursor_controls.py'
+            shutil.copyfile(rules,root/rules.name)
+            policy['original_cursor_controls']=True
+            declaration['original_cursor_rules_sha256']=digest(rules)
         if declaration.get('development_archive'):
             from ..background_native.known_probe import instructions,ARCHIVES
             archive=declaration['development_archive']
@@ -77,6 +85,9 @@ def collect_owned(destination,declaration):
         (root/'instructions.json').write_text(json.dumps(policy))
         declaration.update(launch_id=launch,original_policy_sha256=config()['policy_sha256'],peer_sha256=digest(driver),physical_menu_sha256=digest(Path(__file__).with_name('native_menu.py')),
                            original_game=digest(R6/'game/desktop-1.0.jar'),offscreen_game=digest(game/'desktop-1.0.jar'))
+        if observer:
+            declaration['original_menu_observer_sha256']=digest(game/'mods'/'NativeVisibleMenu.jar')
+            declaration['original_menu_observer_source_sha256']=digest(menu_probe.MENU_OBSERVER_SOURCE)
         write_json(destination/'START_INPUT.json',declaration)
         args[1:1]=['-Dspire.offscreen.pixelDivisor=4','-Dspire.offscreen.rasterEvery=60','-Dspire.offscreen.fixedClockHz=60',
                    '-Dspire.oracle.launch_id='+launch,'-Dspire.oracle.enable=true','-Dspire.oracle.capture.enable=true',

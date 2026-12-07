@@ -39,12 +39,13 @@ def install(owner):
                 if battle.checked_bindings(f,raw,back._source._env,dead,hand):
                     tracked=hand
                     # Editing a hand cannot put a power back on a previously settled dead object.
-                    values=list(out.state.vector)
-                    for j in dead:
-                        start=993+52*j+10
-                        for k in range(start,start+42):
-                            if old[4][k]==0:values[k]=0
-                    out=pages._current=replace(out,state=replace(out.state,vector=tuple(values)))
+                    if old[4] is not None:
+                        values=list(out.state.vector)
+                        for j in dead:
+                            start=993+52*j+10
+                            for k in range(start,start+42):
+                                if old[4][k]==0:values[k]=0
+                        out=pages._current=replace(out,state=replace(out.state,vector=tuple(values)))
                     if out.action_gaps==('death_boundary_unknown',):
                         gap=('additional_hand_replacement_unverified',) if hand and raw.hand_order.selected else ()
                         pages.phase=battle.r3.phase.CLEAR
@@ -52,9 +53,12 @@ def install(owner):
                                                   policy_mask=None if gap else f.policy_mask,action_gaps=gap)
         if tracked:
             sample=(f,ident,{a for a,on in enumerate(f.supported_actions) if on},True,out.state.vector)
-        if w['input']==1 and not w['queue'] and not out.action_gaps and not f.action_gaps:
+        if (w['input']==1 and not w['queue'] and not f.action_gaps and f.policy_mask==f.supported_actions
+                and out.action_gaps in ((),('death_boundary_unknown',))):
+            # An outer combat rule can certify this frame. Only the next accepted
+            # dispatch from this exact frame can consume the provisional sample.
             valid={a for a,bit in enumerate(f.supported_actions) if bit and a<60 and v[1253+6*(a%10)] in OPEN}
-            if valid:sample=(f,ident,valid,False,out.state.vector)
+            if valid:sample=(f,ident,valid,False,None if out.action_gaps else out.state.vector)
         return out
     if getattr(pages,'_registered_corpse_hand',False):raise ValueError('Missing fresh corpse-hand publisher')
     pages._publish=publish;pages._registered_corpse_hand=True

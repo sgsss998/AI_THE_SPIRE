@@ -53,6 +53,8 @@ def reserve(freeze,inventory,destination,dev_archive=None):
     else:
         from .adjudicate import validate_freeze
         validate_freeze(freeze,check_runtime=False)
+        if menu_probe.frozen_menu_observer(freeze):
+            declaration['original_menu_observer']=True
     destination.mkdir(parents=True,exist_ok=False)
     write_json(destination/'START_INPUT.json',declaration)
     return declaration
@@ -64,7 +66,10 @@ def collect_owned(destination,declaration):
         raise ValueError('Reservation inputs changed')
     previous=validate_inputs(freeze,inventory)
     with tempfile.TemporaryDirectory(prefix='r7-fresh-retail-',dir='/private/tmp') as temporary:
-        root=Path(temporary);game,args=menu_probe.stage(root);initial_profile(game)
+        root=Path(temporary)
+        menu_observer=declaration.get('original_menu_observer',False)
+        game,args=menu_probe.stage(root,menu_observer=menu_observer)
+        initial_profile(game)
         oracle=destination/'native_oracle';oracle.mkdir()
         shutil.copyfile(HERE/'fresh_peer.py',root/'peer.py');shutil.copyfile(HERE/'hand_wire.py',root/'hand_wire.py')
         launch=declaration['launch_id'];driver=HERE/'fresh_peer.py'
@@ -77,6 +82,9 @@ def collect_owned(destination,declaration):
         declaration.update(launch_id=launch,original_policy_sha256=config()['policy_sha256'],peer_sha256=digest(driver),
                            input_adapter_sha256=digest(root/'hand_wire.py'),
                            original_game=digest(R6/'game/desktop-1.0.jar'),offscreen_game=digest(game/'desktop-1.0.jar'))
+        if menu_observer:
+            declaration['original_menu_observer_sha256']=digest(game/'mods'/'NativeVisibleMenu.jar')
+            declaration['original_menu_observer_source_sha256']=digest(HERE/'NativeVisibleMenu.java')
         write_json(destination/'START_INPUT.json',declaration)
         args[1:1]=['-Dspire.offscreen.pixelDivisor=4','-Dspire.offscreen.rasterEvery=60','-Dspire.offscreen.fixedClockHz=60',
                    '-Dspire.oracle.launch_id='+launch,'-Dspire.oracle.enable=true','-Dspire.oracle.capture.enable=true',
