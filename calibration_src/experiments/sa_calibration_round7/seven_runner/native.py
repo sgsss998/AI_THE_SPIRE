@@ -32,16 +32,24 @@ def observed_sleep_marker(diff, game, capture):
     return expected==new
 
 
-def adjudicate(folder,edition,dev=False):
+def adjudicate(folder,edition,dev=False,*,prefix=None,grid_branch=None):
+    from .policy_replay import EDITION, PolicyReplay
+
     interface=importlib.import_module(edition)
     sig=geometry.signature(interface)
+    policy = PolicyReplay(interface) if edition == EDITION else None
+    if (prefix is not None or grid_branch is not None) and policy is None:
+        raise ValueError("A development policy audit requires the current R7 model entry")
     if sig.actions==193:return base.adjudicate(folder,edition,dev)
     layout=getattr(interface,'geometry',None)
     if layout is not None:
         with layout.for_runtime(interface),layout.using(sig):
-            return _paired(folder,edition,dev)
-    with geometry.using(sig):return _paired(folder,edition,dev)
-def _paired(folder,edition,dev=False):
+            return _paired(folder,edition,dev,policy=policy,prefix=prefix,grid_branch=grid_branch)
+    with geometry.using(sig):
+        return _paired(folder,edition,dev,policy=policy,prefix=prefix,grid_branch=grid_branch)
+
+
+def _paired(folder,edition,dev=False,*,policy=None,prefix=None,grid_branch=None):
     from . import native_retail as retail
     from experiments.sa_calibration_round6.fresh.replay import mechanics
     from experiments.sa_calibration_round3.fresh import replay as view
@@ -49,10 +57,20 @@ def _paired(folder,edition,dev=False):
     from ..background_native.hand_wire import upgrade_cancel_receipt
     from ..development_pairs.registered_combat_timing_and_retain.powers import equivalent as same_draw_power
     journal,calls,meta=check_original(folder,dev)
+    original_inputs = len(journal)
+    window = prefix is not None or grid_branch is not None
+    source_branch = None
+    if grid_branch is not None:
+        from ..background_native.round2_receipts import review_branch
+        journal, calls, source_branch = review_branch(grid_branch, journal, calls, meta)
+    if prefix is not None:
+        if not 1 <= prefix <= len(journal):
+            raise ValueError("Development prefix is outside the recorded input range")
+        journal = journal[:prefix]
     interface=importlib.import_module(edition)
     sig=interface.interface_signature().metadata()
     check=retail.make_comparator(sig)
-    groups=Counter();snapshots=set();casts=[];problems=[];equivalent_fields={};extra_casts={}
+    groups=Counter();model_groups=Counter();snapshots=set();casts=[];problems=[];equivalent_fields={};extra_casts={}
     for row in journal:
         snap=row['before']
         if row['wire_type']=='private_upgrade_cancel':
@@ -79,6 +97,8 @@ def _paired(folder,edition,dev=False):
             if len(actual)!=1 or actual[0].get('status')!='matched_by_object_identity' or actual[0].get('monster_position',{}).get('index')!=physical.target:
                 problems.append(dict(index=row['index'],kind='unbound_original_physical_target',command=row['command'],callbacks=actual))
     def compare(engine,frame,snap):
+        if policy is not None:
+            frame = policy.policy_frame(frame)
         key=snap['session'],snap['sequence']
         extra={}
         original=dict(snap['raw']['game_state'])
@@ -91,11 +111,17 @@ def _paired(folder,edition,dev=False):
             for label in ('draw_multiset','discard_multiset','exhaust_multiset','incoming','all_player_powers','all_living_monster_powers','corpse_powers'):
                 if label in native:extra[label]=(native[label],model[label])
             extra.update(draw_order.compare(snap,capture,frame,engine))
-        if key not in snapshots:
+        first_measurement = key not in snapshots
+        if first_measurement:
             measured=set(view.original(snap))
             if original['screen_type']=='HAND_SELECT':measured.discard('hand_cost_playable_target')
             snapshots.add(key);groups.update(measured);groups.update(('terminal','won'));groups.update(extra.keys())
         differences=check(engine,frame,snap)
+        if policy is not None:
+            fields, mismatches = policy.compare(frame, snap, capture)
+            if first_measurement:
+                model_groups.update(fields)
+            differences.update(mismatches)
         for label,(actual,model) in extra.items():
             if actual!=model:differences[label]=dict(original=actual,model=model)
         aliases={}
@@ -128,6 +154,8 @@ def _paired(folder,edition,dev=False):
     previous_shop_discard_only=False
     def inspect(frame, engine, row):
         nonlocal previous_shop, previous_shop_discard_only
+        if policy is not None:
+            frame = policy.policy_frame(frame)
         review=retail.inspect(frame,engine,row)
         snap=row['before']
         raw=snap['raw'];game=raw['game_state']
@@ -201,7 +229,8 @@ def _paired(folder,edition,dev=False):
                 evidence,row,frame,engine,retail.original_action)
         return review
     result,_=retail.wall.retail_replay(journal,calls,seed=meta['seed'],session_factory=interface.make_session,
-        engine_factory=interface.make_engine,compare_frame=compare,map_input=retail.original_action,inspect_before=inspect)
+        engine_factory=interface.make_engine,compare_frame=compare,map_input=retail.original_action,inspect_before=inspect,
+        policy=policy)
     acknowledgements=presentation_review.acknowledgements(journal,result['rows'])
     action_coverage=original_visible_menu.coverage(journal,view.NATIVE,result['rows'],acknowledgements)
     automatic=[]
@@ -212,15 +241,31 @@ def _paired(folder,edition,dev=False):
             automatic.append(receipt)
         else:
             problems.append(dict(index=index,kind='additional_native_cast_needs_binding',callbacks=[n for n,_ in callbacks]))
+    if policy is not None:
+        from .policy_replay import grid_dispatch
     for row in result['rows']:
         review=row['action_review']
+        if policy is not None:
+            original = journal[row['index']-1]
+            snap = original['before']
+            proof = grid_dispatch(original,row,view.NATIVE[snap['session'],snap['sequence']])
+            if proof:
+                row['model_object_check'] = proof
+                if not proof['matches']:
+                    problems.append(dict(index=row['index'],phase='dispatch',kind='wrong_action_object',**proof))
         if row['index'] in acknowledgements:
             continue
         for kind in ('missing','unbound','unmatched_model_actions'):
             if review[kind]:problems.append(dict(index=row['index'],kind=kind,evidence=review[kind]))
-    for row in result['rows']:
+    replay_rows = result['rows']
+    for pos, row in enumerate(replay_rows):
         for phase in ('before','after'):
             subst={key:value for key,value in row.get(phase,{}).items() if key!='page'}
+            if policy is not None and phase == 'after' and pos + 1 < len(replay_rows):
+                following = replay_rows[pos + 1]
+                if (row.get('model_after_frame') == following.get('model_before_frame')
+                        and row['original_after_hash'] == following['original_before_hash']):
+                    subst = {key: value for key, value in subst.items() if following['before'].get(key) != value}
             if subst:problems.append(dict(index=row['index'],phase=phase,kind='state',fields=subst))
 
     if result['stop']:problems.append(dict(kind='replay_stopped',**result['stop']))
@@ -228,13 +273,14 @@ def _paired(folder,edition,dev=False):
     causes={'state':'State or transition differs. Rule vs RNG cause requires an independent counterexample.',
             'unbound':'Native-to-model object binding lacks evidence.',
             'missing':'An original action has no executable public model option.',
+            'wrong_action_object':'The genuine dispatch acted on a different original card occurrence.',
             'unmatched_model_actions':'The model offers an action not yet bound to original evidence.',
             'replay_stopped':'See operation, public mask and real object identities.'}
     for item in problems:item['diagnosis']=causes.get(item['kind'],'Additional native callback needs physical binding.')
 
     reached=result['completed_inputs']==len(journal)
-    return dict(**meta,edition=edition,signature=sig,checked_original_inputs=result['completed_inputs'],original_inputs=len(journal),
-                naturally_replayed=reached and not result['stop'],measured_fields=dict(sorted(groups.items())),
+    report = dict(**meta,edition=edition,signature=sig,checked_original_inputs=result['completed_inputs'],original_inputs=original_inputs,
+                naturally_replayed=not window and reached and not result['stop'],measured_fields=dict(sorted(groups.items())),
                 distinct_checked_native_states=len(snapshots),field_group_checks=sum(groups.values()),unbound_or_different=problems,
                 first_problem=next(iter(problems),None),observed_card_invocations=casts,
                 verified_automatic_end_turn=automatic,
@@ -246,22 +292,46 @@ def _paired(folder,edition,dev=False):
                 measurement_limits=['Ordered draw states are compared only when the independent observer supplies the physical pile.',
                                     'Hit rates describe these states, fields and actually encountered mechanics.'],
                 equivalent_state_fields=list(equivalent_fields.values()),rows=result['rows'])
+    if window:
+        report.update(development_prefix_inputs=len(journal), original_branch=source_branch)
+    if policy is not None:
+        report['model_input'] = dict(frames=policy.observations, strategy_reads=['observation', 'action_mask'],
+                                    source_field_checks=dict(model_groups),
+                                    action_coverage_is_complete=action_coverage['complete'],
+                                    action_dispatch_recorded=True,
+                                    comparison_status="different" if problems else "checked_fields_match")
+    return report
 
 
-
-if __name__=='__main__':
+def main(argv=None):
     import argparse,time
     from pathlib import Path
     from ..background_native.adjudicate import read,write_json,digest,validate_freeze
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('folder',type=Path)
-    p.add_argument('--acceptance-manifest',type=Path);p.add_argument('--historical-edition')
-    a=p.parse_args();start=read(a.folder/'START_INPUT.json')
-    if a.historical_edition and a.acceptance_manifest:p.error('Choose one cohort')
-    if not a.historical_edition and not a.acceptance_manifest:p.error('The formal simulator manifest is required')
-    edition=a.historical_edition or validate_freeze(Path(start['freeze']),a.acceptance_manifest)
+    cohort=p.add_mutually_exclusive_group(required=True)
+    cohort.add_argument('--acceptance-manifest',type=Path)
+    cohort.add_argument('--historical-edition')
+    cohort.add_argument('--development-edition')
+    p.add_argument('--prefix',type=int)
+    p.add_argument('--grid-branch',type=Path)
+    p.add_argument('--output',type=Path)
+    a=p.parse_args(argv);start=read(a.folder/'START_INPUT.json')
+    if (a.prefix is not None or a.grid_branch is not None) and not (a.development_edition and a.output):
+        p.error('Original prefixes and branch receipts require a development edition and separate output')
+    if a.development_edition and not a.output:
+        p.error('A development replay needs a separate output path')
+    edition=a.development_edition or a.historical_edition or validate_freeze(Path(start['freeze']),a.acceptance_manifest)
     if not (a.folder/'RESULT.json').exists():p.error('Original recording is not sealed')
-    stamp=a.folder/'FIRST_COMPARISON.json'
-    if not stamp.exists():write_json(stamp,dict(at=time.time(),original_result_sha256=digest(a.folder/'RESULT.json')))
-    if read(stamp)['original_result_sha256']!=digest(a.folder/'RESULT.json'):raise ValueError('Original seal changed after first comparison')
-    report=adjudicate(a.folder,edition,bool(a.historical_edition));write_json(a.folder/'COMPARISON.json',report)
+    if not a.development_edition:
+        stamp=a.folder/'FIRST_COMPARISON.json'
+        if not stamp.exists():write_json(stamp,dict(at=time.time(),original_result_sha256=digest(a.folder/'RESULT.json')))
+        if read(stamp)['original_result_sha256']!=digest(a.folder/'RESULT.json'):
+            raise ValueError('Original seal changed after first comparison')
+    report=adjudicate(a.folder,edition,bool(a.historical_edition),prefix=a.prefix,grid_branch=a.grid_branch)
+    write_json(a.output or a.folder/'COMPARISON.json',report)
     print(report['checked_original_inputs'],report['original_inputs'],report['first_problem'])
+    return int(not report['passing_in_measured_scope']) if 'model_input' in report else 0
+
+
+if __name__=='__main__':
+    raise SystemExit(main())

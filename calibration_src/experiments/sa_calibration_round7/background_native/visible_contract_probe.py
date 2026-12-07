@@ -261,7 +261,9 @@ def same_name_grid_control(runtime, archive):
 
 
 def native_report(runtime, archive):
-    measured = native.adjudicate(archive, runtime.__name__)
+    # Retain the historical internal comparator as a diagnostic baseline.
+    with runtime.geometry.for_runtime(runtime), runtime.geometry.using(geometry.signature(runtime)):
+        measured = native._paired(archive, runtime.__name__)
     coverage = measured["original_action_coverage"]
     assert measured["naturally_replayed"] and not measured["first_problem"]
     return dict(inputs=measured["original_inputs"], field_groups=measured["measured_fields"],
