@@ -1,0 +1,77 @@
+{
+  "seed": 625662349076933944,
+  "original_inputs": 120,
+  "checked_original_inputs": 120,
+  "field_group_checks": 2373,
+  "first_problem": null,
+  "passing_in_measured_scope": true,
+  "timer_mismatches": 0,
+  "terminal_pairs": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 143,
+        "floor": 4,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 143,
+        "floor": 4,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "last_decision_pair": {
+    "before": {
+      "done": false,
+      "legal_actions": [
+        170
+      ],
+      "hp": 3,
+      "max_hp": 66,
+      "gold": 143,
+      "floor": 4,
+      "act": 1,
+      "original_screen": "NONE",
+      "original_commands": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    },
+    "after": {
+      "done": true,
+      "legal_actions": [],
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 143,
+      "floor": 4,
+      "act": 1,
+      "original_screen": "GAME_OVER",
+      "original_commands": [
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    }
+  },
+  "version": "2b189ec47dca6891ddcafedd746580462bd6c1754a01b5fd25ccc9a92e166879",
+  "seed_set": false,
+  "terminal": {
+    "score": 52,
+    "victory": false
+  },
+  "source_sha256": "35d350f1811ebc9867a4dfcd2e4bd1359a33398c497d22166315ffcf3b2f9a31",
+  "full_sha256": "517c884e5375bc7f7c60cc75bbda50e5dcaee5e4954a0d6955139e47f95e0caf"
+}

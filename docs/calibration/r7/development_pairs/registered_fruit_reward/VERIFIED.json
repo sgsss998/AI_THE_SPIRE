@@ -1,0 +1,184 @@
+{
+  "signature": "a59db90157d175dcfeb93e1c66fce05a4358a6796a5baeff28758eded782612a",
+  "parent": "7e01e36012ab31a08ce7ddb0c77d119f7608f824364c8ab30da25115e6998f10",
+  "game": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "branches": [
+    {
+      "branch": "drink",
+      "states": 7,
+      "source": "5a8e0d2ee809e055e9dfd3d3d68f02c4792d1524c19a5d203185579b9a340ea5",
+      "pairing": "4be6d7c90be2a3e75f49dc777047a9904e4d4b58ee329008aec3f179d3247748",
+      "hp": 78,
+      "max_hp": 96,
+      "gold": 63,
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "branch": "discard",
+      "states": 7,
+      "source": "21b324207f7cb39d5717e19fe52b8e04ca20d766b256c4100d1e3309cb42b924",
+      "pairing": "e03dfee8f1bc244555e2418f0063d254b2335c0213927cf169619dfd2efa6ff9",
+      "hp": 73,
+      "max_hp": 91,
+      "gold": 63,
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "branch": "carry",
+      "states": 6,
+      "source": "ff75ac6c025ca604be3b2c796f9a92b7b72b9743685e3b2da3e7d45e4634e6cb",
+      "pairing": "498daec2a1bb605aec3236f4c3eaf4cb159c4e8162359d49d8760fce2e26cee0",
+      "hp": 73,
+      "max_hp": 91,
+      "gold": 63,
+      "belt": [
+        [
+          "Fruit Juice",
+          true,
+          true
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ]
+    }
+  ],
+  "methods": {
+    "use(Lcom/megacrit/cardcrawl/core/AbstractCreature;)V": {
+      "sha256": "e2ae25188566ea89cd1bf4eebb40fde03fb88a7940a7dbdfe3d12b2cac3af5af",
+      "instructions": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "3: ALOAD_0",
+        "4: GETFIELD com.megacrit.cardcrawl.potions.FruitJuice.potency:I",
+        "7: ICONST_1",
+        "8: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+        "11: RETURN"
+      ]
+    },
+    "getPotency(I)I": {
+      "sha256": "5bab6c082d3f477c248cfa098b7fe734de8de3297875e92e99915136c0abe6f9",
+      "instructions": [
+        "0: ICONST_5",
+        "1: IRETURN"
+      ]
+    },
+    "canUse()Z": {
+      "sha256": "5388893aee0364d7a489ccfdf39686281b0d8cfa728494709b1144dfa8707371",
+      "instructions": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.actionManager:Lcom/megacrit/cardcrawl/actions/GameActionManager;",
+        "3: GETFIELD com.megacrit.cardcrawl.actions.GameActionManager.turnHasEnded:Z",
+        "6: IFEQ ->23",
+        "9: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "12: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "15: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "18: IF_ACMPNE ->23",
+        "21: ICONST_0",
+        "22: IRETURN",
+        "23: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "26: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.event:Lcom/megacrit/cardcrawl/events/AbstractEvent;",
+        "29: IFNULL ->46",
+        "32: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "35: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.event:Lcom/megacrit/cardcrawl/events/AbstractEvent;",
+        "38: INSTANCEOF com.megacrit.cardcrawl.events.shrines.WeMeetAgain",
+        "41: IFEQ ->46",
+        "44: ICONST_0",
+        "45: IRETURN",
+        "46: ICONST_1",
+        "47: IRETURN"
+      ]
+    }
+  },
+  "negatives": [
+    "wrong ascension",
+    "wrong room",
+    "wrong act",
+    "unrelated bottle",
+    "additional potion",
+    "wrong belt width",
+    "unexpected relic",
+    "missing current HP",
+    "incorrect maximum HP",
+    "gold changed",
+    "spurious card",
+    "new reward row",
+    "wrong belt slot",
+    "wrong target slot",
+    "stale frame",
+    "unrelated warning",
+    "same bottle used twice"
+  ],
+  "native_states": 20,
+  "natural": {
+    "signature": "a59db90157d175dcfeb93e1c66fce05a4358a6796a5baeff28758eded782612a",
+    "registered": "967528e0ca75ec17d2868cd81357b4c1de4b1ea0623aa52fc75aa48449e63b0f",
+    "archive": "b68e4ec330d6b6db8bfccea548563889da192bead426c90d163d0e2093dcaf22",
+    "actions": 507,
+    "floor": 33,
+    "cause": "loss",
+    "gaps": 0,
+    "first_partial": null,
+    "first_strategy_choice_change": null,
+    "old_actions": 507,
+    "repeat": {
+      "checked": true,
+      "matched": true,
+      "first_different_frame": null,
+      "first_different_action": null,
+      "repeat_reason": "loss",
+      "repeat_trace_sha256": "6997bb6bc853a988158e52969c3c150a268f168ff704c24dca3bd3a9bf294945"
+    }
+  },
+  "locked": {
+    "signature": "a59db90157d175dcfeb93e1c66fce05a4358a6796a5baeff28758eded782612a",
+    "parent": "7e01e36012ab31a08ce7ddb0c77d119f7608f824364c8ab30da25115e6998f10",
+    "seed": 8318556611520290026,
+    "state_comparisons": 508,
+    "old_inputs": 507,
+    "observation": 3652,
+    "changes": [
+      {
+        "after": 357,
+        "old": [
+          105,
+          171
+        ],
+        "new": [
+          70,
+          105,
+          171
+        ],
+        "old_gap": [
+          "native_reward_legal_oracle_partial",
+          "inventory_or_claim_actions_unverified"
+        ],
+        "new_gap": []
+      }
+    ],
+    "ending_floor": 33.0,
+    "ending_hp": 0.0
+  }
+}

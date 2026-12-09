@@ -1,0 +1,55 @@
+{
+  "index": 2069,
+  "signature": "532f246017ecf3404264fd520ac09713ad9b278030ddf119d34109cc3cbd6b9e",
+  "old_stop": 328,
+  "reason": "unsupported",
+  "floor": 38,
+  "decisions": 567,
+  "missed_menus": 0,
+  "semantic_counts": {},
+  "first_partial": {
+    "step": 567,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act3/EVENT/EVENT_SCREEN/DELEGATED",
+      "engine_steps": 494,
+      "hp": 27,
+      "max_hp": 33,
+      "gold": 42,
+      "floor": 38,
+      "act": 3,
+      "event": "UPGRADE_SHRINE",
+      "legal": [
+        105,
+        110,
+        111
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "c007bdfb65260886809efb1e4c56bda00387d8138a85bfe6ba9376b71f1a0894"
+    },
+    "after": {
+      "page": "GRID_UNVERIFIED",
+      "scene": "act3/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+      "engine_steps": 495,
+      "hp": 27,
+      "max_hp": 33,
+      "gold": 42,
+      "floor": 38,
+      "act": 3,
+      "event": null,
+      "legal": [],
+      "gaps": [
+        "permanent_grid_task_origin_or_occurrence_binding_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "3999d9aefce1e76ace4feecb4e6835a37480eb6001f082cabbdc561164b87394"
+    }
+  },
+  "cause": [
+    "permanent_grid_task_origin_or_occurrence_binding_unverified"
+  ],
+  "trace": "7f2d8b788f3e70203157558c758fad7e20b5b86fa4b61727d4d6f57c747c7949"
+}

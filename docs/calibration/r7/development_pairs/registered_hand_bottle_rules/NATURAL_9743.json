@@ -1,0 +1,90 @@
+{
+  "index": 9743,
+  "task": "DISCARD",
+  "before_gaps": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "first_menu_after": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "original_route": "1a07127830a1f75d424ef6ed2c67363bbc790e0fccacc47133015dc672211891",
+  "old_decisions": 181,
+  "matching_prefix": 181,
+  "decisions": 181,
+  "stop": "loss",
+  "cause": [],
+  "floor": 7,
+  "first_partial": {
+    "step": 104,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 98,
+      "hp": 51,
+      "max_hp": 66,
+      "gold": 133,
+      "floor": 4,
+      "act": 1,
+      "event": null,
+      "legal": [
+        2,
+        4,
+        10,
+        11,
+        13,
+        20,
+        21,
+        23,
+        30,
+        31,
+        33,
+        70,
+        105,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "354a51b89975a0bc9d886067634c79e745e03f1339ec257275309da03e2610cb"
+    },
+    "after": {
+      "page": "DELEGATED",
+      "scene": "act1/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 99,
+      "hp": 51,
+      "max_hp": 66,
+      "gold": 133,
+      "floor": 4,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "gaps": [
+        "hand_belt_effect_or_target_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "a729c47e223f8a7f6b1a1e6adcfc2e75b16f943236708e6f27b71e9725e5ca06"
+    }
+  },
+  "first_semantic": null,
+  "counts": {},
+  "incomplete": 2,
+  "determinism": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "loss",
+    "repeat_trace_sha256": "cdbaeb149bd91028b474700a0f242b696f893801357832bf18416e278fe575a0"
+  },
+  "process_receipt": "6a390a90f248bf9ec782ae69d540bb50746e93f04d9558f578613abd5139200b",
+  "signature": "cbc88a4689451af24e9ba90d6097d3867fd10287a7b1d847ab05cb2b2ea3042d",
+  "output_route": "f397f7dff8ff66205c284da1f9897d9a166000c92885d26295bf45ac94a8218d"
+}

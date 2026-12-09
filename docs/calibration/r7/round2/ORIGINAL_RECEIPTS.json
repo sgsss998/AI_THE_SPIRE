@@ -1,0 +1,1586 @@
+{
+  "candidate": "7973a41ecf7d3bc3e8e5125d9e9d165086db66f34c8736c28660f35fc0c5560c",
+  "original_game_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "original_mods": {
+    "BaseMod.jar": "c3353c10e64c621b723e9fd7d0502dfa796f828b101b68513594a5f5ef83fbaf",
+    "CommunicationMod.jar": "12b99249eccfd5245ddb0b6b7575e1a1dfba0ce0ed6fad5bd5bbd4a303897ef5",
+    "NativeGameOracle.jar": "f785469d6d34a85a0e7d49bda9d6caf6ac0912025f927bef9c92d717f5d75b22",
+    "SettledStateExtension.jar": "2c320c05a7e5177f1ef3e11c66c697f89a21c39e76f3b4ae27a8d85a370bbc46"
+  },
+  "sources": [
+    {
+      "inputs": 116,
+      "label": "cursorproof",
+      "signed_journal": "64a1203fe31a14780c595ef313152c064cc95e7915e1d88b40f25b8979c36431",
+      "declaration": "bd73f089187238e9933544c6344bc05f18ed29c4f7e2518555f9ee665adbd567",
+      "seal": "2ef888cd45ee585006550b0444122e2136c78e96446d631933a9732001a1bbb5",
+      "menu_observer": "b25ed6d9727d10ac806782374dc14bf8b126a2836ed5377d58a208dc24f24d00"
+    },
+    {
+      "inputs": 124,
+      "label": "menuprobe",
+      "signed_journal": "83b32134a7f80dd658455d4ea990b56cd193355435151c8bd3a0ab5552f43004",
+      "declaration": "21434b299108a8bd16729bf4938f1dd9d6076eff634cc80b1f465fca203219df",
+      "seal": "d56b70793e4bfaaad1e713d1e0978180d83a18611790f6930b42fe9a906274c1",
+      "menu_observer": "3245a9a9eba3671ba7204eda3b3cb88533d71691c379d7e9dae122098b003091"
+    },
+    {
+      "inputs": 153,
+      "label": "orderaudit",
+      "signed_journal": "44274c7ffef9b1fa3076f78c78edbdd874e3ef6ed96a59aa84b7919acbcae736",
+      "declaration": "994d49f397be1818a605f2ac2dcfc9639c3948988e6ef373488c7df4cec6c570",
+      "seal": "08aab7b2ee890837e5c3f0d40502ed855b067c8a50bea68580822f17acd3adbd",
+      "menu_observer": "6227cdd7c8b4b28a88f1204c4360e0cde314027fd5cd2a3e34c3fe7f40a51b56"
+    },
+    {
+      "inputs": 243,
+      "label": "controlswide",
+      "signed_journal": "4fb819e1da3d413024ba4b736c70b85f8417b704d65eb686f6a9bf9e2091ef05",
+      "declaration": "1a2420f845399664a7358ffcc3165590d900324ff7151fd7d443c6a2e79d32b8",
+      "seal": "127144ca8782be73e302d7c9de6bc7f909c66bcf50df05193b15e5be1d32197d",
+      "menu_observer": "227625b8e52b28e611720fbbcf374fd5717303d67cbe5462253140ca10b9e722"
+    },
+    {
+      "inputs": 260,
+      "label": "capture",
+      "signed_journal": "ec758e8ac6e7ed5b5b9b0f7c2fb19e1a962f9e48fbf866bd3c384b34c0ae71e7",
+      "declaration": "c1c64551c264975d4f44cd6f2113a7372e28eb0efd43ec0c69335db9b6925786",
+      "seal": "cd1b0fce5ad84cfea3350c8e0eeaaba539a6ece36019356b052ebd82f0119d58",
+      "menu_observer": null
+    },
+    {
+      "inputs": 334,
+      "label": "combatproof",
+      "signed_journal": "ae79a879c922491823e7bd317d14666e06ea58d25b19a9138ed829d0e71c75ae",
+      "declaration": "e50d78e39df26745e43f2ee7343c37d1ef38ffd6c5caa784752f5a82934fde45",
+      "seal": "73c3d204b65e20184742982266ecc129fb7d5687168297104fc7283e9f8f808a",
+      "menu_observer": "48d972cc168ee29f0d174a006e497962b27dce16a9871e436354676b5d1ead1f"
+    }
+  ],
+  "formal_accepted": 0,
+  "draw": {
+    "original_trace_sha256": "64a1203fe31a14780c595ef313152c064cc95e7915e1d88b40f25b8979c36431",
+    "native_log_sha256": "b3e12de004e59b431792d4ec797d47cbaa99f4a06e12d4159b544d0c7b6c12db",
+    "decision": 6,
+    "before": {
+      "trace_sequence": 9,
+      "source_sha256": "b15a72338caad11636dd6f71f3193e821d7be825e6988ed6c30f337240d4129f",
+      "native_sequence": 37,
+      "stable": true,
+      "screen": "NONE",
+      "commands": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "deck": [
+        {
+          "instance": "c996f2c60b4abcfce4877ba0257076c066557302300b374a9568a3b75a8bc7af",
+          "card": "AscendersBane",
+          "upgrades": 0
+        },
+        {
+          "instance": "c5fe61f1c94fa38f162f4ffd47aeee3cb458f4320a0ecd2de1a0e716f2a53a0c",
+          "card": "Strike_G",
+          "upgrades": 0
+        },
+        {
+          "instance": "76f957fa2df139f16966fa23c7519698cb2d24085999102d820cfed916d6e61a",
+          "card": "Strike_G",
+          "upgrades": 0
+        },
+        {
+          "instance": "a2d1b46a08e857de24d49d4a5dc15db5313a97b8aab691912948ff62182e8928",
+          "card": "Strike_G",
+          "upgrades": 0
+        },
+        {
+          "instance": "0d7b776edec0982fae57839bcfd18f9a9d03ddcf93c40a0c0004a11686e0cd95",
+          "card": "Strike_G",
+          "upgrades": 0
+        },
+        {
+          "instance": "53ba4f97b1c061680d08c0713aca70fc7d74b409ea3389ae72157035e053888c",
+          "card": "Strike_G",
+          "upgrades": 0
+        },
+        {
+          "instance": "6563f7997cfc93c569e294628f6cd7973531bf0b2ce2089949d437b53db23d7a",
+          "card": "Defend_G",
+          "upgrades": 0
+        },
+        {
+          "instance": "2edd94bbbb169b1b8899d2c5eea74a4f309b1e5d691fd8cab31f1778fc7ab9ee",
+          "card": "Defend_G",
+          "upgrades": 0
+        },
+        {
+          "instance": "e2c1ddd93c3755dc8bd213bc5ea4d3be409e3d91b6d660e68cecdc3396e6717a",
+          "card": "Defend_G",
+          "upgrades": 0
+        },
+        {
+          "instance": "1c540c93b22ce47d95f07594ca6663f48b359ebcf526b219e63c4055ee558b7b",
+          "card": "Defend_G",
+          "upgrades": 0
+        },
+        {
+          "instance": "74f3518b51063b512aabb79c37d19643ad4e563e59b5f35ebefb30c04dc21ccf",
+          "card": "Defend_G",
+          "upgrades": 0
+        },
+        {
+          "instance": "22f94857034504a438520a57a4a777678975076bbf9fe27f696340ba7bc376a3",
+          "card": "Survivor",
+          "upgrades": 0
+        },
+        {
+          "instance": "0db76f23013c043a2ef722743598798403caef90846d76db844a95875726b1ab",
+          "card": "Neutralize",
+          "upgrades": 0
+        },
+        {
+          "instance": "38592365517b358627fd51e45b34e4c6eb1070b15e2c9cc7776280ec589fc3ff",
+          "card": "Mind Blast",
+          "upgrades": 0
+        }
+      ]
+    },
+    "action": "play 2",
+    "draw_pile_bottom_to_top": [
+      {
+        "instance": "2edd94bbbb169b1b8899d2c5eea74a4f309b1e5d691fd8cab31f1778fc7ab9ee",
+        "card": "Defend_G",
+        "upgrades": 0
+      },
+      {
+        "instance": "74f3518b51063b512aabb79c37d19643ad4e563e59b5f35ebefb30c04dc21ccf",
+        "card": "Defend_G",
+        "upgrades": 0
+      },
+      {
+        "instance": "76f957fa2df139f16966fa23c7519698cb2d24085999102d820cfed916d6e61a",
+        "card": "Strike_G",
+        "upgrades": 0
+      },
+      {
+        "instance": "e2c1ddd93c3755dc8bd213bc5ea4d3be409e3d91b6d660e68cecdc3396e6717a",
+        "card": "Defend_G",
+        "upgrades": 0
+      },
+      {
+        "instance": "0db76f23013c043a2ef722743598798403caef90846d76db844a95875726b1ab",
+        "card": "Neutralize",
+        "upgrades": 0
+      },
+      {
+        "instance": "0d7b776edec0982fae57839bcfd18f9a9d03ddcf93c40a0c0004a11686e0cd95",
+        "card": "Strike_G",
+        "upgrades": 0
+      },
+      {
+        "instance": "a2d1b46a08e857de24d49d4a5dc15db5313a97b8aab691912948ff62182e8928",
+        "card": "Strike_G",
+        "upgrades": 0
+      }
+    ],
+    "actual_draw_calls": [
+      {
+        "native_sequence": 53,
+        "card": {
+          "instance": "a2d1b46a08e857de24d49d4a5dc15db5313a97b8aab691912948ff62182e8928",
+          "card": "Strike_G",
+          "upgrades": 0
+        },
+        "phase": "after_native_draw_removal",
+        "ordinal": 1,
+        "same_added_and_removed_object": true
+      },
+      {
+        "native_sequence": 55,
+        "card": {
+          "instance": "0d7b776edec0982fae57839bcfd18f9a9d03ddcf93c40a0c0004a11686e0cd95",
+          "card": "Strike_G",
+          "upgrades": 0
+        },
+        "phase": "after_native_draw_removal",
+        "ordinal": 1,
+        "same_added_and_removed_object": true
+      },
+      {
+        "native_sequence": 57,
+        "card": {
+          "instance": "0db76f23013c043a2ef722743598798403caef90846d76db844a95875726b1ab",
+          "card": "Neutralize",
+          "upgrades": 0
+        },
+        "phase": "after_native_draw_removal",
+        "ordinal": 1,
+        "same_added_and_removed_object": true
+      },
+      {
+        "native_sequence": 59,
+        "card": {
+          "instance": "e2c1ddd93c3755dc8bd213bc5ea4d3be409e3d91b6d660e68cecdc3396e6717a",
+          "card": "Defend_G",
+          "upgrades": 0
+        },
+        "phase": "after_native_draw_removal",
+        "ordinal": 1,
+        "same_added_and_removed_object": true
+      },
+      {
+        "native_sequence": 61,
+        "card": {
+          "instance": "76f957fa2df139f16966fa23c7519698cb2d24085999102d820cfed916d6e61a",
+          "card": "Strike_G",
+          "upgrades": 0
+        },
+        "phase": "after_native_draw_removal",
+        "ordinal": 1,
+        "same_added_and_removed_object": true
+      }
+    ]
+  },
+  "grid": {
+    "original_trace_sha256": "44274c7ffef9b1fa3076f78c78edbdd874e3ef6ed96a59aa84b7919acbcae736",
+    "decisions": [
+      {
+        "index": 3,
+        "command": "choose 11",
+        "before": {
+          "trace_sequence": 6,
+          "source_sha256": "b253e2fa5a296445a002df1a3361d4e2c0973e211fc64ba28cd127d0f4087eee",
+          "native_sequence": 13,
+          "stable": true,
+          "screen": "GRID",
+          "commands": [
+            "choose",
+            "key",
+            "click",
+            "wait",
+            "state"
+          ],
+          "deck": [
+            {
+              "instance": "635337f59de40374488ed88232d583bdd1bb159535455b179b84f18004c3ef67",
+              "card": "AscendersBane",
+              "upgrades": 0
+            },
+            {
+              "instance": "3228dd12129949fcf574c731bfd5ffd51425df57bef93bae977723848372a3f8",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d2db575c75a4d14e8b7f95dbcaec1e8fe14c18df02788d941af15e038b9e727e",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f91c99c66aad079d2bd6b410f7d5bdd117067c6f67759f22d3a6425497916493",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "0d84c3aac94338efe51affd0c27d494b1a4b40b6f2ed015118170861268783bd",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f931240986d89e78478dc451ff875959f30d285930b4e8836cda3cb2ab106947",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "19d0a073fdfcc9161691af958c2134b99fcde7ef9f6b8686324c318a4a23d542",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "5de607f333527c5fed1262709affbf9ffe9967883dbb4c323576b1b556ba04d4",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "7ed931f3bca64b654db124e9fcb5b6696b1e55deca0bc38ea32f3506e1fbcba8",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "ac69bea21542151169552f2c6d4d5e7fb94443a1da820d8cefbdb6330b5c9010",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "8a31ac81e36d240af7374e29de7615b0c7e00ba4923fa8eea3a587c5d211e248",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d71d31af0d8fbac7df068256ec554642be99ccbccdb76b9bf138edb07dae63bb",
+              "card": "Survivor",
+              "upgrades": 0
+            },
+            {
+              "instance": "ef07045f826ce8a30b54b8f6fd141c9236f7f53205052ea22340fc2777be2b7a",
+              "card": "Neutralize",
+              "upgrades": 0
+            }
+          ],
+          "grid_slots": [
+            {
+              "instance": "3228dd12129949fcf574c731bfd5ffd51425df57bef93bae977723848372a3f8",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d2db575c75a4d14e8b7f95dbcaec1e8fe14c18df02788d941af15e038b9e727e",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f91c99c66aad079d2bd6b410f7d5bdd117067c6f67759f22d3a6425497916493",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "0d84c3aac94338efe51affd0c27d494b1a4b40b6f2ed015118170861268783bd",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f931240986d89e78478dc451ff875959f30d285930b4e8836cda3cb2ab106947",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "19d0a073fdfcc9161691af958c2134b99fcde7ef9f6b8686324c318a4a23d542",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "5de607f333527c5fed1262709affbf9ffe9967883dbb4c323576b1b556ba04d4",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "7ed931f3bca64b654db124e9fcb5b6696b1e55deca0bc38ea32f3506e1fbcba8",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "ac69bea21542151169552f2c6d4d5e7fb94443a1da820d8cefbdb6330b5c9010",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "8a31ac81e36d240af7374e29de7615b0c7e00ba4923fa8eea3a587c5d211e248",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d71d31af0d8fbac7df068256ec554642be99ccbccdb76b9bf138edb07dae63bb",
+              "card": "Survivor",
+              "upgrades": 0
+            },
+            {
+              "instance": "ef07045f826ce8a30b54b8f6fd141c9236f7f53205052ea22340fc2777be2b7a",
+              "card": "Neutralize",
+              "upgrades": 0
+            }
+          ],
+          "confirm_up": false
+        },
+        "after": {
+          "trace_sequence": 7,
+          "source_sha256": "0dc2f89542e744247ad190c87cc2e7a88a1a9959042b49b08c33bdb0da0f24ac",
+          "native_sequence": 16,
+          "stable": true,
+          "screen": "GRID",
+          "commands": [
+            "confirm",
+            "cancel",
+            "key",
+            "click",
+            "wait",
+            "state"
+          ],
+          "deck": [
+            {
+              "instance": "635337f59de40374488ed88232d583bdd1bb159535455b179b84f18004c3ef67",
+              "card": "AscendersBane",
+              "upgrades": 0
+            },
+            {
+              "instance": "3228dd12129949fcf574c731bfd5ffd51425df57bef93bae977723848372a3f8",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d2db575c75a4d14e8b7f95dbcaec1e8fe14c18df02788d941af15e038b9e727e",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f91c99c66aad079d2bd6b410f7d5bdd117067c6f67759f22d3a6425497916493",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "0d84c3aac94338efe51affd0c27d494b1a4b40b6f2ed015118170861268783bd",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f931240986d89e78478dc451ff875959f30d285930b4e8836cda3cb2ab106947",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "19d0a073fdfcc9161691af958c2134b99fcde7ef9f6b8686324c318a4a23d542",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "5de607f333527c5fed1262709affbf9ffe9967883dbb4c323576b1b556ba04d4",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "7ed931f3bca64b654db124e9fcb5b6696b1e55deca0bc38ea32f3506e1fbcba8",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "ac69bea21542151169552f2c6d4d5e7fb94443a1da820d8cefbdb6330b5c9010",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "8a31ac81e36d240af7374e29de7615b0c7e00ba4923fa8eea3a587c5d211e248",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d71d31af0d8fbac7df068256ec554642be99ccbccdb76b9bf138edb07dae63bb",
+              "card": "Survivor",
+              "upgrades": 0
+            },
+            {
+              "instance": "ef07045f826ce8a30b54b8f6fd141c9236f7f53205052ea22340fc2777be2b7a",
+              "card": "Neutralize",
+              "upgrades": 0
+            }
+          ],
+          "grid_slots": [
+            {
+              "instance": "3228dd12129949fcf574c731bfd5ffd51425df57bef93bae977723848372a3f8",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d2db575c75a4d14e8b7f95dbcaec1e8fe14c18df02788d941af15e038b9e727e",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f91c99c66aad079d2bd6b410f7d5bdd117067c6f67759f22d3a6425497916493",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "0d84c3aac94338efe51affd0c27d494b1a4b40b6f2ed015118170861268783bd",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f931240986d89e78478dc451ff875959f30d285930b4e8836cda3cb2ab106947",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "19d0a073fdfcc9161691af958c2134b99fcde7ef9f6b8686324c318a4a23d542",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "5de607f333527c5fed1262709affbf9ffe9967883dbb4c323576b1b556ba04d4",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "7ed931f3bca64b654db124e9fcb5b6696b1e55deca0bc38ea32f3506e1fbcba8",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "ac69bea21542151169552f2c6d4d5e7fb94443a1da820d8cefbdb6330b5c9010",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "8a31ac81e36d240af7374e29de7615b0c7e00ba4923fa8eea3a587c5d211e248",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d71d31af0d8fbac7df068256ec554642be99ccbccdb76b9bf138edb07dae63bb",
+              "card": "Survivor",
+              "upgrades": 0
+            },
+            {
+              "instance": "ef07045f826ce8a30b54b8f6fd141c9236f7f53205052ea22340fc2777be2b7a",
+              "card": "Neutralize",
+              "upgrades": 0
+            }
+          ],
+          "confirm_up": true
+        }
+      },
+      {
+        "index": 4,
+        "command": "confirm",
+        "before": {
+          "trace_sequence": 7,
+          "source_sha256": "0dc2f89542e744247ad190c87cc2e7a88a1a9959042b49b08c33bdb0da0f24ac",
+          "native_sequence": 16,
+          "stable": true,
+          "screen": "GRID",
+          "commands": [
+            "confirm",
+            "cancel",
+            "key",
+            "click",
+            "wait",
+            "state"
+          ],
+          "deck": [
+            {
+              "instance": "635337f59de40374488ed88232d583bdd1bb159535455b179b84f18004c3ef67",
+              "card": "AscendersBane",
+              "upgrades": 0
+            },
+            {
+              "instance": "3228dd12129949fcf574c731bfd5ffd51425df57bef93bae977723848372a3f8",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d2db575c75a4d14e8b7f95dbcaec1e8fe14c18df02788d941af15e038b9e727e",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f91c99c66aad079d2bd6b410f7d5bdd117067c6f67759f22d3a6425497916493",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "0d84c3aac94338efe51affd0c27d494b1a4b40b6f2ed015118170861268783bd",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f931240986d89e78478dc451ff875959f30d285930b4e8836cda3cb2ab106947",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "19d0a073fdfcc9161691af958c2134b99fcde7ef9f6b8686324c318a4a23d542",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "5de607f333527c5fed1262709affbf9ffe9967883dbb4c323576b1b556ba04d4",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "7ed931f3bca64b654db124e9fcb5b6696b1e55deca0bc38ea32f3506e1fbcba8",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "ac69bea21542151169552f2c6d4d5e7fb94443a1da820d8cefbdb6330b5c9010",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "8a31ac81e36d240af7374e29de7615b0c7e00ba4923fa8eea3a587c5d211e248",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d71d31af0d8fbac7df068256ec554642be99ccbccdb76b9bf138edb07dae63bb",
+              "card": "Survivor",
+              "upgrades": 0
+            },
+            {
+              "instance": "ef07045f826ce8a30b54b8f6fd141c9236f7f53205052ea22340fc2777be2b7a",
+              "card": "Neutralize",
+              "upgrades": 0
+            }
+          ],
+          "grid_slots": [
+            {
+              "instance": "3228dd12129949fcf574c731bfd5ffd51425df57bef93bae977723848372a3f8",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d2db575c75a4d14e8b7f95dbcaec1e8fe14c18df02788d941af15e038b9e727e",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f91c99c66aad079d2bd6b410f7d5bdd117067c6f67759f22d3a6425497916493",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "0d84c3aac94338efe51affd0c27d494b1a4b40b6f2ed015118170861268783bd",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f931240986d89e78478dc451ff875959f30d285930b4e8836cda3cb2ab106947",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "19d0a073fdfcc9161691af958c2134b99fcde7ef9f6b8686324c318a4a23d542",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "5de607f333527c5fed1262709affbf9ffe9967883dbb4c323576b1b556ba04d4",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "7ed931f3bca64b654db124e9fcb5b6696b1e55deca0bc38ea32f3506e1fbcba8",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "ac69bea21542151169552f2c6d4d5e7fb94443a1da820d8cefbdb6330b5c9010",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "8a31ac81e36d240af7374e29de7615b0c7e00ba4923fa8eea3a587c5d211e248",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d71d31af0d8fbac7df068256ec554642be99ccbccdb76b9bf138edb07dae63bb",
+              "card": "Survivor",
+              "upgrades": 0
+            },
+            {
+              "instance": "ef07045f826ce8a30b54b8f6fd141c9236f7f53205052ea22340fc2777be2b7a",
+              "card": "Neutralize",
+              "upgrades": 0
+            }
+          ],
+          "confirm_up": true
+        },
+        "after": {
+          "trace_sequence": 8,
+          "source_sha256": "4d2d14fc978d9d6b9d87f312d1c3e758dc435f003eff07b3f17886df4b987670",
+          "native_sequence": 21,
+          "stable": true,
+          "screen": "EVENT",
+          "commands": [
+            "choose",
+            "key",
+            "click",
+            "wait",
+            "state"
+          ],
+          "deck": [
+            {
+              "instance": "635337f59de40374488ed88232d583bdd1bb159535455b179b84f18004c3ef67",
+              "card": "AscendersBane",
+              "upgrades": 0
+            },
+            {
+              "instance": "3228dd12129949fcf574c731bfd5ffd51425df57bef93bae977723848372a3f8",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d2db575c75a4d14e8b7f95dbcaec1e8fe14c18df02788d941af15e038b9e727e",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f91c99c66aad079d2bd6b410f7d5bdd117067c6f67759f22d3a6425497916493",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "0d84c3aac94338efe51affd0c27d494b1a4b40b6f2ed015118170861268783bd",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f931240986d89e78478dc451ff875959f30d285930b4e8836cda3cb2ab106947",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "19d0a073fdfcc9161691af958c2134b99fcde7ef9f6b8686324c318a4a23d542",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "5de607f333527c5fed1262709affbf9ffe9967883dbb4c323576b1b556ba04d4",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "7ed931f3bca64b654db124e9fcb5b6696b1e55deca0bc38ea32f3506e1fbcba8",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "ac69bea21542151169552f2c6d4d5e7fb94443a1da820d8cefbdb6330b5c9010",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "8a31ac81e36d240af7374e29de7615b0c7e00ba4923fa8eea3a587c5d211e248",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d71d31af0d8fbac7df068256ec554642be99ccbccdb76b9bf138edb07dae63bb",
+              "card": "Survivor",
+              "upgrades": 0
+            },
+            {
+              "instance": "ef07045f826ce8a30b54b8f6fd141c9236f7f53205052ea22340fc2777be2b7a",
+              "card": "Neutralize",
+              "upgrades": 1
+            }
+          ]
+        }
+      }
+    ],
+    "alternatives": [
+      {
+        "source_sha256": "d5446e83a9914f1ca9c14ff8aa88c39d839f59d58595978cb967797843600c27",
+        "commands_sha256": "86253605d797fc294a3c8372a4e4410b8308f6c239b75890558d80368c160644",
+        "issued": [
+          {
+            "phase": 1,
+            "command": "choose 0",
+            "time": 11.798
+          },
+          {
+            "phase": 2,
+            "command": "choose 0",
+            "time": 12.642
+          },
+          {
+            "phase": 2,
+            "command": "choose 0",
+            "time": 12.734
+          },
+          {
+            "phase": 3,
+            "command": "confirm",
+            "time": 12.769
+          }
+        ],
+        "choice_index": 0,
+        "upgraded_deck_index": 1,
+        "frames": [
+          {
+            "command": null,
+            "trace_sequence": 4,
+            "source_sha256": "eebaa6a407a8d733a63e9203b3ecceb0628a549ac07b16255de26e70f623138c",
+            "native_sequence": 13,
+            "stable": true,
+            "screen": "GRID",
+            "commands": [
+              "choose",
+              "key",
+              "click",
+              "wait",
+              "state"
+            ],
+            "deck": [
+              {
+                "instance": "a7ec2e69db2aae76ddb0a5fbe7f4e9e64ab9c89e62c8bed1a93e03f6ae8d347e",
+                "card": "AscendersBane",
+                "upgrades": 0
+              },
+              {
+                "instance": "b261c2fc5f249ee136add78e26906640de0d939858a6544ae32a53f78c46e136",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "feaace5ce3fbad843d86e6371d4de4416ba80d5c997bb9c0e88c732342a9e60d",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "284446bfcb2f8899346b8249f1b5d824d68a0f72190c9e859c1d7b0eb13fe670",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "f1930087168d967a1207e451628d2c256b239c759012a5d3663b2dbb62a5c085",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "6454c44c9f0296fc8fd5ff59826f56d48d46b965b9b13d3562a804eb44dd82cc",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "08ed502283ee604c5f5a6306df387f9d3a9baa7d06d3f0a8f28c0fdbf0e05e30",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "894115904411eb8260d59bd94b571728fabff641141717548cd4fcc8f5cfd62a",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "4c3b1cc578b496a6c0e1c26da198341bb541f7e5a39a57b4c960daee3baab4a4",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "07ae8aa7ad95b18bc13f2fc02cc5639d9c9a1554c2c2a7cf0d1e38b97d1c2b60",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "b8e5707069b738c6b26512a66cc914a62ab3f80de2aaebd3aa72c1b3e3f23fcb",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cfecf5d4a264f2bd62f4551c30d0132b98165120ed654d2e0b30bf614164e027",
+                "card": "Survivor",
+                "upgrades": 0
+              },
+              {
+                "instance": "fd2c6202af603dffa0bf754664027b97743281069a991e8854c7832c4fcd63b6",
+                "card": "Neutralize",
+                "upgrades": 0
+              }
+            ],
+            "grid_slots": [
+              {
+                "instance": "b261c2fc5f249ee136add78e26906640de0d939858a6544ae32a53f78c46e136",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "feaace5ce3fbad843d86e6371d4de4416ba80d5c997bb9c0e88c732342a9e60d",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "284446bfcb2f8899346b8249f1b5d824d68a0f72190c9e859c1d7b0eb13fe670",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "f1930087168d967a1207e451628d2c256b239c759012a5d3663b2dbb62a5c085",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "6454c44c9f0296fc8fd5ff59826f56d48d46b965b9b13d3562a804eb44dd82cc",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "08ed502283ee604c5f5a6306df387f9d3a9baa7d06d3f0a8f28c0fdbf0e05e30",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "894115904411eb8260d59bd94b571728fabff641141717548cd4fcc8f5cfd62a",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "4c3b1cc578b496a6c0e1c26da198341bb541f7e5a39a57b4c960daee3baab4a4",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "07ae8aa7ad95b18bc13f2fc02cc5639d9c9a1554c2c2a7cf0d1e38b97d1c2b60",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "b8e5707069b738c6b26512a66cc914a62ab3f80de2aaebd3aa72c1b3e3f23fcb",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cfecf5d4a264f2bd62f4551c30d0132b98165120ed654d2e0b30bf614164e027",
+                "card": "Survivor",
+                "upgrades": 0
+              },
+              {
+                "instance": "fd2c6202af603dffa0bf754664027b97743281069a991e8854c7832c4fcd63b6",
+                "card": "Neutralize",
+                "upgrades": 0
+              }
+            ],
+            "confirm_up": false
+          },
+          {
+            "command": "choose 0",
+            "trace_sequence": 5,
+            "source_sha256": "7942dae3a22e4d22fb762bc3a1784c7c0b18133a6007c22478e48cc7dd80a801",
+            "native_sequence": 16,
+            "stable": true,
+            "screen": "GRID",
+            "commands": [
+              "confirm",
+              "cancel",
+              "key",
+              "click",
+              "wait",
+              "state"
+            ],
+            "deck": [
+              {
+                "instance": "a7ec2e69db2aae76ddb0a5fbe7f4e9e64ab9c89e62c8bed1a93e03f6ae8d347e",
+                "card": "AscendersBane",
+                "upgrades": 0
+              },
+              {
+                "instance": "b261c2fc5f249ee136add78e26906640de0d939858a6544ae32a53f78c46e136",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "feaace5ce3fbad843d86e6371d4de4416ba80d5c997bb9c0e88c732342a9e60d",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "284446bfcb2f8899346b8249f1b5d824d68a0f72190c9e859c1d7b0eb13fe670",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "f1930087168d967a1207e451628d2c256b239c759012a5d3663b2dbb62a5c085",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "6454c44c9f0296fc8fd5ff59826f56d48d46b965b9b13d3562a804eb44dd82cc",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "08ed502283ee604c5f5a6306df387f9d3a9baa7d06d3f0a8f28c0fdbf0e05e30",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "894115904411eb8260d59bd94b571728fabff641141717548cd4fcc8f5cfd62a",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "4c3b1cc578b496a6c0e1c26da198341bb541f7e5a39a57b4c960daee3baab4a4",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "07ae8aa7ad95b18bc13f2fc02cc5639d9c9a1554c2c2a7cf0d1e38b97d1c2b60",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "b8e5707069b738c6b26512a66cc914a62ab3f80de2aaebd3aa72c1b3e3f23fcb",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cfecf5d4a264f2bd62f4551c30d0132b98165120ed654d2e0b30bf614164e027",
+                "card": "Survivor",
+                "upgrades": 0
+              },
+              {
+                "instance": "fd2c6202af603dffa0bf754664027b97743281069a991e8854c7832c4fcd63b6",
+                "card": "Neutralize",
+                "upgrades": 0
+              }
+            ],
+            "grid_slots": [
+              {
+                "instance": "b261c2fc5f249ee136add78e26906640de0d939858a6544ae32a53f78c46e136",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "feaace5ce3fbad843d86e6371d4de4416ba80d5c997bb9c0e88c732342a9e60d",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "284446bfcb2f8899346b8249f1b5d824d68a0f72190c9e859c1d7b0eb13fe670",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "f1930087168d967a1207e451628d2c256b239c759012a5d3663b2dbb62a5c085",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "6454c44c9f0296fc8fd5ff59826f56d48d46b965b9b13d3562a804eb44dd82cc",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "08ed502283ee604c5f5a6306df387f9d3a9baa7d06d3f0a8f28c0fdbf0e05e30",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "894115904411eb8260d59bd94b571728fabff641141717548cd4fcc8f5cfd62a",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "4c3b1cc578b496a6c0e1c26da198341bb541f7e5a39a57b4c960daee3baab4a4",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "07ae8aa7ad95b18bc13f2fc02cc5639d9c9a1554c2c2a7cf0d1e38b97d1c2b60",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "b8e5707069b738c6b26512a66cc914a62ab3f80de2aaebd3aa72c1b3e3f23fcb",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cfecf5d4a264f2bd62f4551c30d0132b98165120ed654d2e0b30bf614164e027",
+                "card": "Survivor",
+                "upgrades": 0
+              },
+              {
+                "instance": "fd2c6202af603dffa0bf754664027b97743281069a991e8854c7832c4fcd63b6",
+                "card": "Neutralize",
+                "upgrades": 0
+              }
+            ],
+            "confirm_up": true,
+            "cancel_button_hidden": false
+          },
+          {
+            "command": "confirm",
+            "trace_sequence": 6,
+            "source_sha256": "1269e5597acda10bde7c7e0f91e16839bfb6c1d65e27e6eb1babb6b87168690c",
+            "native_sequence": 21,
+            "stable": true,
+            "screen": "EVENT",
+            "commands": [
+              "choose",
+              "key",
+              "click",
+              "wait",
+              "state"
+            ],
+            "deck": [
+              {
+                "instance": "a7ec2e69db2aae76ddb0a5fbe7f4e9e64ab9c89e62c8bed1a93e03f6ae8d347e",
+                "card": "AscendersBane",
+                "upgrades": 0
+              },
+              {
+                "instance": "b261c2fc5f249ee136add78e26906640de0d939858a6544ae32a53f78c46e136",
+                "card": "Strike_G",
+                "upgrades": 1
+              },
+              {
+                "instance": "feaace5ce3fbad843d86e6371d4de4416ba80d5c997bb9c0e88c732342a9e60d",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "284446bfcb2f8899346b8249f1b5d824d68a0f72190c9e859c1d7b0eb13fe670",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "f1930087168d967a1207e451628d2c256b239c759012a5d3663b2dbb62a5c085",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "6454c44c9f0296fc8fd5ff59826f56d48d46b965b9b13d3562a804eb44dd82cc",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "08ed502283ee604c5f5a6306df387f9d3a9baa7d06d3f0a8f28c0fdbf0e05e30",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "894115904411eb8260d59bd94b571728fabff641141717548cd4fcc8f5cfd62a",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "4c3b1cc578b496a6c0e1c26da198341bb541f7e5a39a57b4c960daee3baab4a4",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "07ae8aa7ad95b18bc13f2fc02cc5639d9c9a1554c2c2a7cf0d1e38b97d1c2b60",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "b8e5707069b738c6b26512a66cc914a62ab3f80de2aaebd3aa72c1b3e3f23fcb",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cfecf5d4a264f2bd62f4551c30d0132b98165120ed654d2e0b30bf614164e027",
+                "card": "Survivor",
+                "upgrades": 0
+              },
+              {
+                "instance": "fd2c6202af603dffa0bf754664027b97743281069a991e8854c7832c4fcd63b6",
+                "card": "Neutralize",
+                "upgrades": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source_sha256": "04a10c8927e80ce6d1600f2a3f8045d2600faa8e16e3b1092aec469cd2129130",
+        "commands_sha256": "28e73dab6d6fd8673f4dcfb3d95b855e6e07fd32bb4a9eed6a63f8bf4a9dd57e",
+        "issued": [
+          {
+            "phase": 1,
+            "command": "choose 0",
+            "time": 11.049
+          },
+          {
+            "phase": 2,
+            "command": "choose 0",
+            "time": 11.87
+          },
+          {
+            "phase": 2,
+            "command": "choose 1",
+            "time": 11.957
+          },
+          {
+            "phase": 3,
+            "command": "confirm",
+            "time": 12.009
+          }
+        ],
+        "choice_index": 1,
+        "upgraded_deck_index": 2,
+        "frames": [
+          {
+            "command": null,
+            "trace_sequence": 4,
+            "source_sha256": "dd9cdb0572d6fa2d7d155e6c4252f15b01a18948446f5111cb3cabff500cb1fb",
+            "native_sequence": 13,
+            "stable": true,
+            "screen": "GRID",
+            "commands": [
+              "choose",
+              "key",
+              "click",
+              "wait",
+              "state"
+            ],
+            "deck": [
+              {
+                "instance": "c5d1d601602d80b305cd90bf2272449e82886db3bc3b0a0d183989f88fd50043",
+                "card": "AscendersBane",
+                "upgrades": 0
+              },
+              {
+                "instance": "ce99355e5d572901118992e538428b2cfacb82d78ab4be62d509a1b62fdf8e3b",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "13fa69705ced97eb815df8b0d830393bd92e1cb8426633ec0931b584f5a9b2ef",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "1a721f70a3890226a71949b801fae8686fe3f00cf9c734d91ba5760dd04f1671",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "06812358d462b744e740e54577d2e918e4548164e13f25bdaf01fd45648ff44f",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "d3743bce4c2ed186e64277e90cd5aae6dc521bdacacd55f988c1d7e3546b8fa4",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "56ad720a38b8b3ba780b5d681e49c1091d0283d879d48cf32915d1a7c86b8671",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cd929a15a6223a1db587a827c8f12cdbfec50ad40b34a66ddab1d45a0b0fd12d",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "f728b7d85598d65d1d006101b535058a928ebe5815fa6f99381071dca52a7626",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "3df5eb124e0ebfc851b71f5a9431d10f3dbe291ba600d3359d0d5de447afe343",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cd0220524c600aa6a08b2c09d4e66de6af6317a3b0803733233a33005fa09b69",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "11a6e163401e68e905d515533e50ae36340ea19e83cf3bb6397bf422461c1e9f",
+                "card": "Survivor",
+                "upgrades": 0
+              },
+              {
+                "instance": "9cd55e368641fe334de5ac9a855efa5d28b825e8e91c0430d88672b7b9787209",
+                "card": "Neutralize",
+                "upgrades": 0
+              }
+            ],
+            "grid_slots": [
+              {
+                "instance": "ce99355e5d572901118992e538428b2cfacb82d78ab4be62d509a1b62fdf8e3b",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "13fa69705ced97eb815df8b0d830393bd92e1cb8426633ec0931b584f5a9b2ef",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "1a721f70a3890226a71949b801fae8686fe3f00cf9c734d91ba5760dd04f1671",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "06812358d462b744e740e54577d2e918e4548164e13f25bdaf01fd45648ff44f",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "d3743bce4c2ed186e64277e90cd5aae6dc521bdacacd55f988c1d7e3546b8fa4",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "56ad720a38b8b3ba780b5d681e49c1091d0283d879d48cf32915d1a7c86b8671",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cd929a15a6223a1db587a827c8f12cdbfec50ad40b34a66ddab1d45a0b0fd12d",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "f728b7d85598d65d1d006101b535058a928ebe5815fa6f99381071dca52a7626",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "3df5eb124e0ebfc851b71f5a9431d10f3dbe291ba600d3359d0d5de447afe343",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cd0220524c600aa6a08b2c09d4e66de6af6317a3b0803733233a33005fa09b69",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "11a6e163401e68e905d515533e50ae36340ea19e83cf3bb6397bf422461c1e9f",
+                "card": "Survivor",
+                "upgrades": 0
+              },
+              {
+                "instance": "9cd55e368641fe334de5ac9a855efa5d28b825e8e91c0430d88672b7b9787209",
+                "card": "Neutralize",
+                "upgrades": 0
+              }
+            ],
+            "confirm_up": false
+          },
+          {
+            "command": "choose 1",
+            "trace_sequence": 5,
+            "source_sha256": "80c6c7a90b9047d91b0cf865ba111b560417520a4f8392875e74bca92e61111e",
+            "native_sequence": 16,
+            "stable": true,
+            "screen": "GRID",
+            "commands": [
+              "confirm",
+              "cancel",
+              "key",
+              "click",
+              "wait",
+              "state"
+            ],
+            "deck": [
+              {
+                "instance": "c5d1d601602d80b305cd90bf2272449e82886db3bc3b0a0d183989f88fd50043",
+                "card": "AscendersBane",
+                "upgrades": 0
+              },
+              {
+                "instance": "ce99355e5d572901118992e538428b2cfacb82d78ab4be62d509a1b62fdf8e3b",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "13fa69705ced97eb815df8b0d830393bd92e1cb8426633ec0931b584f5a9b2ef",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "1a721f70a3890226a71949b801fae8686fe3f00cf9c734d91ba5760dd04f1671",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "06812358d462b744e740e54577d2e918e4548164e13f25bdaf01fd45648ff44f",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "d3743bce4c2ed186e64277e90cd5aae6dc521bdacacd55f988c1d7e3546b8fa4",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "56ad720a38b8b3ba780b5d681e49c1091d0283d879d48cf32915d1a7c86b8671",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cd929a15a6223a1db587a827c8f12cdbfec50ad40b34a66ddab1d45a0b0fd12d",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "f728b7d85598d65d1d006101b535058a928ebe5815fa6f99381071dca52a7626",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "3df5eb124e0ebfc851b71f5a9431d10f3dbe291ba600d3359d0d5de447afe343",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cd0220524c600aa6a08b2c09d4e66de6af6317a3b0803733233a33005fa09b69",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "11a6e163401e68e905d515533e50ae36340ea19e83cf3bb6397bf422461c1e9f",
+                "card": "Survivor",
+                "upgrades": 0
+              },
+              {
+                "instance": "9cd55e368641fe334de5ac9a855efa5d28b825e8e91c0430d88672b7b9787209",
+                "card": "Neutralize",
+                "upgrades": 0
+              }
+            ],
+            "grid_slots": [
+              {
+                "instance": "ce99355e5d572901118992e538428b2cfacb82d78ab4be62d509a1b62fdf8e3b",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "13fa69705ced97eb815df8b0d830393bd92e1cb8426633ec0931b584f5a9b2ef",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "1a721f70a3890226a71949b801fae8686fe3f00cf9c734d91ba5760dd04f1671",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "06812358d462b744e740e54577d2e918e4548164e13f25bdaf01fd45648ff44f",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "d3743bce4c2ed186e64277e90cd5aae6dc521bdacacd55f988c1d7e3546b8fa4",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "56ad720a38b8b3ba780b5d681e49c1091d0283d879d48cf32915d1a7c86b8671",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cd929a15a6223a1db587a827c8f12cdbfec50ad40b34a66ddab1d45a0b0fd12d",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "f728b7d85598d65d1d006101b535058a928ebe5815fa6f99381071dca52a7626",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "3df5eb124e0ebfc851b71f5a9431d10f3dbe291ba600d3359d0d5de447afe343",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cd0220524c600aa6a08b2c09d4e66de6af6317a3b0803733233a33005fa09b69",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "11a6e163401e68e905d515533e50ae36340ea19e83cf3bb6397bf422461c1e9f",
+                "card": "Survivor",
+                "upgrades": 0
+              },
+              {
+                "instance": "9cd55e368641fe334de5ac9a855efa5d28b825e8e91c0430d88672b7b9787209",
+                "card": "Neutralize",
+                "upgrades": 0
+              }
+            ],
+            "confirm_up": true,
+            "cancel_button_hidden": false
+          },
+          {
+            "command": "confirm",
+            "trace_sequence": 6,
+            "source_sha256": "ada49cd1e928c4cff4956542afc859bc7d8cbfc069e08fa4c112b9b84261274b",
+            "native_sequence": 21,
+            "stable": true,
+            "screen": "EVENT",
+            "commands": [
+              "choose",
+              "key",
+              "click",
+              "wait",
+              "state"
+            ],
+            "deck": [
+              {
+                "instance": "c5d1d601602d80b305cd90bf2272449e82886db3bc3b0a0d183989f88fd50043",
+                "card": "AscendersBane",
+                "upgrades": 0
+              },
+              {
+                "instance": "ce99355e5d572901118992e538428b2cfacb82d78ab4be62d509a1b62fdf8e3b",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "13fa69705ced97eb815df8b0d830393bd92e1cb8426633ec0931b584f5a9b2ef",
+                "card": "Strike_G",
+                "upgrades": 1
+              },
+              {
+                "instance": "1a721f70a3890226a71949b801fae8686fe3f00cf9c734d91ba5760dd04f1671",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "06812358d462b744e740e54577d2e918e4548164e13f25bdaf01fd45648ff44f",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "d3743bce4c2ed186e64277e90cd5aae6dc521bdacacd55f988c1d7e3546b8fa4",
+                "card": "Strike_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "56ad720a38b8b3ba780b5d681e49c1091d0283d879d48cf32915d1a7c86b8671",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cd929a15a6223a1db587a827c8f12cdbfec50ad40b34a66ddab1d45a0b0fd12d",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "f728b7d85598d65d1d006101b535058a928ebe5815fa6f99381071dca52a7626",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "3df5eb124e0ebfc851b71f5a9431d10f3dbe291ba600d3359d0d5de447afe343",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "cd0220524c600aa6a08b2c09d4e66de6af6317a3b0803733233a33005fa09b69",
+                "card": "Defend_G",
+                "upgrades": 0
+              },
+              {
+                "instance": "11a6e163401e68e905d515533e50ae36340ea19e83cf3bb6397bf422461c1e9f",
+                "card": "Survivor",
+                "upgrades": 0
+              },
+              {
+                "instance": "9cd55e368641fe334de5ac9a855efa5d28b825e8e91c0430d88672b7b9787209",
+                "card": "Neutralize",
+                "upgrades": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "seed": 54072728,
+  "prefix": 609,
+  "source_sha": "03618e16e46bcfd0bd531420d2d1e76ab3e12e554f98636a97957d6e1fe99731",
+  "old_visible": [
+    [
+      "lsinvalid0",
+      0,
+      0,
+      0
+    ],
+    [
+      "bronzeautomaton",
+      320,
+      320,
+      0
+    ],
+    [
+      "lsinvalid0",
+      0,
+      0,
+      0
+    ]
+  ],
+  "old_legal": [],
+  "new_visible": [
+    [
+      "bronzeautomaton",
+      320,
+      320,
+      0
+    ]
+  ],
+  "new_legal": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    14,
+    15,
+    70,
+    105,
+    170
+  ],
+  "after_strike": [
+    [
+      "bronzeautomaton",
+      311,
+      320,
+      0
+    ]
+  ],
+  "post_summon_order": [
+    [
+      "bronzeorb",
+      59,
+      59,
+      0
+    ],
+    [
+      "bronzeautomaton",
+      311,
+      320,
+      0
+    ],
+    [
+      "bronzeorb",
+      59,
+      59,
+      0
+    ]
+  ],
+  "targets": [
+    {
+      "action": 10,
+      "position": 0,
+      "card": [
+        "Riddle With Holes",
+        0
+      ],
+      "before": [
+        [
+          "bronzeorb",
+          59,
+          59,
+          0
+        ],
+        [
+          "bronzeautomaton",
+          311,
+          320,
+          0
+        ],
+        [
+          "bronzeorb",
+          59,
+          59,
+          0
+        ]
+      ],
+      "after": [
+        [
+          "bronzeorb",
+          44,
+          59,
+          0
+        ],
+        [
+          "bronzeautomaton",
+          311,
+          320,
+          0
+        ],
+        [
+          "bronzeorb",
+          59,
+          59,
+          0
+        ]
+      ]
+    },
+    {
+      "action": 20,
+      "position": 1,
+      "card": [
+        "Riddle With Holes",
+        0
+      ],
+      "before": [
+        [
+          "bronzeorb",
+          59,
+          59,
+          0
+        ],
+        [
+          "bronzeautomaton",
+          311,
+          320,
+          0
+        ],
+        [
+          "bronzeorb",
+          59,
+          59,
+          0
+        ]
+      ],
+      "after": [
+        [
+          "bronzeorb",
+          59,
+          59,
+          0
+        ],
+        [
+          "bronzeautomaton",
+          296,
+          320,
+          0
+        ],
+        [
+          "bronzeorb",
+          59,
+          59,
+          0
+        ]
+      ]
+    },
+    {
+      "action": 30,
+      "position": 2,
+      "card": [
+        "Riddle With Holes",
+        0
+      ],
+      "before": [
+        [
+          "bronzeorb",
+          59,
+          59,
+          0
+        ],
+        [
+          "bronzeautomaton",
+          311,
+          320,
+          0
+        ],
+        [
+          "bronzeorb",
+          59,
+          59,
+          0
+        ]
+      ],
+      "after": [
+        [
+          "bronzeorb",
+          59,
+          59,
+          0
+        ],
+        [
+          "bronzeautomaton",
+          311,
+          320,
+          0
+        ],
+        [
+          "bronzeorb",
+          44,
+          59,
+          0
+        ]
+      ]
+    }
+  ],
+  "retail": {
+    "jar_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "encounter_construction": [
+      "2518: DUP",
+      "2519: NEW com.megacrit.cardcrawl.monsters.city.BronzeAutomaton",
+      "2522: DUP",
+      "2523: INVOKESPECIAL com.megacrit.cardcrawl.monsters.city.BronzeAutomaton.<init>()V",
+      "2526: INVOKESPECIAL com.megacrit.cardcrawl.monsters.MonsterGroup.<init>(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V",
+      "2529: ARETURN"
+    ],
+    "summon_actions": [
+      [
+        "104: LDC -300.0",
+        "106: LDC 200.0",
+        "108: ICONST_0",
+        "109: INVOKESPECIAL com.megacrit.cardcrawl.monsters.city.BronzeOrb.<init>(FFI)V",
+        "112: ICONST_1",
+        "113: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.SpawnMonsterAction.<init>(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;Z)V",
+        "116: INVOKEVIRTUAL com.megacrit.cardcrawl.actions.GameActionManager.addToBottom(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      [
+        "183: LDC 200.0",
+        "185: LDC 130.0",
+        "187: ICONST_1",
+        "188: INVOKESPECIAL com.megacrit.cardcrawl.monsters.city.BronzeOrb.<init>(FFI)V",
+        "191: ICONST_1",
+        "192: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.SpawnMonsterAction.<init>(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;Z)V",
+        "195: INVOKEVIRTUAL com.megacrit.cardcrawl.actions.GameActionManager.addToBottom(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ]
+    ],
+    "actual_order_before": [
+      "BronzeAutomaton"
+    ],
+    "actual_order_after": [
+      "Left BronzeOrb",
+      "BronzeAutomaton",
+      "Right BronzeOrb"
+    ],
+    "identity_target_checks": 4,
+    "original_methods": [
+      "SpawnMonsterAction.update",
+      "MonsterGroup.addMonster",
+      "Strike_Green.use"
+    ],
+    "scope": "Map-room and actor shells, constructor coordinates from original turn; stop each original spawn after insertion."
+  },
+  "original_start_to_loss": 626,
+  "natural_end": {
+    "page": "DELEGATED",
+    "scene": "act2/BOSS/BATTLE/DELEGATED",
+    "engine_steps": 602,
+    "hp": 0,
+    "max_hp": 66,
+    "gold": 40,
+    "floor": 33,
+    "act": 2,
+    "event": null,
+    "legal": [],
+    "gaps": [],
+    "complete": true,
+    "done": true,
+    "sha256": "ad6708f2300076d97c2378dbd20af927adf38f3a98e2df91987830d211b0eaed"
+  },
+  "replay": true
+}

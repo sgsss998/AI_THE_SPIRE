@@ -1,0 +1,1528 @@
+{
+  "source": {
+    "seed": 2935694376391069303,
+    "display": "VE7LFFDYIJF3",
+    "development": true,
+    "source": "Fresh explicitly seeded offscreen original, no loaded save",
+    "observer_sha": "ee96b0d616d629682d48d00747534e1475a46d2e65013ef38c91ad2c824b6ab4",
+    "template_sha": "0a3e5f3de2b2d6b0462193c1fa0eb4b37db8a30437ee766db9bea13ca8dc8126",
+    "peer_sha": "7f48abd272434f2b159cb34d3541959705b2d6278484545dd188e2fa3040f434"
+  },
+  "archive": {
+    "ACTIONS.jsonl": "6c886bfcd4a6a13d39eb751b01ef41631e1a74993c2af6295b2b34fe13b1888f",
+    "ROUTE.json": "c98e5f4efa925023632fc732df16c78b637dd19f85323037821810ffb3a267f0",
+    "CONTROLS.jsonl": "c07aa30ce45654ee3ba92343127c5898e7624a3980aad32f270cce155254f09e",
+    "packets.jsonl": "b49484d6afa72371bd4b165a0c167d7ea5d1df88d866a8243f187ffb6b207e24",
+    "BEFORE.jsonl": "132a5b0247e109c75a458b5809fa0afe5b129552b246e03ee0b414988a20b869",
+    "POST.jsonl": "a95ff7adc8d4522273e6dd385555d39f19cbd2a0b531fa96d5e40795d754b795",
+    "PREDICTION.json": "22a6a5518580363f2d3ba68085690ac0b641927f912e35cf287ef54740e3c9ca",
+    "ARRIVED.json": "edb639bf362888c679d2ee868ad4edd5f263e38808527f7de70476a30062b6f8"
+  },
+  "prefix_public": 106,
+  "original_inputs_including_purchase": 107,
+  "physical_controls": [
+    {
+      "phase": 0,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "EVENT",
+      "ui_ack": false,
+      "packet": "145b5779b96f3ab8b415cd028798b0c4d2e69b27eb23deec1b03965f1f1ea246"
+    },
+    {
+      "phase": 1,
+      "public": 113,
+      "bound": 113,
+      "original": "choose 3",
+      "screen": "EVENT",
+      "ui_ack": false,
+      "packet": "2aae441763d1ac16774d5c57d339fd0c0ca5317c56048e72da152a0da4188ed7"
+    },
+    {
+      "phase": 2,
+      "public": 172,
+      "bound": 172,
+      "original": "confirm",
+      "screen": "GRID",
+      "ui_ack": false,
+      "packet": "c324c6a0898da3fd9db4712494ab1409ac3db3db7f3f042bd49ad2e7cbe86708"
+    },
+    {
+      "phase": 3,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "COMBAT_REWARD",
+      "ui_ack": false,
+      "packet": "0e5bbc7fda27645eb6917c7fddaafb5bfdc8f2b4add7b502e41b76fff77e5ac1"
+    },
+    {
+      "phase": 4,
+      "public": 111,
+      "bound": 111,
+      "original": "choose 1",
+      "screen": "COMBAT_REWARD",
+      "ui_ack": false,
+      "packet": "23eea403274677cae99c9926d6ecca4a6d2be47fa10cd4c39fe933e2b4e514a0"
+    },
+    {
+      "phase": 5,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "COMBAT_REWARD",
+      "ui_ack": false,
+      "packet": "9e6b0262f757b07c732175bfb71d152da119d65399c0dae0f4dca8cedf9fd1ff"
+    },
+    {
+      "phase": 6,
+      "public": 171,
+      "bound": 171,
+      "original": "proceed",
+      "screen": "COMBAT_REWARD",
+      "ui_ack": false,
+      "packet": "b91408458cca814f9d9f54c1c8ef019fd8ff32c2c76a2c1add9b4aa8b79c3707"
+    },
+    {
+      "phase": 7,
+      "public": 113,
+      "bound": 113,
+      "original": "choose 3",
+      "screen": "MAP",
+      "ui_ack": false,
+      "packet": "c4a705d844517383b71065aa5e3a838318c80cfeae6f18662397737abd835d27"
+    },
+    {
+      "phase": 8,
+      "public": 14,
+      "bound": 14,
+      "original": "play 5 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "c3194f91c77761deca684a9085f925099fcefcd1fdca2992695e9f6fa744e3d3"
+    },
+    {
+      "phase": 9,
+      "public": 2,
+      "bound": 2,
+      "original": "play 3",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "5efcc966cf00a5ec16efdc7bd3ec020de555792e784130765caa421253f25789"
+    },
+    {
+      "phase": 10,
+      "public": 1,
+      "bound": 1,
+      "original": "play 2",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "86221f8f0c2ab89ae62fad8f7b253faa0db51fdcd1374eb9d303122e86df01b3"
+    },
+    {
+      "phase": 11,
+      "public": 0,
+      "bound": 0,
+      "original": "play 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "6cd42131f16b9cb6efce34920e92929aae6e688514dd3c2494bd197917838bfd"
+    },
+    {
+      "phase": 12,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "0b5a67b51994376c6445993de98e80740fb8a0a5a433ab0d130f6da5951a81a7"
+    },
+    {
+      "phase": 13,
+      "public": 1,
+      "bound": 1,
+      "original": "play 2",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "d0ef17591749d849d6179e534f73eafe0df537a4a1f0a8b5dc434a1cd0d56bf9"
+    },
+    {
+      "phase": 14,
+      "public": 13,
+      "bound": 13,
+      "original": "play 4 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "9567a1284ff4bdd7a649958f24975535e18b3c9dbf5f4d263a6dd1338aba3fe5"
+    },
+    {
+      "phase": 15,
+      "public": 10,
+      "bound": 10,
+      "original": "play 1 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "4fba9e0306c10259041da800e5996ba60b8b01c841f042f629d1df9ec379b8ec"
+    },
+    {
+      "phase": 16,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "46f7bd20e9657c77aed42aff2721005caeb9f785d5479c09fd63c5eca8b139c3"
+    },
+    {
+      "phase": 17,
+      "public": 14,
+      "bound": 14,
+      "original": "play 5 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "cf3411af66a121c1caa009b40ff482826228b06698b12e4f81cb7e07b8d38e40"
+    },
+    {
+      "phase": 18,
+      "public": 3,
+      "bound": 3,
+      "original": "play 4",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "68638c0381882695230b4b481ed224fdbe86e07af3f66c4fd5675140ca85a4f1"
+    },
+    {
+      "phase": 19,
+      "public": 21,
+      "bound": 21,
+      "original": "play 2 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "e9657ef945a9c72a81c86c0d8df14a0e6968c5b63f93ec23685932d2751f1046"
+    },
+    {
+      "phase": 20,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "73c9dc58505530bf667145c978e17552ddefebe7522e8bad81e3d0949ef9d694"
+    },
+    {
+      "phase": 21,
+      "public": 22,
+      "bound": 22,
+      "original": "play 3 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "0d196ac79b4e27ce32cad605a881d4d3a2e48618eff8a767e3f7cb1fbc75b5e0"
+    },
+    {
+      "phase": 22,
+      "public": 21,
+      "bound": 21,
+      "original": "play 2 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "d33158d88ef8d0c7c302ebb028128efefc5191cf08ddbb4f1b3d2b6caf40ef59"
+    },
+    {
+      "phase": 23,
+      "public": 21,
+      "bound": 21,
+      "original": "play 2 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "e3b5f6b9fa6ab508978e753d9483782c89a6b7d14dd2e4c49286f53b81acab2b"
+    },
+    {
+      "phase": 24,
+      "public": 0,
+      "bound": 0,
+      "original": "play 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "993f80f72ce72748c576d8e5ea97cfa299825e182e88431d65a02e6556ff39c8"
+    },
+    {
+      "phase": 25,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "481c4f4b1f00031c97b4bedf74f95e2e8ee249d5b8a2085d4bbd3484ac24b632"
+    },
+    {
+      "phase": 26,
+      "public": 2,
+      "bound": 2,
+      "original": "play 3",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "55391f0342db702c53192263c8acfee16ccb07790cb2e138acd217ac47da1447"
+    },
+    {
+      "phase": 27,
+      "public": 0,
+      "bound": 0,
+      "original": "play 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "470f98d251c9b965920c76f52e0b402d1ac9ed7f26fe808f5a9aa20013190885"
+    },
+    {
+      "phase": 28,
+      "public": 1,
+      "bound": 1,
+      "original": "play 2",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "7b3fb8d1ca7980e81574f89fd306d35ac03ba1e6c614e13c239e8442b6cdf11e"
+    },
+    {
+      "phase": 29,
+      "public": 110,
+      "bound": 110,
+      "original": "key CARD_1",
+      "screen": "HAND_SELECT",
+      "ui_ack": false,
+      "packet": "21af52c64024123cd17aa33b7d1ac5d8c951b7eaa3d571a5e7a6c5e869e4e0b1"
+    },
+    {
+      "phase": 30,
+      "public": 172,
+      "bound": 172,
+      "original": "key CONFIRM",
+      "screen": "HAND_SELECT",
+      "ui_ack": false,
+      "packet": "08a0e209da5e38ae6f84d794d3af2c0007a93adeb3d338d11e7c928a56372f24"
+    },
+    {
+      "phase": 31,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "6f65dbc54abc62ea3fdb302da0135f4fc2ff7b059ea389715bd4075e6d59b48c"
+    },
+    {
+      "phase": 32,
+      "public": 20,
+      "bound": 20,
+      "original": "play 1 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "12e08aa31a2d2bf7827a512d3de670ef1990605fee2fad8d8b5d5ac40ceeeed8"
+    },
+    {
+      "phase": 33,
+      "public": 22,
+      "bound": 22,
+      "original": "play 3 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "b48941c7fc03a2c3a8ccb498fe0968c41ee03231a805a11860ebff4d807cf542"
+    },
+    {
+      "phase": 34,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "COMBAT_REWARD",
+      "ui_ack": false,
+      "packet": "a4f13ff649f491cb4f37ace70b1d78d84c60353c2c7a34dd583ad29ee6444f6d"
+    },
+    {
+      "phase": 35,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "COMBAT_REWARD",
+      "ui_ack": false,
+      "packet": "9c405e818b6380972ea01c44b23aa4946658be0b263220233bea452135038060"
+    },
+    {
+      "phase": 36,
+      "public": 112,
+      "bound": 112,
+      "original": "choose 2",
+      "screen": "CARD_REWARD",
+      "ui_ack": false,
+      "packet": "d64439b999a6a06f113eadf243334cea8a1128f7ee859c64f67bb794cbf79d1d"
+    },
+    {
+      "phase": 37,
+      "public": 171,
+      "bound": 171,
+      "original": "proceed",
+      "screen": "COMBAT_REWARD",
+      "ui_ack": false,
+      "packet": "0bbeac0eb7f1c34804afb051956a8b172447edded22a750ec813998c3e8b96a4"
+    },
+    {
+      "phase": 38,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "MAP",
+      "ui_ack": false,
+      "packet": "62335d471aa09422545361d67cda6af1d22bb732d92b32e32dd0be8eb2b47e92"
+    },
+    {
+      "phase": 39,
+      "public": 11,
+      "bound": 11,
+      "original": "play 2 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "07ce8cc789f8326bbac5a4c3bbfc75827e2040087aab15de075c22a893f44fa0"
+    },
+    {
+      "phase": 40,
+      "public": 1,
+      "bound": 1,
+      "original": "play 2",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "3d372ebcc940364173c6cd3d522fc8102e9df992846ae9271eecd7a6521c252b"
+    },
+    {
+      "phase": 41,
+      "public": 1,
+      "bound": 1,
+      "original": "play 2",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "901df219fda590c8d0157aedf58ea7b5a3b64c8c9d47b49ede483a3261f0d3da"
+    },
+    {
+      "phase": 42,
+      "public": 20,
+      "bound": 20,
+      "original": "play 1 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "c35522ebe6dc91f519f557668bd6aff1ba35321cecc9879cf8b7723c0ea3f668"
+    },
+    {
+      "phase": 43,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "2fb91ea1422f43d4814a70db0e6d21efb35c5a463896216c57551ad806aef806"
+    },
+    {
+      "phase": 44,
+      "public": 1,
+      "bound": 1,
+      "original": "play 2",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "dd8e67656738b4eef85882187a153854843e9db06b2f1b055b0e3ad950bdbf8e"
+    },
+    {
+      "phase": 45,
+      "public": 111,
+      "bound": 110,
+      "original": "key CARD_1",
+      "screen": "HAND_SELECT",
+      "ui_ack": false,
+      "packet": "101434f4c7856a25f1f19347583c465ad072dc0d07eb9a20ce66e04e7e03fdb1"
+    },
+    {
+      "phase": 46,
+      "public": 172,
+      "bound": 172,
+      "original": "key CONFIRM",
+      "screen": "HAND_SELECT",
+      "ui_ack": false,
+      "packet": "10c78c85773b10b8d961777c8db360d9b16982b0ae2af1e5a0091d99a4222c7b"
+    },
+    {
+      "phase": 47,
+      "public": 20,
+      "bound": 20,
+      "original": "play 1 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "8bbfecc217bf2946d8d36c866f38133db89462c7a9280f9c6127565c823655f3"
+    },
+    {
+      "phase": 48,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "da6dc916c65cd82d7d5fd008a9d3be8c43f7385116135bed02a758e1cf6f1ec2"
+    },
+    {
+      "phase": 49,
+      "public": 20,
+      "bound": 20,
+      "original": "play 1 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "20f7ea22906160c9b31aa1a68d313faee073402eca13efc64cefe3d0db3e63a5"
+    },
+    {
+      "phase": 50,
+      "public": 12,
+      "bound": 12,
+      "original": "play 3 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "d7f762edfbd5d326a51f65b9717fbd0c7c576f106f355c7814e0e06217ad6c3f"
+    },
+    {
+      "phase": 51,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "COMBAT_REWARD",
+      "ui_ack": false,
+      "packet": "8a09d5ee86f006a335143d42ec1f88eead97b33ef31df39b4ad14b9e7a81eb7b"
+    },
+    {
+      "phase": 52,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "COMBAT_REWARD",
+      "ui_ack": false,
+      "packet": "3d7a5161899f6b9a8b633ee1bcc720cd111ea23a348439b484f3125d980ec44d"
+    },
+    {
+      "phase": 53,
+      "public": 112,
+      "bound": 112,
+      "original": "choose 2",
+      "screen": "CARD_REWARD",
+      "ui_ack": false,
+      "packet": "2b710b845e9c45a107aece0e8ca97d832ed99a8e329ab964a225f294eefbee6c"
+    },
+    {
+      "phase": 54,
+      "public": 171,
+      "bound": 171,
+      "original": "proceed",
+      "screen": "COMBAT_REWARD",
+      "ui_ack": false,
+      "packet": "1604c3c56d8d40e17475e6fd1b5fe45f5a5d4ff7a90cca516bdafcd4dd1b99aa"
+    },
+    {
+      "phase": 55,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "MAP",
+      "ui_ack": false,
+      "packet": "8b134132d2383b87bae7030188b04cbb4776a1b6406c2be46654cdf6c5c56c81"
+    },
+    {
+      "phase": 56,
+      "public": 2,
+      "bound": 2,
+      "original": "play 3",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "ca000610224f53a0fc49bbf00837c323b4f0950f0acb67c319d88d98486d621a"
+    },
+    {
+      "phase": 57,
+      "public": 3,
+      "bound": 3,
+      "original": "play 4",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "bbeddf952880455fef330a5b1cd679929512b2a7dca28fad5e5796a7bf54971f"
+    },
+    {
+      "phase": 58,
+      "public": 11,
+      "bound": 11,
+      "original": "play 2 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "1d2088953925756e62e5519ce51c1de76714ecca14f6fb407f4d18dff1f072d4"
+    },
+    {
+      "phase": 59,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "42db9741ce80459da903b73cf13daec78ba5c304f643f429bfc104bb625004cc"
+    },
+    {
+      "phase": 60,
+      "public": 10,
+      "bound": 10,
+      "original": "play 1 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "a4c8a23c46490ca0600cd9bd90a2ffd9522e2f2ad6ae5001dbfe4f859252aaf4"
+    },
+    {
+      "phase": 61,
+      "public": 11,
+      "bound": 11,
+      "original": "play 2 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "9da58e057d73c453339fb56fb4975f60682bea557586b1225c0505142beeba45"
+    },
+    {
+      "phase": 62,
+      "public": 0,
+      "bound": 0,
+      "original": "play 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "80479e0d543f21a22374faa7393a72415c721ee8284efc705e1e20ff753b9e76"
+    },
+    {
+      "phase": 63,
+      "public": 1,
+      "bound": 1,
+      "original": "play 2",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "597deb017820a8d4310d8e382e1d5ae9204371d4139e20a8f9cc64e05d94de7e"
+    },
+    {
+      "phase": 64,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "fce9edf2ff0e81b6e0519c588ecfff9362e379b2d33c540f745f8e6ec0d866ac"
+    },
+    {
+      "phase": 65,
+      "public": 2,
+      "bound": 2,
+      "original": "play 3",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "23f6a9c2dcfb9e2a4ebd6d45785640814fa5849c37f6d73b1b8d4a2480fd0040"
+    },
+    {
+      "phase": 66,
+      "public": 113,
+      "bound": 113,
+      "original": "key CARD_4",
+      "screen": "HAND_SELECT",
+      "ui_ack": false,
+      "packet": "e12f8cd8c86ad12ceae4074acf4237f2fc25b70507df7288c180f221d4e7f69b"
+    },
+    {
+      "phase": 67,
+      "public": 172,
+      "bound": 172,
+      "original": "key CONFIRM",
+      "screen": "HAND_SELECT",
+      "ui_ack": false,
+      "packet": "447e8bf189d46f1d2736cec1489e680f93e2c8437c002373cab1852616757a6b"
+    },
+    {
+      "phase": 68,
+      "public": 12,
+      "bound": 12,
+      "original": "play 3 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "f47abf38dd5d6988ca12c0d84b634c5ca849bd8d57c0bb0b01280f1d9c1a27af"
+    },
+    {
+      "phase": 69,
+      "public": 10,
+      "bound": 10,
+      "original": "play 1 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "bdcde6d84aad77ef1a247530547f06dfcd372563d897f3123c755b3ebb0c738e"
+    },
+    {
+      "phase": 70,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "6c292702553ac99cefac4343b47bb111d621e076d2e44de31f67ddea811b704d"
+    },
+    {
+      "phase": 71,
+      "public": 10,
+      "bound": 10,
+      "original": "play 1 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "d46275d2859614adf38968fa4809e1f4aac506a99df29ed6cd8aa80028e2fa83"
+    },
+    {
+      "phase": 72,
+      "public": 13,
+      "bound": 13,
+      "original": "play 4 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "7741df243eb0fa654aa3175f8b75e1bc3094a9b623ec3f47c5c9511dec0c86c3"
+    },
+    {
+      "phase": 73,
+      "public": 12,
+      "bound": 12,
+      "original": "play 3 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "42c7148cc1e09ae48c6c9bab2e8ad730228e2638dedf0794b505f5e9dd2da3c2"
+    },
+    {
+      "phase": 74,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "b9e29097228ea658d6ba852508d87792134f5d0b11e3d316d28aea475bac4922"
+    },
+    {
+      "phase": 75,
+      "public": 12,
+      "bound": 12,
+      "original": "play 3 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "241b52817c39562bc2c9711ff749df399bd33c3da674a032790d4e75371974d0"
+    },
+    {
+      "phase": 76,
+      "public": 3,
+      "bound": 3,
+      "original": "play 4",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "6ccf2dd39b8180cdf4dab184a33ede2e3f4f0e60ac160a569a56eaaa102cefaf"
+    },
+    {
+      "phase": 77,
+      "public": 0,
+      "bound": 0,
+      "original": "play 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "2afd1900b07a7d47679838e3d85c0d6371096489d965c46c57f55298cfcd2fc0"
+    },
+    {
+      "phase": 78,
+      "public": 10,
+      "bound": 10,
+      "original": "play 1 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "79af70b844387a5549bf87539ad0a389041aa9855e06be7ddc2933ba93d150d5"
+    },
+    {
+      "phase": 79,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "84dcf49ce9f8f51dcbf473b7c64e82d6d89b9637eba125cd272d579e40985316"
+    },
+    {
+      "phase": 80,
+      "public": 10,
+      "bound": 10,
+      "original": "play 1 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "ef33f8b100eed1cd183a5a896aa4d01c268a522ee272700c80fe56e5e1dc6198"
+    },
+    {
+      "phase": 81,
+      "public": 10,
+      "bound": 10,
+      "original": "play 1 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "eb28ad7c4cc0d71e70edacce5149fad4f5a542c82c7973c8e4362ab61dd39874"
+    },
+    {
+      "phase": 82,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "e466ed0b991c038e77c713fac457d272c17f3a8a50edb2043c118a90eae1b04e"
+    },
+    {
+      "phase": 83,
+      "public": 12,
+      "bound": 12,
+      "original": "play 3 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "8828befe82e4fe028f364d7dd37bd7077d38ccc898502526de946dd7797a90d0"
+    },
+    {
+      "phase": 84,
+      "public": 0,
+      "bound": 0,
+      "original": "play 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "7cb69d067b549ae941cf10e53010024e4f8f1423d4615695173dac9c2468c22a"
+    },
+    {
+      "phase": 85,
+      "public": 11,
+      "bound": 11,
+      "original": "play 2 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "83ff95c9b0546ef2044676923b5cc37d2981afcf2fe3f1a503ed06a79c2bbf8c"
+    },
+    {
+      "phase": 86,
+      "public": 10,
+      "bound": 10,
+      "original": "play 1 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "e448d75fb9e7e76da84a798e583013fce248e4531fd54fa644043fc42cf84805"
+    },
+    {
+      "phase": 87,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "4a63d6ce7796076889be3ec52f1b8fad0711a71ee3a73ca5f919b6f46a638cd1"
+    },
+    {
+      "phase": 88,
+      "public": 3,
+      "bound": 3,
+      "original": "play 4",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "5cea24322ade47f40b815d2efc95f89f993e5585b24090d1230a8fab2dc270ca"
+    },
+    {
+      "phase": 89,
+      "public": 3,
+      "bound": 3,
+      "original": "play 4",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "f261118a314cf671b1ca155263038694507ceaf55fd5140865d4643e0954ef07"
+    },
+    {
+      "phase": 90,
+      "public": 12,
+      "bound": 12,
+      "original": "play 3 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "c78351c28374851f52abaf138ab515e89bb684ca59c04854b05003f1715c117b"
+    },
+    {
+      "phase": 91,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "0a3278a97b3cbd1c7aed894abf6ea722343ffc29d3262d4e6e35138a33400c38"
+    },
+    {
+      "phase": 92,
+      "public": 1,
+      "bound": 1,
+      "original": "play 2",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "c012ad8d218a80518d3c0e7c91fa22ba8a37c2c2c7ed0b5e13a236c78daaf35c"
+    },
+    {
+      "phase": 93,
+      "public": 110,
+      "bound": 110,
+      "original": "key CARD_1",
+      "screen": "HAND_SELECT",
+      "ui_ack": false,
+      "packet": "6e8c708d4ef083c796195712712970d2dfc2ec5c251e4ee33dc41a5f81110f31"
+    },
+    {
+      "phase": 94,
+      "public": 172,
+      "bound": 172,
+      "original": "key CONFIRM",
+      "screen": "HAND_SELECT",
+      "ui_ack": false,
+      "packet": "af34439086e14ac8cd5dd43ac4eb520d33f9481cf9776964f2634843e28e56be"
+    },
+    {
+      "phase": 95,
+      "public": 2,
+      "bound": 2,
+      "original": "play 3",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "8e85d3769ab8aa0fb1c263cdd1ccc5f3a2965036488cfe70df85f21abe6110c4"
+    },
+    {
+      "phase": 96,
+      "public": 0,
+      "bound": 0,
+      "original": "play 1",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "0820bab266e171897502447b4e9f56f0a6f0d39bd9f0ca0a451e2fd0347df4a5"
+    },
+    {
+      "phase": 97,
+      "public": 170,
+      "bound": 170,
+      "original": "end",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "d3d18c94c4d688e97c3be27344fa04e652cc23b44d114fda63a1d40f69e75aec"
+    },
+    {
+      "phase": 98,
+      "public": 11,
+      "bound": 11,
+      "original": "play 2 0",
+      "screen": "NONE",
+      "ui_ack": false,
+      "packet": "263c3cd8ed7b6447480b0807c21994c8f1d03ce9a3d6706f5cc71ac7e946058b"
+    },
+    {
+      "phase": 99,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "COMBAT_REWARD",
+      "ui_ack": false,
+      "packet": "48a0948a867fc926b421ca8cb43386e6473570ff018780fe3c93ff22261aaa6f"
+    },
+    {
+      "phase": 100,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "COMBAT_REWARD",
+      "ui_ack": false,
+      "packet": "f5b61c54c6839ec9c08020826bb79ba4e2ad52ccb02fdc05304e3c6fad75307d"
+    },
+    {
+      "phase": 101,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "COMBAT_REWARD",
+      "ui_ack": false,
+      "packet": "dbd39790ed2a0ecca716c525a18eeddd3433bfeb7225b04a2ec0ed4e9095e5b4"
+    },
+    {
+      "phase": 102,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "CARD_REWARD",
+      "ui_ack": false,
+      "packet": "775a64003184e37ab627891d8759a606ff20555d83f2e94f348e4b34b85b0f74"
+    },
+    {
+      "phase": 103,
+      "public": 171,
+      "bound": 171,
+      "original": "proceed",
+      "screen": "COMBAT_REWARD",
+      "ui_ack": false,
+      "packet": "34d62964847f5f232c372d66279c86e4a94c38158f50e8d5910b1f69ba4ee50c"
+    },
+    {
+      "phase": 104,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "MAP",
+      "ui_ack": false,
+      "packet": "35bb531d694e90e0e86c0e7feaacc1c35295ac973e6f468e0dce52f7e5ae6d8c"
+    },
+    {
+      "phase": 105,
+      "public": 110,
+      "bound": 110,
+      "original": "choose 0",
+      "screen": "SHOP_ROOM",
+      "ui_ack": false,
+      "packet": "5db38b1b18c8e04c3325906703a3b6e573645d77d84a03262d8e9e51888bd058"
+    },
+    {
+      "phase": 106,
+      "public": 178,
+      "bound": 111,
+      "original": "choose 1",
+      "screen": "SHOP_SCREEN",
+      "ui_ack": false,
+      "packet": "54deefb7f8207534d99a3f6c5ada3000bc9dfc3c95e7aa03e18ba0820e5f2988"
+    }
+  ],
+  "checked_field_counts": {
+    "resources": 107,
+    "deck": 107,
+    "relics": 107,
+    "potions": 107,
+    "hand": 81,
+    "turn_energy_block": 81,
+    "pile_counts": 81,
+    "enemies": 81
+  },
+  "differences": [],
+  "bought_shelf": 0,
+  "old_stock": [
+    [
+      "Skewer",
+      71
+    ],
+    [
+      "Bane",
+      46
+    ],
+    [
+      "Venomology",
+      137
+    ],
+    [
+      "Prepared",
+      44
+    ],
+    [
+      "Noxious Fumes",
+      35
+    ],
+    [
+      "Good Instincts",
+      76
+    ],
+    [
+      "Metamorphosis",
+      146
+    ]
+  ],
+  "new_stock": [
+    [
+      "Eviscerate",
+      63
+    ],
+    [
+      "Bane",
+      46
+    ],
+    [
+      "Venomology",
+      137
+    ],
+    [
+      "Prepared",
+      44
+    ],
+    [
+      "Noxious Fumes",
+      35
+    ],
+    [
+      "Good Instincts",
+      76
+    ],
+    [
+      "Metamorphosis",
+      146
+    ]
+  ],
+  "prospective": {
+    "before": {
+      "seed": "2935694376391069303",
+      "gold": 178,
+      "floor": 4,
+      "act": 1,
+      "ascension": 20,
+      "game_card_rng": [
+        "7271080889362168566",
+        "13576522599142654763",
+        48
+      ],
+      "merchant_rng": [
+        "11228307590857277422",
+        "327961933912238648",
+        16
+      ],
+      "global_rng": [
+        "10002821323686268311",
+        "15958021001735004995"
+      ],
+      "global_class": "com.badlogic.gdx.math.RandomXS128",
+      "bias": 0,
+      "room": "com.megacrit.cardcrawl.rooms.ShopRoom",
+      "base_rare": 9,
+      "base_uncommon": 37,
+      "bought": [
+        "Skewer",
+        "ATTACK",
+        "GREEN",
+        71
+      ],
+      "relics": [
+        "Calling Bell",
+        "CeramicFish",
+        "Torii",
+        "The Courier"
+      ],
+      "pool": {
+        "COMMON": [
+          [
+            "Cloak And Dagger",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Underhanded Strike",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Deadly Poison",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Dagger Spray",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Bane",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Blade Dance",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Deflect",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Dagger Throw",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Poisoned Stab",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Acrobatics",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Quick Slash",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Slice",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Backflip",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Outmaneuver",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Prepared",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "PiercingWail",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Sucker Punch",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Dodge and Roll",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Flying Knee",
+            "ATTACK",
+            "GREEN"
+          ]
+        ],
+        "UNCOMMON": [
+          [
+            "Crippling Poison",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Leg Sweep",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Catalyst",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Tactician",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Expertise",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Choke",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Caltrops",
+            "POWER",
+            "GREEN"
+          ],
+          [
+            "Blur",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Setup",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Endless Agony",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Riddle With Holes",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Skewer",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Calculated Gamble",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Escape Plan",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Finisher",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Well Laid Plans",
+            "POWER",
+            "GREEN"
+          ],
+          [
+            "Terror",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Heel Hook",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Noxious Fumes",
+            "POWER",
+            "GREEN"
+          ],
+          [
+            "Infinite Blades",
+            "POWER",
+            "GREEN"
+          ],
+          [
+            "Reflex",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Eviscerate",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Dash",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Backstab",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Bouncing Flask",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Concentrate",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Flechettes",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Masterful Stab",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Accuracy",
+            "POWER",
+            "GREEN"
+          ],
+          [
+            "Footwork",
+            "POWER",
+            "GREEN"
+          ],
+          [
+            "Distraction",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "All Out Attack",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Predator",
+            "ATTACK",
+            "GREEN"
+          ]
+        ],
+        "RARE": [
+          [
+            "Grand Finale",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "A Thousand Cuts",
+            "POWER",
+            "GREEN"
+          ],
+          [
+            "Glass Knife",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Storm of Steel",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Bullet Time",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "After Image",
+            "POWER",
+            "GREEN"
+          ],
+          [
+            "Unload",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Night Terror",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Tools of the Trade",
+            "POWER",
+            "GREEN"
+          ],
+          [
+            "Wraith Form v2",
+            "POWER",
+            "GREEN"
+          ],
+          [
+            "Burst",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Doppelganger",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Envenom",
+            "POWER",
+            "GREEN"
+          ],
+          [
+            "Adrenaline",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Die Die Die",
+            "ATTACK",
+            "GREEN"
+          ],
+          [
+            "Phantasmal Killer",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Malaise",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Corpse Explosion",
+            "SKILL",
+            "GREEN"
+          ],
+          [
+            "Venomology",
+            "SKILL",
+            "GREEN"
+          ]
+        ]
+      },
+      "shop_pitch_sound": [
+        true,
+        false,
+        true,
+        "com.megacrit.cardcrawl.audio.SoundMaster"
+      ]
+    },
+    "predicted": {
+      "item": "Eviscerate",
+      "price": 63,
+      "gold": 107,
+      "game": [
+        13576522599142654763,
+        2108518550903885888,
+        49
+      ],
+      "merchant": [
+        327961933912238648,
+        13735244052417807795,
+        17
+      ],
+      "settled_gold": 116
+    },
+    "commitment": "5df40e0eded8c6620f814ec7aaf40600aa481823e1490c7c5ebb813bbe5d6b43",
+    "at": 1795912890.517696
+  },
+  "original_immediate_receipt": [
+    [
+      [
+        "Eviscerate",
+        63
+      ],
+      [
+        "Bane",
+        46
+      ],
+      [
+        "Venomology",
+        137
+      ],
+      [
+        "Prepared",
+        44
+      ],
+      [
+        "Noxious Fumes",
+        35
+      ]
+    ],
+    107,
+    [
+      "13576522599142654763",
+      "2108518550903885888",
+      49
+    ],
+    [
+      "327961933912238648",
+      "13735244052417807795",
+      17
+    ]
+  ],
+  "native_post_gold": 116,
+  "native_post_deck_difference": {
+    "Skewer": 1
+  },
+  "acquisition_settled": true,
+  "isolated_seed_only_can_prove_card_name": false
+}

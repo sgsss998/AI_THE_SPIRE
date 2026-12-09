@@ -1,0 +1,62 @@
+{
+  "parent_first_difference": {
+    "step": 190,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 220,
+      "hp": 23,
+      "max_hp": 66,
+      "gold": 126,
+      "floor": 4,
+      "act": 1,
+      "event": null,
+      "legal": [
+        1,
+        2,
+        20,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "9e984acd671d7ef7e97a962fe1c794876fbc0731b76fb270ee1d53c20061a70d"
+    },
+    "after": {
+      "page": "SETUP_HAND",
+      "scene": "act1/MONSTER/BATTLE/SETUP_HAND",
+      "engine_steps": 221,
+      "hp": 23,
+      "max_hp": 66,
+      "gold": 126,
+      "floor": 4,
+      "act": 1,
+      "event": null,
+      "legal": [],
+      "gaps": [
+        "setup_optional_controls_outside_observed_scope",
+        "death_boundary_unknown"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "36308b5fb78e34ce0cb415674d872397cdbeefc4d21c4cb11c0d956bf3fbed7e"
+    }
+  },
+  "index": 4656,
+  "seed": 5857305838880960451,
+  "registered_steps": 190,
+  "first_new_actions": [
+    111,
+    110,
+    110,
+    110,
+    110
+  ],
+  "outcome": "loss",
+  "rung": 6,
+  "inputs": 222,
+  "remaining": [],
+  "incomplete": 0,
+  "route_sha256": "96f43534225193dff6fe1e022a12bcce7bffff662f1db3599771680db247b63b",
+  "signature": "40438f0024826aea355df813b6c84b74fc5057a249996905ba3617cab46b825f"
+}

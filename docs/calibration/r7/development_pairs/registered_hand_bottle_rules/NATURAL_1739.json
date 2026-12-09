@@ -1,0 +1,85 @@
+{
+  "index": 1739,
+  "task": "DISCARD",
+  "before_gaps": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "first_menu_after": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "original_route": "8db7df0929323f122e6e0f25774f114bfad89f1362af16873bd4c20d8531c93a",
+  "old_decisions": 173,
+  "matching_prefix": 173,
+  "decisions": 173,
+  "stop": "loss",
+  "cause": [],
+  "floor": 7,
+  "first_partial": {
+    "step": 131,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/ELITE/BATTLE/DELEGATED",
+      "engine_steps": 139,
+      "hp": 13,
+      "max_hp": 66,
+      "gold": 117,
+      "floor": 7,
+      "act": 1,
+      "event": null,
+      "legal": [
+        0,
+        3,
+        4,
+        5,
+        11,
+        12,
+        70,
+        105,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "3802c2964a9dd9ee1f44527119e4840401a4a66a19ac2482f5a1d02aa1147193"
+    },
+    "after": {
+      "page": "DELEGATED",
+      "scene": "act1/ELITE/BATTLE/DELEGATED",
+      "engine_steps": 140,
+      "hp": 13,
+      "max_hp": 66,
+      "gold": 117,
+      "floor": 7,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "gaps": [
+        "hand_belt_effect_or_target_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "c2c9d19cd93badf8b8f2cc25d1da53abf15e5654746574167f9a77a818b2b741"
+    }
+  },
+  "first_semantic": null,
+  "counts": {},
+  "incomplete": 7,
+  "determinism": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "loss",
+    "repeat_trace_sha256": "55157324d544cdf32503d527a33c77817d4648c8f6c8f6db41540059c16120f6"
+  },
+  "process_receipt": "2ff3ae05ffc2f57537bc95e76e82f867e86084b448b533420f8909a0398de339",
+  "signature": "cbc88a4689451af24e9ba90d6097d3867fd10287a7b1d847ab05cb2b2ea3042d",
+  "output_route": "76f3d06bc0b53e3b20aecd59de82c886e397bee01880dd8c603cf45d2700d7bf"
+}

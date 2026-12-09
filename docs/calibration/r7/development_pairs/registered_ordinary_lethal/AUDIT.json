@@ -1,0 +1,512 @@
+{
+  "wait_windows": [
+    {
+      "index": 1187,
+      "first": 42,
+      "cleared": 62,
+      "last": 87,
+      "until": -0.016666388,
+      "powers": {
+        "CorpseExplosionPower": 1,
+        "Poison": 7,
+        "Flight": 3,
+        "Strength": 1
+      },
+      "file": "780e7b0cbba4059c14261684994150d97588d21f8d55b45b3874439c28b76969"
+    },
+    {
+      "index": 3401,
+      "first": 15,
+      "cleared": 62,
+      "last": 87,
+      "until": -0.016666388,
+      "powers": {
+        "Poison": 8,
+        "Anger": 3,
+        "Strength": 18
+      },
+      "file": "6e42fbd213b302b71e8862e2b668857b21c7d52ab9224f98611f9674a60c8b88"
+    }
+  ],
+  "signature": "28d2e46e108ccc8957b2015efa78ac27c19c96e7fd5e13ae9c1cc26e9ffc86b1",
+  "parent": "4b2ae2e3795fd931cddb8ddb27e09c33773d2e1b32debdb20762609aaf4fe926",
+  "real_decision_frames": 20,
+  "real_contrasts": 4,
+  "valid": [
+    {
+      "index": 3401,
+      "kind": "plain",
+      "slot": 1,
+      "real_cases": [
+        {
+          "label": "present",
+          "steps": 2,
+          "evidence": "4f8003355305f98791fd6009b203ad67a471821db11f9d7f50a65e545ac55094",
+          "original": "cd04664dd296cb35d75f540aeaa513a6a35dc8feaa77210839019da1698d1342"
+        },
+        {
+          "label": "follow-0",
+          "steps": 3,
+          "evidence": "14fbea1015a6551f02bf03ab65652c0f3acf21672b90a78119c0c36edd905c25",
+          "original": "c37dcb873345f9e39b62766d8fce58275e558441abba76af43693ad8bf7cdae5"
+        }
+      ],
+      "contrast": "nonlethal",
+      "contrast_sha256": "75d6e384a6d76974e935efcc38028422566b747d533588082d89541345a35c36",
+      "measured": [
+        [
+          29,
+          {
+            "Poison": 11,
+            "Strength": 4
+          }
+        ],
+        [
+          0,
+          {
+            "Poison": 8,
+            "Anger": 3,
+            "Strength": 18
+          }
+        ]
+      ],
+      "counterfactual": [
+        [
+          29,
+          {
+            "Poison": 11,
+            "Strength": 4
+          }
+        ],
+        [
+          84,
+          {
+            "Poison": 8,
+            "Anger": 3,
+            "Strength": 18
+          }
+        ]
+      ]
+    },
+    {
+      "index": 7749,
+      "kind": "plain",
+      "slot": 1,
+      "real_cases": [
+        {
+          "label": "present",
+          "steps": 2,
+          "evidence": "7b178dad421dd3523814335cff3c160778c7ba82044ee75f1716dc4223e9c854",
+          "original": "5228a5a04418c79036274305c698af916ada4d5f8e96d33641e33a383062a911"
+        },
+        {
+          "label": "follow-1",
+          "steps": 3,
+          "evidence": "db113885fc2170f59ef10c781dc6fbf5993f33e78dab4ee6ff43d2a81602d22f",
+          "original": "23ddb51ee3693c0da7571318e6b8523f6f48651854e00dcd7f03a935bd9337c4"
+        }
+      ],
+      "contrast": "nonlethal",
+      "contrast_sha256": "260d5c24e03b277a6d2eba0c1dbf62830225f45fc6e104f50b6c52468bfa3b4f",
+      "measured": [
+        [
+          13,
+          {}
+        ],
+        [
+          0,
+          {}
+        ]
+      ],
+      "counterfactual": [
+        [
+          13,
+          {}
+        ],
+        [
+          86,
+          {}
+        ]
+      ]
+    },
+    {
+      "index": 1187,
+      "kind": "blast",
+      "slot": 2,
+      "real_cases": [
+        {
+          "label": "present",
+          "steps": 2,
+          "evidence": "36642597553557696219e61e5716f859c09447a1cffb46c1a354c0e036397bae",
+          "original": "6acc30d9191abc3941ae374248781ee18cfa91c5407d53eb33174d17ff1f5391"
+        },
+        {
+          "label": "follow-0",
+          "steps": 3,
+          "evidence": "c68987ee840dc7798d52ccb636ba5ecb7bf5072429e61544c42bdfbb37e46909",
+          "original": "65a83c4aa5ebe3ac294d54ca46d7099ead69ed46a2e40f88b3627e4c8aca6e2e"
+        }
+      ],
+      "contrast": "no_explosion",
+      "contrast_sha256": "1c742b4d3d98a4a67845ae3d78021e44de64f71753f4f9a7564f5213d08b57cd",
+      "measured": [
+        [
+          0,
+          {}
+        ],
+        [
+          5,
+          {
+            "Flight": 4,
+            "Strength": 1
+          }
+        ],
+        [
+          0,
+          {
+            "CorpseExplosionPower": 1,
+            "Poison": 7,
+            "Flight": 3,
+            "Strength": 1
+          }
+        ]
+      ],
+      "counterfactual": [
+        [
+          0,
+          {}
+        ],
+        [
+          33,
+          {
+            "Flight": 4,
+            "Strength": 1
+          }
+        ],
+        [
+          0,
+          {
+            "Poison": 7,
+            "Flight": 3,
+            "Strength": 1
+          }
+        ]
+      ]
+    },
+    {
+      "index": 5809,
+      "kind": "specimen",
+      "slot": 0,
+      "real_cases": [
+        {
+          "label": "present",
+          "steps": 2,
+          "evidence": "ebc5289d85b6e6b8c8c7c47086233182d75ad3733f98c5b5436691c98750e97e",
+          "original": "a52ea41beca500477dfda1a014ad451787f4ec5147606eaab8f067a28719a903"
+        },
+        {
+          "label": "follow-20",
+          "steps": 3,
+          "evidence": "ae07dbd144bd10eae5bcc97e6732ec2cde71051581b9d5e63425191cbe3a91ff",
+          "original": "ff82ab8faf2fb573bd242da8ad447b620c441ab6f546490c23fcd9ddae4d49fa"
+        }
+      ],
+      "contrast": "no_specimen",
+      "contrast_sha256": "00bfd9f8bf2ec46c71ad025ea8cf34164a251745111cc79389ba7e2772876860",
+      "measured": [
+        [
+          0,
+          {
+            "Poison": 4,
+            "Ritual": 5
+          }
+        ],
+        [
+          99,
+          {
+            "Poison": 4
+          }
+        ]
+      ],
+      "counterfactual": [
+        [
+          0,
+          {
+            "Poison": 4,
+            "Ritual": 5
+          }
+        ],
+        [
+          99,
+          {}
+        ]
+      ]
+    }
+  ],
+  "negative": [
+    [
+      3401,
+      "another_death_relic"
+    ],
+    [
+      3401,
+      "pending_queue"
+    ],
+    [
+      3401,
+      "turn_not_complete"
+    ],
+    [
+      3401,
+      "turn_in_progress"
+    ],
+    [
+      3401,
+      "will_escape"
+    ],
+    [
+      3401,
+      "escaping"
+    ],
+    [
+      3401,
+      "half_dead"
+    ],
+    [
+      3401,
+      "different_target"
+    ],
+    [
+      7749,
+      "another_death_relic"
+    ],
+    [
+      7749,
+      "pending_queue"
+    ],
+    [
+      7749,
+      "turn_not_complete"
+    ],
+    [
+      7749,
+      "turn_in_progress"
+    ],
+    [
+      7749,
+      "will_escape"
+    ],
+    [
+      7749,
+      "escaping"
+    ],
+    [
+      7749,
+      "half_dead"
+    ],
+    [
+      7749,
+      "different_target"
+    ],
+    [
+      1187,
+      "another_death_relic"
+    ],
+    [
+      1187,
+      "pending_queue"
+    ],
+    [
+      1187,
+      "turn_not_complete"
+    ],
+    [
+      1187,
+      "turn_in_progress"
+    ],
+    [
+      1187,
+      "will_escape"
+    ],
+    [
+      1187,
+      "escaping"
+    ],
+    [
+      1187,
+      "half_dead"
+    ],
+    [
+      1187,
+      "different_target"
+    ],
+    [
+      5809,
+      "another_death_relic"
+    ],
+    [
+      5809,
+      "pending_queue"
+    ],
+    [
+      5809,
+      "turn_not_complete"
+    ],
+    [
+      5809,
+      "turn_in_progress"
+    ],
+    [
+      5809,
+      "will_escape"
+    ],
+    [
+      5809,
+      "escaping"
+    ],
+    [
+      5809,
+      "half_dead"
+    ],
+    [
+      5809,
+      "different_target"
+    ]
+  ],
+  "routes": [
+    {
+      "index": 3401,
+      "old": 560,
+      "same_prefix": 560,
+      "actions": 565,
+      "floor": 27,
+      "reason": "unsupported",
+      "gaps": [
+        "reward_page_semantics_unverified"
+      ],
+      "first_partial": {
+        "step": 565,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/EVENT/BATTLE/DELEGATED",
+          "engine_steps": 491,
+          "hp": 16,
+          "max_hp": 33,
+          "gold": 45,
+          "floor": 27,
+          "act": 2,
+          "event": null,
+          "legal": [
+            0,
+            2,
+            13,
+            14,
+            170
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "55f34928128a753d10b129d1ba94f9f404c0a5b4b1394cfa52dc2eafe3676b23"
+        },
+        "after": {
+          "page": "REWARD_UNVERIFIED",
+          "scene": "act2/EVENT/REWARDS/REWARD_UNVERIFIED",
+          "engine_steps": 492,
+          "hp": 16,
+          "max_hp": 33,
+          "gold": 45,
+          "floor": 27,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "reward_page_semantics_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "c8b12c0d35ccc98b5f3df2ffcfb246e645349e053fb8dd9fda5e89d5de71239b"
+        }
+      },
+      "semantic": null,
+      "route": "8548186c12b38334238d9fd73cb40e53b64a7c45e95383e9364060925322c957"
+    },
+    {
+      "index": 7749,
+      "old": 337,
+      "same_prefix": 337,
+      "actions": 363,
+      "floor": 22,
+      "reason": "loss",
+      "gaps": [],
+      "first_partial": null,
+      "semantic": null,
+      "route": "807e267271b89633a65121449906679d1a2f1d9c373f9e503ae04ce7b111be6d"
+    },
+    {
+      "index": 1187,
+      "old": 393,
+      "same_prefix": 393,
+      "actions": 422,
+      "floor": 22,
+      "reason": "loss",
+      "gaps": [],
+      "first_partial": null,
+      "semantic": null,
+      "route": "860000095c43bce5bbd09a2e1691b141e1e32e5e6ebc75596d08b109e318c1f6"
+    },
+    {
+      "index": 5809,
+      "old": 348,
+      "same_prefix": 348,
+      "actions": 360,
+      "floor": 21,
+      "reason": "unsupported",
+      "gaps": [
+        "death_boundary_unknown"
+      ],
+      "first_partial": {
+        "step": 360,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 325,
+          "hp": 23,
+          "max_hp": 66,
+          "gold": 96,
+          "floor": 21,
+          "act": 2,
+          "event": null,
+          "legal": [
+            0,
+            2,
+            170
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "aa71bf6de097c9cf359487290d5bd77144e69083bdf5d005166cddd66145abb7"
+        },
+        "after": {
+          "page": "DELEGATED",
+          "scene": "act2/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 326,
+          "hp": 23,
+          "max_hp": 66,
+          "gold": 96,
+          "floor": 21,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "death_boundary_unknown"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "3c68989513529d638991e6f5b6501d94df71c7f0728f47cb9a94cdb03ff9c5ad"
+        }
+      },
+      "semantic": null,
+      "route": "1abd989b27e75ab847c947a90515eda2fc894a9ed4df40a84e678e93791d25bb"
+    }
+  ]
+}

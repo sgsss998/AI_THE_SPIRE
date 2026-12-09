@@ -1,0 +1,634 @@
+{
+  "candidate": "0f96efa7c8fc1995209c239d9943a5eb48e7cc6007f90c6cd19e7667aa05dfdd",
+  "action_contract": "b65079218ff332e6a2a5d0814741e6a9b8fe62e06d9e655decfddc4ff05dfa88",
+  "formal_accepted": 0,
+  "frozen": false,
+  "local_archive_sha256": "20249f7f4ce915f7114bdf655dd9c00b4be70dc6744d38e2bb2de90f11a24a48",
+  "shop": {
+    "prefix": 106,
+    "seed": "2935694376391069303",
+    "frame": {
+      "session": "54a3787f-16f6-4ccf-8c5c-0b1b2b9ec2b5",
+      "sequence": 128,
+      "raw_hash": "54deefb7f8207534d99a3f6c5ada3000bc9dfc3c95e7aa03e18ba0820e5f2988",
+      "engine_steps": 100
+    },
+    "cases": {
+      "matching": {
+        "process_source": "recorded_original",
+        "process_vector": [
+          52631.0,
+          9733.0,
+          10495.0,
+          35537.0,
+          25411.0,
+          18083.0,
+          18317.0,
+          56694.0,
+          1.0
+        ],
+        "legal_actions": [
+          105,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          178
+        ],
+        "original_command": "choose 1",
+        "original_settlement_actions": {
+          "116": 5,
+          "117": 6,
+          "118": 7,
+          "119": 8,
+          "120": 9
+        },
+        "replacement": "Eviscerate",
+        "replacement_price": 63,
+        "balance": 116,
+        "prior_frame_consumed": true
+      },
+      "missing": {
+        "process_source": "unknown",
+        "process_vector": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "legal_actions": [
+          105,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          178
+        ],
+        "original_command": "choose 1",
+        "original_settlement_actions": {
+          "111": 0,
+          "112": 1,
+          "113": 2,
+          "114": 3,
+          "115": 4,
+          "116": 5,
+          "117": 6,
+          "118": 7,
+          "119": 8,
+          "120": 9
+        }
+      },
+      "expired": {
+        "process_source": "unknown",
+        "process_vector": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "legal_actions": [
+          105,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          178
+        ],
+        "original_command": "choose 1",
+        "original_settlement_actions": {
+          "111": 0,
+          "112": 1,
+          "113": 2,
+          "114": 3,
+          "115": 4,
+          "116": 5,
+          "117": 6,
+          "118": 7,
+          "119": 8,
+          "120": 9
+        }
+      },
+      "wrong_run_same_seed": {
+        "process_source": "unknown",
+        "process_vector": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "legal_actions": [
+          105,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          178
+        ],
+        "original_command": "choose 1",
+        "original_settlement_actions": {
+          "111": 0,
+          "112": 1,
+          "113": 2,
+          "114": 3,
+          "115": 4,
+          "116": 5,
+          "117": 6,
+          "118": 7,
+          "119": 8,
+          "120": 9
+        }
+      },
+      "wrong_shop": {
+        "process_source": "unknown",
+        "process_vector": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "legal_actions": [
+          105,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          178
+        ],
+        "original_command": "choose 1",
+        "original_settlement_actions": {
+          "111": 0,
+          "112": 1,
+          "113": 2,
+          "114": 3,
+          "115": 4,
+          "116": 5,
+          "117": 6,
+          "118": 7,
+          "119": 8,
+          "120": 9
+        }
+      }
+    },
+    "original_actions": {
+      "110": {
+        "command": "choose 0",
+        "slot": 13,
+        "kind": "purge",
+        "id": "purge",
+        "price": 60,
+        "upgrades": 0
+      },
+      "111": {
+        "command": "choose 1",
+        "slot": 0,
+        "kind": "cards",
+        "id": "Skewer",
+        "price": 71,
+        "upgrades": 0
+      },
+      "112": {
+        "command": "choose 2",
+        "slot": 1,
+        "kind": "cards",
+        "id": "Bane",
+        "price": 46,
+        "upgrades": 0
+      },
+      "113": {
+        "command": "choose 3",
+        "slot": 2,
+        "kind": "cards",
+        "id": "Venomology",
+        "price": 137,
+        "upgrades": 0
+      },
+      "114": {
+        "command": "choose 4",
+        "slot": 3,
+        "kind": "cards",
+        "id": "Prepared",
+        "price": 44,
+        "upgrades": 0
+      },
+      "115": {
+        "command": "choose 5",
+        "slot": 4,
+        "kind": "cards",
+        "id": "Noxious Fumes",
+        "price": 35,
+        "upgrades": 0
+      },
+      "116": {
+        "command": "choose 6",
+        "slot": 5,
+        "kind": "cards",
+        "id": "Good Instincts",
+        "price": 76,
+        "upgrades": 0
+      },
+      "117": {
+        "command": "choose 7",
+        "slot": 6,
+        "kind": "cards",
+        "id": "Metamorphosis",
+        "price": 146,
+        "upgrades": 0
+      },
+      "118": {
+        "command": "choose 8",
+        "slot": 7,
+        "kind": "relics",
+        "id": "Pen Nib",
+        "price": 133,
+        "upgrades": 0
+      },
+      "119": {
+        "command": "choose 9",
+        "slot": 8,
+        "kind": "relics",
+        "id": "Art of War",
+        "price": 134,
+        "upgrades": 0
+      },
+      "120": {
+        "command": "choose 10",
+        "slot": 9,
+        "kind": "relics",
+        "id": "Strange Spoon",
+        "price": 126,
+        "upgrades": 0
+      },
+      "121": {
+        "command": "choose 11",
+        "slot": 10,
+        "kind": "potions",
+        "id": "SkillPotion",
+        "price": 46,
+        "upgrades": 0
+      },
+      "122": {
+        "command": "choose 12",
+        "slot": 11,
+        "kind": "potions",
+        "id": "Swift Potion",
+        "price": 43,
+        "upgrades": 0
+      },
+      "123": {
+        "command": "choose 13",
+        "slot": 12,
+        "kind": "potions",
+        "id": "CultistPotion",
+        "price": 89,
+        "upgrades": 0
+      },
+      "105": {
+        "command": "potion discard 0",
+        "slot": 0,
+        "id": "Fire Potion"
+      },
+      "178": {
+        "command": "leave"
+      }
+    },
+    "duplicate_offer_control": {
+      "ambiguous_name_rejected": true,
+      "physical_slots": [
+        0,
+        1
+      ],
+      "distinct_actions": [
+        111,
+        112
+      ]
+    },
+    "receipt_sha256": "a22c24dc1efe5e64982644df5640b13e60d96286681f2355415d411b02fa25c2"
+  },
+  "live": {
+    "action": 111,
+    "target": {
+      "command": "choose 1",
+      "slot": 0,
+      "kind": "cards",
+      "id": "Skewer",
+      "price": 71,
+      "upgrades": 0
+    },
+    "source": "unknown",
+    "sent_at": 1796816157.239008,
+    "selected_at": 1796816157.004274,
+    "before_frame": {
+      "session": "1df5a423-fd22-4ffa-95d9-16ae8ddf6735",
+      "sequence": 113,
+      "raw_hash": "20f7d531abf3ef2616116c534b21a9a7608346be2fb597b0d8b24417726eecf7",
+      "engine_steps": 100
+    },
+    "after_sha256": "1ac0dbea29dd5200d90a78208300d17b0d073941ad3d3a0d6dcc765202d64890",
+    "gold": 116,
+    "receipt_at": 1796816158.016897,
+    "replacement": "Masterful Stab",
+    "new_price": 63,
+    "next_original_actions": {
+      "110": {
+        "command": "choose 0",
+        "slot": 13,
+        "kind": "purge",
+        "id": "purge",
+        "price": 60,
+        "upgrades": 0
+      },
+      "111": {
+        "command": "choose 1",
+        "slot": 0,
+        "kind": "cards",
+        "id": "Masterful Stab",
+        "price": 63,
+        "upgrades": 0
+      },
+      "112": {
+        "command": "choose 2",
+        "slot": 1,
+        "kind": "cards",
+        "id": "Bane",
+        "price": 46,
+        "upgrades": 0
+      },
+      "113": {
+        "command": "choose 3",
+        "slot": 3,
+        "kind": "cards",
+        "id": "Prepared",
+        "price": 44,
+        "upgrades": 0
+      },
+      "114": {
+        "command": "choose 4",
+        "slot": 4,
+        "kind": "cards",
+        "id": "Noxious Fumes",
+        "price": 35,
+        "upgrades": 0
+      },
+      "115": {
+        "command": "choose 5",
+        "slot": 5,
+        "kind": "cards",
+        "id": "Good Instincts",
+        "price": 76,
+        "upgrades": 0
+      },
+      "116": {
+        "command": "choose 6",
+        "slot": 10,
+        "kind": "potions",
+        "id": "SkillPotion",
+        "price": 46,
+        "upgrades": 0
+      },
+      "117": {
+        "command": "choose 7",
+        "slot": 11,
+        "kind": "potions",
+        "id": "Swift Potion",
+        "price": 43,
+        "upgrades": 0
+      },
+      "118": {
+        "command": "choose 8",
+        "slot": 12,
+        "kind": "potions",
+        "id": "CultistPotion",
+        "price": 89,
+        "upgrades": 0
+      },
+      "105": {
+        "command": "potion discard 0",
+        "slot": 0,
+        "id": "Fire Potion"
+      },
+      "178": {
+        "command": "leave"
+      }
+    },
+    "next_source": "unknown",
+    "signature": "0f96efa7c8fc1995209c239d9943a5eb48e7cc6007f90c6cd19e7667aa05dfdd",
+    "source_sha256": "f93a57c674c6e28fe71ea0bda123e25a91de04453175e883a12430fe77af1798"
+  },
+  "training": {
+    "edition": "experiments.sa_calibration_round7.shop_door.treasure_map_edition",
+    "state_sha256": "0f96efa7c8fc1995209c239d9943a5eb48e7cc6007f90c6cd19e7667aa05dfdd",
+    "action_contract_sha256": "b65079218ff332e6a2a5d0814741e6a9b8fe62e06d9e655decfddc4ff05dfa88",
+    "legacy_action_contract_sha256_rejected": "2ff9a0560ddab28cc4f1d25840797cf1dc6dbb606b9738a866b54fc72375d6b1",
+    "widths": [
+      3657,
+      224
+    ],
+    "evidence_sha256": "7e03b4ba8cd5cd69173ed46ccf8a1bfa09934183413b65c42f2cb52280366448",
+    "evidence_member": "final/rerun-116.json",
+    "seed": 3586073044826696635,
+    "original_command": "choose 0",
+    "original_frame_sha256": [
+      "14395c50526f24e724358d076877b1fa45fe16e9370c2e18a281a9b7fb6bcd75",
+      "4c7d5d54bbd6919062f93e11fdb30e68b1677a86aa53107b654fd300b4d728b0"
+    ],
+    "initial_page": "NEOW_TALK",
+    "initial_legal": [
+      110
+    ],
+    "selected": 110,
+    "target": {
+      "simulator_id": 81,
+      "operation": "choose_event_option",
+      "choice_row": 0
+    },
+    "next_page": "NEOW_OFFERS",
+    "following_legal": [
+      110,
+      111,
+      112,
+      113
+    ],
+    "masked_action_rejected_without_step": true,
+    "cap": {
+      "terminated": false,
+      "truncated": true,
+      "ending": null
+    },
+    "loss": {
+      "terminated": true,
+      "truncated": false,
+      "ending": "loss",
+      "steps": 116
+    },
+    "saved_policy_reloaded": true,
+    "optimizer_updates": 0
+  },
+  "six_runs": {
+    "synthetic": [
+      {
+        "decisions": 116,
+        "direct": 114,
+        "sha256": "81e101e331d9ee1bc5b1cd50e4c5acd29b63a16b4721f07cc1f14dfe303c28ec"
+      },
+      {
+        "decisions": 124,
+        "direct": 63,
+        "sha256": "a5f5fef4297026cf45c3de0e9af6bb2809b3672eda79c6e8d43eda8a542bfbc5"
+      },
+      {
+        "decisions": 153,
+        "direct": 93,
+        "sha256": "89ef0250c9d3657a8bd5a17c75645c61622c67aa444f7c7ba85a0927851db1c6"
+      },
+      {
+        "decisions": 243,
+        "direct": 238,
+        "sha256": "0f86eba25fce22e5e9297ec6365e8aa24f86ecae7840ccf57eac6153db6f8808"
+      },
+      {
+        "decisions": 260,
+        "direct": 96,
+        "sha256": "b8d944496953bad1c8c2b9b06d83efd763406aa9654d5d64db76c1fd0cbf85c3"
+      },
+      {
+        "decisions": 334,
+        "direct": 324,
+        "sha256": "d52efb858479e0cc07ff5cd9c4c0290f5fb85bfff9f7cf67c937ab9b7bcee944"
+      }
+    ],
+    "unknown": [
+      {
+        "decisions": 116,
+        "direct": 114,
+        "sha256": "ce68781b6e3f139e84f489f1dbb28c8c7ed6633ec7711f6c5ef1e89cdadaf3a6"
+      },
+      {
+        "decisions": 124,
+        "direct": 63,
+        "sha256": "208f488f43c1626265b79925397422396a44f7797e933f0e01a84d085b5b6ac2"
+      },
+      {
+        "decisions": 153,
+        "direct": 93,
+        "sha256": "1c6b200b0a8ecacafe26493aee9dedf7b78ade332c814a842c26641f66f1cef0"
+      },
+      {
+        "decisions": 243,
+        "direct": 238,
+        "sha256": "9720051f82c31f24fd171521a6369d8f2e08c149792d9939e657a5505061759c"
+      },
+      {
+        "decisions": 260,
+        "direct": 96,
+        "sha256": "1289332f947325405c8dee16b79f995de838667c517436bb3b2e360d58dff07f"
+      },
+      {
+        "decisions": 334,
+        "direct": 324,
+        "sha256": "e782448949ace1e4c1f762ea7a32ea0ffa08d9a7cbc3a21d2d262598dafa4f7c"
+      }
+    ]
+  },
+  "merchant_bindings": {
+    "decisions_with_updated_bindings": 13,
+    "explicit_original_slot_checks": 46,
+    "original_offer_checks": 103,
+    "original_card_identity_checks": 57,
+    "updated_offer_bindings": 82,
+    "full_belt_rejection_checks": 3
+  },
+  "original_receipt_hashes": {
+    "live/SHOP_LIVE_RESULT.json": "4fa17134d470649b227b41a71bd28d4b200b3ca2ca8e3eb3e7baccef66ef0ff0",
+    "live/SHOP_RESPONSE.json": "f93a57c674c6e28fe71ea0bda123e25a91de04453175e883a12430fe77af1798",
+    "live/SHOP_REQUEST.json": "b8fa7b2c8f235dbed63401e49da7b0aaa4331be485256aa1dd4d29e73e11c9dc",
+    "live/ACTIONS.jsonl": "4ece4ca339bb36a429827c9b750d7274defc9af6b586726c5f69bf620962d35c",
+    "live/ARRIVED.json": "b3859512beb90de208274c63601e7a7d8d93c155f35ad8db5891551b12546947",
+    "live/BEFORE.jsonl": "2e2b9565b3a73c2a48a4b49bb1e9089b30b32a565a9a5e7824ecc51621351edc",
+    "live/POST.jsonl": "da1e8990e506d2e59c29009d2821741e7fd3f879410bef029f34ba382808bfba",
+    "live/wire.jsonl": "f5383a974233f3eb7bae52083526626914871d93ad6368b558137a2c7b05a740",
+    "live/PREDICTION.json": "95c2356a264330bf66e8c8eaeb3c530b40375fead7a4c9d377df80aab21f6b54"
+  },
+  "changed_source_sha256": {
+    "experiments/sa_calibration_round7/shop_door/original_shop.py": "dc6461cc383422f62e3dde5d37861bb136b6dd5f79f160b9e600347f78d875e9",
+    "experiments/sa_calibration_round7/shop_door/original_shop_probe.py": "5c379f58dfc8fc6ef7801dd83eb73263d76b822b5b132d62e67b7ca1e2ff85c6",
+    "experiments/sa_calibration_round7/shop_door/original_shop_live_probe.py": "6be6355264ca0502017fcef7566ce3f73b966c75a5f1609ba156611874a33f7b",
+    "experiments/sa_calibration_round7/shop_door/original_shop_live_peer.py": "348c774dbb8c972da2db721d4a82374237741834146b939618ae8e976cc3bfa6",
+    "experiments/sa_calibration_round7/shop_door/unopened_chest_map.py": "afb76a07dd89c6b4dc4a6887f4ea29f55692a15429e02cada7579793f5f9af4c",
+    "experiments/sa_calibration_round7/acceptance_wide/gym_env.py": "ae8d6007f966220e36f569f46e2f6880f5bb13e2d5134b4645490dc4dab23384",
+    "experiments/sa_calibration_round7/acceptance_wide/trainer.py": "fb3a16e849e613a7f5db6e0d88e38958c2dbeacfc2631094649280f2622c1062",
+    "experiments/sa_calibration_round7/acceptance_wide/entry_probe.py": "8f68e8017211583721818cdd616070cb3344b9272a5c20698be2eeae46efc3ff",
+    "experiments/sa_calibration_round7/seven_runner/policy_replay.py": "2d743e7646a018e96c2966612b3f704abd29ebd074fbc73fb9221ed954d1c6fe",
+    "experiments/sa_calibration_round7/seven_runner/native.py": "d18994edbf13de8dffdc2d56f712be86d36f9f7482247347c8fb45fb9e3e5db7",
+    "experiments/sa_calibration_round7/late_shops/courier/natural/run.py": "dae07fe5b94bf2e53741f74f9fe70b9cb78473e6aff422f59a88fcf6aee628c0"
+  }
+}

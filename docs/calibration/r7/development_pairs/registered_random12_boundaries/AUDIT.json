@@ -1,0 +1,141 @@
+{
+  "seed": "17399409165028919785",
+  "original_inputs": 428,
+  "native_states": 429,
+  "compared_field_groups": 8358,
+  "signature": "a26d623511e6879bd6d868b6d7e18b502c8d85549e9cf2c6b401e4c66d6de276",
+  "terminal": {
+    "native": {
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 148,
+      "floor": 16,
+      "act": 1,
+      "won": false
+    },
+    "model": {
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 148,
+      "floor": 16,
+      "act": 1,
+      "won": false
+    }
+  },
+  "measured_decision_differences": 0,
+  "animation_boundaries": [
+    {
+      "index": 99,
+      "phase": "after",
+      "physical_cause": "dead_louse_animation"
+    },
+    {
+      "index": 100,
+      "phase": "before",
+      "physical_cause": "dead_louse_animation"
+    },
+    {
+      "index": 234,
+      "phase": "after",
+      "physical_cause": "green_key_animation"
+    },
+    {
+      "index": 235,
+      "phase": "before",
+      "physical_cause": "green_key_animation"
+    }
+  ],
+  "physical_original_intervals": [
+    {
+      "index": 99,
+      "frames": 304,
+      "wire_packets": 55,
+      "states": [
+        [
+          15,
+          false,
+          {
+            "Weakened": 1
+          }
+        ],
+        [
+          62,
+          true,
+          {}
+        ]
+      ],
+      "unchanged_streams": [
+        "ai",
+        "card",
+        "shuffle",
+        "misc",
+        "hp_rng"
+      ]
+    },
+    {
+      "index": 100,
+      "frames": 318,
+      "wire_packets": 50,
+      "states": [
+        [
+          357,
+          true,
+          {}
+        ]
+      ],
+      "unchanged_streams": [
+        "ai",
+        "card",
+        "shuffle",
+        "misc",
+        "hp_rng"
+      ]
+    }
+  ],
+  "target_controls": {
+    "strike_living": {
+      "button": "play 3 0",
+      "energy": 1,
+      "hp": [
+        9,
+        0
+      ]
+    },
+    "strike_corpse": {
+      "button": "play 3 1",
+      "energy": 2,
+      "hp": [
+        15,
+        0
+      ]
+    }
+  },
+  "key_controls": [
+    {
+      "branch": "green_wait",
+      "frames": 144,
+      "elapsed_ticks": 19
+    },
+    {
+      "branch": "green_leave",
+      "frames": 151,
+      "elapsed_ticks": 19
+    }
+  ],
+  "rejected_corruptions": [
+    "actor_hp",
+    "actor_power",
+    "wrong_key",
+    "wrong_boundary"
+  ],
+  "artifacts": {
+    "chaos/AUDIT_12.json": "74182246385c26f156eac2d01ef77eb73958eb778b583b051e01c7bed00bfbe1",
+    "originals/12.json.gz": "28bb263a62a49f81d24367e4fdd26e4b1404dfadd255b8f7c78cb3a525a67ab0",
+    "ROOM.json": "f1ae43c503d81c6e1c78d8e720e3b71e333542a13dce0b6cb7ebe807455b087e",
+    "RETAIL_strike_living.json.gz": "093a2cdb30010a91e33448a71a10a113267242f0072fdd69c53754e3f61a7256",
+    "RETAIL_strike_corpse.json.gz": "6b834b9a1121379cfbc629027b2dc4a401e97a74964fc04c32d0600212598f8a",
+    "RETAIL_green_wait.json.gz": "24910883d0e4675bbc1094904a1cfc2718f58b1b107a53f64c0488289ed06d55",
+    "RETAIL_green_leave.json.gz": "877dcd89a371a271c822340181faa7e1c7e1f14caa931aa30dc08cdbebba6c56",
+    "RETAIL_louse_wait.json.gz": "7056b34a78e54f71d033229d7f5d74722e3a84c8580f7e3f74805fdc822821ea"
+  }
+}

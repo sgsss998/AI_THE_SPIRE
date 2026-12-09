@@ -1,0 +1,207 @@
+{
+  "index": 4847,
+  "signature": "036c9652337134d3d15ad8841e8285be97a8400f2a2b18d9b85e969d79a3da18",
+  "case": "b524ed0911df58715040c46a32ac31e1f96db88c91ba39abcbe9dd7f44ee54ba",
+  "retail": "bceb5ad47219791d3e1d14ff6871b7ec903c22f0cc09023d0c2a4e269063229d",
+  "object_ids": {
+    "058d7389-2832-4098-8e01-35ca9ea8c864": 0,
+    "c859134b-6519-4a35-8ac5-36a1eaf4c725": 8,
+    "c41abc26-e349-4fd1-9829-80f065faea83": 15,
+    "e01d0e20-e6a7-4b27-9c68-2cb2c24c7cea": 14,
+    "cca8a4dc-6dbc-468f-ab45-371b78fea8ac": 13,
+    "126df475-19a7-4078-8baa-0bf2f7e5f20e": 9,
+    "fbbd3b07-97e6-4be1-a9f0-498267147d8d": 21,
+    "76ab6e0e-ce61-4e4d-ba20-329bb8b0cbfb": 4,
+    "17c72b8f-458e-49a9-8932-ccd71202f78f": 12,
+    "1d0c10fd-9eb2-4ff2-8885-c0f2f3c4eaa1": 1,
+    "0c995526-3119-4f5a-b112-af93bcfbada1": 3,
+    "55a7a189-8fd9-4548-be10-c441f092b165": 20,
+    "79b14252-a51b-41b6-9d93-e875b99ba839": 2,
+    "d1de2569-3829-48d1-8061-a592edc0a677": 6,
+    "b1622346-8170-4eb8-be8e-028afdd10d05": 24,
+    "d5719429-b9c6-436c-9287-39c62e88b14d": 5,
+    "83e49ae0-ae7a-4923-8209-d7f51b62a3ee": 17,
+    "ad2bfb5f-6462-43d5-a02b-3be9d32726d4": 16,
+    "ce280fba-0d28-492a-bbad-5b6802e2e094": 7,
+    "760b9705-e508-4730-8c20-1d4f2b1dc651": 19,
+    "71ebdcc0-1ddf-4081-81fd-d300ccf515d9": 23,
+    "36573e85-a08e-4fde-b733-262a3097a4cc": 18,
+    "ec8b1a9a-ca0c-415b-a502-1aa004957980": 22,
+    "47d2d10f-7729-4d48-a4bc-d39045933656": 10,
+    "af62c720-adbb-4849-91f5-ab65d974ca7a": 11
+  },
+  "rows": [
+    {
+      "command": "play 6 0",
+      "action": 15,
+      "screen": "NONE",
+      "hp": 46,
+      "powers": {},
+      "selected": [],
+      "original_queue": [],
+      "model_queue": [],
+      "rights": [
+        1,
+        2,
+        13,
+        14,
+        15,
+        71,
+        75,
+        105,
+        106,
+        170
+      ]
+    },
+    {
+      "command": "choose 0",
+      "action": 110,
+      "screen": "HAND_SELECT",
+      "hp": 46,
+      "powers": {},
+      "selected": [],
+      "original_queue": [
+        [
+          "UseCardAction",
+          1,
+          -1
+        ],
+        [
+          "GainBlockAction",
+          4,
+          0
+        ]
+      ],
+      "model_queue": [],
+      "rights": [
+        71,
+        75,
+        105,
+        106,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ]
+    },
+    {
+      "command": "potion use 1",
+      "action": 71,
+      "screen": "HAND_SELECT",
+      "hp": 46,
+      "powers": {},
+      "selected": [
+        0
+      ],
+      "original_queue": [
+        [
+          "UseCardAction",
+          1,
+          -1
+        ],
+        [
+          "GainBlockAction",
+          4,
+          0
+        ]
+      ],
+      "model_queue": [],
+      "rights": [
+        71,
+        75,
+        105,
+        106,
+        110,
+        111,
+        112,
+        113,
+        114,
+        172,
+        179
+      ]
+    },
+    {
+      "command": "confirm",
+      "action": 172,
+      "screen": "HAND_SELECT",
+      "hp": 46,
+      "powers": {},
+      "selected": [
+        0
+      ],
+      "original_queue": [
+        [
+          "UseCardAction",
+          1,
+          -1
+        ],
+        [
+          "GainBlockAction",
+          4,
+          0
+        ],
+        [
+          "ApplyPowerAction",
+          5,
+          -1
+        ],
+        [
+          "ApplyPowerAction",
+          5,
+          -1
+        ],
+        [
+          "RelicAboveCreatureAction",
+          0,
+          -1
+        ],
+        [
+          "HealAction",
+          5,
+          -1
+        ]
+      ],
+      "model_queue": [
+        240,
+        241,
+        1064
+      ],
+      "rights": [
+        75,
+        105,
+        110,
+        111,
+        112,
+        113,
+        114,
+        172,
+        179
+      ]
+    },
+    {
+      "command": "stop_after",
+      "action": null,
+      "screen": "NONE",
+      "hp": 46,
+      "powers": {
+        "Dexterity": 5,
+        "DexLoss": 5
+      },
+      "selected": [],
+      "original_queue": [],
+      "model_queue": [],
+      "rights": [
+        0,
+        1,
+        4,
+        12,
+        13,
+        75,
+        105,
+        170
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7639 @@
+{
+  "ordinary_seed": 991784430,
+  "route_sha256": "c64de5378e5b693a9cdf5d64dccb0dc00b52d79431634459b1b4ea958fb46d58",
+  "single_process": true,
+  "decision_indices": 838,
+  "physical_frames": 847,
+  "screen_counts": {
+    "EVENT": 18,
+    "GRID": 9,
+    "MAP": 52,
+    "NONE": 532,
+    "HAND_SELECT": 62,
+    "COMBAT_REWARD": 91,
+    "CARD_REWARD": 27,
+    "SHOP_ROOM": 8,
+    "SHOP_SCREEN": 10,
+    "REST": 24,
+    "CHEST": 8,
+    "BOSS_REWARD": 2,
+    "COMPLETE": 3,
+    "GAME_OVER": 1
+  },
+  "total": 4915,
+  "tested_groups": {
+    "event_options": 11,
+    "map_exits": 48,
+    "draw_multiset": 596,
+    "discard_multiset": 596,
+    "exhaust_multiset": 596,
+    "incoming": 596,
+    "all_player_powers": 596,
+    "all_living_monster_powers": 596,
+    "corpse_powers": 596,
+    "playable_card_target_pairs": 532,
+    "rewards": 91,
+    "offered_cards": 27,
+    "shop_prices_and_stock": 10,
+    "purge_price": 10,
+    "rest_actions": 12,
+    "boss_relic_order": 2
+  },
+  "mismatch_count": 220,
+  "first": {
+    "rewards": {
+      "tag": "uninterrupted",
+      "step": 384,
+      "floor": 29,
+      "screen": "COMBAT_REWARD",
+      "page": "COMBAT_REWARD",
+      "field": "rewards",
+      "original": [
+        [
+          "GOLD",
+          13
+        ],
+        [
+          "POTION",
+          "steroidpotion"
+        ],
+        [
+          "CARD",
+          null
+        ]
+      ],
+      "model": [
+        [
+          "GOLD",
+          13
+        ],
+        [
+          "POTION",
+          "flexpotion"
+        ],
+        [
+          "CARD",
+          null
+        ]
+      ]
+    },
+    "all_living_monster_powers": {
+      "tag": "uninterrupted",
+      "step": 419,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "artifact": 3
+        }
+      ],
+      "model": [
+        {
+          "artifact": 3,
+          "minionleader": 1
+        }
+      ]
+    },
+    "corpse_powers": {
+      "tag": "uninterrupted",
+      "step": 455,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "corpse_powers",
+      "original": [
+        {}
+      ],
+      "model": [
+        {
+          "poison": 23,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    "incoming": {
+      "tag": "uninterrupted",
+      "step": 488,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          11,
+          2
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          2
+        ]
+      ],
+      "model": [
+        [
+          11,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ]
+      ]
+    }
+  },
+  "differences": [
+    {
+      "tag": "uninterrupted",
+      "step": 384,
+      "floor": 29,
+      "screen": "COMBAT_REWARD",
+      "page": "COMBAT_REWARD",
+      "field": "rewards",
+      "original": [
+        [
+          "GOLD",
+          13
+        ],
+        [
+          "POTION",
+          "steroidpotion"
+        ],
+        [
+          "CARD",
+          null
+        ]
+      ],
+      "model": [
+        [
+          "GOLD",
+          13
+        ],
+        [
+          "POTION",
+          "flexpotion"
+        ],
+        [
+          "CARD",
+          null
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 385,
+      "floor": 29,
+      "screen": "COMBAT_REWARD",
+      "page": "COMBAT_REWARD",
+      "field": "rewards",
+      "original": [
+        [
+          "POTION",
+          "steroidpotion"
+        ],
+        [
+          "CARD",
+          null
+        ]
+      ],
+      "model": [
+        [
+          "POTION",
+          "flexpotion"
+        ],
+        [
+          "CARD",
+          null
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 419,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "artifact": 3
+        }
+      ],
+      "model": [
+        {
+          "artifact": 3,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 420,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "artifact": 3
+        }
+      ],
+      "model": [
+        {
+          "artifact": 3,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 421,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "artifact": 3
+        }
+      ],
+      "model": [
+        {
+          "artifact": 3,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 422,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "artifact": 3
+        }
+      ],
+      "model": [
+        {
+          "artifact": 3,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 423,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "artifact": 3
+        }
+      ],
+      "model": [
+        {
+          "artifact": 3,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 424,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "artifact": 3
+        }
+      ],
+      "model": [
+        {
+          "artifact": 3,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 425,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "artifact": 3
+        }
+      ],
+      "model": [
+        {
+          "artifact": 3,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 426,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 2
+        },
+        {
+          "artifact": 2
+        },
+        {
+          "minion": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "minion": 1
+        },
+        {
+          "artifact": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 2,
+          "minion": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 427,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 2
+        },
+        {
+          "artifact": 2
+        },
+        {
+          "minion": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "minion": 1
+        },
+        {
+          "artifact": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 2,
+          "minion": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 428,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 18
+        },
+        {
+          "artifact": 2
+        },
+        {
+          "minion": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 18,
+          "minion": 1
+        },
+        {
+          "artifact": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 2,
+          "minion": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 429,
+      "floor": 33,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 18
+        },
+        {
+          "artifact": 2
+        },
+        {
+          "minion": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 18,
+          "minion": 1
+        },
+        {
+          "artifact": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 2,
+          "minion": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 430,
+      "floor": 33,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 18
+        },
+        {
+          "artifact": 2
+        },
+        {
+          "minion": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 18,
+          "minion": 1
+        },
+        {
+          "artifact": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 2,
+          "minion": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 431,
+      "floor": 33,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 18
+        },
+        {
+          "artifact": 2
+        },
+        {
+          "minion": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 18,
+          "minion": 1
+        },
+        {
+          "artifact": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 2,
+          "minion": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 432,
+      "floor": 33,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 18
+        },
+        {
+          "artifact": 2
+        },
+        {
+          "minion": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 18,
+          "minion": 1
+        },
+        {
+          "artifact": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 2,
+          "minion": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 433,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 18
+        },
+        {
+          "artifact": 2
+        },
+        {
+          "minion": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 18,
+          "minion": 1
+        },
+        {
+          "artifact": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 2,
+          "minion": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 434,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 18
+        },
+        {
+          "artifact": 1
+        },
+        {
+          "minion": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 18,
+          "minion": 1
+        },
+        {
+          "artifact": 1,
+          "minionleader": 1
+        },
+        {
+          "poison": 2,
+          "minion": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 435,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 18
+        },
+        {
+          "artifact": 1
+        },
+        {
+          "minion": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 18,
+          "minion": 1
+        },
+        {
+          "artifact": 1,
+          "minionleader": 1
+        },
+        {
+          "poison": 2,
+          "minion": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 436,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 18
+        },
+        {
+          "artifact": 1
+        },
+        {
+          "minion": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 18,
+          "minion": 1
+        },
+        {
+          "artifact": 1,
+          "minionleader": 1
+        },
+        {
+          "poison": 2,
+          "minion": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 437,
+      "floor": 33,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 18
+        },
+        {
+          "artifact": 1
+        },
+        {
+          "minion": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 18,
+          "minion": 1
+        },
+        {
+          "artifact": 1,
+          "minionleader": 1
+        },
+        {
+          "poison": 2,
+          "minion": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 438,
+      "floor": 33,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 18
+        },
+        {
+          "artifact": 1
+        },
+        {
+          "minion": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 18,
+          "minion": 1
+        },
+        {
+          "artifact": 1,
+          "minionleader": 1
+        },
+        {
+          "poison": 2,
+          "minion": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 439,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 18
+        },
+        {
+          "artifact": 1
+        },
+        {
+          "minion": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 18,
+          "minion": 1
+        },
+        {
+          "artifact": 1,
+          "minionleader": 1
+        },
+        {
+          "poison": 2,
+          "minion": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 440,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 19,
+          "stasis": -1
+        },
+        {},
+        {
+          "minion": -1,
+          "poison": 3,
+          "stasis": -1
+        }
+      ],
+      "model": [
+        {
+          "poison": 19,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "minionleader": 1
+        },
+        {
+          "poison": 3,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 441,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 23,
+          "stasis": -1,
+          "weakened": 2
+        },
+        {
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "minion": -1,
+          "poison": 7,
+          "stasis": -1,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 23,
+          "weakened": 2,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "poison": 4,
+          "weakened": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 7,
+          "weakened": 2,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 442,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 23,
+          "stasis": -1,
+          "weakened": 2
+        },
+        {
+          "poison": 12,
+          "weakened": 2
+        },
+        {
+          "minion": -1,
+          "poison": 7,
+          "stasis": -1,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 23,
+          "weakened": 2,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "poison": 12,
+          "weakened": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 7,
+          "weakened": 2,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 443,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 23,
+          "stasis": -1,
+          "weakened": 2
+        },
+        {
+          "poison": 12,
+          "weakened": 2
+        },
+        {
+          "minion": -1,
+          "poison": 7,
+          "stasis": -1,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 23,
+          "weakened": 2,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "poison": 12,
+          "weakened": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 7,
+          "weakened": 2,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 444,
+      "floor": 33,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 23,
+          "stasis": -1,
+          "weakened": 2
+        },
+        {
+          "poison": 12,
+          "weakened": 2
+        },
+        {
+          "minion": -1,
+          "poison": 7,
+          "stasis": -1,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 23,
+          "weakened": 2,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "poison": 12,
+          "weakened": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 7,
+          "weakened": 2,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 445,
+      "floor": 33,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 23,
+          "stasis": -1,
+          "weakened": 2
+        },
+        {
+          "poison": 12,
+          "weakened": 2
+        },
+        {
+          "minion": -1,
+          "poison": 7,
+          "stasis": -1,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 23,
+          "weakened": 2,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "poison": 12,
+          "weakened": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 7,
+          "weakened": 2,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 446,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 23,
+          "stasis": -1,
+          "weakened": 2
+        },
+        {
+          "poison": 12,
+          "weakened": 2
+        },
+        {
+          "minion": -1,
+          "poison": 7,
+          "stasis": -1,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 23,
+          "weakened": 2,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "poison": 12,
+          "weakened": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 7,
+          "weakened": 2,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 447,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 23,
+          "stasis": -1,
+          "weakened": 2
+        },
+        {
+          "poison": 12,
+          "weakened": 3
+        },
+        {
+          "minion": -1,
+          "poison": 7,
+          "stasis": -1,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 23,
+          "weakened": 2,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "poison": 12,
+          "weakened": 3,
+          "minionleader": 1
+        },
+        {
+          "poison": 7,
+          "weakened": 2,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 448,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 24,
+          "stasis": -1,
+          "weakened": 1
+        },
+        {
+          "poison": 13,
+          "strength": 4,
+          "weakened": 2
+        },
+        {
+          "minion": -1,
+          "poison": 8,
+          "stasis": -1,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 24,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "poison": 13,
+          "strength": 4,
+          "weakened": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 8,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 449,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 24,
+          "stasis": -1,
+          "weakened": 1
+        },
+        {
+          "poison": 18,
+          "strength": 4,
+          "weakened": 2
+        },
+        {
+          "minion": -1,
+          "poison": 8,
+          "stasis": -1,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 24,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "poison": 18,
+          "strength": 4,
+          "weakened": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 8,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 450,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 24,
+          "stasis": -1,
+          "weakened": 1
+        },
+        {
+          "poison": 36,
+          "strength": 4,
+          "weakened": 2
+        },
+        {
+          "minion": -1,
+          "poison": 8,
+          "stasis": -1,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 24,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "poison": 36,
+          "strength": 4,
+          "weakened": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 8,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 451,
+      "floor": 33,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 24,
+          "stasis": -1,
+          "weakened": 1
+        },
+        {
+          "poison": 36,
+          "strength": 4,
+          "weakened": 2
+        },
+        {
+          "minion": -1,
+          "poison": 8,
+          "stasis": -1,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 24,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "poison": 36,
+          "strength": 4,
+          "weakened": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 8,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 452,
+      "floor": 33,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 24,
+          "stasis": -1,
+          "weakened": 1
+        },
+        {
+          "poison": 36,
+          "strength": 4,
+          "weakened": 2
+        },
+        {
+          "minion": -1,
+          "poison": 8,
+          "stasis": -1,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 24,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "poison": 36,
+          "strength": 4,
+          "weakened": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 8,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 453,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 24,
+          "stasis": -1,
+          "weakened": 1
+        },
+        {
+          "poison": 36,
+          "strength": 4,
+          "weakened": 2
+        },
+        {
+          "minion": -1,
+          "poison": 8,
+          "stasis": -1,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 24,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "poison": 36,
+          "strength": 4,
+          "weakened": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 8,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 454,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "minion": -1,
+          "poison": 24,
+          "stasis": -1,
+          "weakened": 1
+        },
+        {
+          "poison": 36,
+          "strength": 4,
+          "weakened": 2
+        },
+        {
+          "minion": -1,
+          "poison": 8,
+          "stasis": -1,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 24,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        },
+        {
+          "poison": 36,
+          "strength": 4,
+          "weakened": 2,
+          "minionleader": 1
+        },
+        {
+          "poison": 8,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 455,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "poison": 37,
+          "strength": 4,
+          "weakened": 1
+        },
+        {
+          "minion": -1,
+          "poison": 9,
+          "stasis": -1
+        }
+      ],
+      "model": [
+        {
+          "poison": 37,
+          "strength": 4,
+          "weakened": 1,
+          "minionleader": 1
+        },
+        {
+          "poison": 9,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 455,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "corpse_powers",
+      "original": [
+        {}
+      ],
+      "model": [
+        {
+          "poison": 23,
+          "weakened": 1,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 456,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "poison": 37,
+          "strength": 4,
+          "weakened": 1
+        },
+        {
+          "minion": -1,
+          "poison": 9,
+          "stasis": -1
+        }
+      ],
+      "model": [
+        {
+          "poison": 37,
+          "strength": 4,
+          "weakened": 1,
+          "minionleader": 1
+        },
+        {
+          "poison": 9,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 457,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "poison": 38,
+          "strength": 8
+        },
+        {
+          "minion": -1,
+          "poison": 10,
+          "stasis": -1
+        }
+      ],
+      "model": [
+        {
+          "poison": 38,
+          "strength": 8,
+          "minionleader": 1
+        },
+        {
+          "poison": 10,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 458,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "poison": 44,
+          "strength": 8
+        },
+        {
+          "minion": -1,
+          "poison": 13,
+          "stasis": -1
+        }
+      ],
+      "model": [
+        {
+          "poison": 44,
+          "strength": 8,
+          "minionleader": 1
+        },
+        {
+          "poison": 13,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 459,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "poison": 44,
+          "strength": 8
+        },
+        {
+          "minion": -1,
+          "poison": 13,
+          "stasis": -1
+        }
+      ],
+      "model": [
+        {
+          "poison": 44,
+          "strength": 8,
+          "minionleader": 1
+        },
+        {
+          "poison": 13,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 460,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "poison": 45,
+          "strength": 8
+        },
+        {
+          "minion": -1,
+          "poison": 14,
+          "stasis": -1
+        }
+      ],
+      "model": [
+        {
+          "poison": 45,
+          "strength": 8,
+          "minionleader": 1
+        },
+        {
+          "poison": 14,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 461,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "poison": 45,
+          "strength": 8
+        },
+        {
+          "minion": -1,
+          "poison": 14,
+          "stasis": -1
+        }
+      ],
+      "model": [
+        {
+          "poison": 45,
+          "strength": 8,
+          "minionleader": 1
+        },
+        {
+          "poison": 14,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 462,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "poison": 46,
+          "strength": 12
+        }
+      ],
+      "model": [
+        {
+          "poison": 46,
+          "strength": 12,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 462,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "corpse_powers",
+      "original": [
+        {},
+        {}
+      ],
+      "model": [
+        {},
+        {
+          "poison": 13,
+          "minion": 1,
+          "stasis": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 463,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "poison": 46,
+          "strength": 12
+        }
+      ],
+      "model": [
+        {
+          "poison": 46,
+          "strength": 12,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 464,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "poison": 47,
+          "strength": 12
+        }
+      ],
+      "model": [
+        {
+          "poison": 47,
+          "strength": 12,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 465,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "poison": 47,
+          "strength": 12
+        }
+      ],
+      "model": [
+        {
+          "poison": 47,
+          "strength": 12,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 466,
+      "floor": 33,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "poison": 48,
+          "strength": 12
+        }
+      ],
+      "model": [
+        {
+          "poison": 48,
+          "strength": 12,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 475,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 476,
+      "floor": 35,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 477,
+      "floor": 35,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 478,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 479,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 480,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1,
+          "poison": 5
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "poison": 5,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 481,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1,
+          "poison": 15
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "poison": 15,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 482,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1,
+          "poison": 15
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "poison": 15,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 483,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1,
+          "poison": 15
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "poison": 15,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 484,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1,
+          "poison": 15
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "poison": 15,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 485,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1,
+          "poison": 15
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "poison": 15,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 486,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1,
+          "poison": 15
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "poison": 15,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 487,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1,
+          "poison": 15
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "poison": 15,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 488,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          11,
+          2
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          2
+        ]
+      ],
+      "model": [
+        [
+          11,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 488,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 16,
+          "strength": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 16,
+          "strength": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 489,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "model": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 489,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 16,
+          "strength": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 16,
+          "strength": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 490,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "model": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 490,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 16,
+          "strength": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 16,
+          "strength": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 491,
+      "floor": 35,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "model": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 491,
+      "floor": 35,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 16,
+          "strength": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 16,
+          "strength": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 492,
+      "floor": 35,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "model": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 492,
+      "floor": 35,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 16,
+          "strength": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 16,
+          "strength": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 493,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "model": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 493,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 16,
+          "strength": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 16,
+          "strength": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 494,
+      "floor": 35,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 3
+        },
+        {
+          "lifelink": -1,
+          "poison": 3
+        },
+        {
+          "lifelink": -1,
+          "poison": 17,
+          "strength": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 3,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 3,
+          "regrow": 1
+        },
+        {
+          "poison": 17,
+          "strength": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 508,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5
+        }
+      ],
+      "model": [
+        {
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 509,
+      "floor": 38,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5
+        }
+      ],
+      "model": [
+        {
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 510,
+      "floor": 38,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5
+        }
+      ],
+      "model": [
+        {
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 511,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5
+        }
+      ],
+      "model": [
+        {
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 512,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "weakened": 2,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 513,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 5,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 5,
+          "weakened": 2,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 514,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 5,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 5,
+          "weakened": 2,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 515,
+      "floor": 38,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 5,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 5,
+          "weakened": 2,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 516,
+      "floor": 38,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 5,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 5,
+          "weakened": 2,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 517,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 5,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 5,
+          "weakened": 2,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 518,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 4,
+          "strength": 5,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 4,
+          "strength": 5,
+          "weakened": 1,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 519,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 4,
+          "strength": 5,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 4,
+          "strength": 5,
+          "weakened": 1,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 520,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 4,
+          "strength": 5,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 4,
+          "strength": 5,
+          "weakened": 1,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 521,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 4,
+          "strength": 5,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 4,
+          "strength": 5,
+          "weakened": 1,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 522,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 12,
+          "strength": 5,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 12,
+          "strength": 5,
+          "weakened": 1,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 523,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 12,
+          "strength": 5,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 12,
+          "strength": 5,
+          "weakened": 1,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 524,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 12,
+          "strength": 5,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 12,
+          "strength": 5,
+          "weakened": 1,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 525,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 12,
+          "strength": 5,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 12,
+          "strength": 5,
+          "weakened": 1,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 526,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 12,
+          "strength": 5,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 12,
+          "strength": 5,
+          "weakened": 1,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 527,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 13,
+          "strength": 10
+        }
+      ],
+      "model": [
+        {
+          "poison": 13,
+          "strength": 10,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 528,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 39,
+          "strength": 10
+        }
+      ],
+      "model": [
+        {
+          "poison": 39,
+          "strength": 10,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 529,
+      "floor": 38,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "genericstrengthuppower": 5,
+          "poison": 78,
+          "strength": 10
+        }
+      ],
+      "model": [
+        {
+          "poison": 78,
+          "strength": 10,
+          "genericstrengthup": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 559,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 560,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 561,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1,
+          "poison": 6,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 6,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 562,
+      "floor": 41,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1,
+          "poison": 6,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 6,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 563,
+      "floor": 41,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1,
+          "poison": 6,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 6,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 564,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1,
+          "poison": 6,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 6,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 565,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          15,
+          1
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "model": [
+        [
+          15,
+          1
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 565,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2
+        },
+        {
+          "lifelink": -1,
+          "strength": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 5,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 5,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 566,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "model": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 566,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2
+        },
+        {
+          "lifelink": -1,
+          "strength": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 5,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 5,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 567,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "model": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 567,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2
+        },
+        {
+          "lifelink": -1,
+          "strength": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 5,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 5,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 568,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "model": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 568,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2
+        },
+        {
+          "lifelink": -1,
+          "strength": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 4,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 4,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 569,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "model": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 569,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2
+        },
+        {
+          "lifelink": -1,
+          "strength": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 4,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 4,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 570,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "model": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 570,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 8,
+          "weakened": 2,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 4,
+          "strength": 2,
+          "weakened": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 4,
+          "strength": 2,
+          "weakened": 2,
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 8,
+          "weakened": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 571,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "model": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 571,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 24,
+          "weakened": 2,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 4,
+          "strength": 2,
+          "weakened": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 4,
+          "strength": 2,
+          "weakened": 2,
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 24,
+          "weakened": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 572,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "model": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 572,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 24,
+          "weakened": 2,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 4,
+          "strength": 2,
+          "weakened": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 4,
+          "strength": 2,
+          "weakened": 2,
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 24,
+          "weakened": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 573,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "model": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 573,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 24,
+          "weakened": 2,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 4,
+          "strength": 2,
+          "weakened": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 4,
+          "strength": 2,
+          "weakened": 2,
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 24,
+          "weakened": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 574,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "model": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 574,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 12,
+          "weakened": 2
+        },
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 24,
+          "weakened": 2,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 12,
+          "strength": 2,
+          "weakened": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 4,
+          "strength": 2,
+          "weakened": 2,
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 24,
+          "weakened": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 575,
+      "floor": 41,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 13,
+          "weakened": 1
+        },
+        {
+          "lifelink": -1,
+          "strength": 4,
+          "poison": 5,
+          "weakened": 1
+        },
+        {
+          "lifelink": -1,
+          "poison": 25,
+          "weakened": 1,
+          "corpseexplosion": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 13,
+          "strength": 2,
+          "weakened": 1,
+          "regrow": 1
+        },
+        {
+          "poison": 5,
+          "strength": 4,
+          "weakened": 1,
+          "regrow": 1
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 25,
+          "weakened": 1,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 581,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "thorns": 7
+        },
+        {
+          "thorns": 7
+        },
+        {
+          "explosive": 3
+        },
+        {}
+      ],
+      "model": [
+        {
+          "thorns": 7
+        },
+        {
+          "thorns": 7
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 582,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "thorns": 7
+        },
+        {
+          "thorns": 7
+        },
+        {
+          "explosive": 3
+        },
+        {}
+      ],
+      "model": [
+        {
+          "thorns": 7
+        },
+        {
+          "thorns": 7
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 583,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "thorns": 7
+        },
+        {
+          "thorns": 7
+        },
+        {
+          "explosive": 3
+        },
+        {}
+      ],
+      "model": [
+        {
+          "thorns": 7
+        },
+        {
+          "thorns": 7
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 584,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "thorns": 7
+        },
+        {
+          "thorns": 7
+        },
+        {
+          "explosive": 3
+        },
+        {}
+      ],
+      "model": [
+        {
+          "thorns": 7
+        },
+        {
+          "thorns": 7
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 585,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "thorns": 9
+        },
+        {
+          "thorns": 7
+        },
+        {
+          "explosive": 2
+        },
+        {}
+      ],
+      "model": [
+        {
+          "thorns": 9
+        },
+        {
+          "thorns": 7
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 586,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "thorns": 9
+        },
+        {
+          "thorns": 7
+        },
+        {
+          "explosive": 2
+        },
+        {}
+      ],
+      "model": [
+        {
+          "thorns": 9
+        },
+        {
+          "thorns": 7
+        },
+        {},
+        {}
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 587,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "thorns": 9,
+          "poison": 8,
+          "weakened": 4
+        },
+        {
+          "thorns": 7,
+          "poison": 8,
+          "weakened": 4
+        },
+        {
+          "explosive": 2,
+          "poison": 8,
+          "weakened": 4
+        },
+        {
+          "poison": 8,
+          "weakened": 4
+        }
+      ],
+      "model": [
+        {
+          "poison": 8,
+          "weakened": 4,
+          "thorns": 9
+        },
+        {
+          "poison": 8,
+          "weakened": 4,
+          "thorns": 7
+        },
+        {
+          "poison": 8,
+          "weakened": 4
+        },
+        {
+          "poison": 8,
+          "weakened": 4
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 588,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "thorns": 9,
+          "poison": 32,
+          "weakened": 4
+        },
+        {
+          "thorns": 7,
+          "poison": 8,
+          "weakened": 4
+        },
+        {
+          "explosive": 2,
+          "poison": 8,
+          "weakened": 4
+        },
+        {
+          "poison": 8,
+          "weakened": 4
+        }
+      ],
+      "model": [
+        {
+          "poison": 32,
+          "weakened": 4,
+          "thorns": 9
+        },
+        {
+          "poison": 8,
+          "weakened": 4,
+          "thorns": 7
+        },
+        {
+          "poison": 8,
+          "weakened": 4
+        },
+        {
+          "poison": 8,
+          "weakened": 4
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 589,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "thorns": 11,
+          "poison": 31,
+          "weakened": 3
+        },
+        {
+          "thorns": 9,
+          "poison": 7,
+          "weakened": 3
+        },
+        {
+          "explosive": 1,
+          "poison": 7,
+          "weakened": 3
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        }
+      ],
+      "model": [
+        {
+          "poison": 31,
+          "weakened": 3,
+          "thorns": 11
+        },
+        {
+          "poison": 7,
+          "weakened": 3,
+          "thorns": 9
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 590,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "thorns": 11,
+          "poison": 31,
+          "weakened": 3
+        },
+        {
+          "thorns": 9,
+          "poison": 21,
+          "weakened": 3
+        },
+        {
+          "explosive": 1,
+          "poison": 7,
+          "weakened": 3
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        }
+      ],
+      "model": [
+        {
+          "poison": 31,
+          "weakened": 3,
+          "thorns": 11
+        },
+        {
+          "poison": 21,
+          "weakened": 3,
+          "thorns": 9
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 591,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "thorns": 11,
+          "poison": 31,
+          "weakened": 3
+        },
+        {
+          "thorns": 9,
+          "poison": 21,
+          "weakened": 3
+        },
+        {
+          "explosive": 1,
+          "poison": 7,
+          "weakened": 3
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        }
+      ],
+      "model": [
+        {
+          "poison": 31,
+          "weakened": 3,
+          "thorns": 11
+        },
+        {
+          "poison": 21,
+          "weakened": 3,
+          "thorns": 9
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 592,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "thorns": 11,
+          "poison": 31,
+          "weakened": 3
+        },
+        {
+          "thorns": 9,
+          "poison": 21,
+          "weakened": 3
+        },
+        {
+          "explosive": 1,
+          "poison": 7,
+          "weakened": 3
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        }
+      ],
+      "model": [
+        {
+          "poison": 31,
+          "weakened": 3,
+          "thorns": 11
+        },
+        {
+          "poison": 21,
+          "weakened": 3,
+          "thorns": 9
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 593,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "thorns": 11,
+          "poison": 31,
+          "weakened": 3
+        },
+        {
+          "thorns": 9,
+          "poison": 21,
+          "weakened": 3
+        },
+        {
+          "explosive": 1,
+          "poison": 7,
+          "weakened": 3
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        }
+      ],
+      "model": [
+        {
+          "poison": 31,
+          "weakened": 3,
+          "thorns": 11
+        },
+        {
+          "poison": 21,
+          "weakened": 3,
+          "thorns": 9
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 594,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "thorns": 11,
+          "poison": 31,
+          "weakened": 3
+        },
+        {
+          "thorns": 9,
+          "poison": 21,
+          "weakened": 3
+        },
+        {
+          "explosive": 1,
+          "poison": 7,
+          "weakened": 3
+        },
+        {
+          "poison": 7,
+          "weakened": 4
+        }
+      ],
+      "model": [
+        {
+          "poison": 31,
+          "weakened": 3,
+          "thorns": 11
+        },
+        {
+          "poison": 21,
+          "weakened": 3,
+          "thorns": 9
+        },
+        {
+          "poison": 7,
+          "weakened": 3
+        },
+        {
+          "poison": 7,
+          "weakened": 4
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 595,
+      "floor": 42,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "corpse_powers",
+      "original": [
+        {},
+        {}
+      ],
+      "model": [
+        {
+          "poison": 30,
+          "weakened": 3,
+          "thorns": 11
+        },
+        {
+          "poison": 6,
+          "weakened": 3
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 622,
+      "floor": 44,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "corpse_powers",
+      "original": [
+        {}
+      ],
+      "model": [
+        {
+          "poison": 44,
+          "strength": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 665,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 666,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 667,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        },
+        {
+          "lifelink": -1
+        }
+      ],
+      "model": [
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        },
+        {
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 668,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 669,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 670,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 671,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 672,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 18
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 18,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 673,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 18
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 18,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 674,
+      "floor": 48,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 18
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 18,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 675,
+      "floor": 48,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 18
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 18,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 676,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 18
+        },
+        {
+          "lifelink": -1,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 18,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 677,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 18
+        },
+        {
+          "lifelink": -1,
+          "poison": 2,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 18,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "weakened": 1,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 678,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 18
+        },
+        {
+          "lifelink": -1,
+          "poison": 2,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 18,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "weakened": 1,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 679,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 18
+        },
+        {
+          "lifelink": -1,
+          "poison": 2,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 18,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "weakened": 1,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 680,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 18
+        },
+        {
+          "lifelink": -1,
+          "poison": 2,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 18,
+          "regrow": 1
+        },
+        {
+          "poison": 2,
+          "weakened": 1,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 681,
+      "floor": 48,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "lifelink": -1,
+          "strength": 2,
+          "poison": 3
+        },
+        {
+          "lifelink": -1,
+          "poison": 19,
+          "strength": 2
+        },
+        {
+          "lifelink": -1,
+          "poison": 3
+        }
+      ],
+      "model": [
+        {
+          "poison": 3,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 19,
+          "strength": 2,
+          "regrow": 1
+        },
+        {
+          "poison": 3,
+          "regrow": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 691,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {},
+        {},
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 2
+        }
+      ],
+      "model": [
+        {},
+        {},
+        {
+          "regeneration": 15,
+          "strength": 2,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 692,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {},
+        {},
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 2
+        }
+      ],
+      "model": [
+        {},
+        {},
+        {
+          "regeneration": 15,
+          "strength": 2,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 693,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {},
+        {},
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 4
+        }
+      ],
+      "model": [
+        {},
+        {},
+        {
+          "regeneration": 15,
+          "strength": 4,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 694,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "weakened": 1
+        },
+        {},
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 4
+        }
+      ],
+      "model": [
+        {
+          "weakened": 1
+        },
+        {},
+        {
+          "regeneration": 15,
+          "strength": 4,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 695,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "weakened": 1
+        },
+        {},
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 4,
+          "poison": 5
+        }
+      ],
+      "model": [
+        {
+          "weakened": 1
+        },
+        {},
+        {
+          "poison": 5,
+          "regeneration": 15,
+          "strength": 4,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 696,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "weakened": 1
+        },
+        {},
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 4,
+          "poison": 5
+        }
+      ],
+      "model": [
+        {
+          "weakened": 1
+        },
+        {},
+        {
+          "poison": 5,
+          "regeneration": 15,
+          "strength": 4,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 697,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5
+        },
+        {
+          "ritual": 5
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 4,
+          "poison": 4
+        }
+      ],
+      "model": [
+        {
+          "ritual": 5
+        },
+        {
+          "ritual": 5
+        },
+        {
+          "poison": 4,
+          "regeneration": 15,
+          "strength": 4,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 698,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "ritual": 5,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 4,
+          "poison": 8,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 4,
+          "weakened": 2,
+          "ritual": 5
+        },
+        {
+          "poison": 4,
+          "weakened": 2,
+          "ritual": 5
+        },
+        {
+          "poison": 8,
+          "regeneration": 15,
+          "strength": 4,
+          "weakened": 2,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 699,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "ritual": 5,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 4,
+          "poison": 16,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 4,
+          "weakened": 2,
+          "ritual": 5
+        },
+        {
+          "poison": 4,
+          "weakened": 2,
+          "ritual": 5
+        },
+        {
+          "poison": 16,
+          "regeneration": 15,
+          "strength": 4,
+          "weakened": 2,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 700,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "ritual": 5,
+          "poison": 4,
+          "weakened": 2
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 4,
+          "poison": 48,
+          "weakened": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 4,
+          "weakened": 2,
+          "ritual": 5
+        },
+        {
+          "poison": 4,
+          "weakened": 2,
+          "ritual": 5
+        },
+        {
+          "poison": 48,
+          "regeneration": 15,
+          "strength": 4,
+          "weakened": 2,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 701,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 3,
+          "strength": 5,
+          "weakened": 1
+        },
+        {
+          "ritual": 5,
+          "poison": 3,
+          "strength": 5,
+          "weakened": 1
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 4,
+          "poison": 47,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 3,
+          "strength": 5,
+          "weakened": 1,
+          "ritual": 5
+        },
+        {
+          "poison": 3,
+          "strength": 5,
+          "weakened": 1,
+          "ritual": 5
+        },
+        {
+          "poison": 47,
+          "regeneration": 15,
+          "strength": 4,
+          "weakened": 1,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 702,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 3,
+          "strength": 5,
+          "weakened": 1
+        },
+        {
+          "ritual": 5,
+          "poison": 3,
+          "strength": 5,
+          "weakened": 1
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 6,
+          "poison": 47,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 3,
+          "strength": 5,
+          "weakened": 1,
+          "ritual": 5
+        },
+        {
+          "poison": 3,
+          "strength": 5,
+          "weakened": 1,
+          "ritual": 5
+        },
+        {
+          "poison": 47,
+          "regeneration": 15,
+          "strength": 6,
+          "weakened": 1,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 703,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 3,
+          "strength": 5,
+          "weakened": 1
+        },
+        {
+          "ritual": 5,
+          "poison": 3,
+          "strength": 5,
+          "weakened": 1
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 6,
+          "poison": 47,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 3,
+          "strength": 5,
+          "weakened": 1,
+          "ritual": 5
+        },
+        {
+          "poison": 3,
+          "strength": 5,
+          "weakened": 1,
+          "ritual": 5
+        },
+        {
+          "poison": 47,
+          "regeneration": 15,
+          "strength": 6,
+          "weakened": 1,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 704,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 2,
+          "strength": 10
+        },
+        {
+          "ritual": 5,
+          "poison": 2,
+          "strength": 10
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 6,
+          "poison": 46
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 10,
+          "ritual": 5
+        },
+        {
+          "poison": 2,
+          "strength": 10,
+          "ritual": 5
+        },
+        {
+          "poison": 46,
+          "regeneration": 15,
+          "strength": 6,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 705,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 2,
+          "strength": 10
+        },
+        {
+          "ritual": 5,
+          "poison": 2,
+          "strength": 10
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 6,
+          "poison": 92
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 10,
+          "ritual": 5
+        },
+        {
+          "poison": 2,
+          "strength": 10,
+          "ritual": 5
+        },
+        {
+          "poison": 92,
+          "regeneration": 15,
+          "strength": 6,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 706,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 2,
+          "strength": 10
+        },
+        {
+          "ritual": 5,
+          "poison": 2,
+          "strength": 10
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 6,
+          "poison": 92
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "strength": 10,
+          "ritual": 5
+        },
+        {
+          "poison": 2,
+          "strength": 10,
+          "ritual": 5
+        },
+        {
+          "poison": 92,
+          "regeneration": 15,
+          "strength": 6,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 707,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 14,
+          "strength": 10,
+          "corpseexplosion": 2
+        },
+        {
+          "ritual": 5,
+          "poison": 2,
+          "strength": 10
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 6,
+          "poison": 92
+        }
+      ],
+      "model": [
+        {
+          "corpseexplosion": 2,
+          "poison": 14,
+          "strength": 10,
+          "ritual": 5
+        },
+        {
+          "poison": 2,
+          "strength": 10,
+          "ritual": 5
+        },
+        {
+          "poison": 92,
+          "regeneration": 15,
+          "strength": 6,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 708,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 14,
+          "strength": 10,
+          "corpseexplosion": 2
+        },
+        {
+          "ritual": 5,
+          "poison": 2,
+          "strength": 10
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 6,
+          "poison": 92
+        }
+      ],
+      "model": [
+        {
+          "corpseexplosion": 2,
+          "poison": 14,
+          "strength": 10,
+          "ritual": 5
+        },
+        {
+          "poison": 2,
+          "strength": 10,
+          "ritual": 5
+        },
+        {
+          "poison": 92,
+          "regeneration": 15,
+          "strength": 6,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 709,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 13,
+          "strength": 15,
+          "corpseexplosion": 2
+        },
+        {
+          "ritual": 5,
+          "poison": 1,
+          "strength": 15
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 6,
+          "poison": 91
+        }
+      ],
+      "model": [
+        {
+          "corpseexplosion": 2,
+          "poison": 13,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "poison": 1,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "poison": 91,
+          "regeneration": 15,
+          "strength": 6,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 710,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 13,
+          "strength": 15,
+          "corpseexplosion": 2
+        },
+        {
+          "ritual": 5,
+          "poison": 1,
+          "strength": 15
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 8,
+          "poison": 91
+        }
+      ],
+      "model": [
+        {
+          "corpseexplosion": 2,
+          "poison": 13,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "poison": 1,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "poison": 91,
+          "regeneration": 15,
+          "strength": 8,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 711,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 13,
+          "strength": 15,
+          "corpseexplosion": 2
+        },
+        {
+          "ritual": 5,
+          "poison": 1,
+          "strength": 15
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 8,
+          "poison": 91
+        }
+      ],
+      "model": [
+        {
+          "corpseexplosion": 2,
+          "poison": 13,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "poison": 1,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "poison": 91,
+          "regeneration": 15,
+          "strength": 8,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 712,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 13,
+          "strength": 15,
+          "corpseexplosion": 2
+        },
+        {
+          "ritual": 5,
+          "poison": 1,
+          "strength": 15
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 8,
+          "poison": 91
+        }
+      ],
+      "model": [
+        {
+          "corpseexplosion": 2,
+          "poison": 13,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "poison": 1,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "poison": 91,
+          "regeneration": 15,
+          "strength": 8,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 713,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 13,
+          "strength": 15,
+          "corpseexplosion": 2
+        },
+        {
+          "ritual": 5,
+          "poison": 7,
+          "strength": 15,
+          "corpseexplosion": 1
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 8,
+          "poison": 91
+        }
+      ],
+      "model": [
+        {
+          "corpseexplosion": 2,
+          "poison": 13,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 7,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "poison": 91,
+          "regeneration": 15,
+          "strength": 8,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 714,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 13,
+          "strength": 15,
+          "corpseexplosion": 2
+        },
+        {
+          "ritual": 5,
+          "poison": 7,
+          "strength": 15,
+          "corpseexplosion": 1
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 8,
+          "poison": 91
+        }
+      ],
+      "model": [
+        {
+          "corpseexplosion": 2,
+          "poison": 13,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 7,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "poison": 91,
+          "regeneration": 15,
+          "strength": 8,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 715,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 13,
+          "strength": 15,
+          "corpseexplosion": 2
+        },
+        {
+          "ritual": 5,
+          "poison": 7,
+          "strength": 15,
+          "corpseexplosion": 1
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 8,
+          "poison": 91
+        }
+      ],
+      "model": [
+        {
+          "corpseexplosion": 2,
+          "poison": 13,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 7,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "poison": 91,
+          "regeneration": 15,
+          "strength": 8,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 716,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "ritual": 5,
+          "poison": 18,
+          "strength": 15,
+          "corpseexplosion": 2
+        },
+        {
+          "ritual": 5,
+          "poison": 7,
+          "strength": 15,
+          "corpseexplosion": 1
+        },
+        {
+          "regenerate": 15,
+          "curiosity": 2,
+          "unawakened": -1,
+          "strength": 8,
+          "poison": 91
+        }
+      ],
+      "model": [
+        {
+          "corpseexplosion": 2,
+          "poison": 18,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 7,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "poison": 91,
+          "regeneration": 15,
+          "strength": 8,
+          "curiosity": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 717,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "regenerate": 15,
+          "strength": 8,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "regeneration": 15,
+          "strength": 8,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 717,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "corpse_powers",
+      "original": [
+        {},
+        {}
+      ],
+      "model": [
+        {
+          "corpseexplosion": 2,
+          "poison": 17,
+          "strength": 15,
+          "ritual": 5
+        },
+        {
+          "corpseexplosion": 1,
+          "poison": 6,
+          "strength": 15,
+          "ritual": 5
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 718,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "regenerate": 15,
+          "strength": 8,
+          "poison": 2
+        }
+      ],
+      "model": [
+        {
+          "poison": 2,
+          "regeneration": 15,
+          "strength": 8,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 719,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "regenerate": 15,
+          "strength": 8,
+          "poison": 20
+        }
+      ],
+      "model": [
+        {
+          "poison": 20,
+          "regeneration": 15,
+          "strength": 8,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 720,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "regenerate": 15,
+          "strength": 8,
+          "poison": 180
+        }
+      ],
+      "model": [
+        {
+          "poison": 180,
+          "regeneration": 15,
+          "strength": 8,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 721,
+      "floor": 50,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "regenerate": 15,
+          "strength": 8,
+          "poison": 180
+        }
+      ],
+      "model": [
+        {
+          "poison": 180,
+          "regeneration": 15,
+          "strength": 8,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 722,
+      "floor": 50,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "regenerate": 15,
+          "strength": 8,
+          "poison": 180
+        }
+      ],
+      "model": [
+        {
+          "poison": 180,
+          "regeneration": 15,
+          "strength": 8,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 723,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "regenerate": 15,
+          "strength": 8,
+          "poison": 180
+        }
+      ],
+      "model": [
+        {
+          "poison": 180,
+          "regeneration": 15,
+          "strength": 8,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 724,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "regenerate": 15,
+          "strength": 8,
+          "poison": 180
+        }
+      ],
+      "model": [
+        {
+          "poison": 180,
+          "regeneration": 15,
+          "strength": 8,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 725,
+      "floor": 50,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "regenerate": 15,
+          "strength": 8,
+          "poison": 180
+        }
+      ],
+      "model": [
+        {
+          "poison": 180,
+          "regeneration": 15,
+          "strength": 8,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 726,
+      "floor": 50,
+      "screen": "HAND_SELECT",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "regenerate": 15,
+          "strength": 8,
+          "poison": 180
+        }
+      ],
+      "model": [
+        {
+          "poison": 180,
+          "regeneration": 15,
+          "strength": 8,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 727,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "regenerate": 15,
+          "strength": 8,
+          "poison": 180
+        }
+      ],
+      "model": [
+        {
+          "poison": 180,
+          "regeneration": 15,
+          "strength": 8,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 728,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "regenerate": 15,
+          "strength": 8,
+          "poison": 180
+        }
+      ],
+      "model": [
+        {
+          "poison": 180,
+          "regeneration": 15,
+          "strength": 8,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 729,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "regenerate": 15,
+          "strength": 8,
+          "poison": 180,
+          "weakened": 1
+        }
+      ],
+      "model": [
+        {
+          "poison": 180,
+          "regeneration": 15,
+          "strength": 8,
+          "weakened": 1,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 730,
+      "floor": 50,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "regenerate": 15,
+          "strength": 8,
+          "poison": 181
+        }
+      ],
+      "model": [
+        {
+          "poison": 181,
+          "regeneration": 15,
+          "strength": 8,
+          "minionleader": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 774,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 775,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 776,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 777,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 778,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 779,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 780,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 781,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 782,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 783,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 784,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 785,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 2
+        },
+        {
+          "artifact": 2
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 786,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 2
+        },
+        {
+          "artifact": 1
+        }
+      ],
+      "model": [
+        {
+          "artifact": 2
+        },
+        {
+          "artifact": 1
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 787,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 1
+        },
+        {}
+      ],
+      "model": [
+        {
+          "artifact": 1
+        },
+        {}
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 788,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 1
+        },
+        {}
+      ],
+      "model": [
+        {
+          "artifact": 1
+        },
+        {}
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 789,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 1
+        },
+        {
+          "poison": 12,
+          "corpseexplosion": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 1
+        },
+        {
+          "corpseexplosion": 2,
+          "poison": 12
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 790,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 1
+        },
+        {
+          "poison": 108,
+          "corpseexplosion": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 1
+        },
+        {
+          "corpseexplosion": 2,
+          "poison": 108
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 791,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 1
+        },
+        {
+          "poison": 108,
+          "corpseexplosion": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 1
+        },
+        {
+          "corpseexplosion": 2,
+          "poison": 108
+        }
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 792,
+      "floor": 55,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "all_living_monster_powers",
+      "original": [
+        {
+          "backattack": -1,
+          "artifact": 1
+        },
+        {
+          "poison": 216,
+          "corpseexplosion": 2
+        }
+      ],
+      "model": [
+        {
+          "artifact": 1
+        },
+        {
+          "corpseexplosion": 2,
+          "poison": 216
+        }
+      ]
+    }
+  ],
+  "pending_original_hud": [
+    {
+      "tag": "uninterrupted",
+      "step": 5,
+      "floor": 1,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": [
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 335,
+      "floor": 27,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": [
+        [
+          13,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 336,
+      "floor": 27,
+      "screen": "CARD_REWARD",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": [
+        [
+          13,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "tag": "uninterrupted",
+      "step": 337,
+      "floor": 27,
+      "screen": "NONE",
+      "page": "DELEGATED",
+      "field": "incoming",
+      "original": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": [
+        [
+          13,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    }
+  ],
+  "decode_errors": []
+}

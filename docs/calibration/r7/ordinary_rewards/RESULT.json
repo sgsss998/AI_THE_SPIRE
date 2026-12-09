@@ -1,0 +1,696 @@
+{
+  "original_binary": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "original_rules": {
+    "relics.OldCoin": [
+      "12: SIPUSH 300",
+      "15: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.gainGold(I)V"
+    ],
+    "characters.AbstractPlayer": [
+      "1: LDC_W Ectoplasm",
+      "11: LDC_W Ectoplasm",
+      "20: RETURN",
+      "91: RETURN"
+    ],
+    "potions.SmokeBomb": [
+      "20: PUTFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.smoked:Z",
+      "65: PUTFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.isEscaping:Z"
+    ],
+    "screens.CombatRewardScreen": [
+      "27: PUTFIELD com.megacrit.cardcrawl.screens.CombatRewardScreen.smoke:Z",
+      "91: GETFIELD com.megacrit.cardcrawl.screens.CombatRewardScreen.smoke:Z",
+      "98: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.CombatRewardScreen.setupItemReward()V",
+      "163: INVOKEVIRTUAL com.megacrit.cardcrawl.ui.buttons.ProceedButton.show()V"
+    ]
+  },
+  "cases": [
+    {
+      "seed": 4000025,
+      "prior_page": "REWARD_UNVERIFIED",
+      "actions_before": 57,
+      "branches": [
+        [
+          {
+            "operation": "proceed",
+            "public_action": 171,
+            "after_page": "DELEGATED",
+            "gold": 23.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 15.0
+          }
+        ]
+      ]
+    },
+    {
+      "seed": 6052978645707300996,
+      "prior_page": "REWARD_UNVERIFIED",
+      "actions_before": 285,
+      "branches": [
+        [
+          {
+            "operation": "proceed",
+            "public_action": 171,
+            "after_page": "BOSS_CHEST_ROOM",
+            "gold": 19.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 23.0
+          }
+        ],
+        [
+          {
+            "operation": "gold",
+            "public_action": 110,
+            "after_page": "COMBAT_REWARD",
+            "gold": 19.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 23.0
+          },
+          {
+            "operation": "back",
+            "public_action": 177,
+            "after_page": "COMBAT_REWARD",
+            "gold": 19.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 23.0
+          },
+          {
+            "operation": "proceed",
+            "public_action": 171,
+            "after_page": "BOSS_CHEST_ROOM",
+            "gold": 19.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 23.0
+          }
+        ],
+        [
+          {
+            "operation": "card0",
+            "public_action": 110,
+            "after_page": "COMBAT_REWARD",
+            "gold": 19.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 24.0
+          },
+          {
+            "operation": "gold",
+            "public_action": 110,
+            "after_page": "COMBAT_REWARD",
+            "gold": 19.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 24.0
+          },
+          {
+            "operation": "proceed",
+            "public_action": 171,
+            "after_page": "BOSS_CHEST_ROOM",
+            "gold": 19.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 24.0
+          }
+        ],
+        [
+          {
+            "operation": "gold",
+            "public_action": 110,
+            "after_page": "COMBAT_REWARD",
+            "gold": 19.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 23.0
+          },
+          {
+            "operation": "card1",
+            "public_action": 111,
+            "after_page": "COMBAT_REWARD",
+            "gold": 19.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 24.0
+          },
+          {
+            "operation": "proceed",
+            "public_action": 171,
+            "after_page": "BOSS_CHEST_ROOM",
+            "gold": 19.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 24.0
+          }
+        ],
+        [
+          {
+            "operation": "card2",
+            "public_action": 112,
+            "after_page": "COMBAT_REWARD",
+            "gold": 19.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 24.0
+          },
+          {
+            "operation": "proceed",
+            "public_action": 171,
+            "after_page": "BOSS_CHEST_ROOM",
+            "gold": 19.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 24.0
+          }
+        ]
+      ]
+    },
+    {
+      "seed": 4702356537067780413,
+      "prior_page": "REWARD_UNVERIFIED",
+      "actions_before": 138,
+      "branches": [
+        [
+          {
+            "operation": "proceed",
+            "public_action": 171,
+            "after_page": "DELEGATED",
+            "gold": 23.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 17.0
+          }
+        ],
+        [
+          {
+            "operation": "relic",
+            "public_action": 111,
+            "after_page": "COMBAT_REWARD",
+            "gold": 323.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 17.0
+          },
+          {
+            "operation": "gold",
+            "public_action": 110,
+            "after_page": "COMBAT_REWARD",
+            "gold": 353.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 17.0
+          },
+          {
+            "operation": "green",
+            "public_action": 110,
+            "after_page": "COMBAT_REWARD",
+            "gold": 353.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 1.0,
+            "deck": 17.0
+          },
+          {
+            "operation": "potion",
+            "public_action": 110,
+            "after_page": "COMBAT_REWARD",
+            "gold": 353.0,
+            "belt": [
+              40.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 1.0,
+            "deck": 17.0
+          },
+          {
+            "operation": "card0",
+            "public_action": 110,
+            "after_page": "COMBAT_REWARD",
+            "gold": 353.0,
+            "belt": [
+              40.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 1.0,
+            "deck": 18.0
+          },
+          {
+            "operation": "proceed",
+            "public_action": 171,
+            "after_page": "DELEGATED",
+            "gold": 353.0,
+            "belt": [
+              40.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 1.0,
+            "deck": 18.0
+          }
+        ],
+        [
+          {
+            "operation": "green",
+            "public_action": 112,
+            "after_page": "COMBAT_REWARD",
+            "gold": 23.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 1.0,
+            "deck": 17.0
+          },
+          {
+            "operation": "potion",
+            "public_action": 112,
+            "after_page": "COMBAT_REWARD",
+            "gold": 23.0,
+            "belt": [
+              40.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 1.0,
+            "deck": 17.0
+          },
+          {
+            "operation": "gold",
+            "public_action": 110,
+            "after_page": "COMBAT_REWARD",
+            "gold": 53.0,
+            "belt": [
+              40.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 1.0,
+            "deck": 17.0
+          },
+          {
+            "operation": "relic",
+            "public_action": 110,
+            "after_page": "COMBAT_REWARD",
+            "gold": 353.0,
+            "belt": [
+              40.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 1.0,
+            "deck": 17.0
+          },
+          {
+            "operation": "card1",
+            "public_action": 111,
+            "after_page": "COMBAT_REWARD",
+            "gold": 353.0,
+            "belt": [
+              40.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 1.0,
+            "deck": 18.0
+          },
+          {
+            "operation": "proceed",
+            "public_action": 171,
+            "after_page": "DELEGATED",
+            "gold": 353.0,
+            "belt": [
+              40.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 1.0,
+            "deck": 18.0
+          }
+        ],
+        [
+          {
+            "operation": "potion",
+            "public_action": 113,
+            "after_page": "COMBAT_REWARD",
+            "gold": 23.0,
+            "belt": [
+              40.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 17.0
+          },
+          {
+            "operation": "relic",
+            "public_action": 111,
+            "after_page": "COMBAT_REWARD",
+            "gold": 323.0,
+            "belt": [
+              40.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 17.0
+          },
+          {
+            "operation": "green",
+            "public_action": 111,
+            "after_page": "COMBAT_REWARD",
+            "gold": 323.0,
+            "belt": [
+              40.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 1.0,
+            "deck": 17.0
+          },
+          {
+            "operation": "card2",
+            "public_action": 112,
+            "after_page": "COMBAT_REWARD",
+            "gold": 323.0,
+            "belt": [
+              40.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 1.0,
+            "deck": 18.0
+          },
+          {
+            "operation": "proceed",
+            "public_action": 171,
+            "after_page": "DELEGATED",
+            "gold": 323.0,
+            "belt": [
+              40.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 1.0,
+            "deck": 18.0
+          }
+        ],
+        [
+          {
+            "operation": "back",
+            "public_action": 177,
+            "after_page": "COMBAT_REWARD",
+            "gold": 23.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 17.0
+          },
+          {
+            "operation": "proceed",
+            "public_action": 171,
+            "after_page": "DELEGATED",
+            "gold": 23.0,
+            "belt": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "key": 0.0,
+            "deck": 17.0
+          }
+        ]
+      ]
+    }
+  ],
+  "continued": {
+    "seed": 4000025,
+    "engine_floor": 11,
+    "reason": "loss",
+    "page": "DELEGATED",
+    "actions": [
+      110,
+      111,
+      110,
+      113,
+      0,
+      1,
+      111,
+      172,
+      20,
+      0,
+      170,
+      13,
+      22,
+      21,
+      170,
+      22,
+      13,
+      12,
+      170,
+      22,
+      22,
+      2,
+      20,
+      111,
+      111,
+      110,
+      171,
+      110,
+      110,
+      118,
+      110,
+      111,
+      111,
+      111,
+      176,
+      71,
+      110,
+      110,
+      178,
+      171,
+      110,
+      15,
+      5,
+      70,
+      111,
+      114,
+      111,
+      114,
+      111,
+      113,
+      172,
+      24,
+      2,
+      0,
+      170,
+      23,
+      21,
+      171,
+      111,
+      111,
+      110,
+      110,
+      3,
+      111,
+      114,
+      110,
+      172,
+      2,
+      12,
+      11,
+      170,
+      4,
+      10,
+      10,
+      11,
+      170,
+      13,
+      12,
+      2,
+      170,
+      4,
+      110,
+      172,
+      12,
+      110,
+      171,
+      110,
+      111,
+      115,
+      173,
+      111,
+      172,
+      171,
+      111,
+      111,
+      110,
+      111,
+      112,
+      110,
+      171,
+      110,
+      111,
+      112,
+      172,
+      171,
+      110,
+      12,
+      15,
+      0,
+      11,
+      170,
+      3,
+      2,
+      110,
+      172,
+      11,
+      0,
+      170,
+      14,
+      0,
+      11,
+      170
+    ],
+    "cause": []
+  }
+}

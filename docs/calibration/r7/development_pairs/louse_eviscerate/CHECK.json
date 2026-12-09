@@ -1,0 +1,322 @@
+{
+  "edition": "248b8e39fc733b937b218366ff0e12e9ecc1c2ff5f3f0d18a8bb8ab23adfc7ce",
+  "negative": 13,
+  "old_kernel_block": 11,
+  "original_12": [
+    {
+      "actors": [
+        {
+          "id": "FuzzyLouseNormal",
+          "hp": 12,
+          "block": 0,
+          "powers": [
+            [
+              "Curl Up",
+              11
+            ]
+          ],
+          "gone": false
+        },
+        {
+          "id": "FuzzyLouseNormal",
+          "hp": 12,
+          "block": 0,
+          "powers": [
+            [
+              "Curl Up",
+              11
+            ]
+          ],
+          "gone": false
+        }
+      ],
+      "hand": [
+        "Defend_G",
+        "Defend_G",
+        "Strike_G",
+        "Defend_G",
+        "Strike_G",
+        "Strike_G",
+        "Eviscerate"
+      ],
+      "turn": 1,
+      "energy": 3,
+      "hp": 52,
+      "gold": 116,
+      "command": "play 7 1"
+    },
+    {
+      "actors": [
+        {
+          "id": "FuzzyLouseNormal",
+          "hp": 12,
+          "block": 0,
+          "powers": [
+            [
+              "Curl Up",
+              11
+            ]
+          ],
+          "gone": false
+        },
+        {
+          "id": "FuzzyLouseNormal",
+          "hp": 0,
+          "block": 0,
+          "powers": [
+            [
+              "Curl Up",
+              11
+            ]
+          ],
+          "gone": true
+        }
+      ],
+      "hand": [
+        "Defend_G",
+        "Defend_G",
+        "Strike_G",
+        "Defend_G",
+        "Strike_G",
+        "Strike_G"
+      ],
+      "turn": 1,
+      "energy": 0,
+      "hp": 52,
+      "gold": 116,
+      "command": "end"
+    },
+    {
+      "actors": [
+        {
+          "id": "FuzzyLouseNormal",
+          "hp": 12,
+          "block": 0,
+          "powers": [
+            [
+              "Curl Up",
+              11
+            ]
+          ],
+          "gone": false
+        },
+        {
+          "id": "FuzzyLouseNormal",
+          "hp": 0,
+          "block": 0,
+          "powers": [],
+          "gone": true
+        }
+      ],
+      "hand": [
+        "Neutralize",
+        "Strike_G",
+        "Survivor",
+        "Strike_G",
+        "Defend_G"
+      ],
+      "turn": 2,
+      "energy": 3,
+      "hp": 46,
+      "gold": 116
+    }
+  ],
+  "original_nonlethal": {
+    "id": "FuzzyLouseNormal",
+    "hp": 3,
+    "block": 11,
+    "powers": [],
+    "gone": false
+  },
+  "nonlethal_blocks": 11,
+  "frames": [
+    {
+      "command": 26,
+      "hp": 0,
+      "block": 0,
+      "public_curl": 0,
+      "physical_curl": 0,
+      "public_actions": [
+        70,
+        105,
+        170
+      ],
+      "gaps": []
+    },
+    {
+      "command": 170,
+      "hp": 0,
+      "block": 0,
+      "public_curl": 0,
+      "physical_curl": 0,
+      "public_actions": [
+        2,
+        4,
+        10,
+        11,
+        13,
+        70,
+        105,
+        170
+      ],
+      "gaps": []
+    },
+    {
+      "command": 13,
+      "hp": 0,
+      "block": 0,
+      "public_curl": 0,
+      "physical_curl": 0,
+      "public_actions": [
+        2,
+        3,
+        10,
+        11,
+        70,
+        105,
+        170
+      ],
+      "gaps": []
+    },
+    {
+      "command": 2,
+      "hp": 0,
+      "block": 0,
+      "public_curl": 0,
+      "physical_curl": 0,
+      "public_actions": [
+        70,
+        105,
+        110,
+        111,
+        112
+      ],
+      "gaps": []
+    },
+    {
+      "command": 111,
+      "hp": 0,
+      "block": 0,
+      "public_curl": 0,
+      "physical_curl": 0,
+      "public_actions": [
+        70,
+        105,
+        110,
+        111,
+        172,
+        179
+      ],
+      "gaps": []
+    },
+    {
+      "command": 70,
+      "hp": 0,
+      "block": 0,
+      "public_curl": 0,
+      "physical_curl": 0,
+      "public_actions": [
+        110,
+        111,
+        172,
+        179
+      ],
+      "gaps": []
+    },
+    {
+      "command": 172,
+      "hp": 0,
+      "block": 0,
+      "public_curl": 0,
+      "physical_curl": 0,
+      "public_actions": [
+        110,
+        111,
+        112,
+        177
+      ],
+      "gaps": []
+    }
+  ],
+  "branches": [
+    {
+      "a": 110,
+      "added": [
+        [
+          368,
+          14,
+          0,
+          3,
+          0
+        ]
+      ],
+      "successors": [
+        1,
+        2,
+        10,
+        170
+      ],
+      "gaps": []
+    },
+    {
+      "a": 111,
+      "added": [
+        [
+          234,
+          14,
+          0,
+          1,
+          0
+        ]
+      ],
+      "successors": [
+        1,
+        2,
+        10,
+        170
+      ],
+      "gaps": []
+    },
+    {
+      "a": 112,
+      "added": [
+        [
+          18,
+          14,
+          0,
+          2,
+          0
+        ]
+      ],
+      "successors": [
+        1,
+        2,
+        10,
+        170
+      ],
+      "gaps": []
+    },
+    {
+      "a": 177,
+      "added": [],
+      "successors": [
+        1,
+        10,
+        170
+      ],
+      "gaps": []
+    }
+  ],
+  "natural": {
+    "index": 6830,
+    "seed": 2379595511313844025,
+    "old_boundary": 98,
+    "unchanged_prefix": true,
+    "reason": "loss",
+    "floor": 6,
+    "decisions": 202,
+    "trace": "761ac4c18b5562074d443485ccd54005b4b50c95a2d005adc5a57d83dbe18143",
+    "cause": [],
+    "partial": 0
+  }
+}

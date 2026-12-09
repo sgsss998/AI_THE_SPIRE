@@ -1,0 +1,302 @@
+{
+  "signature": "795dee0bcfc4fd64cdbe7ce351f6fac73ca08246deb791c6e7d1fb0591cfefe9",
+  "branches": {
+    "immediate": {
+      "original": "5c5339a7d2af925121541471ee4e663374186998c7d6ac01de057de868cb43bb",
+      "trace": {
+        "93": {
+          "cast_uuid": "91843b53-22d0-4a75-bcde-dfcaf3d9c447",
+          "actor": "FuzzyLouseNormal",
+          "slot": 1,
+          "flips": [
+            [
+              63,
+              "flight"
+            ],
+            [
+              81,
+              "landed"
+            ],
+            [
+              110,
+              "faded"
+            ]
+          ],
+          "frames": [
+            63,
+            97
+          ]
+        },
+        "114": {
+          "cast_uuid": "97e2111d-1c70-459a-8196-9f3696d7367c",
+          "actor": "GremlinThief",
+          "slot": 2,
+          "flips": [
+            [
+              227,
+              "flight"
+            ],
+            [
+              245,
+              "landed"
+            ],
+            [
+              274,
+              "faded"
+            ]
+          ],
+          "frames": [
+            227,
+            261
+          ]
+        }
+      },
+      "waits": [],
+      "rejected": [
+        "93-wrong strike",
+        "93-unexpected power",
+        "114-wrong strike",
+        "114-unexpected power"
+      ],
+      "elapsed_states": 499,
+      "terminal": [
+        0.0,
+        66.0,
+        66.0,
+        7.0,
+        1.0
+      ]
+    },
+    "hold": {
+      "original": "b5879c92625a79b2ca77eb2393e0225a33b0faac48b12e639ed9f9aef010af90",
+      "trace": {
+        "93": {
+          "cast_uuid": "73d684af-40fe-4745-9a3d-56bcff46e324",
+          "actor": "FuzzyLouseNormal",
+          "slot": 1,
+          "flips": [
+            [
+              68,
+              "flight"
+            ],
+            [
+              85,
+              "landed"
+            ],
+            [
+              114,
+              "faded"
+            ]
+          ],
+          "frames": [
+            68,
+            199
+          ]
+        },
+        "114": {
+          "cast_uuid": "e0920413-57ad-46e1-9db9-cfdc01dea344",
+          "actor": "GremlinThief",
+          "slot": 2,
+          "flips": [
+            [
+              365,
+              "flight"
+            ],
+            [
+              383,
+              "landed"
+            ],
+            [
+              412,
+              "faded"
+            ]
+          ],
+          "frames": [
+            365,
+            496
+          ]
+        }
+      },
+      "waits": [
+        {
+          "index": 0,
+          "action": 223,
+          "source": "2a65c7a7cc4669a7f7d173c9ecfdc1a899413f7e007bc55103a7ae3e5c5fe3a3",
+          "after": "7b4dfeeae95748916a51d9e233033acef62be0a549fe57f73bde127c9bf50d5d",
+          "operation": "wait_discard_landing",
+          "pending": [
+            1
+          ],
+          "remaining": [],
+          "selected": -1
+        },
+        {
+          "index": 1,
+          "action": 223,
+          "operation": "wait_struck_creature_death_timer",
+          "slot": 1,
+          "monster": 38,
+          "maximum": 11,
+          "status": 18,
+          "stacks": 3,
+          "source": "7b4dfeeae95748916a51d9e233033acef62be0a549fe57f73bde127c9bf50d5d",
+          "after": "887625994b61d6dd5155a75e3642893294660b8b55f746cf1f8bb9be88984f64"
+        },
+        {
+          "index": 2,
+          "action": 223,
+          "source": "4fe40127fbd6824e39d0346bd854cd22fc7d9f8ba445fb91df16c7b272cde8bf",
+          "after": "722b6b3f785600ad5d38ab904f75836c7b6db94ba81200d9214306d3de3e0064",
+          "operation": "wait_discard_landing",
+          "pending": [
+            5
+          ],
+          "remaining": [],
+          "selected": -1
+        },
+        {
+          "index": 3,
+          "action": 223,
+          "operation": "wait_struck_creature_death_timer",
+          "slot": 2,
+          "monster": 48,
+          "maximum": 11,
+          "status": 23,
+          "stacks": 2,
+          "source": "722b6b3f785600ad5d38ab904f75836c7b6db94ba81200d9214306d3de3e0064",
+          "after": "ce9db82eb636d6c62381bbc7c8ac5779d23ca788a860fa8f3da6634ce147a62e"
+        }
+      ],
+      "rejected": [
+        "93-wrong strike",
+        "93-unexpected power",
+        "114-wrong strike",
+        "114-unexpected power"
+      ],
+      "elapsed_states": 782,
+      "terminal": [
+        0.0,
+        66.0,
+        66.0,
+        7.0,
+        1.0
+      ]
+    },
+    "split": {
+      "original": "b2267bbd565dabf6a0483162c4c74d0d939154356cd4d0d32bc2b5d236545910",
+      "trace": {
+        "93": {
+          "cast_uuid": "77d2a23c-fbff-438e-b442-6b7fcefce51a",
+          "actor": "FuzzyLouseNormal",
+          "slot": 1,
+          "flips": [
+            [
+              31,
+              "flight"
+            ],
+            [
+              49,
+              "landed"
+            ],
+            [
+              78,
+              "faded"
+            ]
+          ],
+          "frames": [
+            31,
+            176
+          ]
+        },
+        "114": {
+          "cast_uuid": "fa8cd7be-d006-406f-b108-32995c91b286",
+          "actor": "GremlinThief",
+          "slot": 2,
+          "flips": [
+            [
+              306,
+              "flight"
+            ],
+            [
+              324,
+              "landed"
+            ],
+            [
+              353,
+              "faded"
+            ]
+          ],
+          "frames": [
+            306,
+            452
+          ]
+        }
+      },
+      "waits": [
+        {
+          "index": 0,
+          "action": 223,
+          "source": "2a65c7a7cc4669a7f7d173c9ecfdc1a899413f7e007bc55103a7ae3e5c5fe3a3",
+          "after": "7b4dfeeae95748916a51d9e233033acef62be0a549fe57f73bde127c9bf50d5d",
+          "operation": "wait_discard_landing",
+          "pending": [
+            1
+          ],
+          "remaining": [],
+          "selected": -1
+        },
+        {
+          "index": 1,
+          "action": 223,
+          "operation": "wait_struck_creature_death_timer",
+          "slot": 1,
+          "monster": 38,
+          "maximum": 11,
+          "status": 18,
+          "stacks": 3,
+          "source": "7b4dfeeae95748916a51d9e233033acef62be0a549fe57f73bde127c9bf50d5d",
+          "after": "887625994b61d6dd5155a75e3642893294660b8b55f746cf1f8bb9be88984f64"
+        },
+        {
+          "index": 2,
+          "action": 223,
+          "source": "4fe40127fbd6824e39d0346bd854cd22fc7d9f8ba445fb91df16c7b272cde8bf",
+          "after": "722b6b3f785600ad5d38ab904f75836c7b6db94ba81200d9214306d3de3e0064",
+          "operation": "wait_discard_landing",
+          "pending": [
+            5
+          ],
+          "remaining": [],
+          "selected": -1
+        },
+        {
+          "index": 3,
+          "action": 223,
+          "operation": "wait_struck_creature_death_timer",
+          "slot": 2,
+          "monster": 48,
+          "maximum": 11,
+          "status": 23,
+          "stacks": 2,
+          "source": "722b6b3f785600ad5d38ab904f75836c7b6db94ba81200d9214306d3de3e0064",
+          "after": "ce9db82eb636d6c62381bbc7c8ac5779d23ca788a860fa8f3da6634ce147a62e"
+        }
+      ],
+      "rejected": [
+        "93-wrong strike",
+        "93-unexpected power",
+        "114-wrong strike",
+        "114-unexpected power"
+      ],
+      "elapsed_states": 750,
+      "terminal": [
+        0.0,
+        66.0,
+        66.0,
+        7.0,
+        1.0
+      ]
+    }
+  },
+  "original_inputs": 132
+}

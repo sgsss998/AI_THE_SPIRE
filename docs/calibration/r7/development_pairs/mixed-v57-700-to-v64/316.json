@@ -1,0 +1,81 @@
+{
+  "index": 316,
+  "before": {
+    "seed": 6179986520354738407,
+    "strategy": "supplies",
+    "reason": "step_error",
+    "floor": 11,
+    "page": "COMBAT_REWARD",
+    "actions": 89,
+    "first_partial": {
+      "step": 89,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/EVENT/BATTLE/DELEGATED",
+        "engine_steps": 75,
+        "hp": 58,
+        "max_hp": 66,
+        "gold": 43,
+        "floor": 11,
+        "act": 1,
+        "event": null,
+        "legal": [
+          0,
+          3,
+          21,
+          22,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "cf79c77d24be2aff4b877dbf19ebc3c205eaaaeb261c64ce86a2e3d397f80157"
+      },
+      "after": {
+        "page": "COMBAT_REWARD",
+        "scene": "act1/EVENT/REWARDS/COMBAT_REWARD",
+        "engine_steps": 76,
+        "hp": 58,
+        "max_hp": 66,
+        "gold": 43,
+        "floor": 11,
+        "act": 1,
+        "event": null,
+        "legal": [
+          110,
+          111,
+          112,
+          171
+        ],
+        "gaps": [
+          "native_reward_legal_oracle_partial"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "7e5f6329eea138defed5ab9ee3ac00402f87e96c625ceba8d251ce52aba23426"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "e8bd13c00dc7317d9cd560ca31f0325be9c4234258153faec95f2b498e490676",
+    "repeat": true,
+    "cause": [
+      "native_reward_legal_oracle_partial",
+      "Unsupported: Wrong mushroom fight item or resulting inventory"
+    ]
+  },
+  "after": {
+    "seed": 6179986520354738407,
+    "strategy": "supplies",
+    "reason": "loss",
+    "floor": 23,
+    "page": "DELEGATED",
+    "actions": 290,
+    "first_partial": null,
+    "first_semantic": null,
+    "flagged": false,
+    "trace": "d5cdbccc58ff4fb0365af909233c86c1b02a0f65b326a391919a8203849801f6",
+    "repeat": true,
+    "cause": []
+  }
+}

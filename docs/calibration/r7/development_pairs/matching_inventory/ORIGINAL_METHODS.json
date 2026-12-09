@@ -1,0 +1,128 @@
+{
+  "jar_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "methods": [
+    {
+      "original_class": "events.shrines.GremlinMatchGame",
+      "method": "initializeCards()Ljava/util/ArrayList;",
+      "method_sha256": "1a60a0cc18fcc1c91cfe32013b20ee48266a2030b5a49b7277b75aea63e55bd5",
+      "relevant": [
+        "222: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.onPreviewObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+        "231: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.makeStatEquivalentCopy()Lcom/megacrit/cardcrawl/cards/AbstractCard;"
+      ]
+    },
+    {
+      "original_class": "events.shrines.GremlinMatchGame",
+      "method": "updateMatchGameLogic()V",
+      "method_sha256": "c9813334d5e1b580931deb120653aa479916dd4956b3e2a8688ea55d95b756e8",
+      "relevant": [
+        "145: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.cardID:Ljava/lang/String;",
+        "152: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.cardID:Ljava/lang/String;",
+        "326: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.cardID:Ljava/lang/String;",
+        "333: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.cardID:Ljava/lang/String;",
+        "390: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.cardID:Ljava/lang/String;",
+        "425: INVOKESPECIAL com.megacrit.cardcrawl.vfx.cardManip.ShowCardAndObtainEffect.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;FF)V"
+      ]
+    },
+    {
+      "original_class": "vfx.cardManip.ShowCardAndObtainEffect",
+      "method": "<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;FFZ)V",
+      "method_sha256": "e01614ed034487d57433302857677a59ad2e169f30193cfe157db17e7d154047",
+      "relevant": [
+        "17: LDC Omamori",
+        "28: LDC Omamori",
+        "30: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.getRelic(Ljava/lang/String;)Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+        "42: LDC Omamori",
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.getRelic(Ljava/lang/String;)Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+        "47: CHECKCAST com.megacrit.cardcrawl.relics.Omamori",
+        "50: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.Omamori.use()V"
+      ]
+    },
+    {
+      "original_class": "vfx.cardManip.ShowCardAndObtainEffect",
+      "method": "update()V",
+      "method_sha256": "da0b298d47dc76aa47931e21efc5aadfebe75b1e0b9c8c567aacbc41fc9892a6",
+      "relevant": [
+        "67: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+        "129: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.onMasterDeckChange()V"
+      ]
+    },
+    {
+      "original_class": "relics.FrozenEgg2",
+      "method": "onPreviewObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+      "method_sha256": "70bb68d42c2ae410be1d8f81d0f3a96f9057f402789bcce3bb1fe9907be00809",
+      "relevant": [
+        "2: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.FrozenEgg2.onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V"
+      ]
+    },
+    {
+      "original_class": "relics.FrozenEgg2",
+      "method": "onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+      "method_sha256": "b1f1a796c15751ef12ae32c36e27e0e6298f31dfd9e312807501d49caaece2a3",
+      "relevant": [
+        "4: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.POWER:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "11: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+        "25: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V"
+      ]
+    },
+    {
+      "original_class": "relics.MoltenEgg2",
+      "method": "onPreviewObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+      "method_sha256": "123bdb1b14110f8616f9c93db991702759d6366a4a7c304a3b5bf693904b8d9e",
+      "relevant": [
+        "2: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.MoltenEgg2.onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V"
+      ]
+    },
+    {
+      "original_class": "relics.MoltenEgg2",
+      "method": "onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+      "method_sha256": "b7631ec3ca6e2b7d043ae744a2e80e70b43f8c24791de1f20e0f281b3f9799c9",
+      "relevant": [
+        "4: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.ATTACK:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "11: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+        "25: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V"
+      ]
+    },
+    {
+      "original_class": "relics.DarkstonePeriapt",
+      "method": "onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+      "method_sha256": "eb1f91699392ae561f36b967bdd442c65e264f93fa1a435fb7bcb5adcac2bb1e",
+      "relevant": [
+        "4: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardColor.CURSE:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardColor;",
+        "21: BIPUSH 6",
+        "24: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+        "30: BIPUSH 6",
+        "33: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+        "39: BIPUSH 6",
+        "42: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V"
+      ]
+    },
+    {
+      "original_class": "relics.CeramicFish",
+      "method": "onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+      "method_sha256": "638456bdd1e2b5565f71ef60b64f39b0700a7753ac088fb06cda39165411abe5",
+      "relevant": [
+        "3: BIPUSH 9",
+        "5: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.gainGold(I)V"
+      ]
+    },
+    {
+      "original_class": "relics.Omamori",
+      "method": "use()V",
+      "method_sha256": "a5580640778222407d57e1846eb92766ef875cfc736e66b69e361236d3b5f919",
+      "relevant": [
+        "6: GETFIELD com.megacrit.cardcrawl.relics.Omamori.counter:I",
+        "10: ISUB",
+        "11: PUTFIELD com.megacrit.cardcrawl.relics.Omamori.counter:I",
+        "15: GETFIELD com.megacrit.cardcrawl.relics.Omamori.counter:I"
+      ]
+    },
+    {
+      "original_class": "cards.curses.Parasite",
+      "method": "onRemoveFromMasterDeck()V",
+      "method_sha256": "f076338aec216abcaac7d319064961384695bb13f029379b6527ec451c402296",
+      "relevant": [
+        "4: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.decreaseMaxHealth(I)V"
+      ]
+    }
+  ]
+}

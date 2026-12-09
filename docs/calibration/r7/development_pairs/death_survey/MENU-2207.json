@@ -1,0 +1,130 @@
+[
+  {
+    "source_page": "SETUP_HAND",
+    "complete": false,
+    "gaps": [
+      "setup_optional_controls_outside_observed_scope"
+    ],
+    "src_legal": [
+      110,
+      111,
+      112
+    ],
+    "out_page": "SETUP_HAND",
+    "out_gaps": [
+      "setup_optional_controls_outside_observed_scope",
+      "death_boundary_unknown"
+    ],
+    "out_legal": [],
+    "raw_inputs": [
+      81,
+      82,
+      83
+    ],
+    "bindings": [
+      [
+        110,
+        81,
+        "setup_private_commit",
+        0
+      ],
+      [
+        111,
+        82,
+        "setup_private_commit",
+        1
+      ],
+      [
+        112,
+        83,
+        "setup_private_commit",
+        2
+      ]
+    ],
+    "selection": {
+      "combat_select_active": true,
+      "multi_task": false,
+      "input_state": 2,
+      "task_enum": 19,
+      "task_name": "SETUP",
+      "pick_count": 1,
+      "can_pick_zero": false,
+      "can_pick_any_number": false,
+      "candidate_hand_display_order": [
+        0,
+        1,
+        2
+      ],
+      "selected_original_slots_in_order": [],
+      "out_of_combat_select_active": false
+    },
+    "hando": "HandOrder(active=False, remaining=(0, 1, 2), selected=())",
+    "choices": [
+      {
+        "kind": "CARD",
+        "sim": 81,
+        "row": 0,
+        "name": {
+          "enum_id": 96,
+          "observation_id": 97,
+          "native_id": "Dazed"
+        },
+        "parameters": [
+          97.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 82,
+        "row": 1,
+        "name": {
+          "enum_id": 96,
+          "observation_id": 97,
+          "native_id": "Dazed"
+        },
+        "parameters": [
+          97.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 83,
+        "row": 2,
+        "name": {
+          "enum_id": 96,
+          "observation_id": 97,
+          "native_id": "Dazed"
+        },
+        "parameters": [
+          97.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "menus": {
+      "_r7_hand_belt_installed": "True",
+      "_hand_potion_tags": "False"
+    },
+    "v": [
+      19.0,
+      1.0,
+      0
+    ],
+    "outer": {
+      "page": "SETUP_HAND",
+      "legal": [],
+      "gaps": [
+        "setup_optional_controls_outside_observed_scope",
+        "death_boundary_unknown"
+      ]
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "suffix_fields": ["remaining_original_escape_ticks_at_60hz"],
+  "idle": 0,
+  "duration_at_start": 151,
+  "action_width": 224,
+  "wait_action": 223,
+  "parent_actions": [193, 223],
+  "previous_action_coordinates": "0..192 unchanged; 193..222 retain the seven-entity parent mappings where present",
+  "clock": "The original starts at binary32 2.5 seconds and subtracts binary32 1/60 per original update. The room ends on the first negative timer. The file ORIGINAL_CLOCK.json binds the exact 151 original updates.",
+  "action_spacing": "One original update before the next policy command by default. Pass elapsed_ticks to replay input spacing. Where the next command arrives at or after expiry it is rejected; action 223 advances to the empty reward. At one remaining update only waiting is enabled.",
+  "observation_source": "The original exposes AbstractDungeon.player.escapeTimer and isEscaping. The simulator marks the physical battle as smoked when the original pocket is consumed and tracks the remaining updates.",
+  "native_wait": "Zero user commands. Must bind the previously consumed physical SmokeBomb, same run and floor, an in-combat decision, and the verified empty completed reward. Any intervening command invalidates that automatic segment."
+}

@@ -1,0 +1,1140 @@
+{
+  "status": "settled",
+  "rows": [
+    {
+      "command": "play 1 1",
+      "rights": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "506c0f76-a486-4593-945f-78467e5f88a1",
+            "Backstab",
+            0,
+            0,
+            false
+          ],
+          [
+            "6fba3312-83d5-4748-94cc-ac5696c7f55c",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "62672ba5-afef-44f4-8e6d-42b85ce39fe1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "d814355e-bff0-4148-922e-8e8ef69c8670",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "2b6d7df7-b7c6-4837-b8e4-1c7cafedec53",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "6007923c-bb1c-4b8c-86e9-c29efb61a29a",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "7e8f3f72-6b23-4710-837b-8b4ccf20792f",
+            "Infinite Blades",
+            0,
+            1,
+            false
+          ],
+          [
+            "d89e5eca-9fc4-4537-a0fc-7621403df988",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "64e6a00c-9f23-4a92-ae73-652760fb89bc",
+            "Night Terror",
+            0,
+            3,
+            false
+          ],
+          [
+            "78b7d2ae-a3e3-4cce-ad17-f298dba845f6",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "6bb0d047-4ecb-486c-85b7-1a31cf8560a4",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "d1728745-91ff-40b9-aee9-a6d3990b9b2b",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "a6f6cf87-d782-40df-88b2-24d888829f79",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "14751f68-99eb-4cb1-94b4-77d9a4d680e3",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "7eadd0be-86f8-4667-8c3a-ba8d7327c713",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "93a55b89-1ed6-41b5-8b92-d286a5b664f6",
+            "Choke",
+            0,
+            0,
+            false
+          ]
+        ],
+        "exhaust": [],
+        "selected": [],
+        "powers": {
+          "Noxious Fumes": 2
+        },
+        "ui": "NONE",
+        "turn": 1,
+        "enemies": [
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 3,
+            "gone": false,
+            "powers": {
+              "Choked": 3
+            }
+          },
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 15,
+            "gone": false,
+            "powers": {
+              "Curl Up": 9
+            }
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [],
+        "ai": [
+          "12010097955635643453",
+          "2215873155163924411",
+          2
+        ],
+        "card": [
+          "1767168067391819008",
+          "11284145837029338224",
+          48
+        ],
+        "shuffle": [
+          "2799362365652166325",
+          "12010097955635643453",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 8,
+          "last_move_id": 3,
+          "half_dead": false,
+          "move_adjusted_damage": 8,
+          "max_hp": 15,
+          "intent": "ATTACK",
+          "move_id": 3,
+          "name": "Louse",
+          "current_hp": 3,
+          "block": 10,
+          "id": "FuzzyLouseDefensive",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Choked",
+              "id": "Choked"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 6,
+          "last_move_id": 3,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 15,
+          "intent": "ATTACK",
+          "move_id": 3,
+          "name": "Louse",
+          "current_hp": 15,
+          "block": 0,
+          "id": "FuzzyLouseDefensive",
+          "powers": [
+            {
+              "amount": 9,
+              "name": "Curl Up",
+              "id": "Curl Up"
+            }
+          ]
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 56,
+        "block": 0,
+        "max_hp": 60,
+        "powers": [
+          {
+            "amount": 2,
+            "name": "Noxious Fumes",
+            "id": "Noxious Fumes"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 56,
+      "maximum": 60,
+      "gold": 44,
+      "turn": 1,
+      "act": 1,
+      "floor": 4,
+      "held": [
+        [
+          "Ring of the Snake",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "play",
+          "end",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "NONE",
+          "screen_state": {},
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": true,
+                "is_playable": true,
+                "cost": 0,
+                "name": "Backstab",
+                "id": "Backstab",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "506c0f76-a486-4593-945f-78467e5f88a1",
+                "upgrades": 0,
+                "rarity": "UNCOMMON",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": -2,
+                "name": "Ascender's Bane",
+                "id": "AscendersBane",
+                "type": "CURSE",
+                "ethereal": true,
+                "uuid": "6fba3312-83d5-4748-94cc-ac5696c7f55c",
+                "upgrades": 0,
+                "rarity": "SPECIAL",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "62672ba5-afef-44f4-8e6d-42b85ce39fe1",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Survivor",
+                "id": "Survivor",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "d814355e-bff0-4148-922e-8e8ef69c8670",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Defend",
+                "id": "Defend_G",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "2b6d7df7-b7c6-4837-b8e4-1c7cafedec53",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Dagger Spray",
+                "id": "Dagger Spray",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "6007923c-bb1c-4b8c-86e9-c29efb61a29a",
+                "upgrades": 0,
+                "rarity": "COMMON",
+                "has_target": false
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 8,
+                "last_move_id": 3,
+                "half_dead": false,
+                "move_adjusted_damage": 8,
+                "max_hp": 15,
+                "intent": "ATTACK",
+                "move_id": 3,
+                "name": "Louse",
+                "current_hp": 3,
+                "block": 10,
+                "id": "FuzzyLouseDefensive",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Choked",
+                    "id": "Choked"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 6,
+                "last_move_id": 3,
+                "half_dead": false,
+                "move_adjusted_damage": 6,
+                "max_hp": 15,
+                "intent": "ATTACK",
+                "move_id": 3,
+                "name": "Louse",
+                "current_hp": 15,
+                "block": 0,
+                "id": "FuzzyLouseDefensive",
+                "powers": [
+                  {
+                    "amount": 9,
+                    "name": "Curl Up",
+                    "id": "Curl Up"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "command": "stop",
+      "rights": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "6fba3312-83d5-4748-94cc-ac5696c7f55c",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "62672ba5-afef-44f4-8e6d-42b85ce39fe1",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "d814355e-bff0-4148-922e-8e8ef69c8670",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "2b6d7df7-b7c6-4837-b8e4-1c7cafedec53",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "6007923c-bb1c-4b8c-86e9-c29efb61a29a",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "7e8f3f72-6b23-4710-837b-8b4ccf20792f",
+            "Infinite Blades",
+            0,
+            1,
+            false
+          ],
+          [
+            "d89e5eca-9fc4-4537-a0fc-7621403df988",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "64e6a00c-9f23-4a92-ae73-652760fb89bc",
+            "Night Terror",
+            0,
+            3,
+            false
+          ],
+          [
+            "78b7d2ae-a3e3-4cce-ad17-f298dba845f6",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "6bb0d047-4ecb-486c-85b7-1a31cf8560a4",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "d1728745-91ff-40b9-aee9-a6d3990b9b2b",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "a6f6cf87-d782-40df-88b2-24d888829f79",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "14751f68-99eb-4cb1-94b4-77d9a4d680e3",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "7eadd0be-86f8-4667-8c3a-ba8d7327c713",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "93a55b89-1ed6-41b5-8b92-d286a5b664f6",
+            "Choke",
+            0,
+            0,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "506c0f76-a486-4593-945f-78467e5f88a1",
+            "Backstab",
+            0,
+            0,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {
+          "Noxious Fumes": 2
+        },
+        "ui": "NONE",
+        "turn": 1,
+        "enemies": [
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 0,
+            "gone": true,
+            "powers": {
+              "Choked": 3
+            }
+          },
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 4,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [],
+        "ai": [
+          "12010097955635643453",
+          "2215873155163924411",
+          2
+        ],
+        "card": [
+          "1767168067391819008",
+          "11284145837029338224",
+          48
+        ],
+        "shuffle": [
+          "2799362365652166325",
+          "12010097955635643453",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": 8,
+          "last_move_id": 3,
+          "half_dead": false,
+          "move_adjusted_damage": 8,
+          "max_hp": 15,
+          "intent": "ATTACK",
+          "move_id": 3,
+          "name": "Louse",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FuzzyLouseDefensive",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Choked",
+              "id": "Choked"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 6,
+          "last_move_id": 3,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 15,
+          "intent": "ATTACK",
+          "move_id": 3,
+          "name": "Louse",
+          "current_hp": 4,
+          "block": 9,
+          "id": "FuzzyLouseDefensive",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 56,
+        "block": 0,
+        "max_hp": 60,
+        "powers": [
+          {
+            "amount": 2,
+            "name": "Noxious Fumes",
+            "id": "Noxious Fumes"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 56,
+      "maximum": 60,
+      "gold": 44,
+      "turn": 1,
+      "act": 1,
+      "floor": 4,
+      "held": [
+        [
+          "Ring of the Snake",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "play",
+          "end",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "NONE",
+          "screen_state": {},
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": -2,
+                "name": "Ascender's Bane",
+                "id": "AscendersBane",
+                "type": "CURSE",
+                "ethereal": true,
+                "uuid": "6fba3312-83d5-4748-94cc-ac5696c7f55c",
+                "upgrades": 0,
+                "rarity": "SPECIAL",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "62672ba5-afef-44f4-8e6d-42b85ce39fe1",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Survivor",
+                "id": "Survivor",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "d814355e-bff0-4148-922e-8e8ef69c8670",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Defend",
+                "id": "Defend_G",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "2b6d7df7-b7c6-4837-b8e4-1c7cafedec53",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Dagger Spray",
+                "id": "Dagger Spray",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "6007923c-bb1c-4b8c-86e9-c29efb61a29a",
+                "upgrades": 0,
+                "rarity": "COMMON",
+                "has_target": false
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": true,
+                "move_hits": 1,
+                "move_base_damage": 8,
+                "last_move_id": 3,
+                "half_dead": false,
+                "move_adjusted_damage": 8,
+                "max_hp": 15,
+                "intent": "ATTACK",
+                "move_id": 3,
+                "name": "Louse",
+                "current_hp": 0,
+                "block": 0,
+                "id": "FuzzyLouseDefensive",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Choked",
+                    "id": "Choked"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 6,
+                "last_move_id": 3,
+                "half_dead": false,
+                "move_adjusted_damage": 6,
+                "max_hp": 15,
+                "intent": "ATTACK",
+                "move_id": 3,
+                "name": "Louse",
+                "current_hp": 4,
+                "block": 9,
+                "id": "FuzzyLouseDefensive",
+                "powers": []
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "barrier": [
+    {
+      "stage": "before_damage",
+      "slot": 1,
+      "amount": 11,
+      "hp": 15,
+      "block": 0,
+      "dying": false,
+      "dead": false,
+      "curl": 9
+    },
+    {
+      "stage": "after_damage",
+      "slot": 1,
+      "amount": 11,
+      "hp": 4,
+      "block": 0,
+      "dying": false,
+      "dead": false,
+      "curl": 9
+    },
+    {
+      "stage": "before_damage",
+      "slot": 0,
+      "amount": 3,
+      "hp": 3,
+      "block": 10,
+      "dying": false,
+      "dead": false,
+      "curl": 0
+    },
+    {
+      "stage": "after_damage",
+      "slot": 0,
+      "amount": 3,
+      "hp": 0,
+      "block": 0,
+      "dying": true,
+      "dead": false,
+      "curl": 0
+    },
+    {
+      "stage": "before_add",
+      "slot": 1,
+      "amount": 9,
+      "hp": 4,
+      "block": 0,
+      "dying": false,
+      "dead": false,
+      "curl": 9
+    },
+    {
+      "stage": "after_add",
+      "slot": 1,
+      "amount": 9,
+      "hp": 4,
+      "block": 9,
+      "dying": false,
+      "dead": false,
+      "curl": 9
+    }
+  ],
+  "horn": [],
+  "seed": 3972907059980481197,
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "fixture_sources": {
+    "CurlRoom.java": "7ec3b11dec66aca5a56ff3d5d6c300ec4436d8d9518d3869a80a983f4629e7a2",
+    "FixtureHand.java": "f43aa25ba964f48aa26b0549c1dbe9da8d4264bcc98cce9ae1f845c7ffbf81a1",
+    "PriorCasualty.java": "cbbc307c54e1accab198adbed1593e5eeddea433aa83526f3f8109b0f91ec4e7",
+    "Moves.java": "937e2f47210c690dfd4deefea6fbe245594424c1eee1188c2a77de3cea442c88",
+    "HornWatch.java": "3870b8da9a78777521ed264e3fda5c10e327520a121eed9a212ba3490ea64726",
+    "Barrier.java": "b9505fd3282aacbf1344ba1e2c2ce089cbd2d8b1037fa859a773a1843c432835"
+  },
+  "peer": "19def2d89f8fff539014584edce6769e700d936c3d4da49b55aa9524e8f00702",
+  "index": 8846,
+  "control": "present",
+  "setup": {
+    "index": 8846,
+    "seed": 3972907059980481197,
+    "floor": 4,
+    "act": 1,
+    "actors": [
+      {
+        "id": "GREEN_LOUSE",
+        "hp": 3,
+        "max": 15,
+        "block": 10,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {
+          "CHOKED": 3
+        },
+        "move": "GREEN_LOUSE_BITE",
+        "move_field": "BITE",
+        "misc": 8,
+        "intent": "ATTACK",
+        "displayed_damage": 8,
+        "hits": 1
+      },
+      {
+        "id": "GREEN_LOUSE",
+        "hp": 15,
+        "max": 15,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {
+          "CURL_UP": 9
+        },
+        "move": "GREEN_LOUSE_BITE",
+        "move_field": "BITE",
+        "misc": 6,
+        "intent": "ATTACK",
+        "displayed_damage": 6,
+        "hits": 1
+      }
+    ],
+    "stats": [
+      56.0,
+      60.0,
+      44.0
+    ],
+    "piles": [
+      [
+        [
+          "Backstab",
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "AscendersBane",
+          0,
+          0,
+          -3,
+          -3,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Survivor",
+          10,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          8,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Dagger Spray",
+          13,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          "Choke",
+          16,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          "Infinite Blades",
+          11,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          9,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Night Terror",
+          12,
+          0,
+          3,
+          3,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          3,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          2,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          6,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          7,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          4,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          5,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ]
+    ],
+    "exhaust": [],
+    "held": [
+      [
+        "Ring of the Snake",
+        -1
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "energy": 2,
+    "block": 0,
+    "turn": 1,
+    "powers": {
+      "NOXIOUS_FUMES": 2
+    },
+    "commands": [
+      "play 1 1",
+      "stop"
+    ],
+    "screens": [
+      "NONE",
+      "NONE"
+    ],
+    "ai": [
+      12010097955635643453,
+      2215873155163924411,
+      2
+    ],
+    "shuffle": [
+      2799362365652166325,
+      12010097955635643453,
+      1
+    ],
+    "card": [
+      1767168067391819008,
+      11284145837029338224,
+      48
+    ],
+    "display": "1657KY0E4WQ5M"
+  },
+  "case": "6577502bca1f1a8715fb8f7a85f7ca1b8d8a25fa8ec705fcaa6e722d800ab896"
+}

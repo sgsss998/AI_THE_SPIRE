@@ -1,0 +1,209 @@
+{
+  "index": 1471,
+  "signature": "7d8b60295a2a51f7a1e34800171d4b0614ed692fd27310a5cdb26ec1d8c639bd",
+  "case": "08a766ed81a83432144ff988ada257a6f893fddac0770c7ab8b1e94d6126102f",
+  "retail": "9f2a3a3bd0728b196a3c36db48c8b85309061afc07b93b1c57057ba4f2aaa721",
+  "object_ids": {
+    "96ae44d9-9933-43c3-828a-dcedd877b265": 13,
+    "bf650c30-6fa9-4b6e-ab78-c25a5eca72f9": 11,
+    "4b630a71-b3a4-4bb5-8c60-3a77256b14d8": 1,
+    "5c727e09-d7cc-4e6e-a288-dce67b2acc36": 2,
+    "cc37729d-3a65-463b-b8c6-477a87555649": 21,
+    "c8bb89c0-bb07-4a6f-af04-04f7d3e14a06": 22,
+    "6b158796-f592-4593-aff2-ea1df7d2bd6d": 23,
+    "3f6b538a-dfd5-4e98-a309-93ab2a2b5a4e": 7,
+    "e104556d-9bc8-405b-9fc5-c52b0aef8d55": 9,
+    "1d164df3-e689-43d2-8569-2a53ab0529a3": 8,
+    "a64f0aa8-d85a-43de-870b-eb7684181bd5": 5,
+    "e5c203da-9ee4-4156-85bb-455ed71af8d7": 20,
+    "fb09aa73-3f0a-4d37-9bd9-321d554cb7fd": 0,
+    "48d3aa23-5d4c-40ee-b41d-db531b034589": 12,
+    "bf18ef2f-7e95-4225-ab22-e6e83eef593d": 3,
+    "6d4d3288-0ddf-4c44-9c63-72aa92c90758": 16,
+    "739def83-b2f9-43ef-808a-094976b7a96f": 14,
+    "56a2e262-d11f-4eb8-94d4-ae94400702fe": 19,
+    "2766dcff-827c-41c5-8370-296664c31ac8": 6,
+    "5f1ff09d-e691-43db-a9c1-8130e4ed003d": 4,
+    "e9490f71-a704-49d2-baff-61d72ef4198b": 10,
+    "8da5df69-f06d-45e9-8692-42f19fd045ee": 17,
+    "2388563b-1a9f-4ff6-ae05-6fb88d9bf391": 18
+  },
+  "rows": [
+    {
+      "command": "play 2",
+      "action": 1,
+      "screen": "NONE",
+      "hp": 50,
+      "powers": {
+        "After Image": 1
+      },
+      "selected": [],
+      "original_queue": [],
+      "model_queue": [],
+      "rights": [
+        1,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        70,
+        105,
+        170
+      ]
+    },
+    {
+      "command": "potion use 0",
+      "action": 70,
+      "screen": "HAND_SELECT",
+      "hp": 50,
+      "powers": {
+        "After Image": 1
+      },
+      "selected": [],
+      "original_queue": [
+        [
+          "GainBlockAction",
+          1,
+          -1
+        ],
+        [
+          "UseCardAction",
+          1,
+          -1
+        ]
+      ],
+      "model_queue": [],
+      "rights": [
+        70,
+        105,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ]
+    },
+    {
+      "command": "choose 0",
+      "action": 110,
+      "screen": "HAND_SELECT",
+      "hp": 50,
+      "powers": {
+        "After Image": 1
+      },
+      "selected": [],
+      "original_queue": [
+        [
+          "GainBlockAction",
+          1,
+          -1
+        ],
+        [
+          "UseCardAction",
+          1,
+          -1
+        ],
+        [
+          "DrawCardAction",
+          3,
+          -1
+        ],
+        [
+          "RelicAboveCreatureAction",
+          0,
+          -1
+        ],
+        [
+          "HealAction",
+          5,
+          -1
+        ]
+      ],
+      "model_queue": [
+        258,
+        1067
+      ],
+      "rights": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ]
+    },
+    {
+      "command": "confirm",
+      "action": 172,
+      "screen": "HAND_SELECT",
+      "hp": 50,
+      "powers": {
+        "After Image": 1
+      },
+      "selected": [
+        13
+      ],
+      "original_queue": [
+        [
+          "GainBlockAction",
+          1,
+          -1
+        ],
+        [
+          "UseCardAction",
+          1,
+          -1
+        ],
+        [
+          "DrawCardAction",
+          3,
+          -1
+        ],
+        [
+          "RelicAboveCreatureAction",
+          0,
+          -1
+        ],
+        [
+          "HealAction",
+          5,
+          -1
+        ]
+      ],
+      "model_queue": [
+        258,
+        1067
+      ],
+      "rights": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        172,
+        179
+      ]
+    },
+    {
+      "command": "stop_after",
+      "action": null,
+      "screen": "NONE",
+      "hp": 55,
+      "powers": {
+        "After Image": 1
+      },
+      "selected": [],
+      "original_queue": [],
+      "model_queue": [],
+      "rights": [
+        12,
+        13,
+        14,
+        170
+      ]
+    }
+  ]
+}
