@@ -16,9 +16,11 @@ from ..bonfire_offerings import Session
 from ..death_family.thief_rewards.observation.build import build
 from ..opening_inventory import version
 from ..ordinary_pairs.reward_inventory.map_return.session import buttons
+from . import original_shop
 
 TAG = "+r7-unopened-chest-map-return-v1"
-FILES = ("shop_door/unopened_chest_map.py", "shop_door/unopened_chest_map.cpp")
+FILES = ("shop_door/unopened_chest_map.py", "shop_door/unopened_chest_map.cpp",
+         "shop_door/original_shop.py", "acceptance_wide/gym_env.py")
 RETURN, PROCEED = 176, 171
 MAP, CHEST, CHEST_SIZE = 5, 6, 30
 
@@ -117,8 +119,11 @@ def has_memory(frame):
 
 
 def wrap(parent):
-    def make_engine(**kwargs):
-        return install(parent.make_engine(**kwargs))
+    def make_engine(*, original_engine_steps=None, **kwargs):
+        engine = install(parent.make_engine(**kwargs))
+        if kwargs.get("original_sources") is not None:
+            original_shop.install(engine, original_engine_steps)
+        return engine
 
     class Public(Session):
         def reset(self, *args, **kwargs):

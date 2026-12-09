@@ -10,18 +10,29 @@ from experiments.wing_removal_640.session import current_deck
 from silent_env.action193 import choice_action
 
 from ..double_split.coordinates import decode
+from ..background_native import shop_evidence
+from ..ordinary_pairs.reward_inventory.map_return.ordinary_reward import MAP_MEMORY_START
 
 
 EDITION = "experiments.sa_calibration_round7.shop_door.treasure_map_edition"
 DECK_GRID = 2683
 GRID_TARGETS = 2684
 VISIBLE_HP = 0
+IN_COMBAT = 7
 DRAW_TOP = 3118
 CHOICES = 322
 CHOICE_WIDTH = 6
 CHOICE_COUNT = 64
 PERMANENT_GRID = 4
 MAP = 5
+RETURN = 176
+REWARD_KIND = {3: "POTION", 4: "GOLD", 15: "CARD"}
+WHEEL_ACTIONS = {
+    "WHEEL_DECAY_PLAY": "wheel_play",
+    "WHEEL_DECAY_SPIN": "wheel_spin",
+    "WHEEL_DECAY_PRIZE": "wheel_claim_prize",
+    "WHEEL_DECAY_LEAVE": "wheel_leave",
+}
 
 
 def original_deck_positions(game, capture):
@@ -50,13 +61,15 @@ def original_upgrades(before, after):
 
 
 class PolicyReplay:
-    def __init__(self, interface):
+    def __init__(self, interface, *, recorded_original=False):
         self.env = interface.SilentA20(process_master="r7-native-policy-replay-v1")
+        self.recorded_original = recorded_original
         self.snapshot = None
         self.observations = {}
 
     def reset(self, seed):
-        obs, info = self.env.reset(seed=seed)
+        options = {"original_sources": ()} if self.recorded_original else None
+        obs, info = self.env.reset(seed=seed, options=options)
         return self.receive(obs, info, "reset")
 
     def receive(self, obs, info, entry):
@@ -76,6 +89,7 @@ class PolicyReplay:
             observation_dtype=obs.dtype.name, observation_sha256=sha256(obs.tobytes()).hexdigest(),
             state=state, action_mask=list(actual), action_objects=binding,
             process_source=info.get("process_source"),
+            original_settlement_actions=info.get("original_settlement_actions", {}),
         )
         self.snapshot = snapshot
         return frame
@@ -92,9 +106,12 @@ class PolicyReplay:
             raise ValueError("Action objects belong to a different engine step")
         backend = {b.policy_id: dict(simulator_id=b.simulator_id, operation=b.operation,
                                      choice_row=b.choice_row) for b in raw.bindings}
+        shelf = shop_evidence.model_shelf(frame, self.env.engine) if frame.page == "SHOP_SCREEN" else None
+        store_bindings = {b.choice_row: b for b in raw.bindings if b.operation == "shop_internal_slot"} if shelf else {}
         choice_slots = {choice_action(i): i for i in range(CHOICE_COUNT)}
         grid = None
         selected = None
+        pending = getattr(self.env.engine, "_ordinary_map_reward", None)
         if vector[6] == PERMANENT_GRID and vector[DECK_GRID] == 2:
             live = witness().describe(self.env.engine._source._env)
             if live["active"] and live["steps"] == frame.engine_steps:
@@ -107,16 +124,36 @@ class PolicyReplay:
             item = dict(backend.get(action, {}))
             slot = choice_slots.get(action)
             physical = decode(action)
-            if grid is not None and slot is not None and slot < len(grid):
+            if shelf and 0 <= action - 110 < len(shelf):
+                shop_slot, _ = shelf[action - 110]
+                target = store_bindings.get(shop_slot)
+                adapter = self.env.engine._inner._commands.get(action)
+                if adapter in (("r7_potion_refused", shop_slot), ("full_potions", shop_slot)):
+                    item = dict(operation="r7_potion_refused", choice_row=shop_slot)
+                elif target is not None and target.simulator_id == 81 + shop_slot:
+                    item = dict(simulator_id=target.simulator_id, operation=target.operation, choice_row=shop_slot)
+                else:
+                    raise ValueError(f"Policy action {action}, shop slot {shop_slot} has no physical binding: {adapter!r}")
+            elif action == 110 and frame.page in WHEEL_ACTIONS:
+                item = dict(operation=WHEEL_ACTIONS[frame.page], choice_row=0)
+            elif action == RETURN and vector[6] == MAP and pending is not None:
+                floor, x, y, gold, card, potion = pending.inventory[:6]
+                rewards = ["CARD"] * card + ["GOLD"] * gold + ["POTION"] * potion
+                item = dict(operation="return_to_ordinary_reward", floor=floor,
+                            map_x=x, map_y=y, rewards=rewards)
+            elif grid is not None and slot is not None and slot < len(grid):
                 _, _, deck_index = grid[slot]
                 item.update(grid_slot=slot, deck_index=deck_index)
             elif grid is not None and action == 172 and len(selected) == 1:
                 item.update(grid_slot=selected[0], deck_index=grid[selected[0]][2])
-            elif vector[6] == MAP and slot is not None:
-                kind, x, y, _, _, enabled = vector[CHOICES + CHOICE_WIDTH * slot:
-                                                     CHOICES + CHOICE_WIDTH * (slot + 1)]
+            elif vector[6] == MAP and item.get("operation") == "choose_map_node":
+                # Policy slots are dense, while the backend uses the map column as its slot.
+                row = item["choice_row"]
+                kind, x, room, _, _, enabled = vector[CHOICES + CHOICE_WIDTH * row:
+                                                        CHOICES + CHOICE_WIDTH * (row + 1)]
                 if kind == 7 and enabled:
-                    item.update(map_slot=slot, map_x=int(x), map_y=int(y))
+                    item.update(map_slot=slot, map_x=int(x), map_y=int(vector[11]) + 1,
+                                map_room=int(room))
             elif physical is not None:
                 item.update(item_slot=physical.item, enemy_slot=physical.target, target_type=physical.kind)
             elif 0 <= action < 10:
@@ -125,6 +162,15 @@ class PolicyReplay:
                 item.update(item_slot=action % 5, target_type="potion")
             result[action] = item
         return result
+
+    def compare_reward_return(self, frame, expected):
+        packet = self.observations[frame.frame_id]
+        received = packet["action_objects"].get(RETURN)
+        shown = sorted(REWARD_KIND.get(int(kind), f"UNKNOWN:{kind}") for kind
+                       in packet["state"][MAP_MEMORY_START:CHOICES + CHOICE_WIDTH * CHOICE_COUNT:CHOICE_WIDTH]
+                       if kind not in (0, 1))  # The kind-1 rows name cards in the kind-15 reward.
+        return dict(original=expected, model=received, model_rewards=shown,
+                    same_object=received == expected, same_state=shown == expected["rewards"])
 
     def step(self, frame, action):
         packet = self.observations[self.policy_frame(frame).frame_id]
@@ -158,7 +204,15 @@ class PolicyReplay:
         if int(vector[VISIBLE_HP]) != game["current_hp"]:
             differences["model_hp"] = dict(original=game["current_hp"], model=vector[VISIBLE_HP])
         physical = capture["public_ui"].get("visible_controls_v1", {}).get("draw_pile_bottom_to_top")
-        if vector[7] and physical and capture["stable_decision"]:
+        original_combat = (capture["stable_decision"] and game["room_phase"] == "COMBAT"
+                           and game["screen_type"] in ("NONE", "HAND_SELECT")
+                           and bool(game.get("combat_state")))
+        if original_combat:
+            fields.append("model_in_combat")
+            if vector[IN_COMBAT] != 1:
+                differences["model_in_combat"] = dict(original=1, model=vector[IN_COMBAT],
+                                                       observation_index=IN_COMBAT)
+        if original_combat and physical:
             fields.append("model_draw_top")
             card = physical[-1]
             source = self.env.engine._source

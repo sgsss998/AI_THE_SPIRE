@@ -48,24 +48,43 @@ class SilentA20(gym.Env):
         return np.asarray(self.frame.policy_mask,dtype=bool).copy()
 
     def info(self):
-        return dict(action_mask=self.action_masks(),game_seed=self.episode_seed,process_source='synthetic_process',
-                    process_initial_words=list(self.words),shop_pitch=self.pitch,
-                    process_current=self.frame.state.vector[3430:3439],pending_cauldron=self.frame.state.vector[3439:3445])
+        from ..late_shops.courier.training.process import decode
+        current = self.frame.state.vector[3430:3439]
+        words, pitch = decode(current)
+        source = 'unknown' if words is None else ('recorded_original' if self.words is None else 'synthetic_process')
+        info = dict(action_mask=self.action_masks(), game_seed=self.episode_seed, process_source=source,
+                    process_initial_words=None if self.words is None else list(self.words), shop_pitch=pitch,
+                    process_current=current, pending_cauldron=self.frame.state.vector[3439:3445])
+        if self.words is None:
+            from ..shop_door.original_shop import original_settlement_actions
+            info["original_settlement_actions"] = original_settlement_actions(self.engine, self.frame)
+        return info
 
     def reset(self,*,seed=None,options=None):
         super().reset(seed=seed)
         options={} if options is None else options
-        if set(options)-{'process_words','shop_pitch'}:raise ValueError('Unknown reset options')
+        if set(options)-{'process_words','shop_pitch','original_sources','original_frame'}:raise ValueError('Unknown reset options')
+        use_original = 'original_sources' in options
+        if use_original and (options['original_sources'] is None or {'process_words', 'shop_pitch'} & options.keys()):
+            raise ValueError('Original sources must be a collection with no synthetic process overrides')
+        if not use_original and 'original_frame' in options:
+            raise ValueError('An original frame requires recorded-source mode')
         if seed is None:
             seed=int(self.np_random.bit_generator.random_raw())
             while seed in self.excluded:seed=int(self.np_random.bit_generator.random_raw())
         if type(seed) is not int or not 0<=seed<1<<64 or seed in self.excluded:raise ValueError('Invalid or reserved game seed')
-        independent=sha256(f'{self.process_master}|game={seed}'.encode()).digest()
-        default=[int.from_bytes(independent[i:i+8],'big') for i in (0,8)]
-        self.words=tuple(options.get('process_words',default));self.pitch=options.get('shop_pitch',True)
         from ..late_shops.courier.training.process import vector
+        if use_original:
+            from ..shop_door.original_shop import for_original_frame
+            self.words, self.pitch = None, None
+            sources, step = for_original_frame(options.get('original_frame'), options['original_sources'])
+            self.engine = self.module.make_engine(original_sources=sources, original_engine_steps=step)
+        else:
+            independent=sha256(f'{self.process_master}|game={seed}'.encode()).digest()
+            default=[int.from_bytes(independent[i:i+8],'big') for i in (0,8)]
+            self.words=tuple(options.get('process_words',default));self.pitch=options.get('shop_pitch',True)
+            self.engine=self.module.make_engine(process_words=self.words,purchase_sound=self.pitch)
         encoded=vector(self.words,self.pitch)
-        self.engine=self.module.make_engine(process_words=self.words,purchase_sound=self.pitch)
         self.session=self.module.make_session(self.engine);self.episode_seed=seed
         f=self.session.reset(seed)
         if tuple(f.state.vector[3430:3439])!=encoded:raise ValueError('Physical random state differs from the registered input')

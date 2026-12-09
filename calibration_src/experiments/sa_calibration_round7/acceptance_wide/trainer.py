@@ -1,7 +1,7 @@
 """A masked PPO forward probe for development and a separate evidence-gated optimizer entry."""
 from argparse import ArgumentParser
 from hashlib import sha256
-from importlib import metadata
+from importlib import import_module, metadata
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -9,6 +9,26 @@ from zipfile import ZipFile,BadZipFile
 from tempfile import NamedTemporaryFile
 import os
 from . import gate,runtime
+
+def load_environment(edition, *, process_master, excluded_seeds=()):
+    """Use the Gym adapter owned by the selected edition when it provides one."""
+    module = import_module(edition)
+    signature = module.interface_signature()
+    options = dict(process_master=process_master, excluded_seeds=excluded_seeds)
+    factory = getattr(module, 'SilentA20', None)
+    if factory is None:
+        from .gym_env import SilentA20
+        env = SilentA20(edition, **options)
+    else:
+        env = factory(**options)
+    try:
+        signature.assert_matches(env.signature.metadata())
+        width, = env.observation_space.shape
+        signature.assert_model_dimensions(width, int(env.action_space.n))
+    except Exception:
+        env.close()
+        raise
+    return env
 
 def versions():
     req=runtime.HERE/'requirements.txt'
@@ -45,18 +65,17 @@ def parameters(model):
 def probe(edition,cohort,index):
     import numpy as np
     import torch
-    from .gym_env import SilentA20
     torch.set_num_threads(1)
     meta=runtime.campaign.read(runtime.campaign.RUNS/cohort/'manifest.json')
     if meta.get('purpose')!='development-replay':raise ValueError('A registered development seed is required for a dry run')
     job=meta['jobs'][index];process=job['process_rng']
     if process['source']!='synthetic_process':raise ValueError('Choose an existing development process')
-    env=SilentA20(edition,process_master='wide-development-inference-control')
+    env=load_environment(edition,process_master='wide-development-inference-control')
     options=dict(process_words=process['initial_words'],shop_pitch=process['shop_pitch'])
     obs,info=env.reset(seed=job['seed'],options=options);mask=env.action_masks()
     model=freeze_policy(env,0)
     before=parameters(model);action,_=model.predict(obs,action_masks=mask,deterministic=True)
-    assert mask[int(action)] and info['action_mask'].shape==(224,) and env.observation_space.contains(obs)
+    assert mask[int(action)] and info['action_mask'].shape==(env.action_space.n,) and env.observation_space.contains(obs)
     next_obs,reward,terminated,truncated,after=env.step(int(action))
     stable=parameters(model)
     assert before==stable and not model.num_timesteps and env.observation_space.contains(next_obs)
@@ -85,10 +104,9 @@ def train(args):
     if args.output.exists() or args.output.suffix!='.zip':raise ValueError('Choose a new .zip checkpoint path')
     args.output.parent.mkdir(parents=True,exist_ok=True)
     plan=files.read(args.manifest)
-    from .gym_env import SilentA20
-    env=SilentA20(name,process_master=args.process_master,excluded_seeds={gate.base.u64(j['seed']) for j in plan['jobs']})
-    model=freeze_policy(env,args.policy_seed,args.resume)
+    env=load_environment(name,process_master=args.process_master,excluded_seeds={gate.base.u64(j['seed']) for j in plan['jobs']})
     try:
+        model=freeze_policy(env,args.policy_seed,args.resume)
         model.learn(total_timesteps=args.timesteps,use_masking=True,reset_num_timesteps=args.resume is None)
         with NamedTemporaryFile(dir=args.output.parent,suffix='.zip') as temporary:
             model.save(temporary.name)

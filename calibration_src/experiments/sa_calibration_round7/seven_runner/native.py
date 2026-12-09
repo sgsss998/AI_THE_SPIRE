@@ -32,12 +32,12 @@ def observed_sleep_marker(diff, game, capture):
     return expected==new
 
 
-def adjudicate(folder,edition,dev=False,*,prefix=None,grid_branch=None):
+def adjudicate(folder,edition,dev=False,*,prefix=None,grid_branch=None,recorded_original=False):
     from .policy_replay import EDITION, PolicyReplay
 
     interface=importlib.import_module(edition)
     sig=geometry.signature(interface)
-    policy = PolicyReplay(interface) if edition == EDITION else None
+    policy = PolicyReplay(interface, recorded_original=recorded_original) if edition == EDITION else None
     if (prefix is not None or grid_branch is not None) and policy is None:
         raise ValueError("A development policy audit requires the current R7 model entry")
     if sig.actions==193:return base.adjudicate(folder,edition,dev)
@@ -195,7 +195,7 @@ def _paired(folder,edition,dev=False,*,policy=None,prefix=None,grid_branch=None)
                                             for c,e in ((prior_capture,prior_evidence),(capture,evidence)))
             form=map_return_scope.presentation_only(previous,row,discard_control_matched=discard_matched,
                 empty_reward_observed=empty_reward_observed)
-            prize=original_visible_menu.ordinary_prize_can_be_reopened(previous,row,evidence)
+            prize=original_visible_menu.ordinary_prize_target(previous,row,evidence)
             chest=map_return_scope.unopened_chest_return(previous,row)
             shop_discard_matched=(previous_shop_discard_only and
                 original_visible_menu.discard_only_belt_complete(capture,evidence['actions'],evidence['domains']))
@@ -219,6 +219,8 @@ def _paired(folder,edition,dev=False,*,policy=None,prefix=None,grid_branch=None)
                 if review.get('map_return_only_control'):
                     review['map_return_only_control']=False
                     review['missing'].append(dict(retail_action=176,model_action=176,evidence=review['map_return_scope']))
+                if prize and policy is not None:
+                    review['reward_return_binding']=policy.compare_reward_return(frame,prize)
             elif form:
                 review['map_return_scope']=form
             elif not evidence.get('complete_screen'):
@@ -245,6 +247,16 @@ def _paired(folder,edition,dev=False,*,policy=None,prefix=None,grid_branch=None)
         from .policy_replay import grid_dispatch
     for row in result['rows']:
         review=row['action_review']
+        reward_return=review.get('reward_return_binding')
+        if reward_return and 176 in row['offered']:
+            if not reward_return['same_object']:
+                problems.append(dict(index=row['index'], phase='before', kind='wrong_action_object',
+                                     field='reward_return_object', original=reward_return['original'],
+                                     model=reward_return['model']))
+            if not reward_return['same_state']:
+                problems.append(dict(index=row['index'], phase='before', kind='state',
+                                     fields=dict(map_pending_rewards=dict(original=reward_return['original']['rewards'],
+                                                                          model=reward_return['model_rewards']))))
         if policy is not None:
             original = journal[row['index']-1]
             snap = original['before']
@@ -273,7 +285,7 @@ def _paired(folder,edition,dev=False,*,policy=None,prefix=None,grid_branch=None)
     causes={'state':'State or transition differs. Rule vs RNG cause requires an independent counterexample.',
             'unbound':'Native-to-model object binding lacks evidence.',
             'missing':'An original action has no executable public model option.',
-            'wrong_action_object':'The genuine dispatch acted on a different original card occurrence.',
+            'wrong_action_object':'The model binds the action to a different object than the original.',
             'unmatched_model_actions':'The model offers an action not yet bound to original evidence.',
             'replay_stopped':'See operation, public mask and real object identities.'}
     for item in problems:item['diagnosis']=causes.get(item['kind'],'Additional native callback needs physical binding.')
@@ -327,7 +339,8 @@ def main(argv=None):
         if not stamp.exists():write_json(stamp,dict(at=time.time(),original_result_sha256=digest(a.folder/'RESULT.json')))
         if read(stamp)['original_result_sha256']!=digest(a.folder/'RESULT.json'):
             raise ValueError('Original seal changed after first comparison')
-    report=adjudicate(a.folder,edition,bool(a.historical_edition),prefix=a.prefix,grid_branch=a.grid_branch)
+    report=adjudicate(a.folder,edition,bool(a.historical_edition),prefix=a.prefix,grid_branch=a.grid_branch,
+                      recorded_original=a.acceptance_manifest is not None)
     write_json(a.output or a.folder/'COMPARISON.json',report)
     print(report['checked_original_inputs'],report['original_inputs'],report['first_problem'])
     return int(not report['passing_in_measured_scope']) if 'model_input' in report else 0
