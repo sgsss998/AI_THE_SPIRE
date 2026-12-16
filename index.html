@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbfbf8">
+<meta name="description" content="让静默猎手学会从第一层规划到心脏。公开记录杀戮尖塔 A20 强化学习项目的训练曲线、整局实测、失败案例与下一步。">
+<title>静默猎手能走多远？ · 杀戮尖塔 A20 研究手记</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#reading">跳到正文</a>
+<div class="shell">
+<aside>
+<a class="brand" href="#start"><img width="35" height="35" src="mark.svg" alt="">尖塔手记</a>
+<div class="eyebrow">静默猎手 · A20</div>
+<nav aria-label="章节目录">
+<a href="#start" aria-current="location">项目概览</a><a href="#scores">胜率与爬塔</a><a href="#journal">开发日志</a><a href="#choices">战略实验</a><a href="#lessons">失败复盘</a><a href="#method">训练方法</a><a href="#next">接下来的验证</a>
+</nav>
+<div class="sidefoot"><a href="https://github.com/sgsss998/AI_THE_SPIRE" class="outside">GitHub 仓库 ↗</a><a href="https://github.com/sgsss998/AI_THE_SPIRE/blob/codex/silent-a20-sa-r7/docs/calibration/r7/PROGRESS.md" class="outside">原始进度页 ↗</a></div>
+</aside>
+<main id="reading">
+<header id="start">
+<div class="kicker">杀戮尖塔 Ⅰ <i></i> 强化学习研究记录</div>
+<h1>静默猎手能走多远？</h1>
+<p class="lede">从第一层拿哪张牌、走哪条路开始，训练一个能独立打败腐化之心的 AI。目标是在进阶 20 的陌生开局中，靠每一局自己的选择稳定碎心。</p>
+<svg class="sky" viewBox="0 0 186 174" aria-hidden="true">
+<circle cx="115" cy="61" r="44" fill="#f0dbad"/><g fill="none" stroke="#94b7a6" stroke-width="1.4" stroke-linejoin="round">
+<path d="M1 148L34 113 54 127 85 88 148 136 168 121 182 144M9 157L41 137 57 141 79 127 124 135 163 154"/>
+<path d="M23 102h32m-23 6h12m96-50h36m-24 6h16M52 63h19"/>
+</g>
+<path fill="#bdd5c7" d="M13 154L49 133 71 142 89 117 139 134 180 158Z"/>
+<path fill="#285747" d="M44 158L71 132 78 110 73 103 85 101 87 78 82 73 93 71 99 48 94 43 104 39 114 3 116 40 121 44 114 51 114 71 124 75 118 82 124 107 134 110 130 119 151 158Z"/>
+<path fill="#548c77" d="M114 12L104 63 110 70 99 93 106 105 89 150 64 158 83 129 88 114 100 105 96 94 104 71 101 62Z"/>
+<path fill="#fbfbf8" d="M52 159Q86 136 108 133Q144 129 107 120Q73 111 109 95Q85 111 118 118Q156 129 114 136Q87 140 77 160Z"/>
+<path d="M20 158H177M113 16L126 20 114 24" stroke="#285747" fill="#285747" stroke-width="1.5"/>
+</svg>
+</header>
+<div class="notice">
+<div class="notehead"><strong><b></b>最新记录</strong><time id="stamp">2026.12.16 23:32 上海</time></div>
+<a id="headline" href="#journal">恢复猎手整局研发</a>
+<p id="brief">先比较同一开局下的不同决策，测量每小时有多少开局能明确判定结果。保留 G0，尚无新模型通过晋升。</p>
+<a class="readmore" href="#journal">阅读开发日志 ↓</a>
+</div>
+<section id="scores">
+<h2>胜率与爬塔</h2>
+<p>第一场普通战斗已经能稳定拿下，接下来要看能带着怎样的牌组走进第二幕。下面三张图分别回答走多远、能否重复获胜，以及训练过程发生了什么。</p>
+<div class="switch" role="group" aria-label="选择图表"><button type="button" aria-pressed="true" data-v="0">整局进度</button><button type="button" aria-pressed="false" data-v="1">同题胜率</button><button type="button" aria-pressed="false" data-v="2">训练曲线</button></div>
+<figure>
+<a id="chartLink" href="progress.svg" target="_blank" rel="noopener"><img id="chart" width="1480" height="902" src="progress.svg" alt="360 个训练开局里，158 局确认进入第二幕，28 局到达第 26 层，10 局见到第二幕首领。"></a>
+<figcaption><span id="legend">2026.12.16 · 360 个训练开局</span><span><a id="full" href="progress.svg" target="_blank" rel="noopener">放大 ↗</a>　<a id="csv" href="progress.csv" download>下载数据 ↓</a></span></figcaption>
+</figure>
+<p id="answer" aria-live="polite">158/360 局确认进入第二幕，占 43.9%。另有 85 局确认失败、93 局未决、24 局缺失。未能确认结果的局面保留在分母里。</p>
+<details id="records"><summary>查看图表数字</summary><div class="scroll"><table id="table"></table></div></details>
+<p class="small">截至本次图表采样，正式原版百局尚未开始。没有可报告的自主碎心率。训练步数、模拟搜索步数和独立局数分别统计。</p>
+</section>
+<section id="journal">
+<h2>开发日志</h2>
+<p>最新记录来自研发分支。研发进行期间每两小时检查进展，有实质变化才发布，重大节点及时同步。页面打开时自动读取，停留期间每十分钟检查一次。</p>
+<div class="tools"><span id="sync" role="status">内置记录 · 正在读取公开进度</span><button type="button" id="refresh">检查更新</button></div>
+<div id="entries"><h3>12 月 16 日　恢复整局研发</h3><p>同一批开局从不同选择出发，核对进入第二幕和后续生存之间的关系。</p></div>
+<button class="more" type="button" id="more" hidden>显示更早记录</button>
+<a class="full-log" href="https://github.com/sgsss998/AI_THE_SPIRE/blob/codex/silent-a20-sa-r7/docs/calibration/r7/PROGRESS.md">查阅完整记录 ↗</a>
+<noscript>自动更新需要 JavaScript。完整记录与图表可从上面的链接直接查看。</noscript>
+</section>
+<section id="choices">
+<h2>战略实验</h2>
+<h3>拿牌和走图一起想，能多走多远？</h3>
+<p>用同一套 G0 权重和同一批 256 个开发开局，分别改变战前推演方式。开局时让 AI 多试几条路，再根据牌组调整路线，确认进入第二幕的局数从 51 增至 110。</p>
+<div class="scroll"><table><caption>同一批 256 个开发开局 · 第一幕结果</caption>
+<thead><tr><th>预演方式</th><th>确定过幕</th><th>战败</th><th>未决或缺失</th><th>过幕占比</th></tr></thead><tbody>
+<tr><th>原方案</th><td>51</td><td>103</td><td>102</td><td>19.9%</td></tr>
+<tr><th>选牌</th><td>67</td><td>87</td><td>102</td><td>26.2%</td></tr>
+<tr><th>等量选路</th><td>74</td><td>80</td><td>102</td><td>28.9%</td></tr>
+<tr><th>选路</th><td>102</td><td>79</td><td>75</td><td>39.8%</td></tr>
+<tr class="em"><th>联合预演</th><td>110</td><td>71</td><td>75</td><td>43.0%</td></tr></tbody></table></div>
+<p>新增的 59 局中，32 局原先确认战败，27 局原先无法判定。在完成对照的 255 局里，联合预演所用的搜索量约为原方案的 4.59 倍。这个结果展示了多做推演的收益，权重保持不变。</p>
+<p class="small">这 256 个开局用于开发验证。页首 360 个开局用于训练，两组各自统计。</p>
+</section>
+<section id="lessons">
+<h2>失败复盘</h2>
+<h3>同样一张诅咒，为什么有时值得留着？</h3>
+<p>第二幕第 20 层，牌组里都有一张「疑虑」。删牌可以提高抽到关键牌的机会，但金币也能换来眼前的生存机会。我们让同一个开局分别试两种花法，再继续爬塔。</p>
+<div class="scroll"><table><thead><tr><th>进店状态</th><th>原来先买</th><th>原路线</th><th>优先删牌</th></tr></thead><tbody>
+<tr><td>35 血 · 158 金 · 24 张</td><td>药水</td><td>33 层</td><td>25 层</td></tr>
+<tr><td>47 血 · 142 金 · 23 张</td><td>遗物</td><td>24 层</td><td>31 层</td></tr>
+</tbody></table></div>
+<p>这四条路线最后都阵亡了，之后的消费也可能改变。两个案例给出的下一道题是，删牌后能不能在强制战斗前活下来，又能不能把下一处营火留给升级？</p>
+<h3>怎样避免把好局改坏？</h3>
+<p>在 360 个训练开局里，比较两套第一幕策略，换方案能救回 10 局，同时丢掉 24 局。另有 131 局至少一边结果未知。训练时需要同时看成功和失败的反例，找出应该改变决定的条件。</p>
+</section>
+<section id="method">
+<h2>训练方法</h2>
+<h3>战斗搜索和整局规划</h3>
+<p>战斗中复制当前局面，比较出牌顺序、目标、用药和结束回合的后果。能核实的牌序、敌人状态和随机状态都可以用。无法确定的部分，让各个选择面对相同的一批可能情况。</p>
+<p>战斗外，要估计现在这副牌能否应付接下来的战斗。比如拿一张过渡攻击牌之后，是否值得为升级绕路？如果途中损失过多生命，原本计划升级的营火就要重新考虑休息。</p>
+<h3>怎样把搜索教给模型？</h3>
+<ol><li><strong>提出候选。</strong>从模型、玩家经验和搜索里找值得比较的选择，保留跳过、留钱和绕路的机会。</li>
+<li><strong>验证后果。</strong>从同一时点分开推演。结算错误和未决局面单列，不能把缺失当成失败。</li>
+<li><strong>训练与复测。</strong>用可靠的差异指导模型，再关闭老师，在未参与调参的开局上比较新旧权重，单列搜索贡献。</li></ol>
+<p>我们参考了 <a href="https://8e9f.github.io/amber_eye/">Amber Eye 的研究记录</a>和 <a href="https://sts-apotheosis.github.io/report-001.html">Apotheosis 的训练报告</a>。两者公开展示的都是战士，本站数据来自猎手项目自己的实验。</p>
+</section>
+<section id="next">
+<h2>接下来的验证</h2>
+<ol><li>提高模拟器可判定的局数，记录每小时真正可用的开局与分歧。</li><li>固定搜索预算，从第一幕联合考虑选牌、路线、升级和商店。先稳定进入第二幕，再追踪第三幕。</li><li>让新权重独立复测，连续两代有可靠提升后，再检验自主碎心表现。</li></ol>
+<p class="small">图表保留原测量日期。开发日志可单独更新，实验设计和样本发生变化时另列结果。</p>
+</section>
+<footer><span>静默猎手 A20 · <a href="https://github.com/sgsss998/AI_THE_SPIRE">GitHub 仓库 ↗</a></span><a href="#start">回到顶部 ↑</a></footer>
+</main></div>
+</body></html>
