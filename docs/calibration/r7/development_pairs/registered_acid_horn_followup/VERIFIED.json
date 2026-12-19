@@ -1,0 +1,132 @@
+{
+  "index": 2651,
+  "edition": "10c17d907a532e3a4caa206e04571882d7575255b9ff9583232e02796b64df44",
+  "installed_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "fixed_original_sources": {
+    "ORIGINAL_2651_present.json": "d55dca2efdfb9dd5d40da0e7f4d3e7411e7e07a89dc43aba66e929ca2ee2987a",
+    "ORIGINAL_2651_horn_off.json": "d82ecc1970169d5d38e5639d38268c4c5a52ad35447b506d136a41fbddd79ef2"
+  },
+  "states": [
+    {
+      "step": 81,
+      "public": [
+        2,
+        3,
+        4,
+        10,
+        11,
+        30,
+        31,
+        170
+      ],
+      "model_slots": [
+        0,
+        -1,
+        1
+      ],
+      "source_fixture_targets": [
+        0,
+        1
+      ],
+      "full_roster_targets": [
+        0,
+        2
+      ],
+      "fields_different": {}
+    },
+    {
+      "step": 82,
+      "public": [
+        1,
+        2,
+        3,
+        4,
+        30,
+        170
+      ],
+      "model_slots": [
+        0,
+        -1,
+        1
+      ],
+      "source_fixture_targets": [
+        0,
+        1
+      ],
+      "full_roster_targets": [
+        0,
+        2
+      ],
+      "fields_different": {}
+    }
+  ],
+  "bound_physical_cards": 27,
+  "direct_retail": "2ecd0104d85ed453e44f4d4677f18b02ec76b5d827ab8eb19a8c3c0177cfb052",
+  "independent_control": {
+    "energy": [
+      1,
+      2
+    ],
+    "hand": [
+      4,
+      5
+    ]
+  },
+  "chosen_action": 30,
+  "after_live_target_hit": "COMBAT_REWARD",
+  "natural": {
+    "index": 2651,
+    "edition": "10c17d907a532e3a4caa206e04571882d7575255b9ff9583232e02796b64df44",
+    "old_steps": 95,
+    "new_steps": 166,
+    "reason": "unsupported",
+    "floor": 13,
+    "gaps": [
+      "death_boundary_unknown"
+    ],
+    "first": {
+      "step": 166,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 149,
+        "hp": 40,
+        "max_hp": 66,
+        "gold": 108,
+        "floor": 13,
+        "act": 1,
+        "event": null,
+        "legal": [
+          2,
+          3,
+          11,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "f40522a7f595ee0e55b839a351fbec00e8259ae743010ed8a4c0ec5461b89a94"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 150,
+        "hp": 40,
+        "max_hp": 66,
+        "gold": 108,
+        "floor": 13,
+        "act": 1,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "death_boundary_unknown"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "9522274a55f26434e01e3f7401077b717f7d19e5a0d614044ace22d23de266f3"
+      }
+    },
+    "semantic": null,
+    "next_action": 30
+  }
+}

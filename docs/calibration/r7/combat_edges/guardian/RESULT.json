@@ -1,0 +1,418 @@
+{
+  "signature": "1bf74b3693d238eaa43cad95b5286f81ebed28d8592409259fd656ca15b419b3",
+  "guardian": {
+    "pre-action": {
+      "frames": 316,
+      "checks": 6058,
+      "different": {
+        "map_xy": 1
+      }
+    },
+    "endpoint": {
+      "frames": 1,
+      "checks": 21,
+      "different": {}
+    },
+    "original status query": {
+      "frames": 13,
+      "checks": 195,
+      "different": {
+        "enemy_intents": 6,
+        "incoming": 5,
+        "deck": 7
+      }
+    },
+    "original confirmation": {
+      "frames": 4,
+      "checks": 32,
+      "different": {
+        "page": 4
+      }
+    },
+    "boss": {
+      "frames": 60,
+      "checks": 1313,
+      "different": {}
+    }
+  },
+  "guardian_total": [
+    6306,
+    23
+  ],
+  "before": {
+    "pre-action": {
+      "frames": 316,
+      "checks": 6058,
+      "different": {
+        "map_xy": 1,
+        "corpse_powers": 4,
+        "playable_card_target_pairs": 7
+      }
+    },
+    "endpoint": {
+      "frames": 1,
+      "checks": 21,
+      "different": {
+        "incoming": 1
+      }
+    },
+    "original status query": {
+      "frames": 13,
+      "checks": 195,
+      "different": {
+        "enemy_intents": 6,
+        "incoming": 5,
+        "deck": 7
+      }
+    },
+    "original confirmation": {
+      "frames": 4,
+      "checks": 32,
+      "different": {
+        "page": 4
+      }
+    },
+    "boss": {
+      "frames": 60,
+      "checks": 1313,
+      "different": {
+        "incoming": 1
+      }
+    }
+  },
+  "all_impacted_decisions": [
+    {
+      "seq": 729,
+      "action": 2,
+      "after_energy": 2.0,
+      "next_turn_energy": 5.0
+    },
+    {
+      "seq": 730,
+      "action": 1,
+      "after_energy": 2.0,
+      "next_turn_energy": 5.0
+    },
+    {
+      "seq": 731,
+      "action": 0,
+      "after_energy": 1.0,
+      "next_turn_energy": 5.0
+    },
+    {
+      "seq": 732,
+      "action": 0,
+      "after_energy": 0.0,
+      "next_turn_energy": 5.0
+    },
+    {
+      "seq": 733,
+      "action": 0,
+      "after_energy": 0.0,
+      "next_turn_energy": 5.0
+    },
+    {
+      "seq": 735,
+      "action": 0,
+      "after_block": 8.0,
+      "discarded": 103,
+      "after_hand_size": 3.0
+    },
+    {
+      "seq": 736,
+      "action": 0,
+      "after_block": 8.0,
+      "discarded": 103,
+      "after_hand_size": 2.0
+    },
+    {
+      "seq": 729,
+      "action": 70,
+      "potion_after": 0.0,
+      "hand_before": [
+        [
+          103.0,
+          0.0
+        ],
+        [
+          106.0,
+          0.0
+        ],
+        [
+          238.0,
+          0.0
+        ],
+        [
+          320.0,
+          0.0
+        ],
+        [
+          69.0,
+          0.0
+        ]
+      ],
+      "hand_after": [
+        [
+          103.0,
+          1.0
+        ],
+        [
+          106.0,
+          1.0
+        ],
+        [
+          238.0,
+          1.0
+        ],
+        [
+          320.0,
+          1.0
+        ],
+        [
+          69.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "seq": 729,
+      "action": 105,
+      "potion_after": 0.0,
+      "hand_before": [
+        [
+          103.0,
+          0.0
+        ],
+        [
+          106.0,
+          0.0
+        ],
+        [
+          238.0,
+          0.0
+        ],
+        [
+          320.0,
+          0.0
+        ],
+        [
+          69.0,
+          0.0
+        ]
+      ],
+      "hand_after": [
+        [
+          103.0,
+          0.0
+        ],
+        [
+          106.0,
+          0.0
+        ],
+        [
+          238.0,
+          0.0
+        ],
+        [
+          320.0,
+          0.0
+        ],
+        [
+          69.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "transient_queries": [
+    {
+      "seq": 561,
+      "fields": [
+        "enemy_intents",
+        "incoming"
+      ],
+      "next_decision": 562
+    },
+    {
+      "seq": 593,
+      "fields": [
+        "deck"
+      ],
+      "next_decision": 594
+    },
+    {
+      "seq": 599,
+      "fields": [
+        "enemy_intents"
+      ],
+      "next_decision": 600
+    },
+    {
+      "seq": 615,
+      "fields": [
+        "deck"
+      ],
+      "next_decision": 616
+    },
+    {
+      "seq": 618,
+      "fields": [
+        "enemy_intents",
+        "incoming"
+      ],
+      "next_decision": 619
+    },
+    {
+      "seq": 652,
+      "fields": [
+        "deck"
+      ],
+      "next_decision": 653
+    },
+    {
+      "seq": 655,
+      "fields": [
+        "enemy_intents",
+        "incoming"
+      ],
+      "next_decision": 656
+    },
+    {
+      "seq": 694,
+      "fields": [
+        "deck"
+      ],
+      "next_decision": 695
+    },
+    {
+      "seq": 703,
+      "fields": [
+        "enemy_intents",
+        "incoming"
+      ],
+      "next_decision": 704
+    },
+    {
+      "seq": 740,
+      "fields": [
+        "deck"
+      ],
+      "next_decision": 741
+    },
+    {
+      "seq": 781,
+      "fields": [
+        "deck"
+      ],
+      "next_decision": 782
+    },
+    {
+      "seq": 787,
+      "fields": [
+        "enemy_intents",
+        "incoming"
+      ],
+      "next_decision": 788
+    },
+    {
+      "seq": 823,
+      "fields": [
+        "deck"
+      ],
+      "next_decision": 824
+    }
+  ],
+  "retail_rules": {
+    "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "communication_mod": "12b99249eccfd5245ddb0b6b7575e1a1dfba0ce0ed6fad5bd5bbd4a303897ef5",
+    "methods": {
+      "cards.green.Outmaneuver#use": "8507751b02d4818da675c5ec9f8a10f62cbf0e87e0486aa29e736fd9cf06e49b",
+      "cards.green.Survivor#use": "c1d74cbd2bd860d91fb9b185551de5d7b3d4a8ed9fd5b226dcdf92cdd48a46ab",
+      "monsters.AbstractMonster#updateDeathAnimation": "b338adc4d18b1005a7a70aeeb802d9a6db4deab2f69cb3176a1837d3970255bf"
+    },
+    "monster_serializer": "d854cf3244a6288cc447075bf398249364c532ce213feb93c5e2b4bd665c8256"
+  },
+  "corner_cases": {
+    "guardian_end_move": [
+      3,
+      4
+    ]
+  },
+  "second": {
+    "steps": 244,
+    "boss": 36,
+    "end": {
+      "seq": 654,
+      "matched": true,
+      "actual_screen": "GAME_OVER",
+      "hp": 0,
+      "gold": 204,
+      "model": {
+        "page": "DELEGATED",
+        "scene": "act1/BOSS/BATTLE/DELEGATED",
+        "engine_steps": 233,
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 204,
+        "floor": 16,
+        "act": 1,
+        "event": null,
+        "legal": [],
+        "gaps": [],
+        "complete": true,
+        "done": true,
+        "sha256": "48e71cbe786e8fca2596df41368862236092cb131c24bf86e8e5a43c3a4cb43f"
+      }
+    },
+    "stop": null,
+    "coverage": {
+      "pre-action": {
+        "frames": 244,
+        "checks": 4515,
+        "different": {
+          "map_xy": 1,
+          "all_living_monster_powers": 36
+        }
+      },
+      "endpoint": {
+        "frames": 1,
+        "checks": 21,
+        "different": {
+          "all_living_monster_powers": 1
+        }
+      },
+      "original status query": {
+        "frames": 13,
+        "checks": 208,
+        "different": {
+          "enemy_intents": 7,
+          "incoming": 4,
+          "deck": 6,
+          "all_living_monster_powers": 1
+        }
+      },
+      "original confirmation": {
+        "frames": 4,
+        "checks": 32,
+        "different": {
+          "page": 4
+        }
+      },
+      "boss": {
+        "frames": 38,
+        "checks": 833,
+        "different": {
+          "enemy_intents": 1,
+          "all_living_monster_powers": 38
+        }
+      }
+    }
+  },
+  "sources": {
+    "survey.py": "2f61826a8a3d4c2f7e90b7e90d7482cef7129f706c3f6e0ef778520552e2b48b",
+    "session.py": "1f9d3164297be74f3bdfbeb026c737286d143b2ab4a867155daec0df93430d95",
+    "candidate.py": "a4ae4e19109c8ef19bc64810dce6ab65361cd2571071a5efc61918304608dfd0",
+    "verify.py": "746b23c4b3aa1ac6a1db9420850db60a895649f5718511d1dc1ed4f0b9feaaf8",
+    "test_guardian.py": "705a8d2433db5fefc200a1ee76bc0cfee8ff110554cf1818209ba16ed35eb88c"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "seed": 8519542179590132809,
+  "signature": "a2343db7eb609467750fd5d37ac995ae98b13a48c17f8a8fa41bc6a27fef3379",
+  "exact_prefix": 367,
+  "original_order": [
+    -1,
+    0,
+    1,
+    -1,
+    2,
+    3,
+    4
+  ],
+  "legal": [
+    3,
+    5,
+    11,
+    12,
+    14,
+    21,
+    22,
+    24,
+    41,
+    42,
+    44,
+    170,
+    204,
+    205,
+    207
+  ],
+  "physical": [
+    [
+      21.0,
+      16.0,
+      16.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      3.0,
+      5.0,
+      1.0
+    ],
+    [
+      21.0,
+      7.0,
+      17.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      3.0,
+      10.0,
+      1.0
+    ],
+    [
+      48.0,
+      0,
+      15.0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      32.0,
+      22.0,
+      22.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      5.0,
+      1.0
+    ],
+    [
+      21.0,
+      0,
+      17.0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      32.0,
+      0,
+      23.0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      25.0,
+      110.0,
+      149.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      11.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "real_strike_instance": 4,
+  "after_shots": [
+    {
+      "target": 0,
+      "aid": 14,
+      "damage": [
+        6.0,
+        0.0,
+        0,
+        0.0,
+        0,
+        0,
+        0.0
+      ],
+      "next_menu": [
+        3,
+        4,
+        11,
+        12,
+        21,
+        22,
+        41,
+        42,
+        170,
+        204,
+        205
+      ],
+      "agreement": true
+    },
+    {
+      "target": 1,
+      "aid": 24,
+      "damage": [
+        0.0,
+        6.0,
+        0,
+        0.0,
+        0,
+        0,
+        0.0
+      ],
+      "next_menu": [
+        3,
+        4,
+        11,
+        12,
+        21,
+        22,
+        41,
+        42,
+        170,
+        204,
+        205
+      ],
+      "agreement": true
+    },
+    {
+      "target": 3,
+      "aid": 44,
+      "damage": [
+        0.0,
+        0.0,
+        0,
+        6.0,
+        0,
+        0,
+        0.0
+      ],
+      "next_menu": [
+        3,
+        4,
+        11,
+        12,
+        21,
+        22,
+        41,
+        42,
+        170,
+        204,
+        205
+      ],
+      "agreement": true
+    },
+    {
+      "target": 6,
+      "aid": 207,
+      "damage": [
+        0.0,
+        0.0,
+        0,
+        0.0,
+        0,
+        0,
+        6.0
+      ],
+      "next_menu": [
+        3,
+        4,
+        11,
+        12,
+        21,
+        22,
+        41,
+        42,
+        170,
+        204,
+        205
+      ],
+      "agreement": true
+    }
+  ],
+  "ghost_target_rejections": {
+    "2": "UnverifiedSemanticsError",
+    "4": "UnverifiedSemanticsError",
+    "5": "UnverifiedSemanticsError"
+  },
+  "deliberately_invalid": {
+    "corpse_hp": [
+      {
+        "kind": "gremlin_body_health",
+        "expected": "healthy live target or dead retained object",
+        "actual": 2
+      }
+    ],
+    "last_identity": [
+      {
+        "kind": "gremlin_second_summon_roster",
+        "expected": [
+          "FAT_GREMLIN",
+          "FAT_GREMLIN",
+          "SNEAKY_GREMLIN",
+          "MAD_GREMLIN",
+          "FAT_GREMLIN",
+          "MAD_GREMLIN",
+          "GREMLIN_LEADER"
+        ],
+        "actual": [
+          21.0,
+          21.0,
+          48.0,
+          32.0,
+          21.0,
+          32.0,
+          21.0
+        ]
+      }
+    ],
+    "corpse_as_target": [
+      {
+        "kind": "gremlin_body_health",
+        "expected": "healthy live target or dead retained object",
+        "actual": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "edition": "experiments.sa_calibration_round7.queued_hand_effects",
+  "seed": 8130793661617264497,
+  "generated_by_original": true,
+  "original_seed_set": false,
+  "floor": 25,
+  "hp": 0,
+  "gold": 9,
+  "native_steps": 395,
+  "paired": 101,
+  "field_checks": 1782,
+  "first_difference": {
+    "index": 48,
+    "kind": "missing",
+    "evidence": [
+      {
+        "retail_action": 70,
+        "model_action": 70,
+        "evidence": {
+          "binding": "same explicit control/potion slot",
+          "control": 70
+        }
+      }
+    ],
+    "diagnosis": "An original action has no executable public model option."
+  },
+  "passed": false,
+  "comparison_sha256": "ae32245be6020f0a08f9d313d4f04360bb73ec82aa59ff96d829a85d45347730",
+  "trace_sha256": "5ee8ce1026e187b9c6dcd955f5d3f8671b1a55212895a735efc3e9acad7e815e",
+  "official_holdout": false
+}

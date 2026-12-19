@@ -1,0 +1,93 @@
+{
+  "job": {
+    "index": 31,
+    "seed": 7039228807353301453,
+    "strategy": "early_burning_elite",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        11008524629889121902,
+        18395861567180308323
+      ],
+      "shop_pitch": true
+    }
+  },
+  "before": {
+    "seed": 7039228807353301453,
+    "strategy": "early_burning_elite",
+    "reason": "unsupported",
+    "floor": 20,
+    "page": "DELEGATED",
+    "actions": 386,
+    "first_partial": {
+      "step": 386,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act2/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 354,
+        "hp": 11,
+        "max_hp": 66,
+        "gold": 246,
+        "floor": 20,
+        "act": 2,
+        "event": null,
+        "legal": [
+          0,
+          4,
+          11,
+          12,
+          13,
+          21,
+          22,
+          23,
+          70,
+          105,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "8c49711530ed1fd78d7014d1092fa7bf1a3c22103cf028a3ed265ff9518e3df1"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act2/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 355,
+        "hp": 11,
+        "max_hp": 66,
+        "gold": 246,
+        "floor": 20,
+        "act": 2,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "death_boundary_unknown"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "69d43ffd9d4724be47078dd42619dd7e4f9d625310cdec10fb426bc53b98f412"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "1116b003697aa99ec1b17401ccd098146b1692832b86d711481bfb728a844ea7",
+    "repeat": true,
+    "cause": [
+      "death_boundary_unknown"
+    ]
+  },
+  "after": {
+    "seed": 7039228807353301453,
+    "strategy": "early_burning_elite",
+    "reason": "loss",
+    "floor": 21,
+    "page": "DELEGATED",
+    "actions": 407,
+    "first_partial": null,
+    "first_semantic": null,
+    "flagged": false,
+    "trace": "ee592ef72a44e3ac20e3679f2d334f91076f5f576bed68206c835f07950244ee",
+    "repeat": true,
+    "cause": []
+  }
+}

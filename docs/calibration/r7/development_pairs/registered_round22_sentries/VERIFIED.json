@@ -1,0 +1,118 @@
+{
+  "signature": "5a4ad1050f848b4c1b57c8caf94d141f3690b59603121db6c69b8d59ef6adbb7",
+  "replay": "8bcadbe5366e68384bff35ab5d9a4e96beedf59a360a4c4d465b8c50944b33ad",
+  "journal": "c3343086ff7699d35d7111290d977f7c6bd5a7c87baea2dc6940887d316214ed",
+  "cases": [
+    {
+      "extra_hp": 0,
+      "original": "10056a9d3acc9d0f28a8c1622ce478037343f3cb971d0d9a197c3cda9b523f3b",
+      "before_hp": 4,
+      "after_hp": 0,
+      "native_updates": 42,
+      "before_rng": [
+        2241473715196082055,
+        4699839703464447704,
+        45
+      ],
+      "after_rng": [
+        4699839703464447704,
+        7334601048764997760,
+        46
+      ],
+      "real_pending": [
+        "RollMoveAction",
+        "WaitAction"
+      ],
+      "actors": [
+        {
+          "slot": 0,
+          "alive": true,
+          "native_intent": "DEBUFF",
+          "next_move": "SENTRY_BEAM",
+          "shown": [
+            6.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "slot": 1,
+          "alive": true,
+          "native_intent": "ATTACK",
+          "next_move": "SENTRY_BEAM",
+          "shown": [
+            1.0,
+            10.0,
+            1.0
+          ]
+        },
+        {
+          "slot": 2,
+          "alive": false,
+          "native_intent": "DEBUFF",
+          "next_move": "SENTRY_BOLT",
+          "shown": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "done": true
+    },
+    {
+      "extra_hp": 4,
+      "original": "2b3a80b2649bf26c76c99af899cfd769819bc2166c6767d48fd8043ffdc678e8",
+      "before_hp": 8,
+      "after_hp": 3,
+      "native_updates": 55,
+      "before_rng": [
+        2241473715196082055,
+        4699839703464447704,
+        45
+      ],
+      "after_rng": [
+        7334601048764997760,
+        9470440580362663859,
+        47
+      ],
+      "real_pending": [],
+      "actors": [
+        {
+          "slot": 0,
+          "alive": true,
+          "native_intent": "ATTACK",
+          "next_move": "SENTRY_BEAM",
+          "shown": [
+            1.0,
+            10.0,
+            1.0
+          ]
+        },
+        {
+          "slot": 1,
+          "alive": true,
+          "native_intent": "DEBUFF",
+          "next_move": "SENTRY_BOLT",
+          "shown": [
+            6.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "slot": 2,
+          "alive": false,
+          "native_intent": "DEBUFF",
+          "next_move": "SENTRY_BOLT",
+          "shown": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "done": false
+    }
+  ]
+}

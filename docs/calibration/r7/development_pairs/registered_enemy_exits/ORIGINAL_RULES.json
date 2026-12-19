@@ -1,0 +1,129 @@
+{
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "methods": {
+    "powers.CurlUpPower": {
+      "onAttacked(Lcom/megacrit/cardcrawl/cards/DamageInfo;I)I": {
+        "sha256": "43a83b5af9cd5dcfacc93aaba3de6d8d5e44991d77262e6779d11dae1a3c3f35",
+        "references": [
+          "1: GETFIELD com.megacrit.cardcrawl.powers.CurlUpPower.triggered:Z",
+          "12: GETFIELD com.megacrit.cardcrawl.core.AbstractCreature.currentHealth:I",
+          "15: IF_ICMPGE ->112",
+          "19: IFLE ->112",
+          "33: GETSTATIC com.megacrit.cardcrawl.cards.DamageInfo$DamageType.NORMAL:Lcom/megacrit/cardcrawl/cards/DamageInfo$DamageType;",
+          "45: PUTFIELD com.megacrit.cardcrawl.powers.CurlUpPower.triggered:Z",
+          "49: NEW com.megacrit.cardcrawl.actions.common.ChangeStateAction",
+          "69: NEW com.megacrit.cardcrawl.actions.common.GainBlockAction",
+          "92: NEW com.megacrit.cardcrawl.actions.common.RemoveSpecificPowerAction"
+        ]
+      }
+    },
+    "actions.common.GainBlockAction": {
+      "update()V": {
+        "sha256": "9cc3b1cc0c865a06b5eae386a08dd3b47dfdb1ae3c5f457ac883042c32064bbc",
+        "references": [
+          "4: GETFIELD com.megacrit.cardcrawl.core.AbstractCreature.isDying:Z",
+          "14: GETFIELD com.megacrit.cardcrawl.core.AbstractCreature.isDead:Z",
+          "77: INVOKEVIRTUAL com.megacrit.cardcrawl.core.AbstractCreature.addBlock(I)V"
+        ]
+      }
+    },
+    "actions.common.RemoveSpecificPowerAction": {
+      "update()V": {
+        "sha256": "0c1f9aa329c709e796b439b75eb04ea2a9560b5c49693dc2b73a26a3c97ddbb1",
+        "references": [
+          "14: INVOKEVIRTUAL com.megacrit.cardcrawl.core.AbstractCreature.isDeadOrEscaped()Z"
+        ]
+      }
+    },
+    "actions.common.DamageAllEnemiesAction": {
+      "update()V": {
+        "sha256": "489721dc51259263b260dd51ac4673f20383367e42ffcf652a6f853f7263e1ef",
+        "references": [
+          "44: IF_ICMPGE ->253",
+          "63: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDying:Z",
+          "85: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "88: IFLE ->247",
+          "326: IF_ICMPGE ->534",
+          "345: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.AbstractMonster.isDeadOrEscaped()Z",
+          "525: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.AbstractMonster.damage(Lcom/megacrit/cardcrawl/cards/DamageInfo;)V"
+        ]
+      }
+    },
+    "monsters.AbstractMonster": {
+      "damage(Lcom/megacrit/cardcrawl/cards/DamageInfo;)V": {
+        "sha256": "d9d859e407da983bdb6ff0ba2f0d4af5a7a6de5c7e3f4b5267108eb6679e0cc0",
+        "references": [
+          "4: IFLE ->22",
+          "28: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDying:Z",
+          "417: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "427: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "441: IFLE ->536",
+          "474: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "479: PUTFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "518: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "526: PUTFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "670: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "768: IFLE ->831"
+        ]
+      },
+      "updateDeathAnimation()V": {
+        "sha256": "b338adc4d18b1005a7a70aeeb802d9a6db4deab2f69cb3176a1837d3970255bf",
+        "references": [
+          "1: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDying:Z",
+          "65: PUTFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDead:Z",
+          "109: INVOKEVIRTUAL java.util.ArrayList.clear()V"
+        ]
+      },
+      "die()V": {
+        "sha256": "f574df937a691767d087c28b636037cd4ac7d8cf58d95223c7e6821b0d235707",
+        "references": []
+      },
+      "die(Z)V": {
+        "sha256": "d719c046a8cf856210971f9159ae3d2fb96fd210a4b673c6147aa6ad21680eff",
+        "references": [
+          "1: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDying:Z",
+          "9: PUTFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDying:Z",
+          "13: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "176: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "184: PUTFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I"
+        ]
+      }
+    },
+    "cards.green.DaggerSpray": {
+      "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": {
+        "sha256": "be495c5838396be767eee2b9dee1636aeec7c7d04fe872d5e2c380f9a116d944",
+        "references": [
+          "26: NEW com.megacrit.cardcrawl.actions.common.DamageAllEnemiesAction",
+          "74: NEW com.megacrit.cardcrawl.actions.common.DamageAllEnemiesAction"
+        ]
+      }
+    },
+    "cards.green.Strike_Green": {
+      "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": {
+        "sha256": "67e41a5fd255c693ed9ea50ac8ec580efa921e8604d4da90786e0ffbd9074e06",
+        "references": [
+          "45: IF_ICMPGE ->63",
+          "64: NEW com.megacrit.cardcrawl.actions.common.DamageAllEnemiesAction",
+          "90: NEW com.megacrit.cardcrawl.actions.common.DamageAction",
+          "123: NEW com.megacrit.cardcrawl.actions.common.DamageAction"
+        ]
+      }
+    },
+    "cards.colorless.DramaticEntrance": {
+      "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": {
+        "sha256": "68b56c573acf902711c64f4f51dd0a3e9e8381e241dd6d564c03c7e9c7b8b611",
+        "references": [
+          "1: NEW com.megacrit.cardcrawl.actions.common.DamageAllEnemiesAction"
+        ]
+      }
+    },
+    "cards.green.DieDieDie": {
+      "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": {
+        "sha256": "37e8bbb8821a422392ea08957c5573bfa29b8bb82d336c4394be299239d593ba",
+        "references": [
+          "60: NEW com.megacrit.cardcrawl.actions.common.DamageAllEnemiesAction"
+        ]
+      }
+    }
+  }
+}

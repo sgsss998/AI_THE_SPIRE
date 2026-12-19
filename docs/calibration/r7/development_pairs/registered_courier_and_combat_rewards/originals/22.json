@@ -1,0 +1,144 @@
+{
+  "seed": 13723491460199247126,
+  "original_inputs": 255,
+  "checked_original_inputs": 255,
+  "field_group_checks": 4753,
+  "first_problem": {
+    "index": 164,
+    "phase": "after",
+    "kind": "state",
+    "fields": {
+      "fungus_hp_spores_strength": {
+        "model": [
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            31,
+            0,
+            0
+          ]
+        ],
+        "original": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            31,
+            0,
+            0
+          ]
+        ]
+      },
+      "corpse_powers": {
+        "original": [
+          {}
+        ],
+        "model": [
+          {
+            "strength": 5,
+            "sporecloud": 2
+          }
+        ]
+      }
+    },
+    "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+  },
+  "passing_in_measured_scope": false,
+  "timer_mismatches": 0,
+  "terminal_pairs": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 29,
+        "floor": 14,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 29,
+        "floor": 14,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "last_decision_pair": {
+    "before": {
+      "done": false,
+      "legal_actions": [
+        170
+      ],
+      "hp": 4,
+      "max_hp": 66,
+      "gold": 29,
+      "floor": 14,
+      "act": 1,
+      "original_screen": "NONE",
+      "original_commands": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    },
+    "after": {
+      "done": true,
+      "legal_actions": [],
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 29,
+      "floor": 14,
+      "act": 1,
+      "original_screen": "GAME_OVER",
+      "original_commands": [
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {
+        "enemy_intents": {
+          "model": [
+            [
+              "sentry",
+              1
+            ],
+            [
+              "sentry",
+              6
+            ]
+          ],
+          "original": [
+            [
+              "sentry",
+              6
+            ],
+            [
+              "sentry",
+              1
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "version": "a39a3a7311e009bc4fe09b96fc168d5f288ec381253d7a8c9fd67caf0c2925a7",
+  "seed_set": false,
+  "terminal": {
+    "score": 156,
+    "victory": false
+  },
+  "source_sha256": "c3343086ff7699d35d7111290d977f7c6bd5a7c87baea2dc6940887d316214ed",
+  "full_sha256": "50f7da9db45dfb54270c58afbb96741dc2cea9a129c94e3069f767840801d956"
+}

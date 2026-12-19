@@ -1,0 +1,87 @@
+{
+  "job": {
+    "index": 18,
+    "seed": 7701612588646641355,
+    "strategy": "supplies",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        5747393864198743076,
+        1952526535427864892
+      ],
+      "shop_pitch": true
+    }
+  },
+  "before": {
+    "seed": 7701612588646641355,
+    "strategy": "supplies",
+    "reason": "loss",
+    "floor": 16,
+    "page": "DELEGATED",
+    "actions": 190,
+    "first_partial": {
+      "step": 38,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/TREASURE/TREASURE_ROOM/DELEGATED",
+        "engine_steps": 32,
+        "hp": 46,
+        "max_hp": 66,
+        "gold": 47,
+        "floor": 4,
+        "act": 1,
+        "event": null,
+        "legal": [
+          110,
+          171
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "04490066d4f05ca1ea0b81ee236acbde3245e01266419f60e8904cc84b0b3bd4"
+      },
+      "after": {
+        "page": "COMBAT_REWARD",
+        "scene": "act1/TREASURE/REWARDS/COMBAT_REWARD",
+        "engine_steps": 33,
+        "hp": 46,
+        "max_hp": 66,
+        "gold": 47,
+        "floor": 4,
+        "act": 1,
+        "event": null,
+        "legal": [
+          111,
+          112,
+          171
+        ],
+        "gaps": [
+          "native_reward_legal_oracle_partial",
+          "inventory_or_claim_actions_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "ba2949bd8e9ecb00307f728a33a000de6c6c5e7be949214ea42ef7bacac30d44"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "d81add4c8a48cb58c9f2ee87de50682577fca32f5a43d683efa2bf3bfa4f4a93",
+    "repeat": true,
+    "cause": []
+  },
+  "after": {
+    "seed": 7701612588646641355,
+    "strategy": "supplies",
+    "reason": "loss",
+    "floor": 16,
+    "page": "DELEGATED",
+    "actions": 192,
+    "first_partial": null,
+    "first_semantic": null,
+    "flagged": false,
+    "trace": "a1a72b844295cfa7958fcbbdcf212bd15dd672505a7868424236188a3b3fd017",
+    "repeat": true,
+    "cause": []
+  }
+}

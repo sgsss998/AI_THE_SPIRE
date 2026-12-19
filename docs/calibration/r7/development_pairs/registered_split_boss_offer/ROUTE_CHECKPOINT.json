@@ -1,0 +1,62 @@
+{
+  "signature": "0854e11d68ac189a1bbef6422ab1aefb4d733116d49883fa2c4af32662aff8d2",
+  "original": 290,
+  "replayed": 290,
+  "fields": 5225,
+  "terminal": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 77,
+        "floor": 16,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 77,
+        "floor": 16,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "global_findings": 15,
+  "global_passed": false,
+  "review_sha": "454f4576c76e2de3643f2894b80009c854fff55b15681e2bc9822ba7fd3a570b",
+  "full_replay_sha": "77a822ea28288372aa92d4ce1dd12ea4dcd1405af71c60c3336d3f1d151b5144",
+  "decision": {
+    "index": 261,
+    "command": "choose 0",
+    "floor": 16,
+    "page": "DELEGATED",
+    "offered": [
+      110,
+      111,
+      112,
+      177
+    ],
+    "retail_legal": [
+      110,
+      111,
+      112,
+      177
+    ],
+    "public_action": 110,
+    "before": {},
+    "original_before_hash": "2aa8e30ef3176427884f50b9684b8d86ca72e1a27a430a021b23051b7c71142d",
+    "original_after_hash": "66fa6ea55d962ac4e8edab000f5ccf329ed8556fb119062e4cc3be3701dde68d",
+    "action_review": {
+      "missing": [],
+      "unbound": [],
+      "unmatched_model_actions": [],
+      "map_return_only_control": false,
+      "declared_complete": true,
+      "selected_card_native_clicks": []
+    },
+    "status": "executed",
+    "after": {}
+  }
+}

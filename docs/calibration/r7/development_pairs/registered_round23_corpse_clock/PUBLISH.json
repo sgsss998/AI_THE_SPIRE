@@ -1,0 +1,454 @@
+{
+  "parent": "8759c41fac50f46fa16fcb8802f877badd1be8bbc7c30651382cdb18af6a2046",
+  "signature": "795dee0bcfc4fd64cdbe7ce351f6fac73ca08246deb791c6e7d1fb0591cfefe9",
+  "original_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "seed": 3827361769267720133,
+  "journal": "40009c11a2eab1b477272a0be29f9fdeb9eb3275a91290e8c31373ac74870916",
+  "files": {
+    "source.py": "c670c4631763c7881e17529408444289103c3cf3e7bd9eb4917347bd2b5beeca",
+    "original.py": "0ad3f1f2161f205b482cde529bf93c6050f367bed165d481adc3ece57006862b",
+    "peer.py": "c208e6ab27f0cf8dc9ffaa2eec865b4563762a610b554c438a26236c90466295",
+    "model.py": "ae4d676d266a913f0230af6eef90ca2141d87eb5702816a668768d204b5be3ca",
+    "timers.py": "63dbf8dbb825467e6e619ad7d44e640e9e4b0bdcb5d44171a8973d9d9f2edca4",
+    "edition.py": "95425f4fedcef250b83a3145acc3a45dd1960f4a6d7b89ae6e4c30d2f5a98002",
+    "controls.py": "86b11e66c09a01128a713a6a8af6e9adba134c46ed6d75556886fc7c97e7f5ac",
+    "compare.py": "ab1f6d2da2c6018a6fa6586f6fa68d17cf0d547abc4f5949737a7a8ba8ab9870",
+    "elapsed.py": "8962cf67209fef17632650b7ef9f084cf7cf3f40810ba5cf653df0a3379680ba",
+    "receipts.py": "6b293fea2cb5d8c839580f99e06901c84f01e08111b37b1ee26e6cbcb93dce1d",
+    "paired.py": "a40181c3cc1d1b51cdd03e05faa8fbae40c9cd8da3d7729ad481890a23aededc",
+    "audit.py": "0b7c6e12782dad2d611c3803a52ff3b4101cf97556a157a60fa02f7531cebed3",
+    "SOURCE.json": "d02d42c3ddf2ef486e5721261f8528ca5f5a351660e63b0688798529aef11b7d",
+    "MODEL.json": "fac3741a4fd53d18a554641317b2cedd9f4e54260ab5cac2f0dc2fc0b5842650",
+    "FIXED_MODEL.json": "59c4972db4588d3c069a3dd1b4e7fc234a67a829894d85691766904a7a2b1d3f",
+    "PAIRED.json": "ed4cf5751c458ef33463a2fb3cc46bff7586e7cb8d68fd2460aab6270164a7c5",
+    "originals/23.json": "f66e3264d9493c521c03a0d4efbcaebcabbf02397fbb66c91784517e57872f3d",
+    "originals/23.json.gz": "1c8d4d04b6abe7d361e14e9840d33e9eed45eab7d914799b58e1229eef20d923",
+    "ORIGINAL_immediate.json.gz": "5c5339a7d2af925121541471ee4e663374186998c7d6ac01de057de868cb43bb",
+    "ORIGINAL_hold.json.gz": "b5879c92625a79b2ca77eb2393e0225a33b0faac48b12e639ed9f9aef010af90",
+    "ORIGINAL_split.json.gz": "b2267bbd565dabf6a0483162c4c74d0d939154356cd4d0d32bc2b5d236545910"
+  },
+  "sources": {
+    "original_archive": "de85bb084436842abbf456d88f69e09755113bdfe5354866741b321e2d8b6cd7",
+    "baseline_original_report": "a524ed96b7a95648164ce8663de7e30c91ba2f2731f7586d0a32002124057687",
+    "retail_tick_observer": "e8584e4f393cd50b680392c3febf3bfb9302287391c6a40010549da625ff50d5",
+    "discard_observer": "56bf87f8651c3e78842df6de9dcbf12e0e2e91eeceeb3d60b65e2fe3a1fc3cbd",
+    "original_replay_signature": "ed9726bc7dfc325f3ccef65132dce37995a3c70dce6b5d988e6f13d80a6aecb1",
+    "original_game_runner": "e5ff2472a3080f9e8e0421084a476fee3d8c148ca4e2f4de4c4c87ba1979468c",
+    "registered_flight_encoding": "74d84646342ef08bd599957119dc4d6c0d92739e0beb9ab425edca2b677952e7",
+    "physical_card_access": "abd8d80341229d2b89315d0a9229354ff18010137ea51b0208914da99d80d5b5",
+    "registered_wheel_controls": "0de0e587aac69091c805a12c851d846ee16c7e73b7f5afcace0f4addb7c9b7eb",
+    "registered_grid_controls": "b513dd0f761bf0f46ba90c81ad39c4b359565b42235b51ccb0ca1397a34073b4"
+  },
+  "original_inputs": 132,
+  "field_groups": 2452,
+  "prior_findings": [
+    {
+      "index": 92,
+      "phase": "after",
+      "kind": "uncertain_corpse_powers",
+      "evidence": {
+        "index": 92,
+        "phase": "after",
+        "floor": 5,
+        "actors": [
+          {
+            "id": "FuzzyLouseNormal",
+            "hp": 0,
+            "dying": true,
+            "dead": false,
+            "native": {
+              "poison": 3
+            },
+            "model": {}
+          }
+        ]
+      }
+    },
+    {
+      "index": 93,
+      "phase": "before",
+      "kind": "uncertain_corpse_powers",
+      "evidence": {
+        "index": 93,
+        "phase": "before",
+        "floor": 5,
+        "actors": [
+          {
+            "id": "FuzzyLouseNormal",
+            "hp": 0,
+            "dying": true,
+            "dead": false,
+            "native": {
+              "poison": 3
+            },
+            "model": {}
+          }
+        ]
+      }
+    },
+    {
+      "index": 114,
+      "kind": "unmatched_model_actions",
+      "evidence": [
+        223
+      ],
+      "diagnosis": "The model offers an action not yet bound to original evidence."
+    },
+    {
+      "index": 132,
+      "phase": "after",
+      "kind": "uncertain_corpse_powers",
+      "evidence": {
+        "index": 132,
+        "phase": "after",
+        "floor": 7,
+        "actors": [
+          {
+            "id": "GremlinThief",
+            "hp": 0,
+            "dying": true,
+            "dead": true,
+            "native": {},
+            "model": {
+              "weakened": 1
+            }
+          },
+          {
+            "id": "GremlinThief",
+            "hp": 0,
+            "dying": true,
+            "dead": true,
+            "native": {},
+            "model": {
+              "weakened": 2
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "remaining": [],
+  "exact_changed_rows": {
+    "92": [
+      "after"
+    ],
+    "93": [
+      "action_review",
+      "before",
+      "incidental_actions",
+      "offered"
+    ],
+    "114": [
+      "action_review",
+      "incidental_actions"
+    ],
+    "132": [
+      "after"
+    ]
+  },
+  "unchanged_rows": 128,
+  "terminal": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 66,
+        "floor": 7,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 66,
+        "floor": 7,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "positive_branches": {
+    "immediate": {
+      "original": "5c5339a7d2af925121541471ee4e663374186998c7d6ac01de057de868cb43bb",
+      "rendered_updates": 499,
+      "retail_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+      "cast_and_fade": {
+        "93": {
+          "cast_uuid": "91843b53-22d0-4a75-bcde-dfcaf3d9c447",
+          "actor": "FuzzyLouseNormal",
+          "slot": 1,
+          "flips": [
+            [
+              63,
+              "flight"
+            ],
+            [
+              81,
+              "landed"
+            ],
+            [
+              110,
+              "faded"
+            ]
+          ],
+          "frames": [
+            63,
+            97
+          ]
+        },
+        "114": {
+          "cast_uuid": "97e2111d-1c70-459a-8196-9f3696d7367c",
+          "actor": "GremlinThief",
+          "slot": 2,
+          "flips": [
+            [
+              227,
+              "flight"
+            ],
+            [
+              245,
+              "landed"
+            ],
+            [
+              274,
+              "faded"
+            ]
+          ],
+          "frames": [
+            227,
+            261
+          ]
+        }
+      },
+      "original_commands_replayed": 132,
+      "waits": [],
+      "negative_controls": [
+        "93-wrong strike",
+        "93-unexpected power",
+        "114-wrong strike",
+        "114-unexpected power"
+      ]
+    },
+    "hold": {
+      "original": "b5879c92625a79b2ca77eb2393e0225a33b0faac48b12e639ed9f9aef010af90",
+      "rendered_updates": 782,
+      "retail_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+      "cast_and_fade": {
+        "93": {
+          "cast_uuid": "73d684af-40fe-4745-9a3d-56bcff46e324",
+          "actor": "FuzzyLouseNormal",
+          "slot": 1,
+          "flips": [
+            [
+              68,
+              "flight"
+            ],
+            [
+              85,
+              "landed"
+            ],
+            [
+              114,
+              "faded"
+            ]
+          ],
+          "frames": [
+            68,
+            199
+          ]
+        },
+        "114": {
+          "cast_uuid": "e0920413-57ad-46e1-9db9-cfdc01dea344",
+          "actor": "GremlinThief",
+          "slot": 2,
+          "flips": [
+            [
+              365,
+              "flight"
+            ],
+            [
+              383,
+              "landed"
+            ],
+            [
+              412,
+              "faded"
+            ]
+          ],
+          "frames": [
+            365,
+            496
+          ]
+        }
+      },
+      "original_commands_replayed": 132,
+      "waits": [
+        {
+          "index": 0,
+          "action": 223,
+          "source": "2a65c7a7cc4669a7f7d173c9ecfdc1a899413f7e007bc55103a7ae3e5c5fe3a3",
+          "after": "7b4dfeeae95748916a51d9e233033acef62be0a549fe57f73bde127c9bf50d5d",
+          "operation": "wait_discard_landing",
+          "pending": [
+            1
+          ],
+          "remaining": [],
+          "selected": -1
+        },
+        {
+          "index": 1,
+          "action": 223,
+          "operation": "wait_struck_creature_death_timer",
+          "slot": 1,
+          "monster": 38,
+          "maximum": 11,
+          "status": 18,
+          "stacks": 3,
+          "source": "7b4dfeeae95748916a51d9e233033acef62be0a549fe57f73bde127c9bf50d5d",
+          "after": "887625994b61d6dd5155a75e3642893294660b8b55f746cf1f8bb9be88984f64"
+        },
+        {
+          "index": 2,
+          "action": 223,
+          "source": "4fe40127fbd6824e39d0346bd854cd22fc7d9f8ba445fb91df16c7b272cde8bf",
+          "after": "722b6b3f785600ad5d38ab904f75836c7b6db94ba81200d9214306d3de3e0064",
+          "operation": "wait_discard_landing",
+          "pending": [
+            5
+          ],
+          "remaining": [],
+          "selected": -1
+        },
+        {
+          "index": 3,
+          "action": 223,
+          "operation": "wait_struck_creature_death_timer",
+          "slot": 2,
+          "monster": 48,
+          "maximum": 11,
+          "status": 23,
+          "stacks": 2,
+          "source": "722b6b3f785600ad5d38ab904f75836c7b6db94ba81200d9214306d3de3e0064",
+          "after": "ce9db82eb636d6c62381bbc7c8ac5779d23ca788a860fa8f3da6634ce147a62e"
+        }
+      ],
+      "negative_controls": [
+        "93-wrong strike",
+        "93-unexpected power",
+        "114-wrong strike",
+        "114-unexpected power"
+      ]
+    },
+    "split": {
+      "original": "b2267bbd565dabf6a0483162c4c74d0d939154356cd4d0d32bc2b5d236545910",
+      "rendered_updates": 750,
+      "retail_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+      "cast_and_fade": {
+        "93": {
+          "cast_uuid": "77d2a23c-fbff-438e-b442-6b7fcefce51a",
+          "actor": "FuzzyLouseNormal",
+          "slot": 1,
+          "flips": [
+            [
+              31,
+              "flight"
+            ],
+            [
+              49,
+              "landed"
+            ],
+            [
+              78,
+              "faded"
+            ]
+          ],
+          "frames": [
+            31,
+            176
+          ]
+        },
+        "114": {
+          "cast_uuid": "fa8cd7be-d006-406f-b108-32995c91b286",
+          "actor": "GremlinThief",
+          "slot": 2,
+          "flips": [
+            [
+              306,
+              "flight"
+            ],
+            [
+              324,
+              "landed"
+            ],
+            [
+              353,
+              "faded"
+            ]
+          ],
+          "frames": [
+            306,
+            452
+          ]
+        }
+      },
+      "original_commands_replayed": 132,
+      "waits": [
+        {
+          "index": 0,
+          "action": 223,
+          "source": "2a65c7a7cc4669a7f7d173c9ecfdc1a899413f7e007bc55103a7ae3e5c5fe3a3",
+          "after": "7b4dfeeae95748916a51d9e233033acef62be0a549fe57f73bde127c9bf50d5d",
+          "operation": "wait_discard_landing",
+          "pending": [
+            1
+          ],
+          "remaining": [],
+          "selected": -1
+        },
+        {
+          "index": 1,
+          "action": 223,
+          "operation": "wait_struck_creature_death_timer",
+          "slot": 1,
+          "monster": 38,
+          "maximum": 11,
+          "status": 18,
+          "stacks": 3,
+          "source": "7b4dfeeae95748916a51d9e233033acef62be0a549fe57f73bde127c9bf50d5d",
+          "after": "887625994b61d6dd5155a75e3642893294660b8b55f746cf1f8bb9be88984f64"
+        },
+        {
+          "index": 2,
+          "action": 223,
+          "source": "4fe40127fbd6824e39d0346bd854cd22fc7d9f8ba445fb91df16c7b272cde8bf",
+          "after": "722b6b3f785600ad5d38ab904f75836c7b6db94ba81200d9214306d3de3e0064",
+          "operation": "wait_discard_landing",
+          "pending": [
+            5
+          ],
+          "remaining": [],
+          "selected": -1
+        },
+        {
+          "index": 3,
+          "action": 223,
+          "operation": "wait_struck_creature_death_timer",
+          "slot": 2,
+          "monster": 48,
+          "maximum": 11,
+          "status": 23,
+          "stacks": 2,
+          "source": "722b6b3f785600ad5d38ab904f75836c7b6db94ba81200d9214306d3de3e0064",
+          "after": "ce9db82eb636d6c62381bbc7c8ac5779d23ca788a860fa8f3da6634ce147a62e"
+        }
+      ],
+      "negative_controls": [
+        "93-wrong strike",
+        "93-unexpected power",
+        "114-wrong strike",
+        "114-unexpected power"
+      ]
+    }
+  },
+  "scope": "The actual lethal Strike on the poisoned Red Louse alongside a live Green Louse, or the weakened third actor in the four-gremlin formation. The physical discarded card lands before the creature loses its displayed status. At player defeat, preserve the two already empty Sneaky Gremlin rows only when they are independently bound to the same retired slots."
+}

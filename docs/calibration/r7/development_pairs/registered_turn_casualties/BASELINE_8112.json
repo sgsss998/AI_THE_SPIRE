@@ -1,0 +1,167 @@
+{
+  "index": 8112,
+  "original": "4594864b3c7071603160618adaae98586bca28da1c01f833748b3343fb5ffa51",
+  "signature": "4b2ae2e3795fd931cddb8ddb27e09c33773d2e1b32debdb20762609aaf4fe926",
+  "rows": [
+    {
+      "step": 477,
+      "menu": [
+        0,
+        1,
+        2,
+        4,
+        23,
+        33,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 478,
+      "menu": [
+        1,
+        2,
+        33,
+        34,
+        170
+      ],
+      "differences": {
+        "all_actions": {
+          "sim": [],
+          "original": [
+            1,
+            2,
+            33,
+            34,
+            170
+          ]
+        },
+        "action_gaps": {
+          "sim": [
+            "death_boundary_unknown"
+          ],
+          "original": []
+        },
+        "policy_mask_matches": {
+          "sim": false,
+          "original": true
+        },
+        "resources": {
+          "sim": [
+            55.0,
+            66.0,
+            41.0,
+            37.0,
+            3.0,
+            0.0,
+            4.0,
+            6.0
+          ],
+          "original": [
+            55,
+            66,
+            41,
+            37,
+            3,
+            0,
+            3,
+            6
+          ]
+        },
+        "powers": {
+          "sim": {
+            "INTANGIBLE": 1.0,
+            "WRAITHFORM": 2.0,
+            "DEXTERITY": -7.0
+          },
+          "original": {
+            "INTANGIBLE": 1,
+            "WRAITHFORM": 2,
+            "DEXTERITY": -3
+          }
+        },
+        "enemy_slots": {
+          "sim": [
+            [
+              "Exploder",
+              0.0,
+              33.0,
+              0.0,
+              false,
+              null,
+              0,
+              0,
+              {
+                "CORPSEEXPLOSION": 1.0,
+                "POISON": 5.0
+              }
+            ],
+            [
+              "Spiker",
+              0.0,
+              55.0,
+              0.0,
+              false,
+              null,
+              0,
+              0,
+              {}
+            ],
+            [
+              "Spiker",
+              4.0,
+              60.0,
+              0.0,
+              true,
+              "ATTACK",
+              1,
+              1,
+              {
+                "POISON": 3.0,
+                "THORNS": 15.0
+              }
+            ]
+          ],
+          "original": [
+            [
+              "Exploder",
+              0,
+              33,
+              0,
+              false,
+              null,
+              0,
+              0,
+              {}
+            ],
+            [
+              "Spiker",
+              0,
+              55,
+              0,
+              false,
+              null,
+              0,
+              0,
+              {}
+            ],
+            [
+              "Spiker",
+              4,
+              60,
+              0,
+              true,
+              "ATTACK",
+              1,
+              1,
+              {
+                "POISON": 3,
+                "THORNS": 15
+              }
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

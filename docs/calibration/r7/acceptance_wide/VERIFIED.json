@@ -1,0 +1,147 @@
+{
+  "edition": "experiments.sa_calibration_round7.complete_shop_return_and_city",
+  "state_sha256": "f6fc2112dc4cb4b603306aa66d14500a5c098b52fea7027a9afcbb763f5775a5",
+  "development": {
+    "episodes": 200,
+    "multi_session_episodes": 10
+  },
+  "known": {
+    "historical_bugs_caught": 3,
+    "candidate_issues": 0,
+    "sha256": "7b4a036116494dea38d49f32a7bef9d0890a31d52823e5c82082c751cd4260b7"
+  },
+  "fixed": {
+    "games": 704,
+    "repeated_state_trajectories": 704,
+    "manifest_sha256": "20381e44e77cda1e0544889e22b9830b0be911edbf75ec1ffccdf6c23720be6e",
+    "archive_sha256": "a2e0dc62c8af6555daa0b37a101c26591fe3bffca7ece270ebdc0ebbde36e599",
+    "outcomes": {
+      "loss": 693,
+      "cap": 11
+    },
+    "partial_menus_in_games": 11
+  },
+  "continued": {
+    "continued": 11,
+    "extra_actions": 269,
+    "all_natural_continuations": true,
+    "natural_total": 704,
+    "continued_sha256": "62fecf164d9f6cdbfd6fb311d530af5b818347e59d801fe0d2be26eec03b854f"
+  },
+  "native": [
+    {
+      "label": "random01",
+      "seed": 1867425719538396197,
+      "inputs": 187,
+      "group_checks": 3650,
+      "journal_sha256": "f8507aa99c0bf5bf06e8e48cb5d2692051f565ac193beff32c4bd72dd0bcd4de"
+    },
+    {
+      "label": "random02",
+      "seed": 8130793661617264497,
+      "inputs": 395,
+      "group_checks": 7061,
+      "journal_sha256": "5ee8ce1026e187b9c6dcd955f5d3f8671b1a55212895a735efc3e9acad7e815e"
+    },
+    {
+      "label": "random03",
+      "seed": 16544079593803825481,
+      "inputs": 105,
+      "group_checks": 1905,
+      "journal_sha256": "01ea9b3520b5e41d26d3eea025dc74e20ced513463d815f84554fe61c35c7c13"
+    },
+    {
+      "label": "random04",
+      "seed": 16289822888592037007,
+      "inputs": 318,
+      "group_checks": 5994,
+      "journal_sha256": "5f6ab95800c359802c790ed02be50ce42a0d4b693aea85aeda9c92eb92bb8285"
+    },
+    {
+      "label": "random05",
+      "seed": 121543227943717030,
+      "inputs": 211,
+      "group_checks": 3883,
+      "journal_sha256": "592b8f9ea010ef0cf9403a8e6f2714e086415b96fdab2a75bfa4aa4888f1df05"
+    }
+  ],
+  "audited_replay": {
+    "seed": 7701612588646641355,
+    "index": 18,
+    "policy": "supplies",
+    "sessions": 2,
+    "trace": "05c982f7fff979901fd7f8a7c27a8b65fd1a17fa4fa1dcb34a5e448a01956a07",
+    "receipt": "3be7758a48f6dab3ebc4bc266cbbd38e1097bee08648b8994e43714a77f77828",
+    "reached": [
+      "act1"
+    ]
+  },
+  "negative_tests": {
+    "incomplete_fixed_menus": "The fixed 704 still have an incomplete menu or unexplained ending",
+    "no_audited_owner": "Audited process owner was not recorded",
+    "trace_reassigned": "Audited session receipt is missing or changed",
+    "incomplete_menu": "Unresolved partial action mask or semantic issue",
+    "unsupported_end": "No natural terminal",
+    "swapped_parent": "Different frozen model geometry",
+    "unreviewed_result": "Detected state, action, or transition gap",
+    "changed_registered_random_words": "Different reserved process RNG",
+    "lowered_act2_minimum": "Natural stage threshold below the signed engineering minimum",
+    "changed_original_slot": "Wrong preassigned native indices",
+    "missing_dossier": [
+      "KeyError: 'environment'"
+    ],
+    "no_freeze_on_failed_preflight": "Unresolved development evidence: [\"KeyError: 'environment'\"]",
+    "partial_manifest": "Expected 10000 distinct held-out rows",
+    "unknown_manifest_field": "Unexpected held-out registration fields"
+  },
+  "compatibility": {
+    "edition": "experiments.sa_calibration_round7.complete_shop_return_and_city",
+    "seed": 4535687614594349386,
+    "wide": [
+      3445,
+      224
+    ],
+    "forward_only": [
+      {
+        "page": "NEOW_TALK",
+        "legal": 1,
+        "choice": 110
+      },
+      {
+        "page": "NEOW_OFFERS",
+        "legal": 4,
+        "choice": 113
+      },
+      {
+        "page": "NEOW_RESULT",
+        "legal": 1,
+        "choice": 110
+      }
+    ],
+    "legacy": {
+      "local_v7": {
+        "mode": "verified",
+        "states": 143399,
+        "actions": 189,
+        "launcher_sha": "ad6e1e4d4f678842230dec9cf33a0a573d9ad2585256785e38428c6d055e552a",
+        "environment_sha": "b10f3a3d9e1b4452bed67e4f320c88a8f1f23a0f18a76fdb02f0439e17d5a4b6"
+      },
+      "release_repository": {
+        "mode": "extended",
+        "states": 2945,
+        "actions": 179,
+        "launcher_sha": "ad6e1e4d4f678842230dec9cf33a0a573d9ad2585256785e38428c6d055e552a",
+        "environment_sha": "18354cd2c0d7411ad77ee4bcc5fefea3c5abd4ff318eb964c621234784632280"
+      }
+    },
+    "native_gym_core": {
+      "states": 1761,
+      "actions": 146
+    },
+    "legacy_directly_compatible": false,
+    "parameter_updates": 0
+  },
+  "formal_freeze_created": false,
+  "formal_seeds_drawn": 0,
+  "training_started": false
+}

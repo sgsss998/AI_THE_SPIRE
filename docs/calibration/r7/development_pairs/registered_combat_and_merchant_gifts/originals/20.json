@@ -1,0 +1,92 @@
+{
+  "seed": 15650443310733738882,
+  "original_inputs": 131,
+  "checked_original_inputs": 131,
+  "field_group_checks": 2491,
+  "first_problem": {
+    "index": 24,
+    "phase": "after",
+    "kind": "state",
+    "fields": {
+      "all_player_powers": {
+        "original": {
+          "nodraw": -1
+        },
+        "model": {
+          "nodraw": 1
+        }
+      }
+    },
+    "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+  },
+  "passing_in_measured_scope": false,
+  "timer_mismatches": 0,
+  "terminal_pairs": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 71,
+        "gold": 146,
+        "floor": 7,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 71,
+        "gold": 146,
+        "floor": 7,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "last_decision_pair": {
+    "before": {
+      "done": false,
+      "legal_actions": [
+        170
+      ],
+      "hp": 8,
+      "max_hp": 71,
+      "gold": 146,
+      "floor": 7,
+      "act": 1,
+      "original_screen": "NONE",
+      "original_commands": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    },
+    "after": {
+      "done": true,
+      "legal_actions": [],
+      "hp": 0,
+      "max_hp": 71,
+      "gold": 146,
+      "floor": 7,
+      "act": 1,
+      "original_screen": "GAME_OVER",
+      "original_commands": [
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    }
+  },
+  "version": "343c654fe69da7c201664cd61f74227ae6d32616d12e7cf29f047419258094c6",
+  "seed_set": false,
+  "terminal": {
+    "score": 82,
+    "victory": false
+  },
+  "source_sha256": "0ea617683b4a7cb8f982222cb0fc9046fa99cb3d36438a767459f673187b3f20",
+  "full_sha256": "9e87c5938c7cce1e89a8dbc7f585b8921e42a26532f7f7195b7173d3c71e4c2d"
+}

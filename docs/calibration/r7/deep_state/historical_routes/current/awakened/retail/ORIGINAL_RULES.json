@@ -1,0 +1,39 @@
+{
+  "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "methods": {
+    "usePreBattleAction()V": {
+      "sha256": "f9af8e6e90bc2047a8ed757682298d89770ca16f92fe1c091f0d865daaa62594",
+      "markers": [
+        "RegenerateMonsterPower",
+        "CuriosityPower",
+        "UnawakenedPower"
+      ]
+    },
+    "damage(Lcom/megacrit/cardcrawl/cards/DamageInfo;)V": {
+      "sha256": "27ac37a7c92681cfd1beb80eb8e846a17f46ec0d4e8dda7dbd052a161b562545",
+      "markers": [
+        "LDC Curiosity",
+        "LDC Unawakened",
+        "halfDead",
+        "remove()V"
+      ]
+    },
+    "die()V": {
+      "sha256": "e11b56318a1f2a63d8e5c4e5ad0eca8f55958556c1e1d858b2a283fa68a53307",
+      "markers": [
+        "cannotLose",
+        "Cultist",
+        "EscapeAction",
+        "onFinalBossVictoryLogic"
+      ]
+    },
+    "takeTurn()V": {
+      "sha256": "794f6c138139456f4cd2856c5cd6ed0c89825061b868082351d4e78f145149d3",
+      "markers": [
+        "LDC REBIRTH",
+        "ChangeStateAction"
+      ]
+    }
+  },
+  "note": "The retail boss grants Curiosity and Unawakened together, removes both during the first fatal damage, and requests EscapeAction for the surviving Cultists after true death."
+}

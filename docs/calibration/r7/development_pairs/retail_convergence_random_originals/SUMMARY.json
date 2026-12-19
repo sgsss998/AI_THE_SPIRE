@@ -1,0 +1,194 @@
+{
+  "registered_state_sha256": "8a1e35f74673a90f29ca85a16b05cbc82cc519eb05c5e9c3d5a0a8de24039b5f",
+  "state_dimension": 3657,
+  "action_dimension": 224,
+  "development_original_cases": [
+    1,
+    4,
+    10
+  ],
+  "natural_original_inputs": 622,
+  "executed_public_actions": 619,
+  "paired_presentation_controls": [
+    {
+      "game": 1,
+      "index": 43,
+      "original_command": "choose 0",
+      "potion_slots": [],
+      "next_decisions": [
+        110,
+        111
+      ]
+    },
+    {
+      "game": 10,
+      "index": 5,
+      "original_command": "choose 0",
+      "potion_slots": [],
+      "next_decisions": [
+        110,
+        111,
+        112,
+        113
+      ]
+    },
+    {
+      "game": 10,
+      "index": 77,
+      "original_command": "choose 0",
+      "potion_slots": [
+        {
+          "action": 105,
+          "slot": 0,
+          "before": 37,
+          "after": 0
+        },
+        {
+          "action": 106,
+          "slot": 1,
+          "before": 33,
+          "after": 0
+        }
+      ],
+      "next_decisions": [
+        105,
+        106,
+        110
+      ]
+    }
+  ],
+  "distinct_original_state_boundaries": 625,
+  "native_group_comparisons": 11858,
+  "all_group_boundaries_passed_games": 2,
+  "timer_group_comparisons_additional": 625,
+  "timer_mismatches": 0,
+  "games_reaching_same_physical_outcome": 3,
+  "action_mismatches": 0,
+  "material_differences_while_gameplay_action_remained": 0,
+  "terminal_state_discrepancies": {
+    "index": 117,
+    "phase": "after",
+    "kind": "state",
+    "fields": {
+      "enemy_intents": {
+        "model": [
+          [
+            "sentry",
+            6
+          ]
+        ],
+        "original": [
+          [
+            "sentry",
+            1
+          ]
+        ]
+      },
+      "incoming": {
+        "original": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "model": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "corpse_powers": {
+        "original": [
+          {},
+          {}
+        ],
+        "model": [
+          {
+            "poison": 4
+          },
+          {}
+        ]
+      }
+    },
+    "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+  },
+  "results": [
+    {
+      "game": 1,
+      "seed": 1867425719538396197,
+      "inputs": 187,
+      "states": 188,
+      "groups": 3650,
+      "terminal": {
+        "floor": 8,
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 87,
+        "screen": "GAME_OVER",
+        "room_type": "MonsterRoomElite",
+        "screen_state": {
+          "score": 96,
+          "victory": false
+        }
+      },
+      "passed_all_measured_states": true
+    },
+    {
+      "game": 4,
+      "seed": 16289822888592037007,
+      "inputs": 318,
+      "states": 319,
+      "groups": 5994,
+      "terminal": {
+        "floor": 16,
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 106,
+        "screen": "GAME_OVER",
+        "room_type": "MonsterRoomBoss",
+        "screen_state": {
+          "score": 200,
+          "victory": false
+        }
+      },
+      "passed_all_measured_states": true
+    },
+    {
+      "game": 10,
+      "seed": 3031831059401513777,
+      "inputs": 117,
+      "states": 118,
+      "groups": 2214,
+      "terminal": {
+        "floor": 6,
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 85,
+        "screen": "GAME_OVER",
+        "room_type": "MonsterRoomElite",
+        "screen_state": {
+          "score": 68,
+          "victory": false
+        }
+      },
+      "passed_all_measured_states": false
+    }
+  ]
+}

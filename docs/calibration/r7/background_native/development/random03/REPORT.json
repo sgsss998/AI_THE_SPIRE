@@ -1,0 +1,31 @@
+{
+  "edition": "experiments.sa_calibration_round7.sentry_receipts",
+  "seed": 16544079593803825481,
+  "generated_by_original": true,
+  "original_seed_set": false,
+  "floor": 6,
+  "hp": 0,
+  "gold": 127,
+  "native_steps": 105,
+  "paired": 105,
+  "field_checks": 1905,
+  "first_difference": {
+    "index": 5,
+    "kind": "unbound",
+    "evidence": [
+      {
+        "retail_action": 110,
+        "evidence": {
+          "reason": "different page",
+          "native": "EVENT",
+          "model": 5
+        }
+      }
+    ],
+    "diagnosis": "Native-to-model object binding lacks evidence."
+  },
+  "passed": false,
+  "comparison_sha256": "ee749e4ba7e727d79934823cc2d946f659fb747288748e4b5283ee561ab95de9",
+  "trace_sha256": "01ea9b3520b5e41d26d3eea025dc74e20ced513463d815f84554fe61c35c7c13",
+  "official_holdout": false
+}

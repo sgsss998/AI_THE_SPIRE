@@ -1,0 +1,114 @@
+{
+  "bridge": {
+    "mod_sha256": "12b99249eccfd5245ddb0b6b7575e1a1dfba0ce0ed6fad5bd5bbd4a303897ef5",
+    "methods": {
+      "executePlayCommand([Ljava/lang/String;)V": [
+        "21: INVOKESTATIC java.lang.Integer.parseInt(Ljava/lang/String;)I",
+        "96: INVOKESTATIC java.lang.Integer.parseInt(Ljava/lang/String;)I",
+        "137: GETFIELD com.megacrit.cardcrawl.monsters.MonsterGroup.monsters:Ljava/util/ArrayList;",
+        "140: INVOKEVIRTUAL java.util.ArrayList.size()I",
+        "168: GETFIELD com.megacrit.cardcrawl.monsters.MonsterGroup.monsters:Ljava/util/ArrayList;",
+        "172: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+        "208: ISUB",
+        "209: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+        "247: ISUB",
+        "248: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+        "306: INVOKESPECIAL com.megacrit.cardcrawl.cards.CardQueueItem.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V",
+        "329: INVOKESPECIAL com.megacrit.cardcrawl.cards.CardQueueItem.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V"
+      ],
+      "executePotionCommand([Ljava/lang/String;)V": [
+        "70: INVOKESTATIC java.lang.Integer.parseInt(Ljava/lang/String;)I",
+        "125: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+        "232: INVOKESTATIC java.lang.Integer.parseInt(Ljava/lang/String;)I",
+        "270: GETFIELD com.megacrit.cardcrawl.monsters.MonsterGroup.monsters:Ljava/util/ArrayList;",
+        "273: INVOKEVIRTUAL java.util.ArrayList.size()I",
+        "302: GETFIELD com.megacrit.cardcrawl.monsters.MonsterGroup.monsters:Ljava/util/ArrayList;",
+        "307: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+        "318: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.AbstractPotion.use(Lcom/megacrit/cardcrawl/core/AbstractCreature;)V",
+        "328: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.AbstractPotion.use(Lcom/megacrit/cardcrawl/core/AbstractCreature;)V"
+      ]
+    }
+  },
+  "simulator_samples": [
+    {
+      "seed": 1779947905639916263,
+      "action": 0,
+      "command": null
+    },
+    {
+      "seed": 1779947905639916263,
+      "action": 1,
+      "command": null
+    },
+    {
+      "seed": 1779947905639916263,
+      "action": 3,
+      "command": null
+    },
+    {
+      "seed": 1779947905639916263,
+      "action": 12,
+      "command": "play 3 0"
+    },
+    {
+      "seed": 1779947905639916263,
+      "action": 14,
+      "command": "play 5 0"
+    },
+    {
+      "seed": 1779947905639916263,
+      "action": 32,
+      "command": "play 3 2"
+    },
+    {
+      "seed": 1779947905639916263,
+      "action": 34,
+      "command": "play 5 2"
+    },
+    {
+      "seed": 1779947905639916263,
+      "action": 170,
+      "command": null
+    },
+    {
+      "seed": 2710528183698877394,
+      "action": 0,
+      "command": null
+    },
+    {
+      "seed": 2710528183698877394,
+      "action": 2,
+      "command": null
+    },
+    {
+      "seed": 2710528183698877394,
+      "action": 3,
+      "command": null
+    },
+    {
+      "seed": 2710528183698877394,
+      "action": 4,
+      "command": null
+    },
+    {
+      "seed": 2710528183698877394,
+      "action": 41,
+      "command": "play 2 3"
+    },
+    {
+      "seed": 2710528183698877394,
+      "action": 170,
+      "command": null
+    },
+    {
+      "seed": 2710528183698877394,
+      "action": 204,
+      "command": "play 2 6"
+    }
+  ],
+  "counts": {
+    "physical_target_ids": 30,
+    "old_unchanged": 193
+  },
+  "scope": "Original mod bytecode and original Java object-order proof. Command round trips use reconstructed communication rows at natural simulator prefixes."
+}

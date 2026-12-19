@@ -1,0 +1,81 @@
+{
+  "index": 9405,
+  "task": "DISCARD",
+  "before_gaps": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "first_menu_after": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "original_route": "4ff6b19ed19fac776b7aa500b4e301e095bd14f78e1282c8fd624ad496231c51",
+  "old_decisions": 152,
+  "matching_prefix": 152,
+  "decisions": 152,
+  "stop": "loss",
+  "cause": [],
+  "floor": 5,
+  "first_partial": {
+    "step": 139,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 148,
+      "hp": 4,
+      "max_hp": 66,
+      "gold": 110,
+      "floor": 5,
+      "act": 1,
+      "event": null,
+      "legal": [
+        0,
+        1,
+        12,
+        22,
+        70,
+        105,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "ac85e98660c3233fb05cdd8c1f084485b361f5172f2f6a200406ac6faa030fe8"
+    },
+    "after": {
+      "page": "DELEGATED",
+      "scene": "act1/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 149,
+      "hp": 4,
+      "max_hp": 66,
+      "gold": 110,
+      "floor": 5,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111,
+        112
+      ],
+      "gaps": [
+        "hand_belt_effect_or_target_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "f836fdc3bae79ea67ed6a6f5808de126a12779d197def98145a769eaa08734e7"
+    }
+  },
+  "first_semantic": null,
+  "counts": {},
+  "incomplete": 7,
+  "determinism": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "loss",
+    "repeat_trace_sha256": "0d578c874190f702307f0a25f6ba493da503f23035418bcc9906ff516358f9bc"
+  },
+  "process_receipt": "ea079ef327ecd058b4863cce50c36e3cfab1ca044c6744c5644524c5f0a4228c",
+  "signature": "cbc88a4689451af24e9ba90d6097d3867fd10287a7b1d847ab05cb2b2ea3042d",
+  "output_route": "d365915a29804a64674836eb7fdf0d8101b5bf7daf54e398980fbf785e227a74"
+}

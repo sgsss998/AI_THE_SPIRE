@@ -1,0 +1,88 @@
+{
+  "seed": 7311000000000000003,
+  "prefix": 609,
+  "last_public_action": 170,
+  "old_supported": [],
+  "left_captured": [
+    50,
+    0,
+    3,
+    0,
+    0,
+    3,
+    0,
+    5
+  ],
+  "right_returned": [
+    50,
+    0,
+    3,
+    0,
+    0,
+    3,
+    0,
+    12
+  ],
+  "right_before_hp": 11,
+  "after": [
+    [
+      "bronzeorb",
+      19,
+      54,
+      0
+    ],
+    [
+      "bronzeautomaton",
+      105,
+      320,
+      12
+    ],
+    [
+      "bronzeorb",
+      0,
+      58,
+      0
+    ]
+  ],
+  "new_supported": [
+    0,
+    1,
+    2,
+    13,
+    14,
+    15,
+    23,
+    24,
+    25,
+    170
+  ],
+  "physical_hand_uid": 12,
+  "other_uid_absent_from_hand": 5,
+  "retail_original": {
+    "sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "original_method": "StasisPower.onDeath",
+    "checks": "The queued action carries the captured object by reference and requests the same UUID.",
+    "cases": [
+      [
+        "0",
+        "Discovery",
+        "MakeTempCardInHandAction"
+      ],
+      [
+        "0",
+        "A Thousand Cuts",
+        "MakeTempCardInHandAction"
+      ],
+      [
+        "10",
+        "Discovery",
+        "MakeTempCardInDiscardAction"
+      ],
+      [
+        "10",
+        "A Thousand Cuts",
+        "MakeTempCardInDiscardAction"
+      ]
+    ]
+  }
+}

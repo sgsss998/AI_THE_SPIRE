@@ -1,0 +1,86 @@
+{
+  "purpose": "development",
+  "seed": -8630424763436989971,
+  "initial_game_generated": true,
+  "initial_stop": {
+    "status": "unsupported_or_error",
+    "seed": -8630424763436989971,
+    "actions": 341,
+    "cause": "UnsupportedActionState('combat_state.monsters has 7 slots; supported maximum is 6')"
+  },
+  "signed_retry": true,
+  "matching_prefix": {
+    "original_actions": 341,
+    "replay_actions": 345,
+    "matching_actions": 111,
+    "all_original_commands_and_states_matched": false,
+    "card_identity_pairs": 39,
+    "first_difference": {
+      "index": 112,
+      "phase": "after",
+      "field": "game.combat_state.monsters[0].powers.length"
+    }
+  },
+  "first_package": "6002d51c9e9f81f9e65ac0a452fb55991766b16a515b49c08dcc0e236667478e",
+  "retry_package": "8c8cccc51eca26c186477e728a64268353f4982423085b59b5d9ad767a98859d",
+  "comparison_sha256": "74e154ea12129cde29ac5ca9952227582bcbd406eeb46e84d9753b88eae04c71",
+  "original_roster": [
+    [
+      "SpikeSlime_M",
+      24
+    ],
+    [
+      "SpikeSlime_L",
+      0
+    ],
+    [
+      "SpikeSlime_M",
+      24
+    ],
+    [
+      "AcidSlime_M",
+      23
+    ],
+    [
+      "SlimeBoss",
+      0
+    ],
+    [
+      "AcidSlime_L",
+      0
+    ],
+    [
+      "AcidSlime_M",
+      23
+    ]
+  ],
+  "floor": 16,
+  "hp": 0,
+  "gold": 74,
+  "original_steps": 345,
+  "executed": 147,
+  "first_problem": {
+    "index": 129,
+    "phase": "after",
+    "kind": "uncertain_corpse_powers",
+    "evidence": {
+      "index": 129,
+      "phase": "after",
+      "floor": 8,
+      "actors": [
+        {
+          "id": "GremlinThief",
+          "hp": 0,
+          "dying": true,
+          "dead": true,
+          "native": {},
+          "model": {
+            "poison": 3,
+            "weakened": 2
+          }
+        }
+      ]
+    }
+  },
+  "baseline_matched": false
+}

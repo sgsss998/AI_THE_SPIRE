@@ -1,0 +1,362 @@
+{
+  "seed": 2996687155894477665,
+  "signature": "1b8a67d85b281becffdb7560a69a25860be6df0eba65f324dce5bd2092a925a5",
+  "floor": 28,
+  "actions": 391,
+  "cause": [
+    "reward_page_semantics_unverified"
+  ],
+  "frame": {
+    "page": "REWARD_UNVERIFIED",
+    "resources": [
+      46.0,
+      46.0,
+      189.0,
+      28.0,
+      2.0,
+      20.0,
+      2.0,
+      0.0,
+      3.0,
+      0.0,
+      4.0,
+      10.0,
+      0.0,
+      0.0,
+      0.0,
+      38.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      26.0,
+      4.0,
+      0.0,
+      5.0
+    ],
+    "hp": 46,
+    "floor": 28,
+    "public": [],
+    "gaps": [
+      "reward_page_semantics_unverified"
+    ],
+    "packet": "b7eb824fdf519d9f222361f1c32ca1ba0a0454b5e0256c6636b5e5035884f9b4",
+    "physical": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+    ],
+    "selection": {
+      "combat_select_active": false,
+      "multi_task": false,
+      "input_state": null,
+      "task_enum": null,
+      "task_name": null,
+      "pick_count": null,
+      "can_pick_zero": null,
+      "can_pick_any_number": null,
+      "candidate_hand_display_order": [],
+      "selected_original_slots_in_order": [],
+      "out_of_combat_select_active": false
+    },
+    "choices": [
+      {
+        "slot": 0,
+        "sim_action": 81,
+        "kind": 4,
+        "kind_name": "GOLD",
+        "described": true,
+        "parameters": [
+          26.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 0,
+          "base_offset": 322,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_reward_actions"
+        }
+      },
+      {
+        "slot": 1,
+        "sim_action": 82,
+        "kind": 1,
+        "kind_name": "CARD",
+        "described": true,
+        "parameters": [
+          56.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 1,
+          "base_offset": 328,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_reward_actions"
+        },
+        "card_identity": {
+          "enum_id": 55,
+          "observation_id": 56,
+          "native_id": "Caltrops"
+        }
+      },
+      {
+        "slot": 2,
+        "sim_action": 83,
+        "kind": 1,
+        "kind_name": "CARD",
+        "described": true,
+        "parameters": [
+          261.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 2,
+          "base_offset": 334,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_reward_actions"
+        },
+        "card_identity": {
+          "enum_id": 260,
+          "observation_id": 261,
+          "native_id": "Quick Slash"
+        }
+      },
+      {
+        "slot": 3,
+        "sim_action": 84,
+        "kind": 1,
+        "kind_name": "CARD",
+        "described": true,
+        "parameters": [
+          91.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 3,
+          "base_offset": 340,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_reward_actions"
+        },
+        "card_identity": {
+          "enum_id": 90,
+          "observation_id": 91,
+          "native_id": "Dagger Spray"
+        }
+      },
+      {
+        "slot": 4,
+        "sim_action": 85,
+        "kind": 2,
+        "kind_name": "RELIC",
+        "described": true,
+        "parameters": [
+          124.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 4,
+          "base_offset": 346,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_reward_actions"
+        }
+      },
+      {
+        "slot": 5,
+        "sim_action": 86,
+        "kind": 3,
+        "kind_name": "POTION",
+        "described": true,
+        "parameters": [
+          39.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 5,
+          "base_offset": 352,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_reward_actions"
+        }
+      },
+      {
+        "slot": 6,
+        "sim_action": 87,
+        "kind": 6,
+        "kind_name": "SKIP",
+        "described": true,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 6,
+          "base_offset": 358,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_reward_actions"
+        }
+      }
+    ],
+    "deck": [
+      [
+        "AscendersBane",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        1
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Survivor",
+        0
+      ],
+      [
+        "Poisoned Stab",
+        0
+      ],
+      [
+        "Predator",
+        0
+      ],
+      [
+        "Skewer",
+        0
+      ],
+      [
+        "Cloak And Dagger",
+        1
+      ],
+      [
+        "Calculated Gamble",
+        0
+      ],
+      [
+        "Bouncing Flask",
+        0
+      ],
+      [
+        "Dagger Throw",
+        0
+      ],
+      [
+        "Blade Dance",
+        0
+      ],
+      [
+        "Blade Dance",
+        0
+      ],
+      [
+        "Crippling Poison",
+        0
+      ],
+      [
+        "Well Laid Plans",
+        0
+      ],
+      [
+        "Flying Knee",
+        0
+      ],
+      [
+        "Bite",
+        0
+      ],
+      [
+        "Bite",
+        0
+      ],
+      [
+        "Bite",
+        0
+      ],
+      [
+        "Bite",
+        0
+      ],
+      [
+        "Bite",
+        0
+      ],
+      [
+        "Footwork",
+        0
+      ],
+      [
+        "Decay",
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "WRIST_BLADE",
+        0
+      ],
+      [
+        "BAG_OF_MARBLES",
+        0
+      ],
+      [
+        "KUNAI",
+        0
+      ],
+      [
+        "CURSED_KEY",
+        0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ]
+  },
+  "trace": "25f9ae20ac3ef4282edd243993791b0e2359cf927f24d55f5a328ddc97aada2f"
+}

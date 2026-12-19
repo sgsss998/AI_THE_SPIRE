@@ -1,0 +1,15 @@
+            g=q['game_state'];screen=g['screen_type'];s=g['screen_state']
+            if not states:
+                if signature(q)!=signature(seq[-1]['after']['raw']):continue
+                if not armed:(root/'hold').write_bytes(b'1');armed=True;continue
+                if not (root/'updates').exists():continue
+                if s.get('event_id')!='Mushrooms' or g['potions'][0]['id']!='Fruit Juice':continue
+                states.append(q);print('potion '+cfg['choice']+' 0',flush=True);continue
+            if len(states)==1:
+                if screen!='EVENT' or s.get('event_id')!='Mushrooms' or g['potions'][0]['id']!='Potion Slot':continue
+                states.append(q);print('choose 0',flush=True);continue
+            if len(states)==2 and screen=='NONE' and 'end' in q['available_commands']:
+                if [m['id'] for m in g['combat_state']['monsters']]!=['FungiBeast']*3:continue
+                states.append(q);return save('settled')
+    save('timed_out')
+if __name__=='__main__':run(Path(sys.argv[1]))

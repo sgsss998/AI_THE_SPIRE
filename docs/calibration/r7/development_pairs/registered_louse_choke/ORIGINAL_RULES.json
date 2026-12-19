@@ -1,0 +1,186 @@
+{
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "methods": {
+    "powers.ChokePower": {
+      "onUseCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;Lcom/megacrit/cardcrawl/actions/utility/UseCardAction;)V": {
+        "hash": "5db46152ebe0ba3c279136507af00ede65bd9973e697c1fe0add777f3602e898",
+        "references": [
+          "5: NEW com.megacrit.cardcrawl.actions.common.LoseHPAction",
+          "18: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.LoseHPAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+          "21: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.ChokePower.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+        ]
+      }
+    },
+    "actions.common.LoseHPAction": {
+      "update()V": {
+        "hash": "16f179cf091654c42bc871a8e013c4205b1dfc68b91b7883b351ee683c13369d",
+        "references": [
+          "1: GETFIELD com.megacrit.cardcrawl.actions.common.LoseHPAction.duration:F",
+          "11: GETFIELD com.megacrit.cardcrawl.actions.common.LoseHPAction.target:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+          "14: GETFIELD com.megacrit.cardcrawl.core.AbstractCreature.currentHealth:I",
+          "28: GETFIELD com.megacrit.cardcrawl.actions.common.LoseHPAction.target:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+          "38: GETFIELD com.megacrit.cardcrawl.actions.common.LoseHPAction.target:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+          "48: GETFIELD com.megacrit.cardcrawl.actions.common.LoseHPAction.attackEffect:Lcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;",
+          "59: INVOKEVIRTUAL com.megacrit.cardcrawl.actions.common.LoseHPAction.tickDuration()V",
+          "63: GETFIELD com.megacrit.cardcrawl.actions.common.LoseHPAction.isDone:Z",
+          "70: GETFIELD com.megacrit.cardcrawl.actions.common.LoseHPAction.target:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+          "78: GETFIELD com.megacrit.cardcrawl.actions.common.LoseHPAction.source:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+          "82: GETFIELD com.megacrit.cardcrawl.actions.common.LoseHPAction.amount:I",
+          "85: GETSTATIC com.megacrit.cardcrawl.cards.DamageInfo$DamageType.HP_LOSS:Lcom/megacrit/cardcrawl/cards/DamageInfo$DamageType;",
+          "128: INVOKEVIRTUAL com.megacrit.cardcrawl.actions.common.LoseHPAction.addToTop(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+        ]
+      }
+    },
+    "core.AbstractCreature": {
+      "decrementBlock(Lcom/megacrit/cardcrawl/cards/DamageInfo;I)I": {
+        "hash": "1343d744c1be8175300a09f34527711fab2d20b2bc341019c5612101bb5376e1",
+        "references": [
+          "4: GETSTATIC com.megacrit.cardcrawl.cards.DamageInfo$DamageType.HP_LOSS:Lcom/megacrit/cardcrawl/cards/DamageInfo$DamageType;",
+          "97: INVOKEVIRTUAL com.megacrit.cardcrawl.core.AbstractCreature.loseBlock()V",
+          "118: INVOKEVIRTUAL com.megacrit.cardcrawl.core.AbstractCreature.loseBlock()V",
+          "173: INVOKEVIRTUAL com.megacrit.cardcrawl.core.AbstractCreature.loseBlock(I)V"
+        ]
+      }
+    },
+    "monsters.AbstractMonster": {
+      "damage(Lcom/megacrit/cardcrawl/cards/DamageInfo;)V": {
+        "hash": "d9d859e407da983bdb6ff0ba2f0d4af5a7a6de5c7e3f4b5267108eb6679e0cc0",
+        "references": [
+          "417: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "427: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "474: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "479: PUTFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "518: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "526: PUTFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "670: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "772: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.AbstractMonster.loseBlock()V"
+        ]
+      },
+      "updateDeathAnimation()V": {
+        "hash": "b338adc4d18b1005a7a70aeeb802d9a6db4deab2f69cb3176a1837d3970255bf",
+        "references": [
+          "109: INVOKEVIRTUAL java.util.ArrayList.clear()V"
+        ]
+      },
+      "die()V": {
+        "hash": "f574df937a691767d087c28b636037cd4ac7d8cf58d95223c7e6821b0d235707",
+        "references": []
+      },
+      "die(Z)V": {
+        "hash": "d719c046a8cf856210971f9159ae3d2fb96fd210a4b673c6147aa6ad21680eff",
+        "references": [
+          "13: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "176: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "184: PUTFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I"
+        ]
+      }
+    },
+    "cards.tempCards.Shiv": {
+      "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": {
+        "hash": "d80046cbdc383d8123caf5343c6650b01f85c668ba11e927e1f161541ac2f4c6",
+        "references": [
+          "25: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DamageAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/cards/DamageInfo;Lcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;)V",
+          "28: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.tempCards.Shiv.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+        ]
+      }
+    },
+    "cards.green.Strike_Green": {
+      "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": {
+        "hash": "67e41a5fd255c693ed9ea50ac8ec580efa921e8604d4da90786e0ffbd9074e06",
+        "references": [
+          "83: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.green.Strike_Green.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+          "113: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DamageAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/cards/DamageInfo;Lcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;)V",
+          "116: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.green.Strike_Green.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+          "147: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DamageAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/cards/DamageInfo;Lcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;)V",
+          "150: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.green.Strike_Green.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+        ]
+      }
+    },
+    "cards.green.Defend_Green": {
+      "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": {
+        "hash": "dcb4dc6671d48e41cab4d08a2227004c6b13aedb19daf2fe03ef873dfc34dbb1",
+        "references": [
+          "15: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.GainBlockAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+          "18: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.green.Defend_Green.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+          "35: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.GainBlockAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+          "38: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.green.Defend_Green.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+        ]
+      }
+    },
+    "cards.green.Predator": {
+      "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": {
+        "hash": "595ba994af0b00c016c835314292efd0affdc0c287a1880fe7e157e7343850a2",
+        "references": [
+          "25: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DamageAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/cards/DamageInfo;Lcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;)V",
+          "28: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.green.Predator.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+          "51: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.green.Predator.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+        ]
+      }
+    },
+    "cards.green.Neutralize": {
+      "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": {
+        "hash": "2089fe80f88f08c339511ab37d104ce382e7b26273b2f6d044bd541de0db1b03",
+        "references": [
+          "25: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DamageAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/cards/DamageInfo;Lcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;)V",
+          "28: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.green.Neutralize.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+          "58: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.green.Neutralize.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+        ]
+      }
+    },
+    "relics.GremlinHorn": {
+      "onMonsterDeath(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": {
+        "hash": "7e901a4430d5e2683a401c646574d9987e75024cc547929a0a80b54c5ed94e04",
+        "references": [
+          "1: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.currentHealth:I",
+          "30: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.GremlinHorn.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+          "39: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.GainEnergyAction.<init>(I)V",
+          "42: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.GremlinHorn.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+          "54: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DrawCardAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+          "57: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.GremlinHorn.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+        ]
+      }
+    },
+    "actions.common.DrawCardAction": {
+      "update()V": {
+        "hash": "59a513f0c1aa2f17f343d043e7a4d718fdb600dd1e713d9b3465bfcb337e8379",
+        "references": [
+          "15: INVOKEVIRTUAL java.util.ArrayList.clear()V",
+          "206: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DrawCardAction.<init>(ILcom/megacrit/cardcrawl/actions/AbstractGameAction;Z)V",
+          "213: NEW com.megacrit.cardcrawl.actions.common.EmptyDeckShuffleAction",
+          "217: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.EmptyDeckShuffleAction.<init>()V",
+          "234: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DrawCardAction.<init>(IZ)V"
+        ]
+      }
+    },
+    "cards.CardGroup": {
+      "shuffle()V": {
+        "hash": "6bcd9034ff75c9d1c34d139e091993ef8dfdff3d37eb8336d6e0e51db2dc8e29",
+        "references": [
+          "17: INVOKESTATIC java.util.Collections.shuffle(Ljava/util/List;Ljava/util/Random;)V"
+        ]
+      },
+      "shuffle(Lcom/megacrit/cardcrawl/random/Random;)V": {
+        "hash": "c458f76f1169c70ef7ff77440163ba9c242ee9ec37ed01062a9f3f021dcc70f5",
+        "references": [
+          "15: INVOKESTATIC java.util.Collections.shuffle(Ljava/util/List;Ljava/util/Random;)V"
+        ]
+      }
+    },
+    "rooms.AbstractRoom": {
+      "update()V": {
+        "hash": "d16589568b03c523b0deef9bb42fa4a782fedc9de1d12cd5ca75fc4495301b19",
+        "references": [
+          "266: INVOKEVIRTUAL com.megacrit.cardcrawl.actions.GameActionManager.addToBottom(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+          "291: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DrawCardAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+          "294: INVOKEVIRTUAL com.megacrit.cardcrawl.actions.GameActionManager.addToBottom(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+          "307: INVOKEVIRTUAL com.megacrit.cardcrawl.actions.GameActionManager.addToBottom(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+          "414: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DrawCardAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+          "445: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.currentHealth:I",
+          "920: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.treasureRng:Lcom/megacrit/cardcrawl/random/Random;",
+          "1005: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.treasureRng:Lcom/megacrit/cardcrawl/random/Random;",
+          "1061: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.dropReward()V"
+        ]
+      }
+    }
+  }
+}

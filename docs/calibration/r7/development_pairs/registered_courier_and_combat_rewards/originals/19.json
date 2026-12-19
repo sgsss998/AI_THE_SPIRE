@@ -1,0 +1,98 @@
+{
+  "seed": 7496550201211662109,
+  "original_inputs": 265,
+  "checked_original_inputs": 265,
+  "field_group_checks": 4892,
+  "first_problem": {
+    "index": 265,
+    "phase": "after",
+    "kind": "state",
+    "fields": {
+      "incoming": {
+        "original": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "model": [
+          [
+            36,
+            1
+          ]
+        ]
+      }
+    },
+    "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+  },
+  "passing_in_measured_scope": false,
+  "timer_mismatches": 0,
+  "terminal_pairs": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 120,
+        "floor": 16,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 120,
+        "floor": 16,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "last_decision_pair": {
+    "before": {
+      "done": false,
+      "legal_actions": [
+        170
+      ],
+      "hp": 7,
+      "max_hp": 66,
+      "gold": 120,
+      "floor": 16,
+      "act": 1,
+      "original_screen": "NONE",
+      "original_commands": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    },
+    "after": {
+      "done": true,
+      "legal_actions": [],
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 120,
+      "floor": 16,
+      "act": 1,
+      "original_screen": "GAME_OVER",
+      "original_commands": [
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    }
+  },
+  "version": "a39a3a7311e009bc4fe09b96fc168d5f288ec381253d7a8c9fd67caf0c2925a7",
+  "seed_set": false,
+  "terminal": {
+    "score": 184,
+    "victory": false
+  },
+  "source_sha256": "5b74d8e4d152ce9593cccead1e0262d1924b2a68ecefa07ffda3be019551fdfe",
+  "full_sha256": "a527f8496075a154e6bdb88192917cb84c62611fd0ab1de5319e066833393091"
+}

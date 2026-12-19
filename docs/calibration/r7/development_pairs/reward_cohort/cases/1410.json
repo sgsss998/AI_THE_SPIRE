@@ -1,0 +1,418 @@
+{
+  "index": 1410,
+  "job": {
+    "index": 1410,
+    "seed": 6969281920803944745,
+    "strategy": "act3_keys",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        8640346904059770909,
+        10919864474817335872
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "c8f81e15560d2755fc853012195cb64e05cae73132130c80d2460367bdff8315",
+  "source_trace": "2810ffeff321fcc0ec405a9c506007ba6f0852ff19d3035c6aed7252290bbc3f",
+  "actions": [
+    110,
+    113,
+    110,
+    112,
+    10,
+    10,
+    12,
+    170,
+    0,
+    13,
+    10,
+    170,
+    13,
+    0,
+    10,
+    11,
+    0,
+    170,
+    11,
+    12,
+    110,
+    111,
+    112,
+    110,
+    171,
+    110,
+    0,
+    1,
+    20,
+    20,
+    10,
+    170,
+    21,
+    12,
+    70,
+    13,
+    110,
+    110,
+    111,
+    171,
+    110,
+    3,
+    11,
+    0,
+    110,
+    172,
+    10,
+    170,
+    10,
+    2,
+    2,
+    12,
+    10,
+    170,
+    0,
+    0,
+    2,
+    3,
+    170,
+    10,
+    10,
+    10,
+    10,
+    110,
+    110,
+    111,
+    171,
+    110,
+    0,
+    2,
+    13,
+    170,
+    15,
+    0,
+    12,
+    12,
+    0,
+    170,
+    2,
+    2,
+    2,
+    10,
+    170,
+    12,
+    110,
+    110,
+    111,
+    111,
+    110
+  ],
+  "source_status": "loss",
+  "previous_scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+  "original_problem": {
+    "step": 89,
+    "before": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+      "engine_steps": 82,
+      "hp": 52,
+      "max_hp": 66,
+      "gold": 164,
+      "floor": 4,
+      "act": 1,
+      "event": null,
+      "legal": [
+        110,
+        171
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "e58dc95bd3cd5a3335f16839fef1a9f3d6415f6da0719fb82066ad419ce31592"
+    },
+    "after": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+      "engine_steps": 83,
+      "hp": 52,
+      "max_hp": 66,
+      "gold": 164,
+      "floor": 4,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        171
+      ],
+      "gaps": [
+        "real_reward_inventory_actions_lack_verified_transitions"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "6245806ac4ed3056872778de678bdeee9e6ba9983e04aec6c93d81398b4b13b0"
+    }
+  },
+  "previous_page": "COMBAT_REWARD",
+  "page": "COMBAT_REWARD",
+  "before": {
+    "resources": [
+      52.0,
+      66.0,
+      164.0,
+      4.0,
+      1.0,
+      20.0
+    ],
+    "floor": 4.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      5.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        19,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        253,
+        0
+      ],
+      [
+        253,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "PHILOSOPHERS_STONE",
+        0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        3.0,
+        18.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 82,
+    "packet": "46b94c67e69c849207d48b5b63c36047d65d381cd5f3d0a20c53e1ffeee92cb4"
+  },
+  "after": {
+    "resources": [
+      52.0,
+      66.0,
+      164.0,
+      4.0,
+      1.0,
+      20.0
+    ],
+    "floor": 4.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      5.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        19,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        253,
+        0
+      ],
+      [
+        253,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "PHILOSOPHERS_STONE",
+        0
+      ]
+    ],
+    "belt": [
+      "ENTROPIC_BREW",
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 83,
+    "packet": "71e079235320d4f40ac393cc5b9a39fdff74cf04ab8a5732382e65a82099b225"
+  },
+  "owner": "experiments.sa_calibration_round7.linked_loot.purse.LooterLoot",
+  "public_actions": [
+    105,
+    171
+  ],
+  "public_rewards": [],
+  "underlying": [
+    {
+      "slot": 0,
+      "kind": "SKIP",
+      "legal": true,
+      "attributes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "original_rights": [
+    50,
+    75,
+    81
+  ]
+}

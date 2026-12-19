@@ -1,0 +1,77 @@
+{
+  "edition": "experiments.sa_calibration_round7.timed_discards",
+  "seed": 16289822888592037007,
+  "original_inputs": 318,
+  "checked_original_inputs": 318,
+  "field_group_checks": 5994,
+  "naturally_replayed": true,
+  "first_problem": {
+    "index": 139,
+    "kind": "missing",
+    "evidence": [
+      {
+        "retail_action": 70,
+        "model_action": 70,
+        "evidence": {
+          "original_potion": "PowerPotion",
+          "slot": 0,
+          "operation": "potion_use"
+        }
+      },
+      {
+        "retail_action": 105,
+        "model_action": 105,
+        "evidence": {
+          "original_potion": "PowerPotion",
+          "slot": 0,
+          "operation": "potion_discard"
+        }
+      }
+    ],
+    "diagnosis": "An original action has no executable public model option."
+  },
+  "passing_in_measured_scope": false,
+  "original_sleep_state": [],
+  "automatic_end_of_turn": [],
+  "reviewed_corpse_display": [],
+  "acknowledged_only": [
+    {
+      "index": 212,
+      "original_command": "proceed",
+      "potion_slots": [
+        {
+          "action": 105,
+          "slot": 0,
+          "before": 23,
+          "after": 0
+        }
+      ],
+      "next_decisions": [
+        105,
+        110
+      ]
+    },
+    {
+      "index": 219,
+      "original_command": "proceed",
+      "potion_slots": [
+        {
+          "action": 105,
+          "slot": 0,
+          "before": 23,
+          "after": 0
+        }
+      ],
+      "next_decisions": [
+        105,
+        110
+      ]
+    }
+  ],
+  "raw_difference_types": {
+    "missing": 1,
+    "unbound": 2,
+    "unmatched_model_actions": 2,
+    "state": 1
+  }
+}

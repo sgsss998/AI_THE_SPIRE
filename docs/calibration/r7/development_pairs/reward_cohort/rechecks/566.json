@@ -1,0 +1,74 @@
+{
+  "job": {
+    "index": 566,
+    "seed": 4702356537067780413,
+    "strategy": "early_burning_elite",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        16124362414037978935,
+        10287586251652621166
+      ],
+      "shop_pitch": true
+    }
+  },
+  "result": {
+    "seed": 4702356537067780413,
+    "strategy": "early_burning_elite",
+    "reason": "unsupported",
+    "floor": 16,
+    "page": "DELEGATED",
+    "actions": 303,
+    "first_partial": {
+      "step": 268,
+      "before": {
+        "page": "COMBAT_REWARD",
+        "scene": "act1/ELITE/REWARDS/COMBAT_REWARD",
+        "engine_steps": 250,
+        "hp": 35,
+        "max_hp": 66,
+        "gold": 461,
+        "floor": 13,
+        "act": 1,
+        "event": null,
+        "legal": [
+          110,
+          171
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "7e9bb46dc91dbbf3633ed63f41be80c9c38d3d32c1412803d43d58a7748ebe7f"
+      },
+      "after": {
+        "page": "COMBAT_REWARD",
+        "scene": "act1/ELITE/REWARDS/COMBAT_REWARD",
+        "engine_steps": 251,
+        "hp": 35,
+        "max_hp": 66,
+        "gold": 461,
+        "floor": 13,
+        "act": 1,
+        "event": null,
+        "legal": [
+          105,
+          171
+        ],
+        "gaps": [
+          "native_reward_legal_oracle_partial",
+          "inventory_or_claim_actions_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "39222258f0ecfd5e6856e0bfff5477fd4e775ec6fcb68969b4584eb3b54a05c6"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "cda589c14c2ce8ef4e58084eb521953410463655adc33ddc3719d9682dbc3c76",
+    "repeat": true,
+    "cause": [
+      "death_boundary_unknown"
+    ]
+  }
+}

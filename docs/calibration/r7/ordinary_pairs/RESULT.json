@@ -1,0 +1,201 @@
+{
+  "ordinary": [
+    {
+      "seed": 6356892510162581920,
+      "before": [
+        1,
+        22,
+        170
+      ],
+      "after": [
+        1,
+        20,
+        22,
+        170
+      ],
+      "dead": [
+        0,
+        2
+      ],
+      "extra": [
+        {
+          "action": 20,
+          "physical": 1,
+          "page": "COMBAT_REWARD",
+          "health": 28.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 6784335311493172813,
+      "before": [
+        0,
+        31,
+        32,
+        33,
+        170
+      ],
+      "after": [
+        0,
+        31,
+        32,
+        33,
+        105,
+        170
+      ],
+      "dead": [
+        0,
+        1
+      ],
+      "extra": [
+        {
+          "action": 105,
+          "physical": 75,
+          "page": "DELEGATED",
+          "health": 37.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 7651877129119108626,
+      "before": [
+        0,
+        1,
+        33,
+        170
+      ],
+      "after": [
+        0,
+        1,
+        2,
+        33,
+        170
+      ],
+      "dead": [
+        0,
+        1
+      ],
+      "extra": [
+        {
+          "action": 2,
+          "physical": 10,
+          "page": "DELEGATED",
+          "health": 29.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1479678377610447606,
+      "before": [
+        0,
+        3,
+        31,
+        32,
+        170
+      ],
+      "after": [
+        0,
+        3,
+        31,
+        32,
+        70,
+        105,
+        170
+      ],
+      "dead": [
+        0,
+        1
+      ],
+      "extra": [
+        {
+          "action": 70,
+          "physical": 50,
+          "page": "DELEGATED",
+          "health": 26.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "action": 105,
+          "physical": 75,
+          "page": "DELEGATED",
+          "health": 26.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ],
+  "chest": {
+    "seed": 4200261480501200092,
+    "original_build": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "on_equip": [
+      "0: ALOAD_0",
+      "1: ICONST_0",
+      "2: PUTFIELD com.megacrit.cardcrawl.relics.IncenseBurner.counter:I",
+      "5: RETURN"
+    ],
+    "old": [
+      111,
+      171
+    ],
+    "branches": [
+      {
+        "action": 110,
+        "blue": 0.0,
+        "burner": 1,
+        "health": 15.0,
+        "gold": 127.0,
+        "page": "COMBAT_REWARD"
+      },
+      {
+        "action": 111,
+        "blue": 1.0,
+        "burner": null,
+        "health": 15.0,
+        "gold": 127.0,
+        "page": "COMBAT_REWARD"
+      },
+      {
+        "action": 171,
+        "blue": 0.0,
+        "burner": null,
+        "health": 15.0,
+        "gold": 127.0,
+        "page": "DELEGATED"
+      }
+    ]
+  },
+  "edition": "experiments.sa_calibration_round7.complete_ordinary_parties"
+}

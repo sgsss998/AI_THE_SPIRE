@@ -1,0 +1,65 @@
+{
+  "signature": "c8a42e58bd8acb6d1e83d0b3d8f93f391120f094ca5cb7ed94d77671a0a25a66",
+  "runner": "e83215f68cf1e3f913b6daebee58608d12a90b5137e91a088c17df3cfcd4d491",
+  "report_sha256": "166e1d5317ce6b8f69c92edea95c0d2419e4e6f44dd30c5e194afec666adbf10",
+  "source_manifest": "398fdd7b2619bd56eb14e3fb6cb3fb82a1ad54d957ac9a8681ae2c266e272b03",
+  "unique_jobs": 367,
+  "counts": {
+    "clean": 288,
+    "hard+incomplete": 40,
+    "incomplete": 39
+  },
+  "clean_prefix_comparison": {
+    "same_old_action_prefix": 269,
+    "changed_before_original_problem": 19
+  },
+  "previous": "45698fea0cca01d71ee92a6111416d5f128a1115ebfdf8754d9071ab9084a100",
+  "compared_to": "93793fab03357da2978babe0df14a8dfe19d66996cb15543bff8ae47b201f606",
+  "migrations": {
+    "clean -> clean": 286,
+    "hard+incomplete -> hard+incomplete": 40,
+    "incomplete -> incomplete": 39,
+    "hard+incomplete -> clean": 2
+  },
+  "changed_games": [
+    {
+      "index": 9111,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 116,
+      "original_prefix": 116
+    },
+    {
+      "index": 9266,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 66,
+      "original_prefix": 66
+    }
+  ],
+  "first_issues": {
+    "menu: death_boundary_unknown | end: death_boundary_unknown": 26,
+    "menu: native_reward_legal_oracle_partial": 7,
+    "menu: spore_full_mask_unverified": 5,
+    "menu: shop_potions_relics_cancel_and_full_native_mask_unverified": 5,
+    "menu: native_reward_legal_oracle_partial, inventory_or_claim_actions_unverified": 4,
+    "menu: additional_hand_replacement_unverified": 4,
+    "menu: gremlin_replaced_or_overflowed_rows | end: gremlin_replaced_or_overflowed_rows": 3,
+    "menu: real_reward_inventory_actions_lack_verified_transitions": 3,
+    "menu: occupied_smith_inventory_controls_not_exhaustively_checked": 3,
+    "menu: other_inputs_not_independently_enumerated": 2,
+    "menu: serpent_optional_potions_unverified": 2,
+    "menu: match_optional_inputs_unverified": 2,
+    "menu: hand_belt_effect_or_target_unverified": 2,
+    "menu: setup_optional_controls_outside_observed_scope, death_boundary_unknown | end: setup_optional_controls_outside_observed_scope, death_boundary_unknown": 2,
+    "menu: native_reward_legal_oracle_partial, inventory_or_claim_actions_unverified, source_bound_simple_chest": 1,
+    "menu: reward_page_semantics_unverified | end: reward_page_semantics_unverified": 1,
+    "menu: event_deck_choice_or_inventory_unverified": 1,
+    "menu: wheel_potion_choices_unverified": 1,
+    "menu: wall_potion_controls_unverified": 1,
+    "menu: unresolved_choice_boundary:NIGHTMARE, unmapped_simulator_ids:81,82,83,84,85,86,87 | end: unresolved_choice_boundary:NIGHTMARE, unmapped_simulator_ids:81,82,83,84,85,86,87": 1,
+    "menu: remaining_grid_inventory_actions_unverified, death_boundary_unknown | end: remaining_grid_inventory_actions_unverified, death_boundary_unknown": 1,
+    "menu: unresolved_choice_boundary:FORETHOUGHT, unmapped_simulator_ids:81,82,83 | end: unresolved_choice_boundary:FORETHOUGHT, unmapped_simulator_ids:81,82,83": 1,
+    "menu: combat_selection_inventory_unverified": 1
+  }
+}

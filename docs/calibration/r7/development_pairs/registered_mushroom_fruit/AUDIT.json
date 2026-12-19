@@ -1,0 +1,185 @@
+{
+  "signature": "407a0fcb9eb56039ce846d4f36ed33b883bb4f5868c6e2d606644d8b0ccf2dc5",
+  "seed": 15650443310733738882,
+  "inputs": 131,
+  "groups": 2491,
+  "channels_before": {
+    "raw_state": 4,
+    "raw_action_findings": 3,
+    "raw_rights": [
+      {
+        "index": 36,
+        "kind": "unbound",
+        "evidence": [
+          {
+            "retail_action": 110,
+            "evidence": {
+              "reason": "different page",
+              "native": "EVENT",
+              "model": 5
+            }
+          }
+        ]
+      },
+      {
+        "index": 36,
+        "kind": "unmatched_model_actions",
+        "evidence": [
+          110
+        ]
+      },
+      {
+        "index": 98,
+        "kind": "missing",
+        "evidence": [
+          {
+            "retail_action": 70,
+            "model_action": 70,
+            "evidence": {
+              "binding": "same explicit control/potion slot",
+              "control": 70
+            }
+          }
+        ]
+      }
+    ],
+    "combined_before_review": {
+      "state": 4,
+      "actions": 1,
+      "other": 0
+    },
+    "remaining": {
+      "state": 0,
+      "actions": 1,
+      "other": 0
+    },
+    "all_checks_pass": false
+  },
+  "channels_after": {
+    "raw_state": 4,
+    "raw_action_findings": 2,
+    "raw_rights": [
+      {
+        "index": 36,
+        "kind": "unbound",
+        "evidence": [
+          {
+            "retail_action": 110,
+            "evidence": {
+              "reason": "different page",
+              "native": "EVENT",
+              "model": 5
+            }
+          }
+        ]
+      },
+      {
+        "index": 36,
+        "kind": "unmatched_model_actions",
+        "evidence": [
+          110
+        ]
+      }
+    ],
+    "combined_before_review": {
+      "state": 4,
+      "actions": 0,
+      "other": 0
+    },
+    "remaining": {
+      "state": 0,
+      "actions": 0,
+      "other": 0
+    },
+    "all_checks_pass": true
+  },
+  "branches": [
+    {
+      "choice": "use",
+      "before": [
+        59,
+        66
+      ],
+      "after": [
+        64,
+        71
+      ],
+      "combat": [
+        64,
+        71
+      ],
+      "physical_potion": 63091121,
+      "next_potion": 1913434542,
+      "card_objects": 17,
+      "unchanged_event_streams": [
+        "card",
+        "ai",
+        "shuffle",
+        "misc",
+        "hp_rng"
+      ],
+      "fight_roster": [
+        25,
+        28,
+        27
+      ]
+    },
+    {
+      "choice": "discard",
+      "before": [
+        59,
+        66
+      ],
+      "after": [
+        59,
+        66
+      ],
+      "combat": [
+        59,
+        66
+      ],
+      "physical_potion": 1346918804,
+      "next_potion": 1481340056,
+      "card_objects": 17,
+      "unchanged_event_streams": [
+        "card",
+        "ai",
+        "shuffle",
+        "misc",
+        "hp_rng"
+      ],
+      "fight_roster": [
+        25,
+        28,
+        27
+      ]
+    }
+  ],
+  "model": "c7e73d196fba949551e03c976fe5442ac116b406f434e82d85b8d3d786fd3568",
+  "originals": {
+    "ORIGINAL_use.json.gz": "09bf85daf76b0fddbb5603c43ad4ef8e65ffbfd3bd563cf9f89c7d6e16862a4b",
+    "ORIGINAL_discard.json.gz": "2d93d9062aa56e4ac84c7c53b26608c21df9ffd265b716f0f227094f76981118"
+  },
+  "source": "0ea617683b4a7cb8f982222cb0fc9046fa99cb3d36438a767459f673187b3f20",
+  "replay": "2fb4befd8549ac11454bf62bbee7078e15a70657e11d2c3ed9254c07152684ae",
+  "prior_proof": "871871f3a63d9083ea580d11a9316c460e4f74edcfd64d679e7f15317849b181",
+  "reviewed": "f7e7f0a5cdd17e32f5d66c96987c8ebfb2675d7fdc37002207580b115f8add1e",
+  "terminal": {
+    "native": {
+      "hp": 0,
+      "max_hp": 71,
+      "gold": 146,
+      "floor": 7,
+      "act": 1,
+      "won": false
+    },
+    "model": {
+      "hp": 0,
+      "max_hp": 71,
+      "gold": 146,
+      "floor": 7,
+      "act": 1,
+      "won": false
+    }
+  }
+}

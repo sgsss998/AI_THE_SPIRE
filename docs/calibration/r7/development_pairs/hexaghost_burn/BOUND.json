@@ -1,0 +1,196 @@
+{
+  "verified": [
+    {
+      "index": 178,
+      "native_burns": [
+        {
+          "seq": 981,
+          "uuid": "daab1112-bc7f-4519-b017-402e8cbb320f",
+          "upgrades": 0,
+          "damage": 2
+        },
+        {
+          "seq": 982,
+          "uuid": "6164a362-59f9-453d-bade-eaf431871a7c",
+          "upgrades": 0,
+          "damage": 2
+        }
+      ],
+      "block": 10,
+      "burn_damage": 4,
+      "enemy_damage": 12,
+      "original_hp": 60,
+      "model_hp": 60
+    },
+    {
+      "index": 182,
+      "native_burns": [
+        {
+          "seq": 1010,
+          "uuid": "6164a362-59f9-453d-bade-eaf431871a7c",
+          "upgrades": 0,
+          "damage": 2
+        },
+        {
+          "seq": 1011,
+          "uuid": "daab1112-bc7f-4519-b017-402e8cbb320f",
+          "upgrades": 0,
+          "damage": 2
+        }
+      ],
+      "block": 10,
+      "burn_damage": 4,
+      "enemy_damage": 6,
+      "original_hp": 60,
+      "model_hp": 60
+    },
+    {
+      "index": 200,
+      "native_burns": [
+        {
+          "seq": 1130,
+          "uuid": "daab1112-bc7f-4519-b017-402e8cbb320f",
+          "upgrades": 1,
+          "damage": 4
+        }
+      ],
+      "block": 21,
+      "burn_damage": 4,
+      "enemy_damage": 12,
+      "original_hp": 45,
+      "model_hp": 45
+    },
+    {
+      "index": 202,
+      "native_burns": [
+        {
+          "seq": 1148,
+          "uuid": "64a1e714-6304-4e20-b12b-b19be1941e62",
+          "upgrades": 1,
+          "damage": 4
+        },
+        {
+          "seq": 1149,
+          "uuid": "21762145-b299-4647-bb03-1b5067b928b0",
+          "upgrades": 1,
+          "damage": 4
+        },
+        {
+          "seq": 1150,
+          "uuid": "eb0740a8-0564-482a-a966-59f965fd8fb3",
+          "upgrades": 1,
+          "damage": 4
+        },
+        {
+          "seq": 1151,
+          "uuid": "6164a362-59f9-453d-bade-eaf431871a7c",
+          "upgrades": 1,
+          "damage": 4
+        }
+      ],
+      "block": 0,
+      "burn_damage": 16,
+      "enemy_damage": 6,
+      "original_hp": 23,
+      "model_hp": 23
+    },
+    {
+      "index": 204,
+      "native_burns": [
+        {
+          "seq": 1170,
+          "uuid": "a8749fe2-b577-4a77-a70b-617244b7b759",
+          "upgrades": 1,
+          "damage": 4
+        },
+        {
+          "seq": 1171,
+          "uuid": "077a2fce-aa2d-4c8c-8be5-387eca4f688f",
+          "upgrades": 1,
+          "damage": 4
+        },
+        {
+          "seq": 1172,
+          "uuid": "38da95db-133c-4434-abe3-3903cf934043",
+          "upgrades": 1,
+          "damage": 4
+        },
+        {
+          "seq": 1173,
+          "uuid": "71a82e9d-a55e-4e4f-b3f3-ecd1d1a2fb05",
+          "upgrades": 1,
+          "damage": 4
+        }
+      ],
+      "block": 5,
+      "burn_damage": 16,
+      "enemy_damage": 0,
+      "original_hp": 12,
+      "model_hp": 12
+    },
+    {
+      "index": 213,
+      "native_burns": [
+        {
+          "seq": 1238,
+          "uuid": "d2e5d7f3-0e3f-454c-9223-c7c7750de245",
+          "upgrades": 1,
+          "damage": 4
+        }
+      ],
+      "block": 10,
+      "burn_damage": 4,
+      "enemy_damage": 12,
+      "original_hp": 0,
+      "model_hp": 0
+    }
+  ],
+  "remaining": [
+    {
+      "index": 134,
+      "kind": "unbound",
+      "evidence": [
+        {
+          "retail_action": 113,
+          "evidence": {
+            "reason": "IndexError('list index out of range')"
+          }
+        }
+      ],
+      "diagnosis": "Native-to-model object binding lacks evidence."
+    },
+    {
+      "index": 134,
+      "kind": "unmatched_model_actions",
+      "evidence": [
+        113
+      ],
+      "diagnosis": "The model offers an action not yet bound to original evidence."
+    },
+    {
+      "index": 213,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "incoming": {
+          "original": [
+            [
+              12,
+              1
+            ]
+          ],
+          "model": [
+            [
+              9,
+              6
+            ]
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    }
+  ],
+  "journal": "ac4816bc526ab192ac5bfc7afeedca0a967119361933addb13d7dc83cb542b74",
+  "model": "927e00c93092e1a4aa44d7d92652069e0c15a128758bf2c8af28b8f92c8223fa",
+  "result_scope": "independent automatic end-turn card callbacks; other differences remain open"
+}

@@ -1,0 +1,125 @@
+{
+  "retail_select_screens": [
+    [
+      110,
+      111,
+      112,
+      113
+    ],
+    [
+      110,
+      111,
+      112,
+      172,
+      179
+    ],
+    [
+      110,
+      111,
+      112,
+      113
+    ],
+    [
+      110,
+      111,
+      112,
+      172,
+      179
+    ],
+    [
+      110,
+      111,
+      112,
+      113
+    ],
+    [
+      110,
+      111,
+      112,
+      172,
+      179
+    ],
+    [
+      110,
+      111,
+      112,
+      172,
+      179
+    ]
+  ],
+  "rule": "SetupAction.update",
+  "routes": [
+    {
+      "route": "city20",
+      "steps": 321,
+      "initial": [
+        110,
+        111,
+        112
+      ],
+      "hand_size": 3,
+      "committed_source_slot": 1,
+      "uid": 5,
+      "free": true,
+      "new_page": "DELEGATED",
+      "new_inputs": 327,
+      "reason": "public_no_actions",
+      "peak": 24,
+      "end": {
+        "page": "DELEGATED",
+        "scene": "act2/ELITE/BATTLE/DELEGATED",
+        "engine_steps": 309,
+        "hp": 19,
+        "max_hp": 66,
+        "gold": 228,
+        "floor": 24,
+        "act": 2,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "gremlin_replaced_or_overflowed_rows"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "fcd8fce1643f2f101c705d77253b4f7d182aa590c95049823627972f61556781"
+      },
+      "replay": true
+    },
+    {
+      "route": "column20",
+      "steps": 330,
+      "initial": [
+        110,
+        111,
+        112
+      ],
+      "hand_size": 3,
+      "committed_source_slot": 1,
+      "uid": 5,
+      "free": true,
+      "new_page": "DELEGATED",
+      "new_inputs": 336,
+      "reason": "public_no_actions",
+      "peak": 24,
+      "end": {
+        "page": "DELEGATED",
+        "scene": "act2/ELITE/BATTLE/DELEGATED",
+        "engine_steps": 318,
+        "hp": 15,
+        "max_hp": 66,
+        "gold": 228,
+        "floor": 24,
+        "act": 2,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "gremlin_replaced_or_overflowed_rows"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "66957c1ab35afc3816071b805b3aef2b3f8c06b8bba03f30f60beaf3c83833f7"
+      },
+      "replay": true
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "index": 9005,
+  "signature": "3e45b0cee34b42c8a4b940f5356c958b2b96842e0ecaecf6d0b6bbb7088c1595",
+  "case": "9eca89cdbdaa573f2d58549ee4ec97390b6b76e30b06d01de08a61514a3fb7d8",
+  "retail": "3007e2e6eea92f4a1367c1262ead2baad7c341c573c2ef372114cec952653b67",
+  "object_ids": {
+    "0f90c29c-d9db-4d53-a8f6-32fd2b49a73e": 11,
+    "cb2166b2-f5e1-46e0-820a-27705e85f916": 8,
+    "e499ca5e-c626-426a-8123-1d0d92bae129": 10,
+    "5fe56a16-45cf-4474-9a1d-812b7c2adaaf": 4,
+    "5e1dd289-5acf-4904-a0c8-f0d5c27270b0": 7,
+    "910685e6-b6c6-44d2-b8cf-197199cea207": 9,
+    "6f022164-9ddd-4a0a-9572-8390be3f4bf8": 3,
+    "a3e8cb08-fe18-4862-946c-1b7e639311ae": 0,
+    "29e147fd-6d3c-4cc8-820a-9a9c9a4f25b9": 6,
+    "e13d13c1-dcf0-4e2d-bc9b-66be8615c838": 1,
+    "1ffa3fc8-650d-47f1-a682-efbbd9c33979": 12,
+    "0c12a93b-8032-4fb1-b342-935aa641c417": 5,
+    "77291dec-2c27-457c-8c54-613c65d16816": 2
+  },
+  "rows": [
+    {
+      "command": "play 1",
+      "action": 0,
+      "screen": "NONE",
+      "hp": 59,
+      "powers": {},
+      "selected": [],
+      "original_queue": [],
+      "model_queue": [],
+      "rights": [
+        0,
+        1,
+        2,
+        23,
+        70,
+        71,
+        105,
+        106,
+        170
+      ]
+    },
+    {
+      "command": "choose 0",
+      "action": 110,
+      "screen": "HAND_SELECT",
+      "hp": 59,
+      "powers": {},
+      "selected": [],
+      "original_queue": [
+        [
+          "UseCardAction",
+          1,
+          -1
+        ]
+      ],
+      "model_queue": [],
+      "rights": [
+        70,
+        71,
+        105,
+        106,
+        110,
+        111,
+        112
+      ]
+    },
+    {
+      "command": "potion use 0",
+      "action": 70,
+      "screen": "HAND_SELECT",
+      "hp": 59,
+      "powers": {},
+      "selected": [
+        8
+      ],
+      "original_queue": [
+        [
+          "UseCardAction",
+          1,
+          -1
+        ]
+      ],
+      "model_queue": [],
+      "rights": [
+        70,
+        71,
+        105,
+        106,
+        110,
+        111,
+        172,
+        179
+      ]
+    },
+    {
+      "command": "confirm",
+      "action": 172,
+      "screen": "HAND_SELECT",
+      "hp": 59,
+      "powers": {},
+      "selected": [
+        8
+      ],
+      "original_queue": [
+        [
+          "UseCardAction",
+          1,
+          -1
+        ],
+        [
+          "ObtainPotionAction",
+          0,
+          -1
+        ],
+        [
+          "ObtainPotionAction",
+          0,
+          -1
+        ]
+      ],
+      "model_queue": [
+        530,
+        522
+      ],
+      "rights": [
+        71,
+        106,
+        110,
+        111,
+        172,
+        179
+      ]
+    },
+    {
+      "command": "stop_after",
+      "action": null,
+      "screen": "NONE",
+      "hp": 59,
+      "powers": {},
+      "selected": [],
+      "original_queue": [],
+      "model_queue": [],
+      "rights": [
+        70,
+        71,
+        105,
+        106,
+        170
+      ]
+    }
+  ]
+}

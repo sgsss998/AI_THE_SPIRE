@@ -1,0 +1,130 @@
+[
+  {
+    "source_page": "DELEGATED",
+    "complete": false,
+    "gaps": [
+      "hand_belt_effect_or_target_unverified"
+    ],
+    "src_legal": [
+      105,
+      110,
+      111,
+      112
+    ],
+    "out_page": "DELEGATED",
+    "out_gaps": [
+      "death_boundary_unknown"
+    ],
+    "out_legal": [],
+    "raw_inputs": [
+      81,
+      82,
+      83
+    ],
+    "bindings": [
+      [
+        110,
+        81,
+        "select_hand_card",
+        0
+      ],
+      [
+        111,
+        82,
+        "select_hand_card",
+        1
+      ],
+      [
+        112,
+        83,
+        "select_hand_card",
+        2
+      ]
+    ],
+    "selection": {
+      "combat_select_active": true,
+      "multi_task": true,
+      "input_state": 2,
+      "task_enum": 21,
+      "task_name": "DISCARD",
+      "pick_count": 1,
+      "can_pick_zero": false,
+      "can_pick_any_number": false,
+      "candidate_hand_display_order": [
+        0,
+        1,
+        2
+      ],
+      "selected_original_slots_in_order": [],
+      "out_of_combat_select_active": false
+    },
+    "hando": "HandOrder(active=True, remaining=(0, 1, 2), selected=())",
+    "choices": [
+      {
+        "kind": "CARD",
+        "sim": 81,
+        "row": 0,
+        "name": {
+          "enum_id": 325,
+          "observation_id": 326,
+          "native_id": "Survivor"
+        },
+        "parameters": [
+          326.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 82,
+        "row": 1,
+        "name": {
+          "enum_id": 88,
+          "observation_id": 89,
+          "native_id": "CurseOfTheBell"
+        },
+        "parameters": [
+          89.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 83,
+        "row": 2,
+        "name": {
+          "enum_id": 102,
+          "observation_id": 103,
+          "native_id": "Defend_G"
+        },
+        "parameters": [
+          103.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "menus": {
+      "_r7_hand_belt_installed": "True",
+      "_hand_potion_tags": "False",
+      "_hand_belt_card_controls": "('20c3f4f6-d698-4880-980a-be3a1f9b1897', 'DELEGATED', ModelFrame(frame_id='d191fbbe-e132-43f6-bf0b-04ddfda1ac2b', state=Candidate(state_version='silent-compact-composed-setup-confi"
+    },
+    "v": [
+      21.0,
+      1.0,
+      0.0
+    ],
+    "outer": {
+      "page": "DELEGATED",
+      "legal": [],
+      "gaps": [
+        "death_boundary_unknown"
+      ]
+    }
+  }
+]

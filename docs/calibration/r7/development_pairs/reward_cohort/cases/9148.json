@@ -1,0 +1,541 @@
+{
+  "index": 9148,
+  "job": {
+    "index": 9148,
+    "seed": 6058387799880145376,
+    "strategy": "survival",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        6392411939996743876,
+        11543083212071320789
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "c8f81e15560d2755fc853012195cb64e05cae73132130c80d2460367bdff8315",
+  "source_trace": "d016d251a67c973b2847851ace472024aafc4bf36090f75bf835f384baedbcce",
+  "actions": [
+    110,
+    113,
+    110,
+    111,
+    3,
+    2,
+    12,
+    170,
+    2,
+    13,
+    11,
+    170,
+    12,
+    2,
+    11,
+    10,
+    170,
+    11,
+    12,
+    1,
+    170,
+    2,
+    0,
+    12,
+    170,
+    10,
+    13,
+    2,
+    0,
+    170,
+    2,
+    2,
+    1,
+    170,
+    10,
+    110,
+    110,
+    110,
+    171,
+    110,
+    110,
+    110,
+    110,
+    111,
+    110,
+    119,
+    123,
+    118,
+    178,
+    110,
+    105,
+    178,
+    110,
+    178,
+    171,
+    110,
+    2,
+    3,
+    2,
+    170,
+    0,
+    0,
+    110,
+    172,
+    0,
+    11,
+    12,
+    11,
+    170,
+    11,
+    22,
+    2,
+    24,
+    22,
+    21,
+    21,
+    170,
+    3,
+    3,
+    1,
+    170,
+    22,
+    22,
+    110,
+    110,
+    110,
+    111,
+    171,
+    110,
+    1,
+    0,
+    1,
+    13,
+    23,
+    22,
+    70,
+    27,
+    22,
+    23,
+    13,
+    12,
+    12,
+    170,
+    11,
+    11,
+    110,
+    110
+  ],
+  "source_status": "loss",
+  "previous_scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+  "original_problem": {
+    "step": 107,
+    "before": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+      "engine_steps": 94,
+      "hp": 42,
+      "max_hp": 66,
+      "gold": 46,
+      "floor": 5,
+      "act": 1,
+      "event": null,
+      "legal": [
+        110,
+        111,
+        171
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "ffdb91b01e947124d5bcf98c651b51205474c1b8f48ca2d6be591a709904e3b9"
+    },
+    "after": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+      "engine_steps": 95,
+      "hp": 42,
+      "max_hp": 66,
+      "gold": 46,
+      "floor": 5,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        171
+      ],
+      "gaps": [
+        "native_reward_legal_oracle_partial",
+        "inventory_or_claim_actions_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "1c134bed53ef27c3a125aefc1b8f3f401d9039c89ebbe83ef853b5e0d8e29689"
+    }
+  },
+  "previous_page": "COMBAT_REWARD",
+  "page": "COMBAT_REWARD",
+  "before": {
+    "resources": [
+      42.0,
+      66.0,
+      46.0,
+      5.0,
+      1.0,
+      20.0
+    ],
+    "floor": 5.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      5.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        121,
+        0
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        359,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "SACRED_BARK",
+        0
+      ],
+      [
+        "DOLLYS_MIRROR",
+        0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        1.0,
+        261.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        35.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        163.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        3.0,
+        27.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 94,
+    "packet": "2f6e2fa73af0283cedb473e0c21d0c87d564c12d9b610c35d1cb791cf9000b15"
+  },
+  "after": {
+    "resources": [
+      42.0,
+      66.0,
+      46.0,
+      5.0,
+      1.0,
+      20.0
+    ],
+    "floor": 5.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      5.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        121,
+        0
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        359,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "SACRED_BARK",
+        0
+      ],
+      [
+        "DOLLYS_MIRROR",
+        0
+      ]
+    ],
+    "belt": [
+      "FRUIT_JUICE",
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        1.0,
+        261.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        35.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        163.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 95,
+    "packet": "d41856142ffc954d01c8d59f137cbdc4a80fee31f34c85f1bea5d0c25bae6474"
+  },
+  "owner": "experiments.sa_calibration_round7.later_combat_rewards.session.Later",
+  "public_actions": [
+    105,
+    110,
+    171
+  ],
+  "public_rewards": [
+    [
+      15,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "underlying": [
+    {
+      "slot": 0,
+      "kind": "CARD",
+      "legal": true,
+      "attributes": [
+        261.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 1,
+      "kind": "CARD",
+      "legal": true,
+      "attributes": [
+        35.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "CARD",
+      "legal": true,
+      "attributes": [
+        163.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "SKIP",
+      "legal": true,
+      "attributes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "original_rights": [
+    50,
+    75,
+    81,
+    82,
+    83,
+    84
+  ]
+}

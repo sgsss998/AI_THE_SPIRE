@@ -1,0 +1,69 @@
+{
+  "edition": "experiments.sa_calibration_round7.returned_shop_and_jaw_thorns",
+  "seed": 7676086948238941996,
+  "original_inputs": 123,
+  "checked_original_inputs": 123,
+  "field_group_checks": 2307,
+  "naturally_replayed": true,
+  "first_problem": null,
+  "passing_in_measured_scope": true,
+  "original_sleep_state": [
+    {
+      "index": 72,
+      "phase": "after",
+      "original_object": "Lagavulin",
+      "original_move": 5,
+      "original_intent": "SLEEP",
+      "model_sleep_flag": 1,
+      "original_powers": {
+        "metallicize": 8
+      }
+    },
+    {
+      "index": 73,
+      "phase": "before",
+      "original_object": "Lagavulin",
+      "original_move": 5,
+      "original_intent": "SLEEP",
+      "model_sleep_flag": 1,
+      "original_powers": {
+        "metallicize": 8
+      }
+    }
+  ],
+  "automatic_end_of_turn": [],
+  "reviewed_corpse_display": [],
+  "acknowledged_only": [
+    {
+      "index": 5,
+      "original_command": "choose 0",
+      "potion_slots": [],
+      "next_decisions": [
+        110,
+        111,
+        112
+      ]
+    },
+    {
+      "index": 49,
+      "original_command": "choose 0",
+      "potion_slots": [
+        {
+          "action": 105,
+          "slot": 0,
+          "before": 40,
+          "after": 0
+        }
+      ],
+      "next_decisions": [
+        105,
+        110
+      ]
+    }
+  ],
+  "raw_difference_types": {
+    "unbound": 2,
+    "unmatched_model_actions": 2,
+    "state": 12
+  }
+}

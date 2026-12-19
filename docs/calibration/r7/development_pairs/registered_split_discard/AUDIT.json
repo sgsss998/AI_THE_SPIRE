@@ -1,0 +1,151 @@
+{
+  "signature": "2fe3db809e7d5959f20543d8187c285d0430ed6975a6711ccda23a8f29cc1dd2",
+  "original": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "branches": [
+    {
+      "index": 1165,
+      "discard_fairy": false,
+      "rows": 13,
+      "card_instances": 29,
+      "original": "39fab0c49e05f594fb5499367661db300e71c2e8e5a17dd9118e456a702aed6a",
+      "paired": "46f47725e8bc8c19cec59286324cb7b3580ba93fd648066d91f7117981c35137"
+    },
+    {
+      "index": 6361,
+      "discard_fairy": false,
+      "rows": 18,
+      "card_instances": 34,
+      "original": "59c2e2d7f7e19f058ea5c7ba7ff8f0286da07e0116c4b736e3809dd3ee7b8a69",
+      "paired": "dc5f5abd628feeb7f1117a5870180f67c54fe5badcf444d96787108160a7a880"
+    },
+    {
+      "index": 9091,
+      "discard_fairy": false,
+      "rows": 27,
+      "card_instances": 35,
+      "original": "62dbdf39499c5ad322f42c78086920f65f7811e725da5565c1c10e03037652ca",
+      "paired": "67eb53bc3da2caf5e28cb858f8937df68c9afc6f32928ffb13a683efdd1e686f"
+    },
+    {
+      "index": 9822,
+      "discard_fairy": false,
+      "rows": 12,
+      "card_instances": 32,
+      "original": "abe8eeb5961c941fedbefb6a6948afbcabcd32002e2c4e0ceed2830120fe358e",
+      "paired": "b15e3c7bad29ecc83d61b7bb2747cb056c8124d8e05b93697c3a2b8e0ce0c80a"
+    },
+    {
+      "index": 9091,
+      "discard_fairy": true,
+      "rows": 28,
+      "card_instances": 35,
+      "original": "34c3cdc37a8e72110fee2e7c4a3c04e1e079413b6db83e7c60e2dea2dee64697",
+      "paired": "d78bdb0e99e64b3a132256d4d44e0605c99847bebec105e030375d5fe25877d1"
+    }
+  ],
+  "old_routes": [
+    {
+      "index": 1165,
+      "old": 263,
+      "actions": 267,
+      "floor": 16,
+      "terminal": "loss",
+      "later_partial": null,
+      "route": "e5fc1a60dbf7b049e5c88607b1813bdb3eb7f3dabdb3c0ce1003df5ffcba6c55",
+      "source": "0e7daa650cad018a30b543b8a867ad07e00d7444f8254fa274674d8639d92851"
+    },
+    {
+      "index": 6361,
+      "old": 338,
+      "actions": 342,
+      "floor": 16,
+      "terminal": "loss",
+      "later_partial": null,
+      "route": "f712b689d6ae7530ec85eb1d827d13c945fe9f6ae179bf58a16db69a1c66cb02",
+      "source": "78014527b05545d7d90ea58bdacbce35b8bc4ce414d5cdc41e34d090fc188c32"
+    },
+    {
+      "index": 9091,
+      "old": 215,
+      "actions": 452,
+      "floor": 31,
+      "terminal": "loss",
+      "later_partial": {
+        "step": 305,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/REST/REST_ROOM/DELEGATED",
+          "engine_steps": 277,
+          "hp": 54,
+          "max_hp": 66,
+          "gold": 208,
+          "floor": 23,
+          "act": 2,
+          "event": null,
+          "legal": [
+            105,
+            110,
+            111,
+            112
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "d54594e174ea281ba940486c12b699bdfdbae5735c99d94079f66aac15bd4a95"
+        },
+        "after": {
+          "page": "PERMANENT_CARD_GRID",
+          "scene": "act2/REST/CARD_SELECT/PERMANENT_CARD_GRID",
+          "engine_steps": 278,
+          "hp": 54,
+          "max_hp": 66,
+          "gold": 208,
+          "floor": 23,
+          "act": 2,
+          "event": null,
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            173
+          ],
+          "gaps": [
+            "occupied_smith_inventory_controls_not_exhaustively_checked"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "92d18b2fb2586cb925ed71178bd44b36d1c63c686a16559b76939fb5678e4092"
+        }
+      },
+      "route": "f7a0f38c9e14508f87054f84982b1dfb63b0148b30ba5438538f7d03e912496a",
+      "source": "fb03ed9e212517ee5ddd5534e5fff55143d773e3055929864178b9dc8f27d618"
+    },
+    {
+      "index": 9822,
+      "old": 225,
+      "actions": 229,
+      "floor": 16,
+      "terminal": "loss",
+      "later_partial": null,
+      "route": "d41e838e44bee233600cb7dea7b39fa1a500e422e3f17e62b3e29b74edec2645",
+      "source": "9b59f05d7c69afb6b01f624b7800c9d70ffa1a1597e82dfc9f4c2a72b1803c49"
+    }
+  ],
+  "controls": "4f4a9ecdcbb4c56200689be37429287835a83f5cdeace786065ee6b52ebcbe87",
+  "original_inputs_include_living_boss": true,
+  "paired_frames": 98,
+  "routes_naturally_dead": 4,
+  "routes_without_later_partial": 3
+}

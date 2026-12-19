@@ -1,0 +1,518 @@
+{
+  "index": 9218,
+  "job": {
+    "index": 9218,
+    "seed": 6352868829410095321,
+    "strategy": "survival",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        14108265441699075516,
+        5433404261819194112
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "c8f81e15560d2755fc853012195cb64e05cae73132130c80d2460367bdff8315",
+  "source_trace": "ebb03f21d4d45a889d9c2c08b00bb6ee3ac8768ed09435b1513e5144e41dce93",
+  "actions": [
+    110,
+    111,
+    110,
+    110,
+    13,
+    1,
+    2,
+    13,
+    170,
+    0,
+    11,
+    10,
+    170,
+    14,
+    12,
+    11,
+    170,
+    1,
+    3,
+    1,
+    170,
+    10,
+    11,
+    2,
+    0,
+    170,
+    4,
+    3,
+    10,
+    170,
+    12,
+    110,
+    110,
+    110,
+    111,
+    171,
+    110,
+    112,
+    121,
+    173,
+    122,
+    172,
+    110,
+    111,
+    110,
+    119,
+    110
+  ],
+  "source_status": "loss",
+  "previous_scene": "act1/SHOP/REWARDS/COMBAT_REWARD",
+  "original_problem": {
+    "step": 47,
+    "before": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/SHOP/REWARDS/COMBAT_REWARD",
+      "engine_steps": 38,
+      "hp": 43,
+      "max_hp": 66,
+      "gold": 55,
+      "floor": 3,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111,
+        112,
+        113,
+        114,
+        171
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "3742f30b6daf5c5bd27062b5e32578feddedbe410d2c1bf926aa7a0d948b9276"
+    },
+    "after": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/SHOP/REWARDS/COMBAT_REWARD",
+      "engine_steps": 39,
+      "hp": 43,
+      "max_hp": 66,
+      "gold": 55,
+      "floor": 3,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        106,
+        110,
+        111,
+        112,
+        113,
+        171
+      ],
+      "gaps": [
+        "native_reward_legal_oracle_partial",
+        "inventory_or_claim_actions_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "6631f84290276ced90c8ae65ea8c2b5ac074bf771a90d3ba7696d84f54cb6353"
+    }
+  },
+  "previous_page": "COMBAT_REWARD",
+  "page": "COMBAT_REWARD",
+  "before": {
+    "resources": [
+      43.0,
+      66.0,
+      55.0,
+      3.0,
+      1.0,
+      20.0
+    ],
+    "floor": 3.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        160,
+        1
+      ]
+    ],
+    "relics": [
+      [
+        "RING_OF_THE_SNAKE",
+        0
+      ],
+      [
+        "CAULDRON",
+        0
+      ]
+    ],
+    "belt": [
+      "EXPLOSIVE_POTION",
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        3.0,
+        18.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        3.0,
+        36.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        3.0,
+        44.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        3.0,
+        11.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        3.0,
+        27.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 38,
+    "packet": "2259866fdadadb472eac5b7faaf038374e8abd61132ae662c5771fd18dbcd68f"
+  },
+  "after": {
+    "resources": [
+      43.0,
+      66.0,
+      55.0,
+      3.0,
+      1.0,
+      20.0
+    ],
+    "floor": 3.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        160,
+        1
+      ]
+    ],
+    "relics": [
+      [
+        "RING_OF_THE_SNAKE",
+        0
+      ],
+      [
+        "CAULDRON",
+        0
+      ]
+    ],
+    "belt": [
+      "EXPLOSIVE_POTION",
+      "ENTROPIC_BREW"
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        3.0,
+        36.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        3.0,
+        44.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        3.0,
+        11.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        3.0,
+        27.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 39,
+    "packet": "083ce0c0d703abf50edb36ec80597376fc61c79ba6423bbd63218834d63f2c94"
+  },
+  "owner": "experiments.sa_calibration_round7.ordinary_pairs.reward_inventory.session.MerchantBelt",
+  "public_actions": [
+    105,
+    106,
+    110,
+    111,
+    112,
+    113,
+    171
+  ],
+  "public_rewards": [
+    [
+      3.0,
+      36.0,
+      0.0,
+      0.0,
+      0.0,
+      1
+    ],
+    [
+      3.0,
+      44.0,
+      0.0,
+      0.0,
+      0.0,
+      1
+    ],
+    [
+      3.0,
+      11.0,
+      0.0,
+      0.0,
+      0.0,
+      1
+    ],
+    [
+      3.0,
+      27.0,
+      0.0,
+      0.0,
+      0.0,
+      1
+    ]
+  ],
+  "underlying": [
+    {
+      "slot": 0,
+      "kind": "POTION",
+      "legal": false,
+      "attributes": [
+        36.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 1,
+      "kind": "POTION",
+      "legal": false,
+      "attributes": [
+        44.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "POTION",
+      "legal": false,
+      "attributes": [
+        11.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "POTION",
+      "legal": false,
+      "attributes": [
+        27.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "SKIP",
+      "legal": true,
+      "attributes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "original_rights": [
+    55,
+    75,
+    76,
+    85
+  ]
+}

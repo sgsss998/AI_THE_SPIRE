@@ -1,0 +1,976 @@
+{
+  "status": "settled",
+  "index": 37,
+  "trail": [
+    {
+      "index": 0,
+      "screen": "EVENT",
+      "command": "choose 0"
+    },
+    {
+      "index": 1,
+      "screen": "EVENT",
+      "command": "choose 1"
+    },
+    {
+      "index": 2,
+      "screen": "EVENT",
+      "command": "choose 0"
+    },
+    {
+      "index": 3,
+      "screen": "MAP",
+      "command": "choose 3"
+    },
+    {
+      "index": 4,
+      "screen": "NONE",
+      "command": "play 1"
+    },
+    {
+      "index": 5,
+      "screen": "NONE",
+      "command": "play 2"
+    },
+    {
+      "index": 6,
+      "screen": "HAND_SELECT",
+      "command": "key CARD_2"
+    },
+    {
+      "index": 7,
+      "screen": "HAND_SELECT",
+      "command": "key CONFIRM"
+    },
+    {
+      "index": 8,
+      "screen": "NONE",
+      "command": "play 1 1"
+    },
+    {
+      "index": 9,
+      "screen": "NONE",
+      "command": "play 1"
+    },
+    {
+      "index": 10,
+      "screen": "NONE",
+      "command": "end"
+    },
+    {
+      "index": 11,
+      "screen": "NONE",
+      "command": "play 4 0"
+    },
+    {
+      "index": 12,
+      "screen": "NONE",
+      "command": "play 3 1"
+    },
+    {
+      "index": 13,
+      "screen": "NONE",
+      "command": "play 2 1"
+    },
+    {
+      "index": 14,
+      "screen": "NONE",
+      "command": "end"
+    },
+    {
+      "index": 15,
+      "screen": "NONE",
+      "command": "play 3 1"
+    },
+    {
+      "index": 16,
+      "screen": "NONE",
+      "command": "play 4 0"
+    },
+    {
+      "index": 17,
+      "screen": "NONE",
+      "command": "play 3 0"
+    },
+    {
+      "index": 18,
+      "screen": "NONE",
+      "command": "end"
+    },
+    {
+      "index": 19,
+      "screen": "NONE",
+      "command": "play 3 1"
+    },
+    {
+      "index": 20,
+      "screen": "NONE",
+      "command": "play 3 1"
+    },
+    {
+      "index": 21,
+      "screen": "NONE",
+      "command": "play 3"
+    },
+    {
+      "index": 22,
+      "screen": "NONE",
+      "command": "play 1 1"
+    },
+    {
+      "index": 23,
+      "screen": "COMBAT_REWARD",
+      "command": "choose 1"
+    },
+    {
+      "index": 24,
+      "screen": "CARD_REWARD",
+      "command": "choose 1"
+    },
+    {
+      "index": 25,
+      "screen": "COMBAT_REWARD",
+      "command": "choose 0"
+    },
+    {
+      "index": 26,
+      "screen": "COMBAT_REWARD",
+      "command": "proceed"
+    },
+    {
+      "index": 27,
+      "screen": "MAP",
+      "command": "choose 0"
+    },
+    {
+      "index": 28,
+      "screen": "SHOP_ROOM",
+      "command": "choose 0"
+    },
+    {
+      "index": 29,
+      "screen": "SHOP_SCREEN",
+      "command": "choose 8"
+    },
+    {
+      "index": 30,
+      "screen": "COMBAT_REWARD",
+      "command": "choose 0"
+    },
+    {
+      "index": 31,
+      "screen": "COMBAT_REWARD",
+      "command": "choose 1"
+    },
+    {
+      "index": 32,
+      "screen": "COMBAT_REWARD",
+      "command": "potion use 1"
+    },
+    {
+      "index": 33,
+      "screen": "COMBAT_REWARD",
+      "command": "potion discard 0"
+    },
+    {
+      "index": 34,
+      "screen": "COMBAT_REWARD",
+      "command": "proceed"
+    },
+    {
+      "index": 35,
+      "screen": "MAP",
+      "command": "return"
+    },
+    {
+      "index": 36,
+      "screen": "COMBAT_REWARD",
+      "command": "choose 0"
+    }
+  ],
+  "receipts": [
+    {
+      "screen": "SHOP_ROOM",
+      "floor": 2,
+      "hp": 37,
+      "max": 66,
+      "gold": 216,
+      "opts": [
+        "shop"
+      ],
+      "items": [],
+      "cmds": [
+        "choose",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ]
+      ],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "sent": "choose 0"
+    },
+    {
+      "screen": "SHOP_SCREEN",
+      "floor": 2,
+      "hp": 37,
+      "max": 66,
+      "gold": 216,
+      "opts": [
+        "purge",
+        "dagger throw",
+        "sucker punch",
+        "acrobatics",
+        "prepared",
+        "footwork",
+        "mind blast",
+        "metamorphosis",
+        "cauldron",
+        "fear potion",
+        "fire potion",
+        "energy potion"
+      ],
+      "items": [],
+      "cmds": [
+        "choose",
+        "leave",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ]
+      ],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "sent": "choose 8"
+    },
+    {
+      "screen": "COMBAT_REWARD",
+      "floor": 2,
+      "hp": 37,
+      "max": 66,
+      "gold": 47,
+      "opts": [
+        "potion",
+        "potion",
+        "potion",
+        "potion",
+        "potion"
+      ],
+      "items": [
+        {
+          "potion": {
+            "requires_target": true,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Smoke Bomb",
+            "id": "SmokeBomb"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Distilled Chaos",
+            "id": "DistilledChaos"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": true,
+            "can_discard": true,
+            "name": "Fruit Juice",
+            "id": "Fruit Juice"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Essence of Steel",
+            "id": "EssenceOfSteel"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": true,
+            "can_discard": true,
+            "name": "Entropic Brew",
+            "id": "EntropicBrew"
+          },
+          "reward_type": "POTION"
+        }
+      ],
+      "cmds": [
+        "choose",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "Cauldron",
+          -1
+        ]
+      ],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "sent": "choose 0"
+    },
+    {
+      "screen": "COMBAT_REWARD",
+      "floor": 2,
+      "hp": 37,
+      "max": 66,
+      "gold": 47,
+      "opts": [
+        "potion",
+        "potion",
+        "potion",
+        "potion"
+      ],
+      "items": [
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Distilled Chaos",
+            "id": "DistilledChaos"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": true,
+            "can_discard": true,
+            "name": "Fruit Juice",
+            "id": "Fruit Juice"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Essence of Steel",
+            "id": "EssenceOfSteel"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": true,
+            "can_discard": true,
+            "name": "Entropic Brew",
+            "id": "EntropicBrew"
+          },
+          "reward_type": "POTION"
+        }
+      ],
+      "cmds": [
+        "choose",
+        "potion",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "Cauldron",
+          -1
+        ]
+      ],
+      "belt": [
+        [
+          "SmokeBomb",
+          false,
+          true
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "sent": "choose 1"
+    },
+    {
+      "screen": "COMBAT_REWARD",
+      "floor": 2,
+      "hp": 37,
+      "max": 66,
+      "gold": 47,
+      "opts": [
+        "potion",
+        "potion",
+        "potion"
+      ],
+      "items": [
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Distilled Chaos",
+            "id": "DistilledChaos"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Essence of Steel",
+            "id": "EssenceOfSteel"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": true,
+            "can_discard": true,
+            "name": "Entropic Brew",
+            "id": "EntropicBrew"
+          },
+          "reward_type": "POTION"
+        }
+      ],
+      "cmds": [
+        "choose",
+        "potion",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "Cauldron",
+          -1
+        ]
+      ],
+      "belt": [
+        [
+          "SmokeBomb",
+          false,
+          true
+        ],
+        [
+          "Fruit Juice",
+          true,
+          true
+        ]
+      ],
+      "sent": "potion use 1"
+    },
+    {
+      "screen": "COMBAT_REWARD",
+      "floor": 2,
+      "hp": 42,
+      "max": 71,
+      "gold": 47,
+      "opts": [
+        "potion",
+        "potion",
+        "potion"
+      ],
+      "items": [
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Distilled Chaos",
+            "id": "DistilledChaos"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Essence of Steel",
+            "id": "EssenceOfSteel"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": true,
+            "can_discard": true,
+            "name": "Entropic Brew",
+            "id": "EntropicBrew"
+          },
+          "reward_type": "POTION"
+        }
+      ],
+      "cmds": [
+        "choose",
+        "potion",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "Cauldron",
+          -1
+        ]
+      ],
+      "belt": [
+        [
+          "SmokeBomb",
+          false,
+          true
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "sent": "potion discard 0"
+    },
+    {
+      "screen": "COMBAT_REWARD",
+      "floor": 2,
+      "hp": 42,
+      "max": 71,
+      "gold": 47,
+      "opts": [
+        "potion",
+        "potion",
+        "potion"
+      ],
+      "items": [
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Distilled Chaos",
+            "id": "DistilledChaos"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Essence of Steel",
+            "id": "EssenceOfSteel"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": true,
+            "can_discard": true,
+            "name": "Entropic Brew",
+            "id": "EntropicBrew"
+          },
+          "reward_type": "POTION"
+        }
+      ],
+      "cmds": [
+        "choose",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "Cauldron",
+          -1
+        ]
+      ],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "sent": "proceed"
+    },
+    {
+      "screen": "MAP",
+      "floor": 2,
+      "hp": 42,
+      "max": 71,
+      "gold": 47,
+      "opts": [
+        "x=4"
+      ],
+      "items": [],
+      "cmds": [
+        "choose",
+        "return",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "Cauldron",
+          -1
+        ]
+      ],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "sent": "return"
+    },
+    {
+      "screen": "COMBAT_REWARD",
+      "floor": 2,
+      "hp": 42,
+      "max": 71,
+      "gold": 47,
+      "opts": [
+        "potion",
+        "potion",
+        "potion"
+      ],
+      "items": [
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Distilled Chaos",
+            "id": "DistilledChaos"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Essence of Steel",
+            "id": "EssenceOfSteel"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": true,
+            "can_discard": true,
+            "name": "Entropic Brew",
+            "id": "EntropicBrew"
+          },
+          "reward_type": "POTION"
+        }
+      ],
+      "cmds": [
+        "choose",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "Cauldron",
+          -1
+        ]
+      ],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "sent": "choose 0"
+    },
+    {
+      "screen": "COMBAT_REWARD",
+      "floor": 2,
+      "hp": 42,
+      "max": 71,
+      "gold": 47,
+      "opts": [
+        "potion",
+        "potion"
+      ],
+      "items": [
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Essence of Steel",
+            "id": "EssenceOfSteel"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": true,
+            "can_discard": true,
+            "name": "Entropic Brew",
+            "id": "EntropicBrew"
+          },
+          "reward_type": "POTION"
+        }
+      ],
+      "cmds": [
+        "choose",
+        "potion",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "Cauldron",
+          -1
+        ]
+      ],
+      "belt": [
+        [
+          "DistilledChaos",
+          false,
+          true
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ]
+    }
+  ],
+  "last": [
+    {
+      "screen": "COMBAT_REWARD",
+      "floor": 2,
+      "hp": 42,
+      "max": 71,
+      "gold": 47,
+      "en": null,
+      "block": null,
+      "turn": null,
+      "event": null,
+      "opts": [
+        "potion",
+        "potion"
+      ],
+      "hand": [],
+      "shown": [],
+      "selected": [],
+      "offers": [],
+      "enemies": [],
+      "potions": [
+        "DistilledChaos",
+        "Potion Slot"
+      ],
+      "cmds": [
+        "choose",
+        "potion",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ]
+    },
+    {
+      "screen": "COMBAT_REWARD",
+      "floor": 2,
+      "hp": 42,
+      "max": 71,
+      "gold": 47,
+      "opts": [
+        "potion",
+        "potion"
+      ],
+      "items": [
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Essence of Steel",
+            "id": "EssenceOfSteel"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": true,
+            "can_discard": true,
+            "name": "Entropic Brew",
+            "id": "EntropicBrew"
+          },
+          "reward_type": "POTION"
+        }
+      ],
+      "cmds": [
+        "choose",
+        "potion",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "Cauldron",
+          -1
+        ]
+      ],
+      "belt": [
+        [
+          "DistilledChaos",
+          false,
+          true
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ]
+    }
+  ],
+  "seed": 4000025,
+  "fixture": false,
+  "display": "2NABF",
+  "source": "known development seed from Neow",
+  "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b"
+}

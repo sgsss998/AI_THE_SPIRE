@@ -1,0 +1,89 @@
+{
+  "signature": "3836a7ec476cbe8956cd0e87733bae52789b84f1244681a1a5146973f4eda9b6",
+  "source_signature": "a39a3a7311e009bc4fe09b96fc168d5f288ec381253d7a8c9fd67caf0c2925a7",
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "branches": [
+    {
+      "variant": "5691-retail_110_172",
+      "original": "195c6af90324b09a72ce311639a744253ae3a9644b190f9d8114538b9f2bb3a8",
+      "paired": "870a6f02462243e217d6e101b0c90042e1388bdec1552e0c9f44e828ade68c95",
+      "decisions": 44,
+      "objects": 37,
+      "menu": [
+        110,
+        172
+      ]
+    },
+    {
+      "variant": "5691-retail_172",
+      "original": "3a660b81672f2091cb4c120941c8d26c83e82ffdbc06aab7b7bc8dcc196e7765",
+      "paired": "8027af662e2209207c78ca8b8e42b03ce571058b9c10d49c7bfa3533bfb779d0",
+      "decisions": 43,
+      "objects": 37,
+      "menu": [
+        110,
+        172
+      ]
+    }
+  ],
+  "original_decisions": 87,
+  "controls": "136aaf47c04ae1f56e662f29b5a0c8be773fdca2cac7f0d58ad888b60e44b2a6",
+  "route": {
+    "index": 5691,
+    "old": 338,
+    "same_prefix": 338,
+    "actions": 341,
+    "floor": 16,
+    "reason": "unsupported",
+    "gaps": [
+      "death_boundary_unknown"
+    ],
+    "first_partial": {
+      "step": 341,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/BOSS/BATTLE/DELEGATED",
+        "engine_steps": 325,
+        "hp": 5,
+        "max_hp": 66,
+        "gold": 24,
+        "floor": 16,
+        "act": 1,
+        "event": null,
+        "legal": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "6bc0a391dab6e357bb43b486932be182ea313e3c7b7da2a48dc21fd2bf8fa99b"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act1/BOSS/BATTLE/DELEGATED",
+        "engine_steps": 326,
+        "hp": 5,
+        "max_hp": 66,
+        "gold": 24,
+        "floor": 16,
+        "act": 1,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "death_boundary_unknown"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "78abd56fd683eb05e6aac867448317edd83adbdd467d033ac101de0364d3b0b1"
+      }
+    },
+    "semantic": null,
+    "route": "89fc51313ca3e36237cc5d92c1f49fc97e3dd8bfae85d20272ccb15b9c7bd77a"
+  }
+}

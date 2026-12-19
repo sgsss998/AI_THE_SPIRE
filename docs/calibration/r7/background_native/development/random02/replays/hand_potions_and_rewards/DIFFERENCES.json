@@ -1,0 +1,236 @@
+{
+  "seed": 8130793661617264497,
+  "original_inputs": 395,
+  "paired": 328,
+  "executed": 325,
+  "presentation_ack_indices": [
+    193
+  ],
+  "substantive_findings": [
+    {
+      "index": 71,
+      "kind": "unbound",
+      "evidence": [
+        {
+          "retail_action": 105,
+          "evidence": {
+            "reason": "different page",
+            "native": "EVENT",
+            "model": 5
+          }
+        },
+        {
+          "retail_action": 110,
+          "evidence": {
+            "reason": "different page",
+            "native": "EVENT",
+            "model": 5
+          }
+        }
+      ],
+      "diagnosis": "Native-to-model object binding lacks evidence."
+    },
+    {
+      "index": 71,
+      "kind": "unmatched_model_actions",
+      "evidence": [
+        105,
+        110
+      ],
+      "diagnosis": "The model offers an action not yet bound to original evidence."
+    },
+    {
+      "index": 117,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "corpse_powers": {
+          "original": [
+            {
+              "weakened": 2
+            }
+          ],
+          "model": [
+            {}
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 118,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "corpse_powers": {
+          "original": [
+            {
+              "weakened": 2
+            }
+          ],
+          "model": [
+            {}
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 147,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "corpse_powers": {
+          "original": [
+            {},
+            {},
+            {},
+            {
+              "weakened": 1
+            }
+          ],
+          "model": [
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 148,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "corpse_powers": {
+          "original": [
+            {},
+            {},
+            {},
+            {
+              "weakened": 1
+            }
+          ],
+          "model": [
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 245,
+      "kind": "unbound",
+      "evidence": [
+        {
+          "retail_action": 105,
+          "evidence": {
+            "reason": "different page",
+            "native": "REST",
+            "model": 5
+          }
+        },
+        {
+          "retail_action": 171,
+          "evidence": {
+            "reason": "different page",
+            "native": "REST",
+            "model": 5
+          }
+        }
+      ],
+      "diagnosis": "Native-to-model object binding lacks evidence."
+    },
+    {
+      "index": 245,
+      "kind": "unmatched_model_actions",
+      "evidence": [
+        105,
+        110
+      ],
+      "diagnosis": "The model offers an action not yet bound to original evidence."
+    },
+    {
+      "index": 329,
+      "kind": "unbound",
+      "evidence": [
+        {
+          "retail_action": 171,
+          "evidence": {
+            "reason": "different page",
+            "native": "CHEST",
+            "model": 3
+          }
+        }
+      ],
+      "diagnosis": "Native-to-model object binding lacks evidence."
+    },
+    {
+      "index": 329,
+      "kind": "unmatched_model_actions",
+      "evidence": [
+        171
+      ],
+      "diagnosis": "The model offers an action not yet bound to original evidence."
+    },
+    {
+      "kind": "replay_stopped",
+      "index": 329,
+      "reason": "unmapped_retail_input",
+      "binding": {
+        "reason": "different page",
+        "native": "CHEST",
+        "model": 3
+      },
+      "floor": 17,
+      "page": "DELEGATED",
+      "offered": [
+        171
+      ],
+      "gaps": [],
+      "diagnosis": "See operation, public mask and real object identities."
+    }
+  ],
+  "first_field_or_action_difference": {
+    "index": 71,
+    "kind": "unbound",
+    "evidence": [
+      {
+        "retail_action": 105,
+        "evidence": {
+          "reason": "different page",
+          "native": "EVENT",
+          "model": 5
+        }
+      },
+      {
+        "retail_action": 110,
+        "evidence": {
+          "reason": "different page",
+          "native": "EVENT",
+          "model": 5
+        }
+      }
+    ],
+    "diagnosis": "Native-to-model object binding lacks evidence."
+  },
+  "field_group_checks": 6109,
+  "naturally_replayed": false,
+  "mechanisms": {
+    "shuffle": 15,
+    "targeted_in_multi_enemy_fight": 29,
+    "simultaneous_multi_enemy_damage": 1,
+    "boss": 76,
+    "relic_counter": 0,
+    "random_event": 6,
+    "reward": 35,
+    "potion": 2
+  },
+  "passed": false,
+  "comparison_digest": "01736a032bb7585d2ef83e53422dc13d7f478ce21983dfe6652034378cee34c2"
+}

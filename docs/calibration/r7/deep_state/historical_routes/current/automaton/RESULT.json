@@ -1,0 +1,211 @@
+{
+  "source": "11fffd6d7c0177a1d84096430bf022405ac6e3fb78573d819e4fdab5f0ea9f96",
+  "seed": 17318761558521421398,
+  "original": {
+    "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "original_die": [
+      "0: ALOAD_0",
+      "1: LDC 5.0",
+      "3: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.city.BronzeAutomaton.useFastShakeAnimation(F)V",
+      "6: GETSTATIC com.megacrit.cardcrawl.core.CardCrawlGame.screenShake:Lcom/megacrit/cardcrawl/helpers/ScreenShake;",
+      "9: LDC 4.0",
+      "11: INVOKEVIRTUAL com.megacrit.cardcrawl.helpers.ScreenShake.rumble(F)V",
+      "14: ALOAD_0",
+      "15: INVOKESPECIAL com.megacrit.cardcrawl.monsters.AbstractMonster.die()V",
+      "18: ALOAD_0",
+      "19: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.city.BronzeAutomaton.onBossVictoryLogic()V",
+      "22: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+      "25: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.monsters:Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+      "28: GETFIELD com.megacrit.cardcrawl.monsters.MonsterGroup.monsters:Ljava/util/ArrayList;",
+      "31: INVOKEVIRTUAL java.util.ArrayList.iterator()Ljava/util/Iterator;",
+      "34: ASTORE_1",
+      "35: ALOAD_1",
+      "36: INVOKEINTERFACE java.util.Iterator.hasNext()Z",
+      "41: IFEQ ->123",
+      "44: ALOAD_1",
+      "45: INVOKEINTERFACE java.util.Iterator.next()Ljava/lang/Object;",
+      "50: CHECKCAST com.megacrit.cardcrawl.monsters.AbstractMonster",
+      "53: ASTORE_2",
+      "54: ALOAD_2",
+      "55: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDead:Z",
+      "58: IFNE ->120",
+      "61: ALOAD_2",
+      "62: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDying:Z",
+      "65: IFNE ->120",
+      "68: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.actionManager:Lcom/megacrit/cardcrawl/actions/GameActionManager;",
+      "71: NEW com.megacrit.cardcrawl.actions.utility.HideHealthBarAction",
+      "74: DUP",
+      "75: ALOAD_2",
+      "76: INVOKESPECIAL com.megacrit.cardcrawl.actions.utility.HideHealthBarAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;)V",
+      "79: INVOKEVIRTUAL com.megacrit.cardcrawl.actions.GameActionManager.addToTop(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+      "82: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.actionManager:Lcom/megacrit/cardcrawl/actions/GameActionManager;",
+      "85: NEW com.megacrit.cardcrawl.actions.common.SuicideAction",
+      "88: DUP",
+      "89: ALOAD_2",
+      "90: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.SuicideAction.<init>(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V",
+      "93: INVOKEVIRTUAL com.megacrit.cardcrawl.actions.GameActionManager.addToTop(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+      "96: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.actionManager:Lcom/megacrit/cardcrawl/actions/GameActionManager;",
+      "99: NEW com.megacrit.cardcrawl.actions.animations.VFXAction",
+      "102: DUP",
+      "103: ALOAD_2",
+      "104: NEW com.megacrit.cardcrawl.vfx.combat.InflameEffect",
+      "107: DUP",
+      "108: ALOAD_2",
+      "109: INVOKESPECIAL com.megacrit.cardcrawl.vfx.combat.InflameEffect.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;)V",
+      "112: LDC 0.2",
+      "114: INVOKESPECIAL com.megacrit.cardcrawl.actions.animations.VFXAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/vfx/AbstractGameEffect;F)V",
+      "117: INVOKEVIRTUAL com.megacrit.cardcrawl.actions.GameActionManager.addToTop(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+      "120: GOTO ->35",
+      "123: LDC AUTOMATON",
+      "125: INVOKESTATIC com.megacrit.cardcrawl.unlock.UnlockTracker.hardUnlockOverride(Ljava/lang/String;)V",
+      "128: LDC AUTOMATON",
+      "130: INVOKESTATIC com.megacrit.cardcrawl.unlock.UnlockTracker.unlockAchievement(Ljava/lang/String;)V",
+      "133: RETURN"
+    ],
+    "original_actions": [
+      "ORB\t42\t0\t0",
+      "ORB\t44\t0\t0",
+      "FAN\t-1"
+    ]
+  },
+  "public_steps": 669,
+  "wrong_receipts_rejected": 5,
+  "post_kernel": {
+    "input": 0,
+    "queue": 0,
+    "card_queue": 0,
+    "turn_ended": false,
+    "end_queued": false,
+    "over": false,
+    "undecided": false,
+    "in_battle": false,
+    "steps": 601,
+    "alive": 2,
+    "turn": 7,
+    "has_horn": false,
+    "has_specimen": false,
+    "physical_order": [
+      0,
+      1,
+      2
+    ],
+    "rows": [
+      {
+        "id": "BRONZE_ORB",
+        "hp": 42,
+        "max": 60,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {
+          "MINION": 1,
+          "STASIS": 1
+        }
+      },
+      {
+        "id": "BRONZE_AUTOMATON",
+        "hp": 0,
+        "max": 320,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": false,
+        "powers": {
+          "POISON": 4,
+          "VULNERABLE": 97,
+          "WEAK": 1,
+          "MINION_LEADER": 1,
+          "STRENGTH": 12
+        }
+      },
+      {
+        "id": "BRONZE_ORB",
+        "hp": 44,
+        "max": 60,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {
+          "MINION": 1,
+          "STASIS": 1
+        }
+      }
+    ]
+  },
+  "branches": [
+    {
+      "choice": null,
+      "inputs": [
+        171
+      ],
+      "deck_size": 29.0,
+      "gold": 210.0,
+      "key_bits": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "room": "BOSS_CHEST_ROOM"
+    },
+    {
+      "choice": 0,
+      "inputs": [
+        110,
+        110,
+        110,
+        110,
+        171
+      ],
+      "deck_size": 30.0,
+      "gold": 306.0,
+      "key_bits": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "room": "BOSS_CHEST_ROOM"
+    },
+    {
+      "choice": 1,
+      "inputs": [
+        110,
+        110,
+        110,
+        111,
+        171
+      ],
+      "deck_size": 30.0,
+      "gold": 306.0,
+      "key_bits": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "room": "BOSS_CHEST_ROOM"
+    },
+    {
+      "choice": 2,
+      "inputs": [
+        110,
+        110,
+        110,
+        112,
+        171
+      ],
+      "deck_size": 30.0,
+      "gold": 306.0,
+      "key_bits": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "room": "BOSS_CHEST_ROOM"
+    }
+  ],
+  "session_sha256": "b89febc8471d467fb8d75052f94cdddc08979eb0f06069a85bfaeea78c2c701f"
+}

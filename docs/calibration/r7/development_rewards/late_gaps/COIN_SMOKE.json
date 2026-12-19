@@ -1,0 +1,745 @@
+{
+  "code": "2bff8bd781bf66d6e5598539303f53781f6f9a1ef7c87d20811e26ba940a27d7",
+  "retail": {
+    "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "victory": [
+      "0: ALOAD_0",
+      "1: ICONST_M1",
+      "2: PUTFIELD com.megacrit.cardcrawl.relics.StoneCalendar.counter:I",
+      "5: ALOAD_0",
+      "6: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.StoneCalendar.stopPulse()V",
+      "9: RETURN"
+    ],
+    "purse": [
+      "0: GETSTATIC com.megacrit.cardcrawl.core.CardCrawlGame.sound:Lcom/megacrit/cardcrawl/audio/SoundMaster;",
+      "3: LDC GOLD_GAIN",
+      "5: INVOKEVIRTUAL com.megacrit.cardcrawl.audio.SoundMaster.play(Ljava/lang/String;)J",
+      "8: POP2",
+      "9: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+      "12: SIPUSH 300",
+      "15: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.gainGold(I)V",
+      "18: RETURN"
+    ],
+    "escape": [
+      "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+      "3: ASTORE_1",
+      "4: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+      "7: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+      "10: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+      "13: IF_ACMPNE ->105",
+      "16: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+      "19: ICONST_1",
+      "20: PUTFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.smoked:Z",
+      "23: ALOAD_0",
+      "24: NEW com.megacrit.cardcrawl.actions.animations.VFXAction",
+      "27: DUP",
+      "28: NEW com.megacrit.cardcrawl.vfx.combat.SmokeBombEffect",
+      "31: DUP",
+      "32: ALOAD_1",
+      "33: GETFIELD com.megacrit.cardcrawl.core.AbstractCreature.hb:Lcom/megacrit/cardcrawl/helpers/Hitbox;",
+      "36: GETFIELD com.megacrit.cardcrawl.helpers.Hitbox.cX:F",
+      "39: ALOAD_1",
+      "40: GETFIELD com.megacrit.cardcrawl.core.AbstractCreature.hb:Lcom/megacrit/cardcrawl/helpers/Hitbox;",
+      "43: GETFIELD com.megacrit.cardcrawl.helpers.Hitbox.cY:F",
+      "46: INVOKESPECIAL com.megacrit.cardcrawl.vfx.combat.SmokeBombEffect.<init>(FF)V",
+      "49: INVOKESPECIAL com.megacrit.cardcrawl.actions.animations.VFXAction.<init>(Lcom/megacrit/cardcrawl/vfx/AbstractGameEffect;)V",
+      "52: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SmokeBomb.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+      "55: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+      "58: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.hideHealthBar()V",
+      "61: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+      "64: ICONST_1",
+      "65: PUTFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.isEscaping:Z",
+      "68: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+      "71: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+      "74: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.flipHorizontal:Z",
+      "77: IFNE ->84",
+      "80: ICONST_1",
+      "81: GOTO ->85",
+      "84: ICONST_0",
+      "85: PUTFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.flipHorizontal:Z",
+      "88: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.overlayMenu:Lcom/megacrit/cardcrawl/core/OverlayMenu;",
+      "91: GETFIELD com.megacrit.cardcrawl.core.OverlayMenu.endTurnButton:Lcom/megacrit/cardcrawl/ui/buttons/EndTurnButton;",
+      "94: INVOKEVIRTUAL com.megacrit.cardcrawl.ui.buttons.EndTurnButton.disable()V",
+      "97: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+      "100: LDC 2.5",
+      "102: PUTFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.escapeTimer:F",
+      "105: RETURN"
+    ]
+  },
+  "branches": [
+    {
+      "seed": 1772764454321233375,
+      "prefix": 32,
+      "start": [
+        50.0,
+        60.0,
+        115.0,
+        3.0,
+        1.0,
+        20.0,
+        2.0,
+        0.0,
+        5.0,
+        0.0,
+        3.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        21.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        15.0,
+        3.0,
+        2.0,
+        10.0
+      ],
+      "steps": [
+        {
+          "op": "leave",
+          "action": 171,
+          "amount": 115.0,
+          "deck": 15.0,
+          "page": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 4702356537067780413,
+      "prefix": 137,
+      "start": [
+        31.0,
+        66.0,
+        165.0,
+        6.0,
+        1.0,
+        20.0,
+        2.0,
+        0.0,
+        4.0,
+        0.0,
+        6.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        19.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        17.0,
+        1.0,
+        1.0,
+        6.0
+      ],
+      "steps": [
+        {
+          "op": "leave",
+          "action": 171,
+          "amount": 165.0,
+          "deck": 17.0,
+          "page": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 4702356537067780413,
+      "prefix": 137,
+      "start": [
+        31.0,
+        66.0,
+        165.0,
+        6.0,
+        1.0,
+        20.0,
+        2.0,
+        0.0,
+        4.0,
+        0.0,
+        6.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        19.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        17.0,
+        1.0,
+        1.0,
+        6.0
+      ],
+      "steps": [
+        {
+          "op": "gold",
+          "action": 110,
+          "amount": 194.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "leave",
+          "action": 171,
+          "amount": 194.0,
+          "deck": 17.0,
+          "page": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 4702356537067780413,
+      "prefix": 137,
+      "start": [
+        31.0,
+        66.0,
+        165.0,
+        6.0,
+        1.0,
+        20.0,
+        2.0,
+        0.0,
+        4.0,
+        0.0,
+        6.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        19.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        17.0,
+        1.0,
+        1.0,
+        6.0
+      ],
+      "steps": [
+        {
+          "op": "relic155",
+          "action": 111,
+          "amount": 465.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "leave",
+          "action": 171,
+          "amount": 465.0,
+          "deck": 17.0,
+          "page": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 4702356537067780413,
+      "prefix": 137,
+      "start": [
+        31.0,
+        66.0,
+        165.0,
+        6.0,
+        1.0,
+        20.0,
+        2.0,
+        0.0,
+        4.0,
+        0.0,
+        6.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        19.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        17.0,
+        1.0,
+        1.0,
+        6.0
+      ],
+      "steps": [
+        {
+          "op": "potion",
+          "action": 112,
+          "amount": 165.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "leave",
+          "action": 171,
+          "amount": 165.0,
+          "deck": 17.0,
+          "page": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 4702356537067780413,
+      "prefix": 137,
+      "start": [
+        31.0,
+        66.0,
+        165.0,
+        6.0,
+        1.0,
+        20.0,
+        2.0,
+        0.0,
+        4.0,
+        0.0,
+        6.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        19.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        17.0,
+        1.0,
+        1.0,
+        6.0
+      ],
+      "steps": [
+        {
+          "op": "show0",
+          "action": 113,
+          "amount": 165.0,
+          "deck": 17.0,
+          "page": "CARD_REWARD"
+        },
+        {
+          "op": "back",
+          "action": 177,
+          "amount": 165.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "leave",
+          "action": 171,
+          "amount": 165.0,
+          "deck": 17.0,
+          "page": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 4702356537067780413,
+      "prefix": 137,
+      "start": [
+        31.0,
+        66.0,
+        165.0,
+        6.0,
+        1.0,
+        20.0,
+        2.0,
+        0.0,
+        4.0,
+        0.0,
+        6.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        19.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        17.0,
+        1.0,
+        1.0,
+        6.0
+      ],
+      "steps": [
+        {
+          "op": "relic155",
+          "action": 111,
+          "amount": 465.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "gold",
+          "action": 110,
+          "amount": 494.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "leave",
+          "action": 171,
+          "amount": 494.0,
+          "deck": 17.0,
+          "page": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 4702356537067780413,
+      "prefix": 137,
+      "start": [
+        31.0,
+        66.0,
+        165.0,
+        6.0,
+        1.0,
+        20.0,
+        2.0,
+        0.0,
+        4.0,
+        0.0,
+        6.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        19.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        17.0,
+        1.0,
+        1.0,
+        6.0
+      ],
+      "steps": [
+        {
+          "op": "gold",
+          "action": 110,
+          "amount": 194.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "relic155",
+          "action": 110,
+          "amount": 494.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "leave",
+          "action": 171,
+          "amount": 494.0,
+          "deck": 17.0,
+          "page": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 4702356537067780413,
+      "prefix": 137,
+      "start": [
+        31.0,
+        66.0,
+        165.0,
+        6.0,
+        1.0,
+        20.0,
+        2.0,
+        0.0,
+        4.0,
+        0.0,
+        6.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        19.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        17.0,
+        1.0,
+        1.0,
+        6.0
+      ],
+      "steps": [
+        {
+          "op": "discard0",
+          "action": 105,
+          "amount": 165.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "potion",
+          "action": 112,
+          "amount": 165.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "leave",
+          "action": 171,
+          "amount": 165.0,
+          "deck": 17.0,
+          "page": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 4702356537067780413,
+      "prefix": 137,
+      "start": [
+        31.0,
+        66.0,
+        165.0,
+        6.0,
+        1.0,
+        20.0,
+        2.0,
+        0.0,
+        4.0,
+        0.0,
+        6.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        19.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        17.0,
+        1.0,
+        1.0,
+        6.0
+      ],
+      "steps": [
+        {
+          "op": "potion",
+          "action": 112,
+          "amount": 165.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "gold",
+          "action": 110,
+          "amount": 194.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "relic155",
+          "action": 110,
+          "amount": 494.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "show0",
+          "action": 110,
+          "amount": 494.0,
+          "deck": 17.0,
+          "page": "CARD_REWARD"
+        },
+        {
+          "op": "card0",
+          "action": 110,
+          "amount": 494.0,
+          "deck": 18.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "leave",
+          "action": 171,
+          "amount": 494.0,
+          "deck": 18.0,
+          "page": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 4702356537067780413,
+      "prefix": 137,
+      "start": [
+        31.0,
+        66.0,
+        165.0,
+        6.0,
+        1.0,
+        20.0,
+        2.0,
+        0.0,
+        4.0,
+        0.0,
+        6.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        19.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        17.0,
+        1.0,
+        1.0,
+        6.0
+      ],
+      "steps": [
+        {
+          "op": "potion",
+          "action": 112,
+          "amount": 165.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "gold",
+          "action": 110,
+          "amount": 194.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "relic155",
+          "action": 110,
+          "amount": 494.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "show0",
+          "action": 110,
+          "amount": 494.0,
+          "deck": 17.0,
+          "page": "CARD_REWARD"
+        },
+        {
+          "op": "card1",
+          "action": 111,
+          "amount": 494.0,
+          "deck": 18.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "leave",
+          "action": 171,
+          "amount": 494.0,
+          "deck": 18.0,
+          "page": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 4702356537067780413,
+      "prefix": 137,
+      "start": [
+        31.0,
+        66.0,
+        165.0,
+        6.0,
+        1.0,
+        20.0,
+        2.0,
+        0.0,
+        4.0,
+        0.0,
+        6.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        19.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        17.0,
+        1.0,
+        1.0,
+        6.0
+      ],
+      "steps": [
+        {
+          "op": "potion",
+          "action": 112,
+          "amount": 165.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "gold",
+          "action": 110,
+          "amount": 194.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "relic155",
+          "action": 110,
+          "amount": 494.0,
+          "deck": 17.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "show0",
+          "action": 110,
+          "amount": 494.0,
+          "deck": 17.0,
+          "page": "CARD_REWARD"
+        },
+        {
+          "op": "card2",
+          "action": 112,
+          "amount": 494.0,
+          "deck": 18.0,
+          "page": "COMBAT_REWARD"
+        },
+        {
+          "op": "leave",
+          "action": 171,
+          "amount": 494.0,
+          "deck": 18.0,
+          "page": "DELEGATED"
+        }
+      ]
+    }
+  ]
+}

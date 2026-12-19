@@ -1,0 +1,24 @@
+{
+  "seed": 15,
+  "original_prefix_each": 60,
+  "isolated_fixture": "two original potions placed in the selected hand once",
+  "no_input": "Without another action the game leaves the picker by itself for an empty combat reward.",
+  "confirm": "Immediate Confirm moved the actual selected Strike UUID into the discard pile before escape.",
+  "potion": "Immediate Fruit Juice before the escape timer finished added 5 current and max HP, retained in the reward screen.",
+  "transient_original_choices": {
+    "choices": [
+      [
+        "ascender's bane"
+      ],
+      []
+    ]
+  },
+  "while_fleeing_max_hp": 66,
+  "after_immediate_fruit_max_hp": 71,
+  "files": [
+    "NATIVE_FRUIT_SMOKE.json",
+    "NATIVE_SMOKE_CONFIRM.json",
+    "NATIVE_FRUIT_DURING_ESCAPE.json"
+  ],
+  "simulator_v6_status": "partial: no explicit clock/wait control at a pending escape, smoke not advertised in an open hand"
+}

@@ -1,0 +1,129 @@
+{
+  "seed": 7311000000000000003,
+  "source": "endgame_search/route-7311000000000000003.json",
+  "full_prefix": 678,
+  "waiting": [
+    [
+      "darkling",
+      56,
+      56,
+      12
+    ],
+    [
+      "darkling",
+      24,
+      52,
+      0
+    ],
+    [
+      "darkling",
+      0,
+      56,
+      0
+    ]
+  ],
+  "targets": [
+    {
+      "action": 10,
+      "card": [
+        "Leg Sweep",
+        0
+      ],
+      "side": 0,
+      "prior_weak": 0.0,
+      "after_weak": 2.0
+    },
+    {
+      "action": 20,
+      "card": [
+        "Leg Sweep",
+        0
+      ],
+      "side": 1,
+      "prior_weak": 0.0,
+      "after_weak": 2.0
+    }
+  ],
+  "revival": [
+    {
+      "hp": [
+        56,
+        24,
+        0
+      ],
+      "target_mask": [
+        2,
+        4,
+        10,
+        11,
+        13,
+        20,
+        21,
+        23,
+        70,
+        105,
+        170
+      ]
+    },
+    {
+      "hp": [
+        56,
+        24,
+        28
+      ],
+      "target_mask": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        70,
+        105,
+        170
+      ]
+    }
+  ],
+  "shape_after_card": [
+    12,
+    32,
+    42,
+    70,
+    105,
+    170
+  ],
+  "shape_after_poison": [
+    2,
+    13,
+    43,
+    70,
+    105,
+    170
+  ],
+  "retail": {
+    "jar_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "original_targetable_both_states": true,
+    "original_revive_heals": [
+      [
+        52,
+        26
+      ],
+      [
+        55,
+        27
+      ],
+      [
+        56,
+        28
+      ]
+    ],
+    "inspected": [
+      "Darkling.damage",
+      "Darkling.getMove"
+    ],
+    "executed": [
+      "AbstractCreature.isDeadOrEscaped",
+      "Darkling.takeTurn",
+      "HealAction.<init>"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "signature": "7a5de43a3e5aab5532c08d449c810426a65ddf55c9ade3679b5c7d09120d4a3c",
+  "results": [
+    {
+      "index": 2651,
+      "old_inputs": 95,
+      "new_inputs": 166,
+      "same_original_prefix": true,
+      "floor": 13,
+      "end": "unsupported",
+      "cause": [
+        "death_boundary_unknown"
+      ],
+      "first_partial": {
+        "step": 166,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 149,
+          "hp": 40,
+          "max_hp": 66,
+          "gold": 108,
+          "floor": 13,
+          "act": 1,
+          "event": null,
+          "legal": [
+            2,
+            3,
+            11,
+            170
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "717a6aa402c9d9d43777b9893f3cd128650578beb63f575c180f9db7d3a99876"
+        },
+        "after": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 150,
+          "hp": 40,
+          "max_hp": 66,
+          "gold": 108,
+          "floor": 13,
+          "act": 1,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "death_boundary_unknown"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "bc732b12144d6bb0b505e687d213ca85b5c3f3c6a51790c0d2c8bfb3e31ce9ac"
+        }
+      },
+      "first_semantic": null,
+      "route_sha256": "8b1924da1136e5bcc4e2c92eb38132122906c2ddb9f61f15e33f633a1c9995eb",
+      "old_route_sha256": "2d2cb7ce80a278f6c3551b61645b35cf82e41a49c3a16584631a4440e06002f0"
+    },
+    {
+      "index": 9266,
+      "old_inputs": 66,
+      "new_inputs": 116,
+      "same_original_prefix": true,
+      "floor": 4,
+      "end": "loss",
+      "cause": [],
+      "first_partial": null,
+      "first_semantic": null,
+      "route_sha256": "3991b93a20e656ec0a4f31e2ecee2761b5001033775dde4b384cc10bc714abc6",
+      "old_route_sha256": "cfe31bc74489208170cd10fb73ee2ce88ab51af8364706ea42ab7026db42941e"
+    }
+  ]
+}

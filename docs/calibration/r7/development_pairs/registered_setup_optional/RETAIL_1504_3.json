@@ -1,0 +1,829 @@
+{
+  "status": "settled",
+  "rows": [
+    {
+      "command": "potion use 0",
+      "rights": [
+        "end",
+        "potion",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "7360cfbc-81c8-4873-b777-37a0d5fc7622",
+            "Heel Hook",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "688c5d39-113c-4f6f-b94f-2f91cde6acab",
+            "Wraith Form v2",
+            0,
+            3,
+            false
+          ],
+          [
+            "a7eae04f-15f8-45da-8447-5d32fd61c2f9",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "cd91d080-8e55-4438-9894-382fdda31704",
+            "Crippling Poison",
+            0,
+            2,
+            false
+          ],
+          [
+            "8dc340bd-bc67-4e6a-bc19-c7ffb7761b4c",
+            "Blade Dance",
+            0,
+            1,
+            false
+          ],
+          [
+            "2bccd684-3dd6-4aab-931b-708378550aa5",
+            "Accuracy",
+            0,
+            1,
+            false
+          ],
+          [
+            "a9d96726-a6b0-4a97-8807-72a794aa49dd",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "d25c0f69-7913-4169-b53d-56657f085450",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "2c03f487-2ac4-4a96-ad77-e38846a0dc4d",
+            "Deflect",
+            0,
+            0,
+            false
+          ],
+          [
+            "8b0a8a21-6552-430f-a23e-7a06a0db858e",
+            "Escape Plan",
+            0,
+            0,
+            false
+          ],
+          [
+            "3db205ee-996a-4efc-ba22-64822e8012e8",
+            "Unload",
+            0,
+            1,
+            false
+          ],
+          [
+            "564c6c5b-5394-4cc2-8cfb-3bd8479a445a",
+            "Heel Hook",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "afb80f6a-f7e9-4a24-b2f2-f20c0d1e1c9c",
+            "Venomology",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {},
+        "ui": "NONE",
+        "turn": 1,
+        "enemies": [
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 11,
+            "gone": false,
+            "powers": {}
+          },
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "LiquidMemories",
+          "Potion Slot"
+        ],
+        "queue": []
+      },
+      "actors": [
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 6,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 16,
+          "intent": "ATTACK",
+          "move_id": 3,
+          "name": "Louse",
+          "current_hp": 11,
+          "block": 9,
+          "id": "FuzzyLouseDefensive",
+          "powers": []
+        },
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": 7,
+          "half_dead": false,
+          "move_adjusted_damage": 7,
+          "max_hp": 12,
+          "intent": "ATTACK",
+          "move_id": 3,
+          "name": "Louse",
+          "current_hp": 0,
+          "block": 12,
+          "id": "FuzzyLouseDefensive",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 59,
+        "block": 7,
+        "max_hp": 66,
+        "powers": [],
+        "energy": 0
+      },
+      "inventory": [
+        [
+          "LiquidMemories",
+          true,
+          true
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 59,
+      "gold": 99
+    },
+    {
+      "command": "choose 3",
+      "rights": [
+        "choose",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "GRID",
+      "menu": {
+        "cards": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 0,
+            "name": "Deflect",
+            "id": "Deflect",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "2c03f487-2ac4-4a96-ad77-e38846a0dc4d",
+            "upgrades": 0,
+            "rarity": "COMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 0,
+            "name": "Escape Plan",
+            "id": "Escape Plan",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "8b0a8a21-6552-430f-a23e-7a06a0db858e",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Unload",
+            "id": "Unload",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "3db205ee-996a-4efc-ba22-64822e8012e8",
+            "upgrades": 0,
+            "rarity": "RARE",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Heel Hook",
+            "id": "Heel Hook",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "564c6c5b-5394-4cc2-8cfb-3bd8479a445a",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": true
+          }
+        ],
+        "selected_cards": [],
+        "for_transform": false,
+        "confirm_up": false,
+        "any_number": false,
+        "for_upgrade": false,
+        "num_cards": 1,
+        "for_purge": false
+      },
+      "witness": {
+        "hand": [
+          [
+            "7360cfbc-81c8-4873-b777-37a0d5fc7622",
+            "Heel Hook",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "688c5d39-113c-4f6f-b94f-2f91cde6acab",
+            "Wraith Form v2",
+            0,
+            3,
+            false
+          ],
+          [
+            "a7eae04f-15f8-45da-8447-5d32fd61c2f9",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "cd91d080-8e55-4438-9894-382fdda31704",
+            "Crippling Poison",
+            0,
+            2,
+            false
+          ],
+          [
+            "8dc340bd-bc67-4e6a-bc19-c7ffb7761b4c",
+            "Blade Dance",
+            0,
+            1,
+            false
+          ],
+          [
+            "2bccd684-3dd6-4aab-931b-708378550aa5",
+            "Accuracy",
+            0,
+            1,
+            false
+          ],
+          [
+            "a9d96726-a6b0-4a97-8807-72a794aa49dd",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "d25c0f69-7913-4169-b53d-56657f085450",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "2c03f487-2ac4-4a96-ad77-e38846a0dc4d",
+            "Deflect",
+            0,
+            0,
+            false
+          ],
+          [
+            "8b0a8a21-6552-430f-a23e-7a06a0db858e",
+            "Escape Plan",
+            0,
+            0,
+            false
+          ],
+          [
+            "3db205ee-996a-4efc-ba22-64822e8012e8",
+            "Unload",
+            0,
+            1,
+            false
+          ],
+          [
+            "564c6c5b-5394-4cc2-8cfb-3bd8479a445a",
+            "Heel Hook",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "afb80f6a-f7e9-4a24-b2f2-f20c0d1e1c9c",
+            "Venomology",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {},
+        "ui": "GRID",
+        "turn": 1,
+        "enemies": [
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 11,
+            "gone": false,
+            "powers": {}
+          },
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": []
+      },
+      "actors": [
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 6,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 16,
+          "intent": "ATTACK",
+          "move_id": 3,
+          "name": "Louse",
+          "current_hp": 11,
+          "block": 9,
+          "id": "FuzzyLouseDefensive",
+          "powers": []
+        },
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": 7,
+          "half_dead": false,
+          "move_adjusted_damage": 7,
+          "max_hp": 12,
+          "intent": "ATTACK",
+          "move_id": 3,
+          "name": "Louse",
+          "current_hp": 0,
+          "block": 12,
+          "id": "FuzzyLouseDefensive",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 59,
+        "block": 7,
+        "max_hp": 66,
+        "powers": [],
+        "energy": 0
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 59,
+      "gold": 99
+    },
+    {
+      "command": "stop",
+      "rights": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "7360cfbc-81c8-4873-b777-37a0d5fc7622",
+            "Heel Hook",
+            0,
+            1,
+            false
+          ],
+          [
+            "564c6c5b-5394-4cc2-8cfb-3bd8479a445a",
+            "Heel Hook",
+            0,
+            0,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "688c5d39-113c-4f6f-b94f-2f91cde6acab",
+            "Wraith Form v2",
+            0,
+            3,
+            false
+          ],
+          [
+            "a7eae04f-15f8-45da-8447-5d32fd61c2f9",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "cd91d080-8e55-4438-9894-382fdda31704",
+            "Crippling Poison",
+            0,
+            2,
+            false
+          ],
+          [
+            "8dc340bd-bc67-4e6a-bc19-c7ffb7761b4c",
+            "Blade Dance",
+            0,
+            1,
+            false
+          ],
+          [
+            "2bccd684-3dd6-4aab-931b-708378550aa5",
+            "Accuracy",
+            0,
+            1,
+            false
+          ],
+          [
+            "a9d96726-a6b0-4a97-8807-72a794aa49dd",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "d25c0f69-7913-4169-b53d-56657f085450",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "2c03f487-2ac4-4a96-ad77-e38846a0dc4d",
+            "Deflect",
+            0,
+            0,
+            false
+          ],
+          [
+            "8b0a8a21-6552-430f-a23e-7a06a0db858e",
+            "Escape Plan",
+            0,
+            0,
+            false
+          ],
+          [
+            "3db205ee-996a-4efc-ba22-64822e8012e8",
+            "Unload",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "afb80f6a-f7e9-4a24-b2f2-f20c0d1e1c9c",
+            "Venomology",
+            0,
+            1,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {},
+        "ui": "NONE",
+        "turn": 1,
+        "enemies": [
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 11,
+            "gone": false,
+            "powers": {}
+          },
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": []
+      },
+      "actors": [
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 6,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 16,
+          "intent": "ATTACK",
+          "move_id": 3,
+          "name": "Louse",
+          "current_hp": 11,
+          "block": 9,
+          "id": "FuzzyLouseDefensive",
+          "powers": []
+        },
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": 7,
+          "half_dead": false,
+          "move_adjusted_damage": 7,
+          "max_hp": 12,
+          "intent": "ATTACK",
+          "move_id": 3,
+          "name": "Louse",
+          "current_hp": 0,
+          "block": 12,
+          "id": "FuzzyLouseDefensive",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 59,
+        "block": 7,
+        "max_hp": 66,
+        "powers": [],
+        "energy": 0
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 59,
+      "gold": 99
+    }
+  ],
+  "seed": 8462074131283152562,
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "fixture_sources": {
+    "CurlRoom.java": "5052f75efaeb59fe112f93be9fc8c18532e5377473ef8082eeeb0a53494cceae",
+    "FixtureHand.java": "7d266b7af841020cf94e604af841736626dfaa571f87cc9068c64d1a42b4534e",
+    "PriorCasualty.java": "cbbc307c54e1accab198adbed1593e5eeddea433aa83526f3f8109b0f91ec4e7",
+    "PickerClick.java": "7aa340244e7893b1d700a159d04ff54c9437f8446a80025ba69df77e5a238e4c"
+  },
+  "cfg": {
+    "index": 1504,
+    "seed": 8462074131283152562,
+    "floor": 2,
+    "actors": [
+      {
+        "id": "GREEN_LOUSE",
+        "hp": 11,
+        "max": 16,
+        "block": 9,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {}
+      },
+      {
+        "id": "GREEN_LOUSE",
+        "hp": 0,
+        "max": 12,
+        "block": 12,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": false,
+        "powers": {}
+      }
+    ],
+    "stats": [
+      59.0,
+      66.0,
+      99.0
+    ],
+    "held": [
+      [
+        "Pandora's Box",
+        -1.0
+      ]
+    ],
+    "belt": [
+      "LiquidMemories",
+      null
+    ],
+    "piles": [
+      [
+        [
+          "Heel Hook",
+          3,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          "Deflect",
+          8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "Escape Plan",
+          9,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "Unload",
+          12,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Heel Hook",
+          11,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          "Wraith Form v2",
+          5,
+          0,
+          3,
+          3,
+          0,
+          0
+        ],
+        [
+          "Neutralize",
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "Crippling Poison",
+          4,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          "Blade Dance",
+          6,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Accuracy",
+          7,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Survivor",
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "AscendersBane",
+          0,
+          0,
+          -3,
+          -3,
+          0,
+          0
+        ]
+      ]
+    ],
+    "exhaust": [
+      [
+        "Venomology",
+        10,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "energy": 0,
+    "block": 7,
+    "turn": 1,
+    "powers": {},
+    "commands": [
+      "potion use 0",
+      "choose 3",
+      "stop"
+    ]
+  },
+  "peer": "898697b6a80cd530a4aa6d8839f41c4a6d80ae61be0c2c2aadb605b361923b1a",
+  "case": "61e161d7d3741644481e58a10002375712d9b825b781acdbf476343fb0732abb"
+}

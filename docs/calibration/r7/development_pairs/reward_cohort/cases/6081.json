@@ -1,0 +1,482 @@
+{
+  "index": 6081,
+  "job": {
+    "index": 6081,
+    "seed": 7598127810910354946,
+    "strategy": "supplies",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        688835530280398863,
+        8906910681348703849
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "c8f81e15560d2755fc853012195cb64e05cae73132130c80d2460367bdff8315",
+  "source_trace": "b82192ff061d923476f6d65a46c3ed14e1d12edef8e68f7f712bb652a48b6628",
+  "actions": [
+    110,
+    110,
+    121,
+    172,
+    110,
+    112,
+    10,
+    11,
+    12,
+    170,
+    3,
+    10,
+    12,
+    170,
+    1,
+    11,
+    0,
+    110,
+    172,
+    170,
+    1,
+    2,
+    2,
+    170,
+    0,
+    0,
+    1,
+    110,
+    172,
+    170,
+    10,
+    11,
+    12,
+    110,
+    110,
+    112,
+    171,
+    110,
+    110,
+    111,
+    110,
+    110,
+    111,
+    110,
+    110,
+    20,
+    0,
+    170,
+    0,
+    11,
+    0,
+    170,
+    13,
+    110,
+    110,
+    112,
+    171,
+    111,
+    11,
+    11,
+    11,
+    170,
+    2,
+    0,
+    1,
+    22,
+    22,
+    170,
+    23,
+    3,
+    23,
+    23,
+    23,
+    170,
+    20,
+    110,
+    111,
+    110,
+    110,
+    171,
+    110,
+    111,
+    122,
+    172,
+    171,
+    110,
+    110,
+    122,
+    172,
+    110,
+    111,
+    2,
+    3,
+    3,
+    170,
+    24,
+    3,
+    13,
+    13,
+    13,
+    75,
+    170,
+    13,
+    110,
+    111,
+    110,
+    110,
+    171,
+    111,
+    110
+  ],
+  "source_status": "loss",
+  "previous_scene": "act1/TREASURE/TREASURE_ROOM/DELEGATED",
+  "original_problem": {
+    "step": 110,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/TREASURE/TREASURE_ROOM/DELEGATED",
+      "engine_steps": 96,
+      "hp": 48,
+      "max_hp": 66,
+      "gold": 92,
+      "floor": 9,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        171
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "e83de1bad065f0a23dae931ee439ade48792748da7a0cc0fed72642e7d2bcb70"
+    },
+    "after": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/TREASURE/REWARDS/COMBAT_REWARD",
+      "engine_steps": 97,
+      "hp": 48,
+      "max_hp": 66,
+      "gold": 92,
+      "floor": 9,
+      "act": 1,
+      "event": null,
+      "legal": [
+        111,
+        171
+      ],
+      "gaps": [
+        "native_reward_legal_oracle_partial",
+        "inventory_or_claim_actions_unverified",
+        "source_bound_simple_chest"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "fb8e7bce8c190bbdf7c0e5a376fd5eefa9b46d50499bcd9ae28ee569847fd0e0"
+    }
+  },
+  "previous_page": "DELEGATED",
+  "page": "COMBAT_REWARD",
+  "before": {
+    "resources": [
+      48.0,
+      66.0,
+      92.0,
+      9.0,
+      1.0,
+      20.0
+    ],
+    "floor": 9.0,
+    "area": [
+      20.0,
+      6.0,
+      0.0,
+      6.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        277,
+        0
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "RING_OF_THE_SNAKE",
+        0
+      ]
+    ],
+    "belt": [
+      "POISON_POTION",
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        12.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 96,
+    "packet": "a203bfcf6be38f0e800aebd030253f679038a47119d3fb32889afc01bf37bec9"
+  },
+  "after": {
+    "resources": [
+      48.0,
+      66.0,
+      92.0,
+      9.0,
+      1.0,
+      20.0
+    ],
+    "floor": 9.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      6.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        277,
+        0
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "RING_OF_THE_SNAKE",
+        0
+      ]
+    ],
+    "belt": [
+      "POISON_POTION",
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        2.0,
+        175.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        5.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 97,
+    "packet": "1882dd4cca6363c5814cf388ae584c49010062e347d9b2a38916428551b08fde"
+  },
+  "owner": "experiments.treasure_reward_640.session.ChestRewards",
+  "public_actions": [
+    111,
+    171
+  ],
+  "public_rewards": [
+    [
+      2,
+      175,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      5,
+      2,
+      175,
+      0,
+      0,
+      1
+    ]
+  ],
+  "underlying": [
+    {
+      "slot": 0,
+      "kind": "RELIC",
+      "legal": true,
+      "attributes": [
+        175.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 1,
+      "kind": "KEY",
+      "legal": true,
+      "attributes": [
+        2.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "SKIP",
+      "legal": true,
+      "attributes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "original_rights": [
+    75,
+    81,
+    82,
+    83
+  ]
+}

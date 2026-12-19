@@ -1,0 +1,89 @@
+{
+  "index": 1955,
+  "job": {
+    "index": 1955,
+    "seed": 3434774750158420647,
+    "strategy": "survival",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        15359834478607739722,
+        12940223640028893214
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "1c066428c71da22173727a7b3c747ddc95e3688eae6c01c1b95569ac30426ef8",
+  "original": "0f968d3d272f784770067434a1609747e45805e5d4aa7496bf47bf1ef3f337b8",
+  "route": "110bd7695da1f57a11312c7512051ee7058bb3c41fdc4730dcbcf0ff82a1914f",
+  "process_receipt": "e0280868de60fa492611e5f5783ece2367b8f70b3939bce47c692f3435fdbf38",
+  "first": [
+    70,
+    105,
+    110,
+    111,
+    112
+  ],
+  "first_gaps": [],
+  "same_old_prefix": true,
+  "steps": 180,
+  "reason": "loss",
+  "cause": [],
+  "counts": {},
+  "first_partial": {
+    "step": 93,
+    "before": {
+      "page": "MATCH_BOARD",
+      "scene": "act1/EVENT/EVENT_SCREEN/MATCH_BOARD",
+      "engine_steps": 84,
+      "hp": 53,
+      "max_hp": 60,
+      "gold": 143,
+      "floor": 4,
+      "act": 1,
+      "event": "MATCH_AND_KEEP",
+      "legal": [
+        70,
+        105,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "468b68e118f00cc9e3481343dceda38734b9c0d830a834588cdb3f040f062ed4"
+    },
+    "after": {
+      "page": "MATCH_COMPLETE",
+      "scene": "act1/EVENT/EVENT_SCREEN/MATCH_COMPLETE",
+      "engine_steps": 85,
+      "hp": 53,
+      "max_hp": 60,
+      "gold": 143,
+      "floor": 4,
+      "act": 1,
+      "event": "MATCH_AND_KEEP",
+      "legal": [
+        105,
+        110
+      ],
+      "gaps": [
+        "match_optional_inputs_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "4681ab2dcf1dc9d2fd0caaa5df2e1b1f11d587824bfa9c0be6388a746df5e538"
+    }
+  },
+  "first_semantic": null,
+  "incomplete": 1
+}

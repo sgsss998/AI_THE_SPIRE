@@ -1,0 +1,228 @@
+[
+  {
+    "source_page": "DELEGATED",
+    "complete": true,
+    "gaps": [],
+    "src_legal": [
+      105,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116
+    ],
+    "out_page": "DELEGATED",
+    "out_gaps": [
+      "death_boundary_unknown"
+    ],
+    "out_legal": [],
+    "raw_inputs": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+    ],
+    "bindings": [
+      [
+        110,
+        81,
+        "select_hand_card",
+        0
+      ],
+      [
+        111,
+        82,
+        "select_hand_card",
+        1
+      ],
+      [
+        112,
+        83,
+        "select_hand_card",
+        2
+      ],
+      [
+        113,
+        84,
+        "select_hand_card",
+        3
+      ],
+      [
+        114,
+        85,
+        "select_hand_card",
+        4
+      ],
+      [
+        115,
+        86,
+        "select_hand_card",
+        5
+      ],
+      [
+        116,
+        87,
+        "select_hand_card",
+        6
+      ]
+    ],
+    "selection": {
+      "combat_select_active": true,
+      "multi_task": true,
+      "input_state": 2,
+      "task_enum": 21,
+      "task_name": "DISCARD",
+      "pick_count": 1,
+      "can_pick_zero": false,
+      "can_pick_any_number": false,
+      "candidate_hand_display_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "selected_original_slots_in_order": [],
+      "out_of_combat_select_active": false
+    },
+    "hando": "HandOrder(active=True, remaining=(0, 1, 2, 3, 4, 5, 6), selected=())",
+    "choices": [
+      {
+        "kind": "CARD",
+        "sim": 81,
+        "row": 0,
+        "name": {
+          "enum_id": 307,
+          "observation_id": 308,
+          "native_id": "Slimed"
+        },
+        "parameters": [
+          308.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 82,
+        "row": 1,
+        "name": {
+          "enum_id": 307,
+          "observation_id": 308,
+          "native_id": "Slimed"
+        },
+        "parameters": [
+          308.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 83,
+        "row": 2,
+        "name": {
+          "enum_id": 358,
+          "observation_id": 359,
+          "native_id": "Well Laid Plans"
+        },
+        "parameters": [
+          359.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 84,
+        "row": 3,
+        "name": {
+          "enum_id": 307,
+          "observation_id": 308,
+          "native_id": "Slimed"
+        },
+        "parameters": [
+          308.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 85,
+        "row": 4,
+        "name": {
+          "enum_id": 18,
+          "observation_id": 19,
+          "native_id": "Backflip"
+        },
+        "parameters": [
+          19.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 86,
+        "row": 5,
+        "name": {
+          "enum_id": 307,
+          "observation_id": 308,
+          "native_id": "Slimed"
+        },
+        "parameters": [
+          308.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 87,
+        "row": 6,
+        "name": {
+          "enum_id": 319,
+          "observation_id": 320,
+          "native_id": "Strike_G"
+        },
+        "parameters": [
+          320.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "menus": {
+      "_r7_hand_belt_installed": "True",
+      "_hand_potion_tags": "False",
+      "_hand_belt_card_controls": "('fa07049e-3158-4775-8d01-46cd47e97793', 'DELEGATED', ModelFrame(frame_id='0096b1d0-1dbd-497b-b2e4-7e780eb40c3e', state=Candidate(state_version='silent-compact-composed-setup-confi"
+    },
+    "v": [
+      21.0,
+      1.0,
+      0.0
+    ],
+    "outer": {
+      "page": "DELEGATED",
+      "legal": [],
+      "gaps": [
+        "death_boundary_unknown"
+      ]
+    }
+  }
+]

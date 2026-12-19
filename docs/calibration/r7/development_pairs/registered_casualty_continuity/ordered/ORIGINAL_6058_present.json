@@ -1,0 +1,4751 @@
+{
+  "status": "settled",
+  "rows": [
+    {
+      "command": "end",
+      "rights": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "c12fc5cb-8c58-4882-abd7-388c9e847cdb",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "4ed78a9c-cb4e-46da-8f8b-110d8ca03bce",
+            "Quick Slash",
+            0,
+            1,
+            false
+          ],
+          [
+            "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "48b097ec-cb9b-4a37-9866-65bbeb765302",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "92811796-d02f-4c58-a611-a056f8039b4a",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "da9f0807-ce48-4e6b-b846-5fc755e22003",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a694869a-8ca8-4d9c-bcc3-fd8a7a61d1a0",
+            "Deflect",
+            0,
+            0,
+            false
+          ],
+          [
+            "b7ca94e0-4962-4c5e-b489-e60901015dc2",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e11a76e7-dcad-4c73-82f2-a714ee876605",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "0ed69cdb-ae5d-474b-8d68-a48cd736794c",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "536d8f55-65da-44d7-b492-64426fbc5722",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f0f4c7fe-9c7d-4b4e-abd4-5661bcfa9eae",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "644d04a7-4228-4d0d-8311-606f81f5df66",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "0cfb2968-1c09-4140-8754-885769438953",
+            "Endless Agony",
+            0,
+            0,
+            false
+          ],
+          [
+            "a13dba39-3fd8-4d1d-9133-4c3e4f661210",
+            "Endless Agony",
+            0,
+            0,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {
+          "Noxious Fumes": 2,
+          "Dexterity": 2,
+          "Frail": 2,
+          "Weakened": 2
+        },
+        "ui": "NONE",
+        "turn": 2,
+        "enemies": [
+          {
+            "id": "GremlinFat",
+            "hp": 2,
+            "gone": false,
+            "powers": {
+              "Poison": 2
+            }
+          },
+          {
+            "id": "GremlinFat",
+            "hp": 18,
+            "gone": false,
+            "powers": {
+              "Poison": 2
+            }
+          },
+          {
+            "id": "GremlinWarrior",
+            "hp": 22,
+            "gone": false,
+            "powers": {
+              "Poison": 2,
+              "Angry": 2
+            }
+          },
+          {
+            "id": "GremlinWizard",
+            "hp": 26,
+            "gone": false,
+            "powers": {
+              "Poison": 2
+            }
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [],
+        "ai": [
+          "13888879592605311211",
+          "7277173303895543261",
+          6
+        ],
+        "card": [
+          "10022073442962664558",
+          "13016042641257702315",
+          0
+        ],
+        "shuffle": [
+          "13016042641257702315",
+          "7389271658864417903",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 15,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 2,
+          "name": "Fat Gremlin",
+          "current_hp": 2,
+          "block": 0,
+          "id": "GremlinFat",
+          "powers": [
+            {
+              "amount": 2,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 18,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 2,
+          "name": "Fat Gremlin",
+          "current_hp": 18,
+          "block": 0,
+          "id": "GremlinFat",
+          "powers": [
+            {
+              "amount": 2,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 22,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Mad Gremlin",
+          "current_hp": 22,
+          "block": 0,
+          "id": "GremlinWarrior",
+          "powers": [
+            {
+              "amount": 2,
+              "name": "Poison",
+              "id": "Poison"
+            },
+            {
+              "amount": 2,
+              "name": "Angry",
+              "id": "Angry"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 26,
+          "intent": "UNKNOWN",
+          "move_id": 2,
+          "name": "Gremlin Wizard",
+          "current_hp": 26,
+          "block": 0,
+          "id": "GremlinWizard",
+          "powers": [
+            {
+              "amount": 2,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 51,
+        "block": 10,
+        "max_hp": 60,
+        "powers": [
+          {
+            "amount": 2,
+            "name": "Noxious Fumes",
+            "id": "Noxious Fumes"
+          },
+          {
+            "amount": 2,
+            "name": "Dexterity",
+            "id": "Dexterity"
+          },
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Frail",
+            "id": "Frail"
+          },
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Weakened",
+            "id": "Weakened"
+          }
+        ],
+        "energy": 0
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 51,
+      "maximum": 60,
+      "gold": 87,
+      "turn": 2,
+      "act": 1,
+      "floor": 8,
+      "held": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "The Specimen",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "end",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "NONE",
+          "screen_state": {},
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "c12fc5cb-8c58-4882-abd7-388c9e847cdb",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 15,
+                "intent": "ATTACK_DEBUFF",
+                "move_id": 2,
+                "name": "Fat Gremlin",
+                "current_hp": 2,
+                "block": 0,
+                "id": "GremlinFat",
+                "powers": [
+                  {
+                    "amount": 2,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 18,
+                "intent": "ATTACK_DEBUFF",
+                "move_id": 2,
+                "name": "Fat Gremlin",
+                "current_hp": 18,
+                "block": 0,
+                "id": "GremlinFat",
+                "powers": [
+                  {
+                    "amount": 2,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 22,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Mad Gremlin",
+                "current_hp": 22,
+                "block": 0,
+                "id": "GremlinWarrior",
+                "powers": [
+                  {
+                    "amount": 2,
+                    "name": "Poison",
+                    "id": "Poison"
+                  },
+                  {
+                    "amount": 2,
+                    "name": "Angry",
+                    "id": "Angry"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": -1,
+                "half_dead": false,
+                "move_adjusted_damage": -1,
+                "max_hp": 26,
+                "intent": "UNKNOWN",
+                "move_id": 2,
+                "name": "Gremlin Wizard",
+                "current_hp": 26,
+                "block": 0,
+                "id": "GremlinWizard",
+                "powers": [
+                  {
+                    "amount": 2,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "command": "play 3",
+      "rights": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "92811796-d02f-4c58-a611-a056f8039b4a",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "48b097ec-cb9b-4a37-9866-65bbeb765302",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "4ed78a9c-cb4e-46da-8f8b-110d8ca03bce",
+            "Quick Slash",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "da9f0807-ce48-4e6b-b846-5fc755e22003",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a694869a-8ca8-4d9c-bcc3-fd8a7a61d1a0",
+            "Deflect",
+            0,
+            0,
+            false
+          ],
+          [
+            "b7ca94e0-4962-4c5e-b489-e60901015dc2",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e11a76e7-dcad-4c73-82f2-a714ee876605",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "0ed69cdb-ae5d-474b-8d68-a48cd736794c",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "536d8f55-65da-44d7-b492-64426fbc5722",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f0f4c7fe-9c7d-4b4e-abd4-5661bcfa9eae",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "644d04a7-4228-4d0d-8311-606f81f5df66",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "c12fc5cb-8c58-4882-abd7-388c9e847cdb",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "0cfb2968-1c09-4140-8754-885769438953",
+            "Endless Agony",
+            0,
+            0,
+            false
+          ],
+          [
+            "a13dba39-3fd8-4d1d-9133-4c3e4f661210",
+            "Endless Agony",
+            0,
+            0,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {
+          "Noxious Fumes": 2,
+          "Dexterity": 2,
+          "Frail": 2,
+          "Weakened": 2
+        },
+        "ui": "NONE",
+        "turn": 3,
+        "enemies": [
+          {
+            "id": "GremlinFat",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "GremlinFat",
+            "hp": 16,
+            "gone": false,
+            "powers": {
+              "Poison": 3
+            }
+          },
+          {
+            "id": "GremlinWarrior",
+            "hp": 20,
+            "gone": false,
+            "powers": {
+              "Poison": 3,
+              "Angry": 2
+            }
+          },
+          {
+            "id": "GremlinWizard",
+            "hp": 24,
+            "gone": false,
+            "powers": {
+              "Poison": 5
+            }
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [],
+        "ai": [
+          "7277173303895543261",
+          "10940454928883721558",
+          7
+        ],
+        "card": [
+          "13016042641257702315",
+          "7389271658864417903",
+          1
+        ],
+        "shuffle": [
+          "13016042641257702315",
+          "7389271658864417903",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 15,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 2,
+          "name": "Fat Gremlin",
+          "current_hp": 0,
+          "block": 0,
+          "id": "GremlinFat",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "last_move_id": 2,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 18,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 2,
+          "name": "Fat Gremlin",
+          "current_hp": 16,
+          "block": 0,
+          "id": "GremlinFat",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "last_move_id": 1,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 22,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Mad Gremlin",
+          "current_hp": 20,
+          "block": 0,
+          "id": "GremlinWarrior",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Poison",
+              "id": "Poison"
+            },
+            {
+              "amount": 2,
+              "name": "Angry",
+              "id": "Angry"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 30,
+          "last_move_id": 2,
+          "half_dead": false,
+          "move_adjusted_damage": 30,
+          "max_hp": 26,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Gremlin Wizard",
+          "current_hp": 24,
+          "block": 0,
+          "id": "GremlinWizard",
+          "powers": [
+            {
+              "amount": 5,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 51,
+        "block": 0,
+        "max_hp": 60,
+        "powers": [
+          {
+            "amount": 2,
+            "name": "Noxious Fumes",
+            "id": "Noxious Fumes"
+          },
+          {
+            "amount": 2,
+            "name": "Dexterity",
+            "id": "Dexterity"
+          },
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Frail",
+            "id": "Frail"
+          },
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Weakened",
+            "id": "Weakened"
+          }
+        ],
+        "energy": 3
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 51,
+      "maximum": 60,
+      "gold": 87,
+      "turn": 3,
+      "act": 1,
+      "floor": 8,
+      "held": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "The Specimen",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "play",
+          "end",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "NONE",
+          "screen_state": {},
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": -2,
+                "name": "Ascender's Bane",
+                "id": "AscendersBane",
+                "type": "CURSE",
+                "ethereal": true,
+                "uuid": "92811796-d02f-4c58-a611-a056f8039b4a",
+                "upgrades": 0,
+                "rarity": "SPECIAL",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Survivor",
+                "id": "Survivor",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "48b097ec-cb9b-4a37-9866-65bbeb765302",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Defend",
+                "id": "Defend_G",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": true,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 15,
+                "intent": "ATTACK_DEBUFF",
+                "move_id": 2,
+                "name": "Fat Gremlin",
+                "current_hp": 0,
+                "block": 0,
+                "id": "GremlinFat",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "last_move_id": 2,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 18,
+                "intent": "ATTACK_DEBUFF",
+                "move_id": 2,
+                "name": "Fat Gremlin",
+                "current_hp": 16,
+                "block": 0,
+                "id": "GremlinFat",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "last_move_id": 1,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 22,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Mad Gremlin",
+                "current_hp": 20,
+                "block": 0,
+                "id": "GremlinWarrior",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Poison",
+                    "id": "Poison"
+                  },
+                  {
+                    "amount": 2,
+                    "name": "Angry",
+                    "id": "Angry"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 30,
+                "last_move_id": 2,
+                "half_dead": false,
+                "move_adjusted_damage": 30,
+                "max_hp": 26,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Gremlin Wizard",
+                "current_hp": 24,
+                "block": 0,
+                "id": "GremlinWizard",
+                "powers": [
+                  {
+                    "amount": 5,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "command": "choose 1",
+      "rights": [
+        "choose",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": -2,
+            "name": "Ascender's Bane",
+            "id": "AscendersBane",
+            "type": "CURSE",
+            "ethereal": true,
+            "uuid": "92811796-d02f-4c58-a611-a056f8039b4a",
+            "upgrades": 0,
+            "rarity": "SPECIAL",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Strike",
+            "id": "Strike_G",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Strike",
+            "id": "Strike_G",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": true
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "92811796-d02f-4c58-a611-a056f8039b4a",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "4ed78a9c-cb4e-46da-8f8b-110d8ca03bce",
+            "Quick Slash",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "da9f0807-ce48-4e6b-b846-5fc755e22003",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a694869a-8ca8-4d9c-bcc3-fd8a7a61d1a0",
+            "Deflect",
+            0,
+            0,
+            false
+          ],
+          [
+            "b7ca94e0-4962-4c5e-b489-e60901015dc2",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e11a76e7-dcad-4c73-82f2-a714ee876605",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "0ed69cdb-ae5d-474b-8d68-a48cd736794c",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "536d8f55-65da-44d7-b492-64426fbc5722",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f0f4c7fe-9c7d-4b4e-abd4-5661bcfa9eae",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "644d04a7-4228-4d0d-8311-606f81f5df66",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "c12fc5cb-8c58-4882-abd7-388c9e847cdb",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "0cfb2968-1c09-4140-8754-885769438953",
+            "Endless Agony",
+            0,
+            0,
+            false
+          ],
+          [
+            "a13dba39-3fd8-4d1d-9133-4c3e4f661210",
+            "Endless Agony",
+            0,
+            0,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {
+          "Noxious Fumes": 2,
+          "Dexterity": 2,
+          "Frail": 2,
+          "Weakened": 2
+        },
+        "ui": "HAND_SELECT",
+        "turn": 3,
+        "enemies": [
+          {
+            "id": "GremlinFat",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "GremlinFat",
+            "hp": 16,
+            "gone": false,
+            "powers": {
+              "Poison": 3
+            }
+          },
+          {
+            "id": "GremlinWarrior",
+            "hp": 20,
+            "gone": false,
+            "powers": {
+              "Poison": 3,
+              "Angry": 2
+            }
+          },
+          {
+            "id": "GremlinWizard",
+            "hp": 24,
+            "gone": false,
+            "powers": {
+              "Poison": 5
+            }
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ],
+        "ai": [
+          "7277173303895543261",
+          "10940454928883721558",
+          7
+        ],
+        "card": [
+          "13016042641257702315",
+          "7389271658864417903",
+          1
+        ],
+        "shuffle": [
+          "13016042641257702315",
+          "7389271658864417903",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 15,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 2,
+          "name": "Fat Gremlin",
+          "current_hp": 0,
+          "block": 0,
+          "id": "GremlinFat",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "last_move_id": 2,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 18,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 2,
+          "name": "Fat Gremlin",
+          "current_hp": 16,
+          "block": 0,
+          "id": "GremlinFat",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "last_move_id": 1,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 22,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Mad Gremlin",
+          "current_hp": 20,
+          "block": 0,
+          "id": "GremlinWarrior",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Poison",
+              "id": "Poison"
+            },
+            {
+              "amount": 2,
+              "name": "Angry",
+              "id": "Angry"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 30,
+          "last_move_id": 2,
+          "half_dead": false,
+          "move_adjusted_damage": 30,
+          "max_hp": 26,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Gremlin Wizard",
+          "current_hp": 24,
+          "block": 0,
+          "id": "GremlinWizard",
+          "powers": [
+            {
+              "amount": 5,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 51,
+        "block": 7,
+        "max_hp": 60,
+        "powers": [
+          {
+            "amount": 2,
+            "name": "Noxious Fumes",
+            "id": "Noxious Fumes"
+          },
+          {
+            "amount": 2,
+            "name": "Dexterity",
+            "id": "Dexterity"
+          },
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Frail",
+            "id": "Frail"
+          },
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Weakened",
+            "id": "Weakened"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 51,
+      "maximum": 60,
+      "gold": 87,
+      "turn": 3,
+      "act": 1,
+      "floor": 8,
+      "held": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "The Specimen",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "choose",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "HAND_SELECT",
+          "screen_state": {
+            "max_cards": 1,
+            "can_pick_zero": false,
+            "selected": [],
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": -2,
+                "name": "Ascender's Bane",
+                "id": "AscendersBane",
+                "type": "CURSE",
+                "ethereal": true,
+                "uuid": "92811796-d02f-4c58-a611-a056f8039b4a",
+                "upgrades": 0,
+                "rarity": "SPECIAL",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Defend",
+                "id": "Defend_G",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              }
+            ]
+          },
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": -2,
+                "name": "Ascender's Bane",
+                "id": "AscendersBane",
+                "type": "CURSE",
+                "ethereal": true,
+                "uuid": "92811796-d02f-4c58-a611-a056f8039b4a",
+                "upgrades": 0,
+                "rarity": "SPECIAL",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Defend",
+                "id": "Defend_G",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": true,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 15,
+                "intent": "ATTACK_DEBUFF",
+                "move_id": 2,
+                "name": "Fat Gremlin",
+                "current_hp": 0,
+                "block": 0,
+                "id": "GremlinFat",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "last_move_id": 2,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 18,
+                "intent": "ATTACK_DEBUFF",
+                "move_id": 2,
+                "name": "Fat Gremlin",
+                "current_hp": 16,
+                "block": 0,
+                "id": "GremlinFat",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "last_move_id": 1,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 22,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Mad Gremlin",
+                "current_hp": 20,
+                "block": 0,
+                "id": "GremlinWarrior",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Poison",
+                    "id": "Poison"
+                  },
+                  {
+                    "amount": 2,
+                    "name": "Angry",
+                    "id": "Angry"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 30,
+                "last_move_id": 2,
+                "half_dead": false,
+                "move_adjusted_damage": 30,
+                "max_hp": 26,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Gremlin Wizard",
+                "current_hp": 24,
+                "block": 0,
+                "id": "GremlinWizard",
+                "powers": [
+                  {
+                    "amount": 5,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "command": "confirm",
+      "rights": [
+        "confirm",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Strike",
+            "id": "Strike_G",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": true
+          }
+        ],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": -2,
+            "name": "Ascender's Bane",
+            "id": "AscendersBane",
+            "type": "CURSE",
+            "ethereal": true,
+            "uuid": "92811796-d02f-4c58-a611-a056f8039b4a",
+            "upgrades": 0,
+            "rarity": "SPECIAL",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 1,
+            "name": "Strike",
+            "id": "Strike_G",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": true
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "92811796-d02f-4c58-a611-a056f8039b4a",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "4ed78a9c-cb4e-46da-8f8b-110d8ca03bce",
+            "Quick Slash",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "da9f0807-ce48-4e6b-b846-5fc755e22003",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a694869a-8ca8-4d9c-bcc3-fd8a7a61d1a0",
+            "Deflect",
+            0,
+            0,
+            false
+          ],
+          [
+            "b7ca94e0-4962-4c5e-b489-e60901015dc2",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e11a76e7-dcad-4c73-82f2-a714ee876605",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "0ed69cdb-ae5d-474b-8d68-a48cd736794c",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "536d8f55-65da-44d7-b492-64426fbc5722",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f0f4c7fe-9c7d-4b4e-abd4-5661bcfa9eae",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "644d04a7-4228-4d0d-8311-606f81f5df66",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "c12fc5cb-8c58-4882-abd7-388c9e847cdb",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "0cfb2968-1c09-4140-8754-885769438953",
+            "Endless Agony",
+            0,
+            0,
+            false
+          ],
+          [
+            "a13dba39-3fd8-4d1d-9133-4c3e4f661210",
+            "Endless Agony",
+            0,
+            0,
+            false
+          ]
+        ],
+        "selected": [
+          [
+            "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "powers": {
+          "Noxious Fumes": 2,
+          "Dexterity": 2,
+          "Frail": 2,
+          "Weakened": 2
+        },
+        "ui": "HAND_SELECT",
+        "turn": 3,
+        "enemies": [
+          {
+            "id": "GremlinFat",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "GremlinFat",
+            "hp": 16,
+            "gone": false,
+            "powers": {
+              "Poison": 3
+            }
+          },
+          {
+            "id": "GremlinWarrior",
+            "hp": 20,
+            "gone": false,
+            "powers": {
+              "Poison": 3,
+              "Angry": 2
+            }
+          },
+          {
+            "id": "GremlinWizard",
+            "hp": 24,
+            "gone": false,
+            "powers": {
+              "Poison": 5
+            }
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ],
+        "ai": [
+          "7277173303895543261",
+          "10940454928883721558",
+          7
+        ],
+        "card": [
+          "13016042641257702315",
+          "7389271658864417903",
+          1
+        ],
+        "shuffle": [
+          "13016042641257702315",
+          "7389271658864417903",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 15,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 2,
+          "name": "Fat Gremlin",
+          "current_hp": 0,
+          "block": 0,
+          "id": "GremlinFat",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "last_move_id": 2,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 18,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 2,
+          "name": "Fat Gremlin",
+          "current_hp": 16,
+          "block": 0,
+          "id": "GremlinFat",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "last_move_id": 1,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 22,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Mad Gremlin",
+          "current_hp": 20,
+          "block": 0,
+          "id": "GremlinWarrior",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Poison",
+              "id": "Poison"
+            },
+            {
+              "amount": 2,
+              "name": "Angry",
+              "id": "Angry"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 30,
+          "last_move_id": 2,
+          "half_dead": false,
+          "move_adjusted_damage": 30,
+          "max_hp": 26,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Gremlin Wizard",
+          "current_hp": 24,
+          "block": 0,
+          "id": "GremlinWizard",
+          "powers": [
+            {
+              "amount": 5,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 51,
+        "block": 7,
+        "max_hp": 60,
+        "powers": [
+          {
+            "amount": 2,
+            "name": "Noxious Fumes",
+            "id": "Noxious Fumes"
+          },
+          {
+            "amount": 2,
+            "name": "Dexterity",
+            "id": "Dexterity"
+          },
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Frail",
+            "id": "Frail"
+          },
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Weakened",
+            "id": "Weakened"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 51,
+      "maximum": 60,
+      "gold": 87,
+      "turn": 3,
+      "act": 1,
+      "floor": 8,
+      "held": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "The Specimen",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "confirm",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "HAND_SELECT",
+          "screen_state": {
+            "max_cards": 1,
+            "can_pick_zero": false,
+            "selected": [
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              }
+            ],
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": -2,
+                "name": "Ascender's Bane",
+                "id": "AscendersBane",
+                "type": "CURSE",
+                "ethereal": true,
+                "uuid": "92811796-d02f-4c58-a611-a056f8039b4a",
+                "upgrades": 0,
+                "rarity": "SPECIAL",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Defend",
+                "id": "Defend_G",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              }
+            ]
+          },
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": -2,
+                "name": "Ascender's Bane",
+                "id": "AscendersBane",
+                "type": "CURSE",
+                "ethereal": true,
+                "uuid": "92811796-d02f-4c58-a611-a056f8039b4a",
+                "upgrades": 0,
+                "rarity": "SPECIAL",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Defend",
+                "id": "Defend_G",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": true,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 15,
+                "intent": "ATTACK_DEBUFF",
+                "move_id": 2,
+                "name": "Fat Gremlin",
+                "current_hp": 0,
+                "block": 0,
+                "id": "GremlinFat",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "last_move_id": 2,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 18,
+                "intent": "ATTACK_DEBUFF",
+                "move_id": 2,
+                "name": "Fat Gremlin",
+                "current_hp": 16,
+                "block": 0,
+                "id": "GremlinFat",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "last_move_id": 1,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 22,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Mad Gremlin",
+                "current_hp": 20,
+                "block": 0,
+                "id": "GremlinWarrior",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Poison",
+                    "id": "Poison"
+                  },
+                  {
+                    "amount": 2,
+                    "name": "Angry",
+                    "id": "Angry"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 30,
+                "last_move_id": 2,
+                "half_dead": false,
+                "move_adjusted_damage": 30,
+                "max_hp": 26,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Gremlin Wizard",
+                "current_hp": 24,
+                "block": 0,
+                "id": "GremlinWizard",
+                "powers": [
+                  {
+                    "amount": 5,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "command": "play 2",
+      "rights": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "92811796-d02f-4c58-a611-a056f8039b4a",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "4ed78a9c-cb4e-46da-8f8b-110d8ca03bce",
+            "Quick Slash",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "da9f0807-ce48-4e6b-b846-5fc755e22003",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a694869a-8ca8-4d9c-bcc3-fd8a7a61d1a0",
+            "Deflect",
+            0,
+            0,
+            false
+          ],
+          [
+            "b7ca94e0-4962-4c5e-b489-e60901015dc2",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e11a76e7-dcad-4c73-82f2-a714ee876605",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "0ed69cdb-ae5d-474b-8d68-a48cd736794c",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "536d8f55-65da-44d7-b492-64426fbc5722",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f0f4c7fe-9c7d-4b4e-abd4-5661bcfa9eae",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "644d04a7-4228-4d0d-8311-606f81f5df66",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "c12fc5cb-8c58-4882-abd7-388c9e847cdb",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "48b097ec-cb9b-4a37-9866-65bbeb765302",
+            "Survivor",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "0cfb2968-1c09-4140-8754-885769438953",
+            "Endless Agony",
+            0,
+            0,
+            false
+          ],
+          [
+            "a13dba39-3fd8-4d1d-9133-4c3e4f661210",
+            "Endless Agony",
+            0,
+            0,
+            false
+          ]
+        ],
+        "selected": [
+          [
+            "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "powers": {
+          "Noxious Fumes": 2,
+          "Dexterity": 2,
+          "Frail": 2,
+          "Weakened": 2
+        },
+        "ui": "NONE",
+        "turn": 3,
+        "enemies": [
+          {
+            "id": "GremlinFat",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "GremlinFat",
+            "hp": 16,
+            "gone": false,
+            "powers": {
+              "Poison": 3
+            }
+          },
+          {
+            "id": "GremlinWarrior",
+            "hp": 20,
+            "gone": false,
+            "powers": {
+              "Poison": 3,
+              "Angry": 2
+            }
+          },
+          {
+            "id": "GremlinWizard",
+            "hp": 24,
+            "gone": false,
+            "powers": {
+              "Poison": 5
+            }
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [],
+        "ai": [
+          "7277173303895543261",
+          "10940454928883721558",
+          7
+        ],
+        "card": [
+          "13016042641257702315",
+          "7389271658864417903",
+          1
+        ],
+        "shuffle": [
+          "13016042641257702315",
+          "7389271658864417903",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 15,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 2,
+          "name": "Fat Gremlin",
+          "current_hp": 0,
+          "block": 0,
+          "id": "GremlinFat",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "last_move_id": 2,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 18,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 2,
+          "name": "Fat Gremlin",
+          "current_hp": 16,
+          "block": 0,
+          "id": "GremlinFat",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "last_move_id": 1,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 22,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Mad Gremlin",
+          "current_hp": 20,
+          "block": 0,
+          "id": "GremlinWarrior",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Poison",
+              "id": "Poison"
+            },
+            {
+              "amount": 2,
+              "name": "Angry",
+              "id": "Angry"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 30,
+          "last_move_id": 2,
+          "half_dead": false,
+          "move_adjusted_damage": 30,
+          "max_hp": 26,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Gremlin Wizard",
+          "current_hp": 24,
+          "block": 0,
+          "id": "GremlinWizard",
+          "powers": [
+            {
+              "amount": 5,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 51,
+        "block": 7,
+        "max_hp": 60,
+        "powers": [
+          {
+            "amount": 2,
+            "name": "Noxious Fumes",
+            "id": "Noxious Fumes"
+          },
+          {
+            "amount": 2,
+            "name": "Dexterity",
+            "id": "Dexterity"
+          },
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Frail",
+            "id": "Frail"
+          },
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Weakened",
+            "id": "Weakened"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 51,
+      "maximum": 60,
+      "gold": 87,
+      "turn": 3,
+      "act": 1,
+      "floor": 8,
+      "held": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "The Specimen",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "play",
+          "end",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "NONE",
+          "screen_state": {},
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": -2,
+                "name": "Ascender's Bane",
+                "id": "AscendersBane",
+                "type": "CURSE",
+                "ethereal": true,
+                "uuid": "92811796-d02f-4c58-a611-a056f8039b4a",
+                "upgrades": 0,
+                "rarity": "SPECIAL",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Defend",
+                "id": "Defend_G",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": true,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 15,
+                "intent": "ATTACK_DEBUFF",
+                "move_id": 2,
+                "name": "Fat Gremlin",
+                "current_hp": 0,
+                "block": 0,
+                "id": "GremlinFat",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "last_move_id": 2,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 18,
+                "intent": "ATTACK_DEBUFF",
+                "move_id": 2,
+                "name": "Fat Gremlin",
+                "current_hp": 16,
+                "block": 0,
+                "id": "GremlinFat",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "last_move_id": 1,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 22,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Mad Gremlin",
+                "current_hp": 20,
+                "block": 0,
+                "id": "GremlinWarrior",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Poison",
+                    "id": "Poison"
+                  },
+                  {
+                    "amount": 2,
+                    "name": "Angry",
+                    "id": "Angry"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 30,
+                "last_move_id": 2,
+                "half_dead": false,
+                "move_adjusted_damage": 30,
+                "max_hp": 26,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Gremlin Wizard",
+                "current_hp": 24,
+                "block": 0,
+                "id": "GremlinWizard",
+                "powers": [
+                  {
+                    "amount": 5,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "command": "play 2 1",
+      "rights": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "92811796-d02f-4c58-a611-a056f8039b4a",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "4ed78a9c-cb4e-46da-8f8b-110d8ca03bce",
+            "Quick Slash",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "da9f0807-ce48-4e6b-b846-5fc755e22003",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a694869a-8ca8-4d9c-bcc3-fd8a7a61d1a0",
+            "Deflect",
+            0,
+            0,
+            false
+          ],
+          [
+            "b7ca94e0-4962-4c5e-b489-e60901015dc2",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e11a76e7-dcad-4c73-82f2-a714ee876605",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "0ed69cdb-ae5d-474b-8d68-a48cd736794c",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "536d8f55-65da-44d7-b492-64426fbc5722",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f0f4c7fe-9c7d-4b4e-abd4-5661bcfa9eae",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "644d04a7-4228-4d0d-8311-606f81f5df66",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "c12fc5cb-8c58-4882-abd7-388c9e847cdb",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "48b097ec-cb9b-4a37-9866-65bbeb765302",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "0cfb2968-1c09-4140-8754-885769438953",
+            "Endless Agony",
+            0,
+            0,
+            false
+          ],
+          [
+            "a13dba39-3fd8-4d1d-9133-4c3e4f661210",
+            "Endless Agony",
+            0,
+            0,
+            false
+          ]
+        ],
+        "selected": [
+          [
+            "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "powers": {
+          "Noxious Fumes": 2,
+          "Dexterity": 2,
+          "Frail": 2,
+          "Weakened": 2
+        },
+        "ui": "NONE",
+        "turn": 3,
+        "enemies": [
+          {
+            "id": "GremlinFat",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "GremlinFat",
+            "hp": 16,
+            "gone": false,
+            "powers": {
+              "Poison": 3
+            }
+          },
+          {
+            "id": "GremlinWarrior",
+            "hp": 20,
+            "gone": false,
+            "powers": {
+              "Poison": 3,
+              "Angry": 2
+            }
+          },
+          {
+            "id": "GremlinWizard",
+            "hp": 24,
+            "gone": false,
+            "powers": {
+              "Poison": 5
+            }
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [],
+        "ai": [
+          "7277173303895543261",
+          "10940454928883721558",
+          7
+        ],
+        "card": [
+          "13016042641257702315",
+          "7389271658864417903",
+          1
+        ],
+        "shuffle": [
+          "13016042641257702315",
+          "7389271658864417903",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 15,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 2,
+          "name": "Fat Gremlin",
+          "current_hp": 0,
+          "block": 0,
+          "id": "GremlinFat",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "last_move_id": 2,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 18,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 2,
+          "name": "Fat Gremlin",
+          "current_hp": 16,
+          "block": 0,
+          "id": "GremlinFat",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "last_move_id": 1,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 22,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Mad Gremlin",
+          "current_hp": 20,
+          "block": 0,
+          "id": "GremlinWarrior",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Poison",
+              "id": "Poison"
+            },
+            {
+              "amount": 2,
+              "name": "Angry",
+              "id": "Angry"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 30,
+          "last_move_id": 2,
+          "half_dead": false,
+          "move_adjusted_damage": 30,
+          "max_hp": 26,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Gremlin Wizard",
+          "current_hp": 24,
+          "block": 0,
+          "id": "GremlinWizard",
+          "powers": [
+            {
+              "amount": 5,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 51,
+        "block": 12,
+        "max_hp": 60,
+        "powers": [
+          {
+            "amount": 2,
+            "name": "Noxious Fumes",
+            "id": "Noxious Fumes"
+          },
+          {
+            "amount": 2,
+            "name": "Dexterity",
+            "id": "Dexterity"
+          },
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Frail",
+            "id": "Frail"
+          },
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Weakened",
+            "id": "Weakened"
+          }
+        ],
+        "energy": 1
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 51,
+      "maximum": 60,
+      "gold": 87,
+      "turn": 3,
+      "act": 1,
+      "floor": 8,
+      "held": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "The Specimen",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "play",
+          "end",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "NONE",
+          "screen_state": {},
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": -2,
+                "name": "Ascender's Bane",
+                "id": "AscendersBane",
+                "type": "CURSE",
+                "ethereal": true,
+                "uuid": "92811796-d02f-4c58-a611-a056f8039b4a",
+                "upgrades": 0,
+                "rarity": "SPECIAL",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": true,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 15,
+                "intent": "ATTACK_DEBUFF",
+                "move_id": 2,
+                "name": "Fat Gremlin",
+                "current_hp": 0,
+                "block": 0,
+                "id": "GremlinFat",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "last_move_id": 2,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 18,
+                "intent": "ATTACK_DEBUFF",
+                "move_id": 2,
+                "name": "Fat Gremlin",
+                "current_hp": 16,
+                "block": 0,
+                "id": "GremlinFat",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "last_move_id": 1,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 22,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Mad Gremlin",
+                "current_hp": 20,
+                "block": 0,
+                "id": "GremlinWarrior",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Poison",
+                    "id": "Poison"
+                  },
+                  {
+                    "amount": 2,
+                    "name": "Angry",
+                    "id": "Angry"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 30,
+                "last_move_id": 2,
+                "half_dead": false,
+                "move_adjusted_damage": 30,
+                "max_hp": 26,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Gremlin Wizard",
+                "current_hp": 24,
+                "block": 0,
+                "id": "GremlinWizard",
+                "powers": [
+                  {
+                    "amount": 5,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "command": "stop",
+      "rights": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "92811796-d02f-4c58-a611-a056f8039b4a",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "4ed78a9c-cb4e-46da-8f8b-110d8ca03bce",
+            "Quick Slash",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "da9f0807-ce48-4e6b-b846-5fc755e22003",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "a694869a-8ca8-4d9c-bcc3-fd8a7a61d1a0",
+            "Deflect",
+            0,
+            0,
+            false
+          ],
+          [
+            "b7ca94e0-4962-4c5e-b489-e60901015dc2",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "e11a76e7-dcad-4c73-82f2-a714ee876605",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "0ed69cdb-ae5d-474b-8d68-a48cd736794c",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "536d8f55-65da-44d7-b492-64426fbc5722",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "f0f4c7fe-9c7d-4b4e-abd4-5661bcfa9eae",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "644d04a7-4228-4d0d-8311-606f81f5df66",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "c12fc5cb-8c58-4882-abd7-388c9e847cdb",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "48b097ec-cb9b-4a37-9866-65bbeb765302",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "0cfb2968-1c09-4140-8754-885769438953",
+            "Endless Agony",
+            0,
+            0,
+            false
+          ],
+          [
+            "a13dba39-3fd8-4d1d-9133-4c3e4f661210",
+            "Endless Agony",
+            0,
+            0,
+            false
+          ]
+        ],
+        "selected": [
+          [
+            "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "powers": {
+          "Noxious Fumes": 2,
+          "Dexterity": 2,
+          "Frail": 2,
+          "Weakened": 2
+        },
+        "ui": "NONE",
+        "turn": 3,
+        "enemies": [
+          {
+            "id": "GremlinFat",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "GremlinFat",
+            "hp": 12,
+            "gone": false,
+            "powers": {
+              "Poison": 3
+            }
+          },
+          {
+            "id": "GremlinWarrior",
+            "hp": 20,
+            "gone": false,
+            "powers": {
+              "Poison": 3,
+              "Angry": 2
+            }
+          },
+          {
+            "id": "GremlinWizard",
+            "hp": 24,
+            "gone": false,
+            "powers": {
+              "Poison": 5
+            }
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [],
+        "ai": [
+          "7277173303895543261",
+          "10940454928883721558",
+          7
+        ],
+        "card": [
+          "13016042641257702315",
+          "7389271658864417903",
+          1
+        ],
+        "shuffle": [
+          "13016042641257702315",
+          "7389271658864417903",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 15,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 2,
+          "name": "Fat Gremlin",
+          "current_hp": 0,
+          "block": 0,
+          "id": "GremlinFat",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "last_move_id": 2,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 18,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 2,
+          "name": "Fat Gremlin",
+          "current_hp": 12,
+          "block": 0,
+          "id": "GremlinFat",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 5,
+          "last_move_id": 1,
+          "half_dead": false,
+          "move_adjusted_damage": 5,
+          "max_hp": 22,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Mad Gremlin",
+          "current_hp": 20,
+          "block": 0,
+          "id": "GremlinWarrior",
+          "powers": [
+            {
+              "amount": 3,
+              "name": "Poison",
+              "id": "Poison"
+            },
+            {
+              "amount": 2,
+              "name": "Angry",
+              "id": "Angry"
+            }
+          ]
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 30,
+          "last_move_id": 2,
+          "half_dead": false,
+          "move_adjusted_damage": 30,
+          "max_hp": 26,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Gremlin Wizard",
+          "current_hp": 24,
+          "block": 0,
+          "id": "GremlinWizard",
+          "powers": [
+            {
+              "amount": 5,
+              "name": "Poison",
+              "id": "Poison"
+            }
+          ]
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 51,
+        "block": 12,
+        "max_hp": 60,
+        "powers": [
+          {
+            "amount": 2,
+            "name": "Noxious Fumes",
+            "id": "Noxious Fumes"
+          },
+          {
+            "amount": 2,
+            "name": "Dexterity",
+            "id": "Dexterity"
+          },
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Frail",
+            "id": "Frail"
+          },
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Weakened",
+            "id": "Weakened"
+          }
+        ],
+        "energy": 0
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 51,
+      "maximum": 60,
+      "gold": 87,
+      "turn": 3,
+      "act": 1,
+      "floor": 8,
+      "held": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "The Specimen",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "end",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "NONE",
+          "screen_state": {},
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": -2,
+                "name": "Ascender's Bane",
+                "id": "AscendersBane",
+                "type": "CURSE",
+                "ethereal": true,
+                "uuid": "92811796-d02f-4c58-a611-a056f8039b4a",
+                "upgrades": 0,
+                "rarity": "SPECIAL",
+                "has_target": false
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": true,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 15,
+                "intent": "ATTACK_DEBUFF",
+                "move_id": 2,
+                "name": "Fat Gremlin",
+                "current_hp": 0,
+                "block": 0,
+                "id": "GremlinFat",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "last_move_id": 2,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 18,
+                "intent": "ATTACK_DEBUFF",
+                "move_id": 2,
+                "name": "Fat Gremlin",
+                "current_hp": 12,
+                "block": 0,
+                "id": "GremlinFat",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 5,
+                "last_move_id": 1,
+                "half_dead": false,
+                "move_adjusted_damage": 5,
+                "max_hp": 22,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Mad Gremlin",
+                "current_hp": 20,
+                "block": 0,
+                "id": "GremlinWarrior",
+                "powers": [
+                  {
+                    "amount": 3,
+                    "name": "Poison",
+                    "id": "Poison"
+                  },
+                  {
+                    "amount": 2,
+                    "name": "Angry",
+                    "id": "Angry"
+                  }
+                ]
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 30,
+                "last_move_id": 2,
+                "half_dead": false,
+                "move_adjusted_damage": 30,
+                "max_hp": 26,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Gremlin Wizard",
+                "current_hp": 24,
+                "block": 0,
+                "id": "GremlinWizard",
+                "powers": [
+                  {
+                    "amount": 5,
+                    "name": "Poison",
+                    "id": "Poison"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "last": {
+    "command": "stop",
+    "rights": [
+      "end",
+      "key",
+      "click",
+      "wait",
+      "state"
+    ],
+    "screen": "NONE",
+    "menu": {},
+    "witness": {
+      "hand": [
+        [
+          "92811796-d02f-4c58-a611-a056f8039b4a",
+          "AscendersBane",
+          0,
+          -2,
+          false
+        ]
+      ],
+      "draw": [
+        [
+          "4ed78a9c-cb4e-46da-8f8b-110d8ca03bce",
+          "Quick Slash",
+          0,
+          1,
+          false
+        ]
+      ],
+      "discard": [
+        [
+          "da9f0807-ce48-4e6b-b846-5fc755e22003",
+          "Neutralize",
+          0,
+          0,
+          false
+        ],
+        [
+          "a694869a-8ca8-4d9c-bcc3-fd8a7a61d1a0",
+          "Deflect",
+          0,
+          0,
+          false
+        ],
+        [
+          "b7ca94e0-4962-4c5e-b489-e60901015dc2",
+          "Defend_G",
+          0,
+          1,
+          false
+        ],
+        [
+          "e11a76e7-dcad-4c73-82f2-a714ee876605",
+          "Strike_G",
+          0,
+          1,
+          false
+        ],
+        [
+          "0ed69cdb-ae5d-474b-8d68-a48cd736794c",
+          "Defend_G",
+          0,
+          1,
+          false
+        ],
+        [
+          "536d8f55-65da-44d7-b492-64426fbc5722",
+          "Defend_G",
+          0,
+          1,
+          false
+        ],
+        [
+          "f0f4c7fe-9c7d-4b4e-abd4-5661bcfa9eae",
+          "Defend_G",
+          0,
+          1,
+          false
+        ],
+        [
+          "644d04a7-4228-4d0d-8311-606f81f5df66",
+          "Strike_G",
+          0,
+          1,
+          false
+        ],
+        [
+          "c12fc5cb-8c58-4882-abd7-388c9e847cdb",
+          "Strike_G",
+          0,
+          1,
+          false
+        ],
+        [
+          "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+          "Strike_G",
+          0,
+          1,
+          false
+        ],
+        [
+          "48b097ec-cb9b-4a37-9866-65bbeb765302",
+          "Survivor",
+          0,
+          1,
+          false
+        ],
+        [
+          "ff48c1fb-aa0b-4ba1-9297-22b195b9bf8b",
+          "Defend_G",
+          0,
+          1,
+          false
+        ],
+        [
+          "0503b215-3719-4d95-98e9-f7d79a1b4b68",
+          "Strike_G",
+          0,
+          1,
+          false
+        ]
+      ],
+      "exhaust": [
+        [
+          "0cfb2968-1c09-4140-8754-885769438953",
+          "Endless Agony",
+          0,
+          0,
+          false
+        ],
+        [
+          "a13dba39-3fd8-4d1d-9133-4c3e4f661210",
+          "Endless Agony",
+          0,
+          0,
+          false
+        ]
+      ],
+      "selected": [
+        [
+          "ffd3f6b7-13a8-4500-8363-d7695363e1dc",
+          "Strike_G",
+          0,
+          1,
+          false
+        ]
+      ],
+      "powers": {
+        "Noxious Fumes": 2,
+        "Dexterity": 2,
+        "Frail": 2,
+        "Weakened": 2
+      },
+      "ui": "NONE",
+      "turn": 3,
+      "enemies": [
+        {
+          "id": "GremlinFat",
+          "hp": 0,
+          "gone": true,
+          "powers": {}
+        },
+        {
+          "id": "GremlinFat",
+          "hp": 12,
+          "gone": false,
+          "powers": {
+            "Poison": 3
+          }
+        },
+        {
+          "id": "GremlinWarrior",
+          "hp": 20,
+          "gone": false,
+          "powers": {
+            "Poison": 3,
+            "Angry": 2
+          }
+        },
+        {
+          "id": "GremlinWizard",
+          "hp": 24,
+          "gone": false,
+          "powers": {
+            "Poison": 5
+          }
+        }
+      ],
+      "belt": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "queue": [],
+      "ai": [
+        "7277173303895543261",
+        "10940454928883721558",
+        7
+      ],
+      "card": [
+        "13016042641257702315",
+        "7389271658864417903",
+        1
+      ],
+      "shuffle": [
+        "13016042641257702315",
+        "7389271658864417903",
+        1
+      ]
+    },
+    "actors": [
+      {
+        "is_gone": true,
+        "move_hits": 1,
+        "move_base_damage": 5,
+        "half_dead": false,
+        "move_adjusted_damage": 5,
+        "max_hp": 15,
+        "intent": "ATTACK_DEBUFF",
+        "move_id": 2,
+        "name": "Fat Gremlin",
+        "current_hp": 0,
+        "block": 0,
+        "id": "GremlinFat",
+        "powers": []
+      },
+      {
+        "is_gone": false,
+        "move_hits": 1,
+        "move_base_damage": 5,
+        "last_move_id": 2,
+        "half_dead": false,
+        "move_adjusted_damage": 5,
+        "max_hp": 18,
+        "intent": "ATTACK_DEBUFF",
+        "move_id": 2,
+        "name": "Fat Gremlin",
+        "current_hp": 12,
+        "block": 0,
+        "id": "GremlinFat",
+        "powers": [
+          {
+            "amount": 3,
+            "name": "Poison",
+            "id": "Poison"
+          }
+        ]
+      },
+      {
+        "is_gone": false,
+        "move_hits": 1,
+        "move_base_damage": 5,
+        "last_move_id": 1,
+        "half_dead": false,
+        "move_adjusted_damage": 5,
+        "max_hp": 22,
+        "intent": "ATTACK",
+        "move_id": 1,
+        "name": "Mad Gremlin",
+        "current_hp": 20,
+        "block": 0,
+        "id": "GremlinWarrior",
+        "powers": [
+          {
+            "amount": 3,
+            "name": "Poison",
+            "id": "Poison"
+          },
+          {
+            "amount": 2,
+            "name": "Angry",
+            "id": "Angry"
+          }
+        ]
+      },
+      {
+        "is_gone": false,
+        "move_hits": 1,
+        "move_base_damage": 30,
+        "last_move_id": 2,
+        "half_dead": false,
+        "move_adjusted_damage": 30,
+        "max_hp": 26,
+        "intent": "ATTACK",
+        "move_id": 1,
+        "name": "Gremlin Wizard",
+        "current_hp": 24,
+        "block": 0,
+        "id": "GremlinWizard",
+        "powers": [
+          {
+            "amount": 5,
+            "name": "Poison",
+            "id": "Poison"
+          }
+        ]
+      }
+    ],
+    "player": {
+      "orbs": [],
+      "current_hp": 51,
+      "block": 12,
+      "max_hp": 60,
+      "powers": [
+        {
+          "amount": 2,
+          "name": "Noxious Fumes",
+          "id": "Noxious Fumes"
+        },
+        {
+          "amount": 2,
+          "name": "Dexterity",
+          "id": "Dexterity"
+        },
+        {
+          "amount": 2,
+          "just_applied": false,
+          "name": "Frail",
+          "id": "Frail"
+        },
+        {
+          "amount": 2,
+          "just_applied": false,
+          "name": "Weakened",
+          "id": "Weakened"
+        }
+      ],
+      "energy": 0
+    },
+    "inventory": [
+      [
+        "Potion Slot",
+        false,
+        false
+      ],
+      [
+        "Potion Slot",
+        false,
+        false
+      ]
+    ],
+    "hp": 51,
+    "maximum": 60,
+    "gold": 87,
+    "turn": 3,
+    "act": 1,
+    "floor": 8,
+    "held": [
+      [
+        "Ring of the Snake",
+        -1
+      ],
+      [
+        "The Specimen",
+        -1
+      ]
+    ],
+    "wire": {
+      "available_commands": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "game_state": {
+        "screen_type": "NONE",
+        "screen_state": {},
+        "potions": [
+          {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": false,
+            "name": "Potion Slot",
+            "id": "Potion Slot"
+          },
+          {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": false,
+            "name": "Potion Slot",
+            "id": "Potion Slot"
+          }
+        ],
+        "combat_state": {
+          "hand": [
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": -2,
+              "name": "Ascender's Bane",
+              "id": "AscendersBane",
+              "type": "CURSE",
+              "ethereal": true,
+              "uuid": "92811796-d02f-4c58-a611-a056f8039b4a",
+              "upgrades": 0,
+              "rarity": "SPECIAL",
+              "has_target": false
+            }
+          ],
+          "monsters": [
+            {
+              "is_gone": true,
+              "move_hits": 1,
+              "move_base_damage": 5,
+              "half_dead": false,
+              "move_adjusted_damage": 5,
+              "max_hp": 15,
+              "intent": "ATTACK_DEBUFF",
+              "move_id": 2,
+              "name": "Fat Gremlin",
+              "current_hp": 0,
+              "block": 0,
+              "id": "GremlinFat",
+              "powers": []
+            },
+            {
+              "is_gone": false,
+              "move_hits": 1,
+              "move_base_damage": 5,
+              "last_move_id": 2,
+              "half_dead": false,
+              "move_adjusted_damage": 5,
+              "max_hp": 18,
+              "intent": "ATTACK_DEBUFF",
+              "move_id": 2,
+              "name": "Fat Gremlin",
+              "current_hp": 12,
+              "block": 0,
+              "id": "GremlinFat",
+              "powers": [
+                {
+                  "amount": 3,
+                  "name": "Poison",
+                  "id": "Poison"
+                }
+              ]
+            },
+            {
+              "is_gone": false,
+              "move_hits": 1,
+              "move_base_damage": 5,
+              "last_move_id": 1,
+              "half_dead": false,
+              "move_adjusted_damage": 5,
+              "max_hp": 22,
+              "intent": "ATTACK",
+              "move_id": 1,
+              "name": "Mad Gremlin",
+              "current_hp": 20,
+              "block": 0,
+              "id": "GremlinWarrior",
+              "powers": [
+                {
+                  "amount": 3,
+                  "name": "Poison",
+                  "id": "Poison"
+                },
+                {
+                  "amount": 2,
+                  "name": "Angry",
+                  "id": "Angry"
+                }
+              ]
+            },
+            {
+              "is_gone": false,
+              "move_hits": 1,
+              "move_base_damage": 30,
+              "last_move_id": 2,
+              "half_dead": false,
+              "move_adjusted_damage": 30,
+              "max_hp": 26,
+              "intent": "ATTACK",
+              "move_id": 1,
+              "name": "Gremlin Wizard",
+              "current_hp": 24,
+              "block": 0,
+              "id": "GremlinWizard",
+              "powers": [
+                {
+                  "amount": 5,
+                  "name": "Poison",
+                  "id": "Poison"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "damage": [
+    {
+      "stage": "before_damage",
+      "slot": 0,
+      "amount": 2,
+      "hp": 2,
+      "block": 0,
+      "dying": false,
+      "dead": false,
+      "curl": 0
+    },
+    {
+      "stage": "after_damage",
+      "slot": 0,
+      "amount": 2,
+      "hp": 0,
+      "block": 0,
+      "dying": true,
+      "dead": false,
+      "curl": 0
+    },
+    {
+      "stage": "before_damage",
+      "slot": 1,
+      "amount": 2,
+      "hp": 18,
+      "block": 0,
+      "dying": false,
+      "dead": false,
+      "curl": 0
+    },
+    {
+      "stage": "after_damage",
+      "slot": 1,
+      "amount": 2,
+      "hp": 16,
+      "block": 0,
+      "dying": false,
+      "dead": false,
+      "curl": 0
+    },
+    {
+      "stage": "before_damage",
+      "slot": 2,
+      "amount": 2,
+      "hp": 22,
+      "block": 0,
+      "dying": false,
+      "dead": false,
+      "curl": 0
+    },
+    {
+      "stage": "after_damage",
+      "slot": 2,
+      "amount": 2,
+      "hp": 20,
+      "block": 0,
+      "dying": false,
+      "dead": false,
+      "curl": 0
+    },
+    {
+      "stage": "before_damage",
+      "slot": 3,
+      "amount": 2,
+      "hp": 26,
+      "block": 0,
+      "dying": false,
+      "dead": false,
+      "curl": 0
+    },
+    {
+      "stage": "after_damage",
+      "slot": 3,
+      "amount": 2,
+      "hp": 24,
+      "block": 0,
+      "dying": false,
+      "dead": false,
+      "curl": 0
+    },
+    {
+      "stage": "before_damage",
+      "slot": 1,
+      "amount": 4,
+      "hp": 16,
+      "block": 0,
+      "dying": false,
+      "dead": false,
+      "curl": 0
+    },
+    {
+      "stage": "after_damage",
+      "slot": 1,
+      "amount": 4,
+      "hp": 12,
+      "block": 0,
+      "dying": false,
+      "dead": false,
+      "curl": 0
+    }
+  ],
+  "seed": 305557209480837365,
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "fixture_sources": {
+    "CurlRoom.java": "44e91b71a6f44306e8e6793621a74fbb93ada6a0aac059cbfdd94ea1faac5304",
+    "FixtureHand.java": "f43aa25ba964f48aa26b0549c1dbe9da8d4264bcc98cce9ae1f845c7ffbf81a1",
+    "PriorCasualty.java": "cbbc307c54e1accab198adbed1593e5eeddea433aa83526f3f8109b0f91ec4e7",
+    "Moves.java": "937e2f47210c690dfd4deefea6fbe245594424c1eee1188c2a77de3cea442c88",
+    "Barrier.java": "b9505fd3282aacbf1344ba1e2c2ce089cbd2d8b1037fa859a773a1843c432835"
+  },
+  "case": "327be54b2a84ef23095c9b8b1e753539c1908738a804a011efeb0196a9da0786",
+  "setup": {
+    "index": 6058,
+    "seed": 305557209480837365,
+    "floor": 8,
+    "act": 1,
+    "actors": [
+      {
+        "id": "FAT_GREMLIN",
+        "hp": 2,
+        "max": 15,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {
+          "POISON": 2
+        },
+        "move": "FAT_GREMLIN_SMASH",
+        "move_field": "BLUNT",
+        "misc": 0,
+        "intent": "ATTACK_DEBUFF",
+        "displayed_damage": 5,
+        "hits": 1,
+        "actor_counter": "",
+        "recent_moves": [
+          "BLUNT"
+        ]
+      },
+      {
+        "id": "FAT_GREMLIN",
+        "hp": 18,
+        "max": 18,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {
+          "POISON": 2
+        },
+        "move": "FAT_GREMLIN_SMASH",
+        "move_field": "BLUNT",
+        "misc": 0,
+        "intent": "ATTACK_DEBUFF",
+        "displayed_damage": 5,
+        "hits": 1,
+        "actor_counter": "",
+        "recent_moves": [
+          "BLUNT"
+        ]
+      },
+      {
+        "id": "MAD_GREMLIN",
+        "hp": 22,
+        "max": 22,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {
+          "POISON": 2,
+          "ANGRY": 2
+        },
+        "move": "MAD_GREMLIN_SCRATCH",
+        "move_field": "SCRATCH",
+        "misc": 0,
+        "intent": "ATTACK",
+        "displayed_damage": 5,
+        "hits": 1,
+        "actor_counter": "",
+        "recent_moves": [
+          "SCRATCH"
+        ]
+      },
+      {
+        "id": "GREMLIN_WIZARD",
+        "hp": 26,
+        "max": 26,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {
+          "POISON": 2
+        },
+        "move": "GREMLIN_WIZARD_CHARGING",
+        "move_field": "CHARGE",
+        "misc": 2,
+        "intent": "UNKNOWN",
+        "displayed_damage": 0,
+        "hits": 0,
+        "actor_counter": "currentCharge",
+        "recent_moves": [
+          "CHARGE"
+        ]
+      }
+    ],
+    "stats": [
+      51.0,
+      60.0,
+      87.0
+    ],
+    "piles": [
+      [
+        [
+          "Strike_G",
+          2,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          "Neutralize",
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "Deflect",
+          16,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          7,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          3,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          8,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          10,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          6,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          "Quick Slash",
+          13,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          5,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          9,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Survivor",
+          11,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          4,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "AscendersBane",
+          0,
+          0,
+          -3,
+          -3,
+          0,
+          0
+        ]
+      ]
+    ],
+    "exhaust": [
+      [
+        "Endless Agony",
+        18,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Endless Agony",
+        15,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "held": [
+      [
+        "Ring of the Snake",
+        -1
+      ],
+      [
+        "The Specimen",
+        -1
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "energy": 0,
+    "block": 10,
+    "turn": 2,
+    "powers": {
+      "FRAIL": 2,
+      "WEAK": 2,
+      "NOXIOUS_FUMES": 2,
+      "DEXTERITY": 2
+    },
+    "commands": [
+      "end",
+      "play 3",
+      "choose 1",
+      "confirm",
+      "play 2",
+      "play 2 1",
+      "stop"
+    ],
+    "screens": [
+      "NONE",
+      "NONE",
+      "HAND_SELECT",
+      "HAND_SELECT",
+      "NONE",
+      "NONE",
+      "NONE"
+    ],
+    "ai": [
+      13888879592605311211,
+      7277173303895543261,
+      6
+    ],
+    "shuffle": [
+      13016042641257702315,
+      7389271658864417903,
+      1
+    ],
+    "card": [
+      10022073442962664558,
+      13016042641257702315,
+      0
+    ],
+    "display": "35RV3PB8LFWV",
+    "energy_master": 3
+  }
+}

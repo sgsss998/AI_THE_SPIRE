@@ -1,0 +1,80 @@
+{
+  "index": 5900,
+  "task": "SETUP",
+  "before_gaps": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "first_menu_after": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "original_route": "f58f9abf2d037487b8cebf48dba98026a0599203d528d3da6c1043b362c664c5",
+  "old_decisions": 358,
+  "matching_prefix": 358,
+  "decisions": 358,
+  "stop": "loss",
+  "cause": [],
+  "floor": 16,
+  "first_partial": {
+    "step": 293,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/BOSS/BATTLE/DELEGATED",
+      "engine_steps": 268,
+      "hp": 39,
+      "max_hp": 66,
+      "gold": 28,
+      "floor": 16,
+      "act": 1,
+      "event": null,
+      "legal": [
+        1,
+        4,
+        70,
+        105,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "ed75cb41c84e2d4ddd4726f1658504464be283d5eb9846eb3d652ba2233afea9"
+    },
+    "after": {
+      "page": "SETUP_HAND",
+      "scene": "act1/BOSS/BATTLE/SETUP_HAND",
+      "engine_steps": 269,
+      "hp": 39,
+      "max_hp": 66,
+      "gold": 28,
+      "floor": 16,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111,
+        112,
+        113
+      ],
+      "gaps": [
+        "hand_belt_effect_or_target_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "0b646f05467a37ab61314ed40ff2561dd53ed26ce9b9ef950a0260acff38363a"
+    }
+  },
+  "first_semantic": null,
+  "counts": {},
+  "incomplete": 2,
+  "determinism": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "loss",
+    "repeat_trace_sha256": "a202720f502cd3239adc35f2b6719f75b93fa1fed899437fa1473f256ec011f7"
+  },
+  "process_receipt": "2b182575356fc46fd7938d54c3a9af2f20039d97df6d3b32ec3602c3ba5671b7",
+  "signature": "cbc88a4689451af24e9ba90d6097d3867fd10287a7b1d847ab05cb2b2ea3042d",
+  "output_route": "5ea5a525f60477df05e1f7919f3c04751193001101919319efc1bd8830ecdff0"
+}
