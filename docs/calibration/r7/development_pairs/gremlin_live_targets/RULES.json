@@ -1,0 +1,385 @@
+{
+  "original_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "original_classes": 34,
+  "consumer_count": 23,
+  "undetermined_or_unfiltered": [
+    {
+      "owner": "events.city.MaskedBandits",
+      "method": "stealGold()V",
+      "call": [
+        "35: ALOAD_1",
+        "36: GETFIELD com.megacrit.cardcrawl.core.AbstractCreature.gold:I",
+        "39: IF_ICMPGE ->102",
+        "42: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "45: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.monsters:Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "48: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster()Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    }
+  ],
+  "encounter_methods": {
+    "monsters.exordium.GremlinThief": [
+      "takeTurn()V",
+      "die()V",
+      "getMove(I)V"
+    ],
+    "monsters.exordium.GremlinFat": [
+      "takeTurn()V",
+      "die()V",
+      "getMove(I)V"
+    ],
+    "monsters.exordium.GremlinWarrior": [
+      "takeTurn()V",
+      "die()V",
+      "getMove(I)V"
+    ],
+    "monsters.exordium.GremlinWizard": [
+      "takeTurn()V",
+      "die()V",
+      "getMove(I)V"
+    ],
+    "monsters.exordium.GremlinTsundere": [
+      "takeTurn()V",
+      "die()V",
+      "getMove(I)V"
+    ],
+    "monsters.city.GremlinLeader": [
+      "takeTurn()V",
+      "getMove(I)V",
+      "damage(Lcom/megacrit/cardcrawl/cards/DamageInfo;)V",
+      "die()V"
+    ],
+    "monsters.beyond.Darkling": [
+      "takeTurn()V",
+      "getMove(I)V",
+      "damage(Lcom/megacrit/cardcrawl/cards/DamageInfo;)V",
+      "die()V"
+    ]
+  },
+  "gremlin_death_bytecode": {
+    "monsters.exordium.GremlinThief": [
+      "0: ALOAD_0",
+      "1: INVOKESPECIAL com.megacrit.cardcrawl.monsters.AbstractMonster.die()V",
+      "4: ALOAD_0",
+      "5: INVOKESPECIAL com.megacrit.cardcrawl.monsters.exordium.GremlinThief.playDeathSfx()V",
+      "8: RETURN"
+    ],
+    "monsters.exordium.GremlinFat": [
+      "0: ALOAD_0",
+      "1: INVOKESPECIAL com.megacrit.cardcrawl.monsters.AbstractMonster.die()V",
+      "4: ALOAD_0",
+      "5: INVOKESPECIAL com.megacrit.cardcrawl.monsters.exordium.GremlinFat.playDeathSfx()V",
+      "8: RETURN"
+    ],
+    "monsters.exordium.GremlinWarrior": [
+      "0: ALOAD_0",
+      "1: INVOKESPECIAL com.megacrit.cardcrawl.monsters.AbstractMonster.die()V",
+      "4: ALOAD_0",
+      "5: INVOKESPECIAL com.megacrit.cardcrawl.monsters.exordium.GremlinWarrior.playDeathSfx()V",
+      "8: RETURN"
+    ],
+    "monsters.exordium.GremlinWizard": [
+      "0: ALOAD_0",
+      "1: INVOKESPECIAL com.megacrit.cardcrawl.monsters.AbstractMonster.die()V",
+      "4: ALOAD_0",
+      "5: INVOKESPECIAL com.megacrit.cardcrawl.monsters.exordium.GremlinWizard.playDeathSfx()V",
+      "8: RETURN"
+    ],
+    "monsters.exordium.GremlinTsundere": [
+      "0: ALOAD_0",
+      "1: INVOKESPECIAL com.megacrit.cardcrawl.monsters.AbstractMonster.die()V",
+      "4: RETURN"
+    ]
+  },
+  "selectors": [
+    {
+      "owner": "actions.GameActionManager",
+      "method": "getNextAction()V",
+      "call": [
+        "268: CHECKCAST com.megacrit.cardcrawl.cards.CardQueueItem",
+        "271: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "274: ACONST_NULL",
+        "275: ICONST_1",
+        "276: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "279: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "actions.common.ApplyPowerToRandomEnemyAction",
+      "method": "update()V",
+      "call": [
+        "0: ALOAD_0",
+        "1: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "4: ACONST_NULL",
+        "5: ICONST_1",
+        "6: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "9: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "actions.common.AttackDamageRandomEnemyAction",
+      "method": "update()V",
+      "call": [
+        "0: ALOAD_0",
+        "1: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "4: ACONST_NULL",
+        "5: ICONST_1",
+        "6: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "9: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "actions.common.DamageRandomEnemyAction",
+      "method": "update()V",
+      "call": [
+        "0: ALOAD_0",
+        "1: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "4: ACONST_NULL",
+        "5: ICONST_1",
+        "6: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "9: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "actions.defect.ThunderStrikeAction",
+      "method": "update()V",
+      "call": [
+        "184: DUP",
+        "185: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "188: ACONST_NULL",
+        "189: ICONST_1",
+        "190: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "193: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "actions.unique.BouncingFlaskAction",
+      "method": "update()V",
+      "call": [
+        "61: PUTFIELD com.megacrit.cardcrawl.actions.unique.BouncingFlaskAction.numTimes:I",
+        "64: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "67: ACONST_NULL",
+        "68: ICONST_1",
+        "69: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "72: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "actions.unique.RipAndTearAction",
+      "method": "update()V",
+      "call": [
+        "185: DUP",
+        "186: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "189: ACONST_NULL",
+        "190: ICONST_1",
+        "191: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "194: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "actions.unique.SwordBoomerangAction",
+      "method": "<init>(Lcom/megacrit/cardcrawl/cards/DamageInfo;I)V",
+      "call": [
+        "47: DUP",
+        "48: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "51: ACONST_NULL",
+        "52: ICONST_1",
+        "53: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "56: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "actions.unique.SwordBoomerangAction",
+      "method": "update()V",
+      "call": [
+        "145: DUP",
+        "146: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "149: ACONST_NULL",
+        "150: ICONST_1",
+        "151: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "154: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "actions.unique.SwordBoomerangAction",
+      "method": "update()V",
+      "call": [
+        "191: DUP",
+        "192: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "195: ACONST_NULL",
+        "196: ICONST_1",
+        "197: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "200: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "cards.deprecated.DEPRECATEDLetFateDecide",
+      "method": "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V",
+      "call": [
+        "15: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "18: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.monsters:Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "21: ACONST_NULL",
+        "22: ICONST_1",
+        "23: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "26: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "cards.deprecated.DEPRECATEDPathToVictory",
+      "method": "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V",
+      "call": [
+        "5: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "8: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.monsters:Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "11: ACONST_NULL",
+        "12: ICONST_1",
+        "13: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "16: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "cards.deprecated.DEPRECATEDSoothingAura",
+      "method": "atTurnStartPreDraw()V",
+      "call": [
+        "0: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "3: ACONST_NULL",
+        "4: ICONST_1",
+        "5: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "8: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "cards.deprecated.DEPRECATEDTemperTantrum",
+      "method": "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V",
+      "call": [
+        "4: DUP",
+        "5: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "8: ACONST_NULL",
+        "9: ICONST_1",
+        "10: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "13: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "cards.green.BouncingFlask",
+      "method": "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V",
+      "call": [
+        "0: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "3: ACONST_NULL",
+        "4: ICONST_1",
+        "5: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "8: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "cards.red.Havoc",
+      "method": "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V",
+      "call": [
+        "5: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "8: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.monsters:Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "11: ACONST_NULL",
+        "12: ICONST_1",
+        "13: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "16: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "dungeons.AbstractDungeon",
+      "method": "getRandomMonster()Lcom/megacrit/cardcrawl/monsters/AbstractMonster;",
+      "call": [
+        "3: GETFIELD com.megacrit.cardcrawl.map.MapRoomNode.room:Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "6: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.monsters:Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "9: ACONST_NULL",
+        "10: ICONST_1",
+        "11: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "14: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "dungeons.AbstractDungeon",
+      "method": "getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;",
+      "call": [
+        "3: GETFIELD com.megacrit.cardcrawl.map.MapRoomNode.room:Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "6: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.monsters:Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "9: ALOAD_0",
+        "10: ICONST_1",
+        "11: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "14: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "events.city.MaskedBandits",
+      "method": "stealGold()V",
+      "call": [
+        "35: ALOAD_1",
+        "36: GETFIELD com.megacrit.cardcrawl.core.AbstractCreature.gold:I",
+        "39: IF_ICMPGE ->102",
+        "42: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "45: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.monsters:Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "48: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster()Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "monsters.MonsterGroup",
+      "method": "getRandomMonster()Lcom/megacrit/cardcrawl/monsters/AbstractMonster;",
+      "call": [
+        "0: ALOAD_0",
+        "1: ACONST_NULL",
+        "2: ICONST_0",
+        "3: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;Z)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "monsters.MonsterGroup",
+      "method": "getRandomMonster(Z)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;",
+      "call": [
+        "0: ALOAD_0",
+        "1: ACONST_NULL",
+        "2: ILOAD_1",
+        "3: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;Z)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "potions.DistilledChaosPotion",
+      "method": "use(Lcom/megacrit/cardcrawl/core/AbstractCreature;)V",
+      "call": [
+        "15: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "18: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.monsters:Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "21: ACONST_NULL",
+        "22: ICONST_1",
+        "23: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "26: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    },
+    {
+      "owner": "powers.MayhemPower$1",
+      "method": "update()V",
+      "call": [
+        "5: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "8: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.monsters:Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "11: ACONST_NULL",
+        "12: ICONST_1",
+        "13: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "16: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;"
+      ]
+    }
+  ],
+  "queue_relevant_sources": {
+    "actions.unique.SummonGremlinAction.getSmartPosition": {
+      "getSmartPosition()I": "c16900e3f3f66a88d11de36c806744c6a79663ffb980323d58a7898a101871ec"
+    },
+    "actions.unique.SummonGremlinAction.update": {
+      "update()V": "f23b36ec76a4816b9200f87a097785aee4189fd057c74bd95d8c31536910db65"
+    },
+    "monsters.city.GremlinLeader.takeTurn": {
+      "takeTurn()V": "d8abb795463bd2349724b7f11a39eea5f9cc5eceb8341b44b5196979fb46705f"
+    },
+    "actions.common.DamageAllEnemiesAction.update": {
+      "update()V": "489721dc51259263b260dd51ac4673f20383367e42ffcf652a6f853f7263e1ef"
+    },
+    "monsters.MonsterGroup.getRandomMonster": {
+      "getRandomMonster()Lcom/megacrit/cardcrawl/monsters/AbstractMonster;": "85895cca2ee5398f67ccf9215c1493dff520680a01c5fe4ec825bcb631c4d5ae",
+      "getRandomMonster(Z)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;": "e619583b4e7e29892e5473804c4a6e0e83b48a9c748aa8df4fcc0a7e45a49347",
+      "getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;": "a7f1ff74cc30e9197c2323085a22b6853e007db42fe76f7dfe8891eb79e4872e",
+      "getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;Z)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;": "79c147ae56832a595c498f8345595dfd55063af51b9fa05a5d3062b57f43eca9"
+    }
+  }
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "source_page": "DELEGATED",
+    "complete": true,
+    "gaps": [],
+    "src_legal": [
+      110,
+      111,
+      112,
+      113,
+      114
+    ],
+    "out_page": "DELEGATED",
+    "out_gaps": [
+      "death_boundary_unknown"
+    ],
+    "out_legal": [],
+    "raw_inputs": [
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "bindings": [
+      [
+        110,
+        81,
+        "select_hand_card",
+        0
+      ],
+      [
+        111,
+        82,
+        "select_hand_card",
+        1
+      ],
+      [
+        112,
+        83,
+        "select_hand_card",
+        2
+      ],
+      [
+        113,
+        84,
+        "select_hand_card",
+        3
+      ],
+      [
+        114,
+        85,
+        "select_hand_card",
+        4
+      ]
+    ],
+    "selection": {
+      "combat_select_active": true,
+      "multi_task": true,
+      "input_state": 2,
+      "task_enum": 21,
+      "task_name": "DISCARD",
+      "pick_count": 1,
+      "can_pick_zero": false,
+      "can_pick_any_number": false,
+      "candidate_hand_display_order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "selected_original_slots_in_order": [],
+      "out_of_combat_select_active": false
+    },
+    "hando": "HandOrder(active=True, remaining=(0, 1, 2, 3, 4), selected=())",
+    "choices": [
+      {
+        "kind": "CARD",
+        "sim": 81,
+        "row": 0,
+        "name": {
+          "enum_id": 325,
+          "observation_id": 326,
+          "native_id": "Survivor"
+        },
+        "parameters": [
+          326.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 82,
+        "row": 1,
+        "name": {
+          "enum_id": 319,
+          "observation_id": 320,
+          "native_id": "Strike_G"
+        },
+        "parameters": [
+          320.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 83,
+        "row": 2,
+        "name": {
+          "enum_id": 102,
+          "observation_id": 103,
+          "native_id": "Defend_G"
+        },
+        "parameters": [
+          103.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 84,
+        "row": 3,
+        "name": {
+          "enum_id": 102,
+          "observation_id": 103,
+          "native_id": "Defend_G"
+        },
+        "parameters": [
+          103.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 85,
+        "row": 4,
+        "name": {
+          "enum_id": 369,
+          "observation_id": 370,
+          "native_id": "Writhe"
+        },
+        "parameters": [
+          370.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "menus": {
+      "_r7_hand_belt_installed": "True",
+      "_hand_potion_tags": "False"
+    },
+    "v": [
+      21.0,
+      1.0,
+      0.0
+    ],
+    "outer": {
+      "page": "DELEGATED",
+      "legal": [],
+      "gaps": [
+        "death_boundary_unknown"
+      ]
+    }
+  }
+]

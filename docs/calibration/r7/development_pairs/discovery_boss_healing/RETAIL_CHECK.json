@@ -1,0 +1,290 @@
+{
+  "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "cases": [
+    {
+      "index": 1008,
+      "action": 110,
+      "command": "choose 0",
+      "menu_hp": 12,
+      "after_hp": 12,
+      "added": "Prepared",
+      "original_positions": [
+        "BronzeAutomaton"
+      ],
+      "monster_hp": [
+        259
+      ],
+      "all_four_hand_instances_retained": true,
+      "file": "ORIGINAL_1008_0.json",
+      "sha": "51061e83dbaf95318210e384b2889c3024b49908d3ab2973614c460a35cdc1e9"
+    },
+    {
+      "index": 1008,
+      "action": 111,
+      "command": "choose 1",
+      "menu_hp": 12,
+      "after_hp": 12,
+      "added": "Blade Dance",
+      "original_positions": [
+        "BronzeAutomaton"
+      ],
+      "monster_hp": [
+        259
+      ],
+      "all_four_hand_instances_retained": true,
+      "file": "ORIGINAL_1008_1.json",
+      "sha": "22e6edc59cc3a81d5dc44735ab8536c1b9a76324591f8d1ad5f60239a607f251"
+    },
+    {
+      "index": 1008,
+      "action": 112,
+      "command": "choose 2",
+      "menu_hp": 12,
+      "after_hp": 12,
+      "added": "Bouncing Flask",
+      "original_positions": [
+        "BronzeAutomaton"
+      ],
+      "monster_hp": [
+        259
+      ],
+      "all_four_hand_instances_retained": true,
+      "file": "ORIGINAL_1008_2.json",
+      "sha": "f90c61836c6675ea3155bf98fbc7ec14a8ae9123838b456a6148e0c9b75f7ceb"
+    },
+    {
+      "index": 1008,
+      "action": 177,
+      "command": "skip",
+      "menu_hp": 12,
+      "after_hp": 12,
+      "added": null,
+      "original_positions": [
+        "BronzeAutomaton"
+      ],
+      "monster_hp": [
+        259
+      ],
+      "all_four_hand_instances_retained": true,
+      "file": "ORIGINAL_1008_3.json",
+      "sha": "e6d94ca6449148e49b4e3c4167337fe86e781cf551906c30fa66e2a76947ae46"
+    },
+    {
+      "index": 4939,
+      "action": 110,
+      "command": "choose 0",
+      "menu_hp": 56,
+      "after_hp": 61,
+      "added": "Night Terror",
+      "original_positions": [
+        "AcidSlime_S",
+        "SpikeSlime_M"
+      ],
+      "monster_hp": [
+        0,
+        30
+      ],
+      "all_four_hand_instances_retained": true,
+      "file": "ORIGINAL_4939_0.json",
+      "sha": "681c4d6e2a7f3a82129c28ab78e15cb9f988065f8046583105d72ad80859f422"
+    },
+    {
+      "index": 4939,
+      "action": 111,
+      "command": "choose 1",
+      "menu_hp": 56,
+      "after_hp": 61,
+      "added": "Blade Dance",
+      "original_positions": [
+        "AcidSlime_S",
+        "SpikeSlime_M"
+      ],
+      "monster_hp": [
+        0,
+        30
+      ],
+      "all_four_hand_instances_retained": true,
+      "file": "ORIGINAL_4939_1.json",
+      "sha": "dcdfe75e24d35b1e9fbdf22bfb4283493a7058ea38248ab2396d95cc60c4c4b5"
+    },
+    {
+      "index": 4939,
+      "action": 112,
+      "command": "choose 2",
+      "menu_hp": 56,
+      "after_hp": 61,
+      "added": "Catalyst",
+      "original_positions": [
+        "AcidSlime_S",
+        "SpikeSlime_M"
+      ],
+      "monster_hp": [
+        0,
+        30
+      ],
+      "all_four_hand_instances_retained": true,
+      "file": "ORIGINAL_4939_2.json",
+      "sha": "7801a5001f9190115a0ab25584c9493f25297aea53dee6428c63f6ceb0316f7e"
+    },
+    {
+      "index": 4939,
+      "action": 177,
+      "command": "skip",
+      "menu_hp": 56,
+      "after_hp": 61,
+      "added": null,
+      "original_positions": [
+        "AcidSlime_S",
+        "SpikeSlime_M"
+      ],
+      "monster_hp": [
+        0,
+        30
+      ],
+      "all_four_hand_instances_retained": true,
+      "file": "ORIGINAL_4939_3.json",
+      "sha": "511857011a60d72c0141653a9609d973cbea2591c3dfad4de8509dedde4bc431"
+    }
+  ],
+  "healing_hook": [
+    "0: ALOAD_0",
+    "1: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.ToyOrnithopter.flash()V",
+    "4: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+    "7: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+    "10: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+    "13: IF_ACMPNE ->52",
+    "16: ALOAD_0",
+    "17: NEW com.megacrit.cardcrawl.actions.common.RelicAboveCreatureAction",
+    "20: DUP",
+    "21: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+    "24: ALOAD_0",
+    "25: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.RelicAboveCreatureAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/relics/AbstractRelic;)V",
+    "28: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.ToyOrnithopter.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+    "31: ALOAD_0",
+    "32: NEW com.megacrit.cardcrawl.actions.common.HealAction",
+    "35: DUP",
+    "36: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+    "39: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+    "42: ICONST_5",
+    "43: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.HealAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+    "46: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.ToyOrnithopter.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+    "49: GOTO ->59",
+    "52: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+    "55: ICONST_5",
+    "56: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.heal(I)V",
+    "59: RETURN"
+  ],
+  "discovery_action": [
+    "0: ALOAD_0",
+    "1: NEW com.megacrit.cardcrawl.actions.unique.DiscoveryAction",
+    "4: DUP",
+    "5: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.SKILL:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+    "8: ALOAD_0",
+    "9: GETFIELD com.megacrit.cardcrawl.potions.SkillPotion.potency:I",
+    "12: INVOKESPECIAL com.megacrit.cardcrawl.actions.unique.DiscoveryAction.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;I)V",
+    "15: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SkillPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+    "18: RETURN"
+  ],
+  "corpse_timing": {
+    "first_ready": {
+      "commands": [
+        "play 7 0",
+        "play 5 0",
+        "play 3 0",
+        "potion use 0",
+        "skip",
+        null
+      ],
+      "corpse_at_offer": [
+        [
+          "Weakened",
+          1
+        ]
+      ],
+      "hp": [
+        56,
+        56,
+        61
+      ],
+      "cards": [
+        "Night Terror",
+        "Blade Dance",
+        "Catalyst"
+      ]
+    },
+    "after_animation": {
+      "commands": [
+        "play 7 0",
+        "play 5 0",
+        "play 3 0",
+        "wait 180",
+        "potion use 0",
+        "skip",
+        null
+      ],
+      "corpse_at_offer": [],
+      "hp": [
+        56,
+        56,
+        61
+      ],
+      "cards": [
+        "Night Terror",
+        "Blade Dance",
+        "Catalyst"
+      ]
+    }
+  },
+  "animation_cleanup": [
+    "0: ALOAD_0",
+    "1: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDying:Z",
+    "4: IFEQ ->54",
+    "7: ALOAD_0",
+    "8: DUP",
+    "9: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.deathTimer:F",
+    "12: GETSTATIC com.badlogic.gdx.Gdx.graphics:Lcom/badlogic/gdx/Graphics;",
+    "15: INVOKEINTERFACE com.badlogic.gdx.Graphics.getDeltaTime()F",
+    "20: FSUB",
+    "21: PUTFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.deathTimer:F",
+    "24: ALOAD_0",
+    "25: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.deathTimer:F",
+    "28: LDC_W 1.8",
+    "31: FCMPG",
+    "32: IFGE ->54",
+    "35: ALOAD_0",
+    "36: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.tintFadeOutCalled:Z",
+    "39: IFNE ->54",
+    "42: ALOAD_0",
+    "43: ICONST_1",
+    "44: PUTFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.tintFadeOutCalled:Z",
+    "47: ALOAD_0",
+    "48: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.tint:Lcom/megacrit/cardcrawl/vfx/TintEffect;",
+    "51: INVOKEVIRTUAL com.megacrit.cardcrawl.vfx.TintEffect.fadeOut()V",
+    "54: ALOAD_0",
+    "55: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.deathTimer:F",
+    "58: FCONST_0",
+    "59: FCMPG",
+    "60: IFGE ->112",
+    "63: ALOAD_0",
+    "64: ICONST_1",
+    "65: PUTFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDead:Z",
+    "68: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getMonsters()Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+    "71: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.areMonstersDead()Z",
+    "74: IFEQ ->101",
+    "77: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+    "80: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.isBattleOver:Z",
+    "83: IFNE ->101",
+    "86: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+    "89: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.cannotLose:Z",
+    "92: IFNE ->101",
+    "95: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+    "98: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.endBattle()V",
+    "101: ALOAD_0",
+    "102: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.AbstractMonster.dispose()V",
+    "105: ALOAD_0",
+    "106: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.powers:Ljava/util/ArrayList;",
+    "109: INVOKEVIRTUAL java.util.ArrayList.clear()V",
+    "112: RETURN"
+  ],
+  "first_ready_literal_disagreement": "Dead small slime retains Weak 1 until the original death animation finishes; stable comparison uses 0."
+}

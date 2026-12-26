@@ -1,0 +1,18 @@
+{
+  "version": "r7-cauldron-reversible-map-s6-v1",
+  "location": "append after every existing parent observation coordinate, including its process and timing fields",
+  "width": 6,
+  "fields": [
+    {"offset": 0, "name": "map_previous_reward", "values": {"0": "no remembered Cauldron", "1": "original map can return to Cauldron rewards"}},
+    {"offset": 1, "name": "first_unclaimed_potion", "encoding": "existing one-based Potion wire; zero for an empty position"},
+    {"offset": 2, "name": "second_unclaimed_potion", "encoding": "same"},
+    {"offset": 3, "name": "third_unclaimed_potion", "encoding": "same"},
+    {"offset": 4, "name": "fourth_unclaimed_potion", "encoding": "same"},
+    {"offset": 5, "name": "fifth_unclaimed_potion", "encoding": "same"}
+  ],
+  "order": "physical order on the previous reward sheet",
+  "reward_action": 171,
+  "map_return_action": 176,
+  "action_width_change": 0,
+  "unobserved": "Does not extend the Orrery or unrelated map return screens."
+}

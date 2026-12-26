@@ -1,0 +1,19 @@
+--- GameContext.cpp
++++ GameContext.cpp
+@@ -2650,8 +2650,14 @@
+ 
+                 case 2: {
+                     auto r = returnRandomScreenlessRelic(returnRandomRelicTier(relicRng, act));
+-                    obtainRelic(r);
+-                    deck.obtain(*this, CardId::REGRET);
++                    if (r == RelicId::OMAMORI && !hasRelic(RelicId::OMAMORI)) {
++                        // The original curse checks whether the player has a charm before the box grants its relic.
++                        deck.obtain(*this, CardId::REGRET);
++                        obtainRelic(r);
++                    } else {
++                        obtainRelic(r);
++                        deck.obtain(*this, CardId::REGRET);
++                    }
+                     regainControl();
+                     break;
+                 }

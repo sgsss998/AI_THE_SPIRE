@@ -1,0 +1,67 @@
+{
+  "original": "3c35f9424d8d63ea71eeef5b04cc93920a61d29abdee9608a1b44b164dcb32ad",
+  "original_stacks": [
+    "com.megacrit.cardcrawl.cards.AbstractCard.resetAttributes",
+    "com.megacrit.cardcrawl.vfx.cardManip.ExhaustCardEffect.update",
+    "com.megacrit.cardcrawl.dungeons.AbstractDungeon.update",
+    "com.megacrit.cardcrawl.core.CardCrawlGame.update",
+    "com.megacrit.cardcrawl.core.CardCrawlGame.render"
+  ],
+  "public": [
+    {
+      "wait": false,
+      "instance": 15,
+      "original_uuid": "a667e513-b806-496e-b436-274b746ee0c0",
+      "after_end_cost": [
+        [
+          15,
+          3
+        ]
+      ],
+      "after_end": [
+        0,
+        1,
+        2,
+        5,
+        7,
+        13,
+        16,
+        170
+      ]
+    },
+    {
+      "wait": true,
+      "instance": 15,
+      "original_uuid": "a667e513-b806-496e-b436-274b746ee0c0",
+      "after_end_cost": [
+        [
+          15,
+          3
+        ]
+      ],
+      "after_end": [
+        0,
+        1,
+        2,
+        5,
+        7,
+        13,
+        16,
+        170
+      ]
+    }
+  ],
+  "receipt": {
+    "index": 0,
+    "action": 223,
+    "source": "7c9060f64aac7ffb1eebb8f4c5c572832394bf8f2837ed16fda3103a52f38e73",
+    "after": "cdd4d283194197876f00b3f7389781bf10926b7b987bb596f03f49bea8aa1716",
+    "operation": "wait_exhaust_cost_reset",
+    "instance": 15,
+    "card": 231,
+    "before_cost": 0,
+    "after_cost": 3
+  },
+  "equal_next_turn": true,
+  "signature": "1c066428c71da22173727a7b3c747ddc95e3688eae6c01c1b95569ac30426ef8"
+}

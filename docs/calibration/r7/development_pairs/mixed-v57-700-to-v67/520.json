@@ -1,0 +1,72 @@
+{
+  "index": 520,
+  "before": {
+    "seed": 1964709210374542430,
+    "strategy": "fixed",
+    "reason": "unsupported",
+    "floor": 2,
+    "page": "R7_COMBAT_SINGLE_HAND",
+    "actions": 68,
+    "first_partial": {
+      "step": 68,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 59,
+        "hp": 46,
+        "max_hp": 66,
+        "gold": 116,
+        "floor": 2,
+        "act": 1,
+        "event": null,
+        "legal": [
+          1,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "6a6ac7b593757830e32260ce2e16e4c8f8d67e627a908986dbb93fa45fddb7a3"
+      },
+      "after": {
+        "page": "R7_COMBAT_SINGLE_HAND",
+        "scene": "act1/MONSTER/BATTLE/R7_COMBAT_SINGLE_HAND",
+        "engine_steps": 60,
+        "hp": 46,
+        "max_hp": 66,
+        "gold": 116,
+        "floor": 2,
+        "act": 1,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "death_boundary_unknown"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "5a8e5ebc1feec11ebc4195ec020e463b8cf828f778d63258932119d6f5534bc6"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "cbd342df66a581ea48231a518af5019c986e747b71572382eb65787388387fb8",
+    "repeat": true,
+    "cause": [
+      "death_boundary_unknown"
+    ]
+  },
+  "after": {
+    "seed": 1964709210374542430,
+    "strategy": "fixed",
+    "reason": "loss",
+    "floor": 6,
+    "page": "DELEGATED",
+    "actions": 155,
+    "first_partial": null,
+    "first_semantic": null,
+    "flagged": false,
+    "trace": "5ba98fe984b744e8205a6f7687e3a56fdf14c154f6fb9e79af3f5a69e8e95787",
+    "repeat": true,
+    "cause": []
+  }
+}

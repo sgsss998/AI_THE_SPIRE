@@ -1,0 +1,467 @@
+{
+  "status": "settled",
+  "rows": [
+    {
+      "player_powers": {},
+      "actors": [
+        {
+          "name": "FuzzyLouseNormal",
+          "hp": 3,
+          "max": 12,
+          "block": 0,
+          "gone": false,
+          "powers": {
+            "Strength": 4
+          }
+        },
+        {
+          "name": "FuzzyLouseNormal",
+          "hp": 0,
+          "max": 14,
+          "block": 0,
+          "gone": true,
+          "powers": {}
+        }
+      ],
+      "hand": [
+        [
+          "Strike_G",
+          0,
+          "6bb73523-0691-450b-8978-a0c320fcd24e"
+        ],
+        [
+          "Strike_G",
+          0,
+          "86425a57-3a47-490c-9dab-8cedf9ddb0cd"
+        ],
+        [
+          "Defend_G",
+          0,
+          "2ee8bebe-d7c0-45f8-8ce0-cf4fc094c1dc"
+        ],
+        [
+          "Defend_G",
+          0,
+          "04b6d2c0-a4df-4049-9315-72ed31ccf063"
+        ],
+        [
+          "Choke",
+          0,
+          "f7748f9e-2e44-4580-bfca-a43c625a6548"
+        ]
+      ],
+      "draw": [
+        [
+          "Strike_G",
+          0,
+          "ebf61155-4c5a-4464-9d13-d7f938d3c08b"
+        ],
+        [
+          "Defend_G",
+          0,
+          "58ac0756-bea9-4244-ad10-2d4f19b7e7d1"
+        ],
+        [
+          "Neutralize",
+          0,
+          "706945ab-8fcc-4949-93ab-f7cddcc981b1"
+        ],
+        [
+          "Strike_G",
+          0,
+          "90739a44-08d9-4543-a44a-66eae6039364"
+        ],
+        [
+          "Accuracy",
+          0,
+          "03de1ccc-5f91-404e-8aca-886a6dbf7f8e"
+        ],
+        [
+          "Defend_G",
+          0,
+          "8836c962-2f0a-4e65-ac0f-1f799f5ecda2"
+        ],
+        [
+          "Survivor",
+          0,
+          "a8e2a506-6102-4501-999d-d7dab6901ee3"
+        ],
+        [
+          "Defend_G",
+          0,
+          "6ff0639f-ea64-4946-a20d-74939a63e270"
+        ],
+        [
+          "Strike_G",
+          0,
+          "7fe5c42a-d71a-47cd-b62b-6b8b70b5c551"
+        ]
+      ],
+      "discard": [],
+      "exhaust": [
+        [
+          "Shiv",
+          1,
+          "55e0c75f-f927-4e11-9237-23ec28d32d0e"
+        ],
+        [
+          "Shiv",
+          1,
+          "32cbef6e-c1e3-4bcf-bccb-0746553405f7"
+        ],
+        [
+          "Shiv",
+          1,
+          "1bb6569a-4f6b-4f2b-ad6d-65c8b40ea6b4"
+        ],
+        [
+          "AscendersBane",
+          0,
+          "aa84ec2b-a534-4fa3-9890-52baad4d37e8"
+        ]
+      ],
+      "hp": 58,
+      "maximum": 66,
+      "gold": 128,
+      "energy": 3,
+      "block": 0,
+      "turn": 3,
+      "held": [
+        [
+          "Ring of the Snake",
+          -1
+        ]
+      ],
+      "rights": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "cmd": "play 1 0",
+      "card": [
+        "Strike_G",
+        0,
+        "6bb73523-0691-450b-8978-a0c320fcd24e"
+      ]
+    },
+    {
+      "rewards": [
+        {
+          "gold": 10,
+          "reward_type": "GOLD"
+        },
+        {
+          "potion": {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "name": "Energy Potion",
+            "id": "Energy Potion"
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "reward_type": "CARD"
+        }
+      ],
+      "hp": 58,
+      "gold": 128,
+      "floor": 3,
+      "rights": [
+        "choose",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "phase": "COMPLETE"
+    },
+    {
+      "cards": [
+        [
+          "Backstab",
+          0
+        ],
+        [
+          "Underhanded Strike",
+          0
+        ],
+        [
+          "Terror",
+          0
+        ]
+      ],
+      "skip": true,
+      "rights": [
+        "choose",
+        "skip",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ]
+    }
+  ],
+  "seed": 6456410265774585680,
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "fixture_sources": {
+    "ChokeRoom.java": "be16ef32f5e2d5e79e05a209c87af2c40c9b3cd3ab655e0aecc1c7f309bd32cc",
+    "LootRng.java": "0b23065467687676d5d17252d1d4e855e7da78007f073a23e833c15293a997fe"
+  },
+  "inputs": {
+    "index": 3311,
+    "seed": 6456410265774585680,
+    "floor": 3.0,
+    "actors": [
+      {
+        "id": "RED_LOUSE",
+        "hp": 3,
+        "max": 12,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {
+          "STRENGTH": 4
+        }
+      },
+      {
+        "id": "RED_LOUSE",
+        "hp": 0,
+        "max": 14,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": false,
+        "powers": {}
+      }
+    ],
+    "stats": [
+      58.0,
+      66.0,
+      128.0
+    ],
+    "held": [
+      [
+        "Ring of the Snake",
+        -1.0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "piles": [
+      [
+        [
+          "Strike_G",
+          2,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          3,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          8,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          6,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Choke",
+          13,
+          0,
+          2,
+          2,
+          0,
+          0
+        ]
+      ],
+      [],
+      [
+        [
+          "Strike_G",
+          4,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          10,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Neutralize",
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          5,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Accuracy",
+          14,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          7,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Survivor",
+          11,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          9,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ]
+    ],
+    "exhaust": [
+      [
+        "Shiv",
+        15,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Shiv",
+        16,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Shiv",
+        17,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "AscendersBane",
+        0,
+        0,
+        -3,
+        -3,
+        0,
+        0
+      ]
+    ],
+    "shuffle": [
+      8574088940423551628,
+      8300632720127206283,
+      2
+    ],
+    "powers": {},
+    "energy": 3,
+    "block": 0,
+    "turn": 3,
+    "commands": [
+      "play 1 0"
+    ],
+    "settled": true,
+    "loot": {
+      "treasure": [
+        17102710134177339489,
+        15566582265819270127,
+        2
+      ],
+      "potion": [
+        10114366088161050123,
+        1273686305236445124,
+        9
+      ],
+      "card": [
+        14459780770447416784,
+        9129440522407556678,
+        28
+      ],
+      "rarity": 1,
+      "potion_chance": 0
+    }
+  },
+  "peer": "54a2bd17d6bd0e414a071e5a2421dc09f7e354c3d05f1b1659ea05f36ebe44ef",
+  "route": "02a4e6a44521917190d5bf9dd6c1634f96cb484d5f8fde508af6a0c02d241158",
+  "index": 3311
+}

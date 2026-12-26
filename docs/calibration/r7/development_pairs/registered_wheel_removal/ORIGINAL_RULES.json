@@ -1,0 +1,132 @@
+{
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "classes": {
+    "events.shrines.GremlinWheelGame": {
+      "hash": "200a12158731bfd0908c4596b9dc1a2500619408c2ad45bc13216bd2fb1a6508",
+      "methods": {
+        "preApplyResult()V": {
+          "hash": "5c7cbd9efb4f0cf07deb24fb210141a6c545881ac72114787969df14e1becb1d",
+          "original_operation_count": 119,
+          "references": []
+        },
+        "buttonEffect(I)V": {
+          "hash": "b7020a9cd21f18fcff72f28dc0b1fd8686f1de01ef8a08849fbbe47b5e16fac3",
+          "original_operation_count": 64,
+          "references": [
+            "INVOKEVIRTUAL com.megacrit.cardcrawl.random.Random.random(II)I"
+          ]
+        },
+        "applyResult()V": {
+          "hash": "7b5f7a1efecc770bb7f878ce7b8ec37d7f3b4e1db367e114a870969813a51ec3",
+          "original_operation_count": 138,
+          "references": [
+            "INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+            "INVOKESTATIC com.megacrit.cardcrawl.cards.CardGroup.getGroupWithoutBottledCards(Lcom/megacrit/cardcrawl/cards/CardGroup;)Lcom/megacrit/cardcrawl/cards/CardGroup;",
+            "INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+            "INVOKESTATIC com.megacrit.cardcrawl.cards.CardGroup.getGroupWithoutBottledCards(Lcom/megacrit/cardcrawl/cards/CardGroup;)Lcom/megacrit/cardcrawl/cards/CardGroup;"
+          ]
+        },
+        "purgeLogic()V": {
+          "hash": "7b9321b9c614246e32623d1f4a27790b5983f1f1464b7461aad15223d1cdf20e",
+          "original_operation_count": 40,
+          "references": [
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.removeCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;"
+          ]
+        }
+      }
+    },
+    "cards.CardGroup": {
+      "hash": "85cd264d191dda5c5719add4da2a53203aa1a0b7a2cdb1b8be5750e4d66e2d55",
+      "methods": {
+        "removeCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": {
+          "hash": "3ec4f071fec1174a578dceb03c6cb17a034eae24fe42924e73866570b5660aec",
+          "original_operation_count": 26,
+          "references": []
+        },
+        "removeCard(Ljava/lang/String;)Z": {
+          "hash": "482cad66f4714ee66a3208d236f4aecd9f9942a962ab967f98518b751a4e7ac3",
+          "original_operation_count": 23,
+          "references": []
+        },
+        "getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;": {
+          "hash": "8c4f9ebf6bbf774cd565e85a452c5608a05f380597c296c6932877376ad806be",
+          "original_operation_count": 39,
+          "references": [
+            "LDC Necronomicurse",
+            "LDC CurseOfTheBell",
+            "LDC_W AscendersBane"
+          ]
+        },
+        "getGroupWithoutBottledCards(Lcom/megacrit/cardcrawl/cards/CardGroup;)Lcom/megacrit/cardcrawl/cards/CardGroup;": {
+          "hash": "bb3c3b331699ef159c008e69014a82f34ac038f4dde939b3e4a5d3c2c27a214b",
+          "original_operation_count": 31,
+          "references": [
+            "GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.inBottleFlame:Z",
+            "GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.inBottleLightning:Z",
+            "GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.inBottleTornado:Z"
+          ]
+        }
+      }
+    },
+    "screens.select.GridCardSelectScreen": {
+      "hash": "c866329e5c51af543e0d754702ec0b03e01fbeb439dfc7072feb9e4e21de448f",
+      "methods": {
+        "update()V": {
+          "hash": "85374ce3ff9fdc36bac9fac617d9c5e2402ca62b913bea260db8d5b9792cd34a",
+          "original_operation_count": 680,
+          "references": [
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "PUTFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.confirmScreenUp:Z",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.confirmScreenUp:Z",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "PUTFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.confirmScreenUp:Z",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "PUTFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.confirmScreenUp:Z",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.forPurge:Z",
+            "PUTFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.confirmScreenUp:Z",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.forPurge:Z",
+            "PUTFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.confirmScreenUp:Z",
+            "GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;"
+          ]
+        },
+        "open(Lcom/megacrit/cardcrawl/cards/CardGroup;IZLjava/lang/String;)V": {
+          "hash": "41c07f5cd775034319f0884a6db4995ef4afdfd6922a59c3f57f4b774ab39cea",
+          "original_operation_count": 40,
+          "references": []
+        },
+        "open(Lcom/megacrit/cardcrawl/cards/CardGroup;ILjava/lang/String;ZZZZ)V": {
+          "hash": "e2fe7474edb0081166130af43fa726c01aaa27ad600949afd571827fb89ce960",
+          "original_operation_count": 58,
+          "references": [
+            "PUTFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.canCancel:Z",
+            "PUTFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.forPurge:Z"
+          ]
+        },
+        "open(Lcom/megacrit/cardcrawl/cards/CardGroup;ILjava/lang/String;ZZ)V": {
+          "hash": "a7e2737efb5e42b4e155bf81c8f33dc6738931a8e9a1d854e96f363880198443",
+          "original_operation_count": 10,
+          "references": []
+        },
+        "open(Lcom/megacrit/cardcrawl/cards/CardGroup;ILjava/lang/String;Z)V": {
+          "hash": "abb89b1715f913484149172fe6b2335c909797fa374822aef0acb472516cdc2a",
+          "original_operation_count": 8,
+          "references": []
+        }
+      }
+    }
+  }
+}

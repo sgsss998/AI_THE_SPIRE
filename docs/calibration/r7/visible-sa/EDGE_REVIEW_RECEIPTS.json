@@ -1,0 +1,1916 @@
+{
+  "candidate": "7973a41ecf7d3bc3e8e5125d9e9d165086db66f34c8736c28660f35fc0c5560c",
+  "original_game_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "evidence_scope": "One witnessed input per scene. Deck instance digests preserve the original order.",
+  "accepted_decisions": 1214,
+  "development_decisions": 1230,
+  "formal_accepted": 0,
+  "receipts": [
+    {
+      "case": "NEOW_PREVIEW_CANCEL",
+      "original_journal_length": 153,
+      "decision": 4,
+      "command": "key CANCEL",
+      "original_excerpt_sha256": "6f7397081941133d9576bd0a600f0bbab8493720411aa09d799bee46d5d8e637",
+      "original_trace_sha256": "44274c7ffef9b1fa3076f78c78edbdd874e3ef6ed96a59aa84b7919acbcae736",
+      "original_command_log_sha256": "b99c3e740174a01f298a86f415be14b696aefb3d01aa882ceb207186046dc3a3",
+      "issued_command": {
+        "phase": 3,
+        "command": "key CANCEL",
+        "time": 13.036
+      },
+      "before": {
+        "frame_digest": "d5f32e10da81372dddc9d1e7734d8d965f1c806b3ce9550d3af414bebc24bd6a",
+        "native_record_sequence": 16,
+        "stable": true,
+        "admissible": true,
+        "unknown_domains": [
+          "cancel"
+        ],
+        "act": 1,
+        "floor": 0,
+        "room": "NeowRoom",
+        "screen": "GRID",
+        "commands": [
+          "confirm",
+          "cancel",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "deck": [
+          {
+            "instance": "43ff79221e4951e63caa9f32a58bebeb5ea53e04f53ef425812c6dadad7c3c26",
+            "card": "AscendersBane",
+            "upgrades": 0
+          },
+          {
+            "instance": "55317433bd0254b49c7469a3c81637cef0f8e56b8c6e9576455734e072fa9009",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "8e7e5c3d083f31932397b58eded4bf68c799447ee266e92582e28c9c7b247dd8",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "cd21881818f2323f3088de33200668091f3a425151e56aa6f8fed48ac5ed5592",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "cf33040b8d7e3ea46bd1152e57de202d84194cdf9cf16326c4d0e92122900061",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "9c045b3b9fcc100ec06ce567416b45b6e84034b15fe6b51a548117ebf4bab2e8",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "4168d0e780ed8f2ad97708206f24423e1d0e68b9cee65f32d14347ef5a5c2839",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "45186ee3135138f0d2049e4349257b2a2ebe2cee9718d5a2ec94dbcec137167c",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "aa53ccffbe4ef7736dbebde3d5f61263506331ea9851b98c46a6404690c03fc4",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "9260da25dce35c0af5e18a30f51d96f5ceba9c3050288b2073dad3efd087ad6a",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "85e23583270dfa2a1e9bcdc33d7d329ff96e2839cfb6f38e8a40c43ca282bc8b",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "b4b682d12649fde604593a9f48b67a90746fd92d84f6ad3d06b709de4df78cd0",
+            "card": "Survivor",
+            "upgrades": 0
+          },
+          {
+            "instance": "7f93ffcac80e4bcdf01ff8d737d2974e2ab1bc00c6eeabeff8d2afe1d15d04c4",
+            "card": "Neutralize",
+            "upgrades": 0
+          }
+        ],
+        "details": {
+          "confirm_up": true,
+          "for_upgrade": true,
+          "for_purge": false,
+          "num_cards": 1,
+          "choices": [
+            {
+              "instance": "55317433bd0254b49c7469a3c81637cef0f8e56b8c6e9576455734e072fa9009",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "8e7e5c3d083f31932397b58eded4bf68c799447ee266e92582e28c9c7b247dd8",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "cd21881818f2323f3088de33200668091f3a425151e56aa6f8fed48ac5ed5592",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "cf33040b8d7e3ea46bd1152e57de202d84194cdf9cf16326c4d0e92122900061",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "9c045b3b9fcc100ec06ce567416b45b6e84034b15fe6b51a548117ebf4bab2e8",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "4168d0e780ed8f2ad97708206f24423e1d0e68b9cee65f32d14347ef5a5c2839",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "45186ee3135138f0d2049e4349257b2a2ebe2cee9718d5a2ec94dbcec137167c",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "aa53ccffbe4ef7736dbebde3d5f61263506331ea9851b98c46a6404690c03fc4",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "9260da25dce35c0af5e18a30f51d96f5ceba9c3050288b2073dad3efd087ad6a",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "85e23583270dfa2a1e9bcdc33d7d329ff96e2839cfb6f38e8a40c43ca282bc8b",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "b4b682d12649fde604593a9f48b67a90746fd92d84f6ad3d06b709de4df78cd0",
+              "card": "Survivor",
+              "upgrades": 0
+            },
+            {
+              "instance": "7f93ffcac80e4bcdf01ff8d737d2974e2ab1bc00c6eeabeff8d2afe1d15d04c4",
+              "card": "Neutralize",
+              "upgrades": 0
+            }
+          ],
+          "selected": [],
+          "cancel_button_hidden": false
+        }
+      },
+      "after": {
+        "frame_digest": "02490e3981957125e1123df4df7be8406a9f723d7cf2d088384b6b9cdbe8b7a5",
+        "native_record_sequence": 18,
+        "stable": true,
+        "admissible": true,
+        "unknown_domains": [],
+        "act": 1,
+        "floor": 0,
+        "room": "NeowRoom",
+        "screen": "GRID",
+        "commands": [
+          "choose",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "deck": [
+          {
+            "instance": "43ff79221e4951e63caa9f32a58bebeb5ea53e04f53ef425812c6dadad7c3c26",
+            "card": "AscendersBane",
+            "upgrades": 0
+          },
+          {
+            "instance": "55317433bd0254b49c7469a3c81637cef0f8e56b8c6e9576455734e072fa9009",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "8e7e5c3d083f31932397b58eded4bf68c799447ee266e92582e28c9c7b247dd8",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "cd21881818f2323f3088de33200668091f3a425151e56aa6f8fed48ac5ed5592",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "cf33040b8d7e3ea46bd1152e57de202d84194cdf9cf16326c4d0e92122900061",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "9c045b3b9fcc100ec06ce567416b45b6e84034b15fe6b51a548117ebf4bab2e8",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "4168d0e780ed8f2ad97708206f24423e1d0e68b9cee65f32d14347ef5a5c2839",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "45186ee3135138f0d2049e4349257b2a2ebe2cee9718d5a2ec94dbcec137167c",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "aa53ccffbe4ef7736dbebde3d5f61263506331ea9851b98c46a6404690c03fc4",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "9260da25dce35c0af5e18a30f51d96f5ceba9c3050288b2073dad3efd087ad6a",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "85e23583270dfa2a1e9bcdc33d7d329ff96e2839cfb6f38e8a40c43ca282bc8b",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "b4b682d12649fde604593a9f48b67a90746fd92d84f6ad3d06b709de4df78cd0",
+            "card": "Survivor",
+            "upgrades": 0
+          },
+          {
+            "instance": "7f93ffcac80e4bcdf01ff8d737d2974e2ab1bc00c6eeabeff8d2afe1d15d04c4",
+            "card": "Neutralize",
+            "upgrades": 0
+          }
+        ],
+        "details": {
+          "confirm_up": false,
+          "for_upgrade": true,
+          "for_purge": false,
+          "num_cards": 1,
+          "choices": [
+            {
+              "instance": "55317433bd0254b49c7469a3c81637cef0f8e56b8c6e9576455734e072fa9009",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "8e7e5c3d083f31932397b58eded4bf68c799447ee266e92582e28c9c7b247dd8",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "cd21881818f2323f3088de33200668091f3a425151e56aa6f8fed48ac5ed5592",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "cf33040b8d7e3ea46bd1152e57de202d84194cdf9cf16326c4d0e92122900061",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "9c045b3b9fcc100ec06ce567416b45b6e84034b15fe6b51a548117ebf4bab2e8",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "4168d0e780ed8f2ad97708206f24423e1d0e68b9cee65f32d14347ef5a5c2839",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "45186ee3135138f0d2049e4349257b2a2ebe2cee9718d5a2ec94dbcec137167c",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "aa53ccffbe4ef7736dbebde3d5f61263506331ea9851b98c46a6404690c03fc4",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "9260da25dce35c0af5e18a30f51d96f5ceba9c3050288b2073dad3efd087ad6a",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "85e23583270dfa2a1e9bcdc33d7d329ff96e2839cfb6f38e8a40c43ca282bc8b",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "b4b682d12649fde604593a9f48b67a90746fd92d84f6ad3d06b709de4df78cd0",
+              "card": "Survivor",
+              "upgrades": 0
+            },
+            {
+              "instance": "7f93ffcac80e4bcdf01ff8d737d2974e2ab1bc00c6eeabeff8d2afe1d15d04c4",
+              "card": "Neutralize",
+              "upgrades": 0
+            }
+          ],
+          "selected": [],
+          "cancel_button_hidden": null
+        }
+      },
+      "candidate_before_legal": [
+        172,
+        173
+      ],
+      "candidate_after": {
+        "original_input": "key CANCEL",
+        "candidate_action": 173,
+        "page": "GRID",
+        "mask": [
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121
+        ],
+        "differences": {}
+      }
+    },
+    {
+      "case": "SHRINE_PURGE_CANCEL",
+      "original_journal_length": 260,
+      "decision": 67,
+      "command": "key CANCEL",
+      "original_excerpt_sha256": "4acca3481e58748cfcbc1b10ace7dc0e6dcc6ec6723f947d3e96ab033a52782c",
+      "original_trace_sha256": "ec758e8ac6e7ed5b5b9b0f7c2fb19e1a962f9e48fbf866bd3c384b34c0ae71e7",
+      "original_command_log_sha256": "86b42d1138c579071dce7e271c0d6002176285232b957143b12337b989ce6d2f",
+      "issued_command": {
+        "phase": 66,
+        "command": "key CANCEL",
+        "time": 129.417
+      },
+      "before": {
+        "frame_digest": "92822d2e3d7eca9ea1962ea1305c35861045706eb7539efcaf6fa35b6b8fbab8",
+        "native_record_sequence": 439,
+        "stable": true,
+        "admissible": true,
+        "unknown_domains": [
+          "cancel"
+        ],
+        "act": 1,
+        "floor": 4,
+        "room": "EventRoom",
+        "screen": "GRID",
+        "commands": [
+          "confirm",
+          "cancel",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "deck": [
+          {
+            "instance": "90783dd1d08726fa04f3868a1962c4ea68bfbe33b9f4014a69ed1436a8966e0a",
+            "card": "AscendersBane",
+            "upgrades": 0
+          },
+          {
+            "instance": "712782513e8d981259f294d5d16cfdda88962505ae6fdc5fa32cfbb87f707eec",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "946a0508a9b33b2fae57da8bd0c37a150460c8ef76f1d5ffe59b828d871f32c9",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "e1edad3def8323a9a48a52997bdf36729cc119f90e43a3377248ede4aa3d61b0",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "11533a991b42d78b72a457da85422c05c5934736f6add69eb1eea4275a2730fb",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "854e2dc6dfccf8cfaaf3b4571fe57a3e647b47e27bc954acc3cf3ffe5162c9f9",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "c1d9da901c778eeee6c992da1a32342c38b1f504c421d97e4d28d87aadfeb792",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "d75ea2958b5a04fcf61f4586038e391654fc7232dc25480220b05cd478960b58",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "f300444459490c7a513345febecdf7d0ab5ee91cf5ade13e060799437c45f9b9",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "1b41026ee67f98c8bac03126fa307ceca516e9430a20bd6ce676f9bd2a5d19a0",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "96b9d1b8886f016b66134b92196309fe9f37c4e7a70bbbba44e495e6b8b6dc52",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "5da10844f6e7628824d8918b8763dafc978b7fa16ee9f3824d185b385f3f2d1d",
+            "card": "Survivor",
+            "upgrades": 0
+          },
+          {
+            "instance": "8bedde9e4e14e6fcbb5686ca1754e52e29490b0783e8736f1d5d1b40b353fbdf",
+            "card": "Neutralize",
+            "upgrades": 0
+          },
+          {
+            "instance": "31717cd9715b6b3c649804690bc221f6f7e053a7af0e8615cb07acf05ff5f3b6",
+            "card": "Adrenaline",
+            "upgrades": 0
+          },
+          {
+            "instance": "0cea29b1ef06bbc5eddffa66bd0b56dbc303c795cd543965ce48fc33de232bb8",
+            "card": "Noxious Fumes",
+            "upgrades": 0
+          },
+          {
+            "instance": "b76adb27c8c45e861e4acbbb257eb4a03dc9d9726f9bbcc4572df45972a94e3b",
+            "card": "Flying Knee",
+            "upgrades": 0
+          },
+          {
+            "instance": "862de88c7c18751d280d263580f07da8adb1a43d1793f25fe7dec3328af9edc8",
+            "card": "Underhanded Strike",
+            "upgrades": 0
+          }
+        ],
+        "details": {
+          "confirm_up": true,
+          "for_upgrade": false,
+          "for_purge": true,
+          "num_cards": 1,
+          "choices": [
+            {
+              "instance": "712782513e8d981259f294d5d16cfdda88962505ae6fdc5fa32cfbb87f707eec",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "946a0508a9b33b2fae57da8bd0c37a150460c8ef76f1d5ffe59b828d871f32c9",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "e1edad3def8323a9a48a52997bdf36729cc119f90e43a3377248ede4aa3d61b0",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "11533a991b42d78b72a457da85422c05c5934736f6add69eb1eea4275a2730fb",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "854e2dc6dfccf8cfaaf3b4571fe57a3e647b47e27bc954acc3cf3ffe5162c9f9",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "c1d9da901c778eeee6c992da1a32342c38b1f504c421d97e4d28d87aadfeb792",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d75ea2958b5a04fcf61f4586038e391654fc7232dc25480220b05cd478960b58",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f300444459490c7a513345febecdf7d0ab5ee91cf5ade13e060799437c45f9b9",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "1b41026ee67f98c8bac03126fa307ceca516e9430a20bd6ce676f9bd2a5d19a0",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "96b9d1b8886f016b66134b92196309fe9f37c4e7a70bbbba44e495e6b8b6dc52",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "5da10844f6e7628824d8918b8763dafc978b7fa16ee9f3824d185b385f3f2d1d",
+              "card": "Survivor",
+              "upgrades": 0
+            },
+            {
+              "instance": "8bedde9e4e14e6fcbb5686ca1754e52e29490b0783e8736f1d5d1b40b353fbdf",
+              "card": "Neutralize",
+              "upgrades": 0
+            },
+            {
+              "instance": "31717cd9715b6b3c649804690bc221f6f7e053a7af0e8615cb07acf05ff5f3b6",
+              "card": "Adrenaline",
+              "upgrades": 0
+            },
+            {
+              "instance": "0cea29b1ef06bbc5eddffa66bd0b56dbc303c795cd543965ce48fc33de232bb8",
+              "card": "Noxious Fumes",
+              "upgrades": 0
+            },
+            {
+              "instance": "b76adb27c8c45e861e4acbbb257eb4a03dc9d9726f9bbcc4572df45972a94e3b",
+              "card": "Flying Knee",
+              "upgrades": 0
+            },
+            {
+              "instance": "862de88c7c18751d280d263580f07da8adb1a43d1793f25fe7dec3328af9edc8",
+              "card": "Underhanded Strike",
+              "upgrades": 0
+            }
+          ],
+          "selected": [],
+          "cancel_button_hidden": null
+        }
+      },
+      "after": {
+        "frame_digest": "624ee17e1ee8c1e79ccddf1948e86638e7348830cb539b5433379378230d1abf",
+        "native_record_sequence": 441,
+        "stable": true,
+        "admissible": true,
+        "unknown_domains": [],
+        "act": 1,
+        "floor": 4,
+        "room": "EventRoom",
+        "screen": "GRID",
+        "commands": [
+          "choose",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "deck": [
+          {
+            "instance": "90783dd1d08726fa04f3868a1962c4ea68bfbe33b9f4014a69ed1436a8966e0a",
+            "card": "AscendersBane",
+            "upgrades": 0
+          },
+          {
+            "instance": "712782513e8d981259f294d5d16cfdda88962505ae6fdc5fa32cfbb87f707eec",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "946a0508a9b33b2fae57da8bd0c37a150460c8ef76f1d5ffe59b828d871f32c9",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "e1edad3def8323a9a48a52997bdf36729cc119f90e43a3377248ede4aa3d61b0",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "11533a991b42d78b72a457da85422c05c5934736f6add69eb1eea4275a2730fb",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "854e2dc6dfccf8cfaaf3b4571fe57a3e647b47e27bc954acc3cf3ffe5162c9f9",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "c1d9da901c778eeee6c992da1a32342c38b1f504c421d97e4d28d87aadfeb792",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "d75ea2958b5a04fcf61f4586038e391654fc7232dc25480220b05cd478960b58",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "f300444459490c7a513345febecdf7d0ab5ee91cf5ade13e060799437c45f9b9",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "1b41026ee67f98c8bac03126fa307ceca516e9430a20bd6ce676f9bd2a5d19a0",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "96b9d1b8886f016b66134b92196309fe9f37c4e7a70bbbba44e495e6b8b6dc52",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "5da10844f6e7628824d8918b8763dafc978b7fa16ee9f3824d185b385f3f2d1d",
+            "card": "Survivor",
+            "upgrades": 0
+          },
+          {
+            "instance": "8bedde9e4e14e6fcbb5686ca1754e52e29490b0783e8736f1d5d1b40b353fbdf",
+            "card": "Neutralize",
+            "upgrades": 0
+          },
+          {
+            "instance": "31717cd9715b6b3c649804690bc221f6f7e053a7af0e8615cb07acf05ff5f3b6",
+            "card": "Adrenaline",
+            "upgrades": 0
+          },
+          {
+            "instance": "0cea29b1ef06bbc5eddffa66bd0b56dbc303c795cd543965ce48fc33de232bb8",
+            "card": "Noxious Fumes",
+            "upgrades": 0
+          },
+          {
+            "instance": "b76adb27c8c45e861e4acbbb257eb4a03dc9d9726f9bbcc4572df45972a94e3b",
+            "card": "Flying Knee",
+            "upgrades": 0
+          },
+          {
+            "instance": "862de88c7c18751d280d263580f07da8adb1a43d1793f25fe7dec3328af9edc8",
+            "card": "Underhanded Strike",
+            "upgrades": 0
+          }
+        ],
+        "details": {
+          "confirm_up": false,
+          "for_upgrade": false,
+          "for_purge": true,
+          "num_cards": 1,
+          "choices": [
+            {
+              "instance": "712782513e8d981259f294d5d16cfdda88962505ae6fdc5fa32cfbb87f707eec",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "946a0508a9b33b2fae57da8bd0c37a150460c8ef76f1d5ffe59b828d871f32c9",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "e1edad3def8323a9a48a52997bdf36729cc119f90e43a3377248ede4aa3d61b0",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "11533a991b42d78b72a457da85422c05c5934736f6add69eb1eea4275a2730fb",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "854e2dc6dfccf8cfaaf3b4571fe57a3e647b47e27bc954acc3cf3ffe5162c9f9",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "c1d9da901c778eeee6c992da1a32342c38b1f504c421d97e4d28d87aadfeb792",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d75ea2958b5a04fcf61f4586038e391654fc7232dc25480220b05cd478960b58",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "f300444459490c7a513345febecdf7d0ab5ee91cf5ade13e060799437c45f9b9",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "1b41026ee67f98c8bac03126fa307ceca516e9430a20bd6ce676f9bd2a5d19a0",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "96b9d1b8886f016b66134b92196309fe9f37c4e7a70bbbba44e495e6b8b6dc52",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "5da10844f6e7628824d8918b8763dafc978b7fa16ee9f3824d185b385f3f2d1d",
+              "card": "Survivor",
+              "upgrades": 0
+            },
+            {
+              "instance": "8bedde9e4e14e6fcbb5686ca1754e52e29490b0783e8736f1d5d1b40b353fbdf",
+              "card": "Neutralize",
+              "upgrades": 0
+            },
+            {
+              "instance": "31717cd9715b6b3c649804690bc221f6f7e053a7af0e8615cb07acf05ff5f3b6",
+              "card": "Adrenaline",
+              "upgrades": 0
+            },
+            {
+              "instance": "0cea29b1ef06bbc5eddffa66bd0b56dbc303c795cd543965ce48fc33de232bb8",
+              "card": "Noxious Fumes",
+              "upgrades": 0
+            },
+            {
+              "instance": "b76adb27c8c45e861e4acbbb257eb4a03dc9d9726f9bbcc4572df45972a94e3b",
+              "card": "Flying Knee",
+              "upgrades": 0
+            },
+            {
+              "instance": "862de88c7c18751d280d263580f07da8adb1a43d1793f25fe7dec3328af9edc8",
+              "card": "Underhanded Strike",
+              "upgrades": 0
+            }
+          ],
+          "selected": [],
+          "cancel_button_hidden": null
+        }
+      },
+      "candidate_before_legal": [
+        172,
+        173
+      ],
+      "candidate_after": {
+        "original_input": "key CANCEL",
+        "candidate_action": 173,
+        "page": "GRID",
+        "mask": [
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125
+        ],
+        "differences": {}
+      }
+    },
+    {
+      "case": "CAMPFIRE_GRID_CANCEL",
+      "original_journal_length": 260,
+      "decision": 74,
+      "command": "key CANCEL",
+      "original_excerpt_sha256": "2f395d6ea4ac87d73160c6420ede886c1fcb6105d831b983c7a9687a8d8ea07f",
+      "original_trace_sha256": "ec758e8ac6e7ed5b5b9b0f7c2fb19e1a962f9e48fbf866bd3c384b34c0ae71e7",
+      "original_command_log_sha256": "0f472377c96a9506cff6f250fd04c4ca496bbfa57ff7b22c6a8e71c568e430a1",
+      "issued_command": {
+        "phase": 73,
+        "command": "key CANCEL",
+        "time": 176.589
+      },
+      "before": {
+        "frame_digest": "568226ed2f39f0e807f1ea134dadd642732eba5a3ed0886442aa163da1df9f71",
+        "native_record_sequence": 443,
+        "stable": true,
+        "admissible": true,
+        "unknown_domains": [
+          "cancel"
+        ],
+        "act": 1,
+        "floor": 6,
+        "room": "RestRoom",
+        "screen": "GRID",
+        "commands": [
+          "choose",
+          "cancel",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "deck": [
+          {
+            "instance": "8a77641ece3f7208c16d86c142b4ca2940aee899f829644f8b1e91d9eb23297b",
+            "card": "AscendersBane",
+            "upgrades": 0
+          },
+          {
+            "instance": "1a8f931e68b893b6d6c391664fba56cb81bf0d6a00d401658800f7ce464bfab0",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "441cddb865e798eb49f078ec734818dd717179264f589451ea1fc93b26d78738",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "2616fdc057f6eb5170bf030aa59855f96b44c09f1c7bfc8a4659d1abe398aacf",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "fd7e2069b04dd5d7ec4ddcf97b8feac834632f1c53edcd955b278cc2b995886b",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "c3ef74dee7b1765cb3b99e5bfa68e926f23faa938b76e4eb63091c3f8d25cef2",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "fe9a96580d005c553ff3f50a7556f9320f31e56ab72667f4a2960b0772d7b864",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "4a0541d137448f4d663be8def086677ae642201441fe7bfa4efaa65b4fd9baae",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "3fee1ef8a4c684e8221fc8e1fd1e5fff4c67b50061c2ff6236396c105f28cc43",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "203ff50fb88be3214666fd4ea778b2957a4db9c2fb9efde5541c636bfa817bd2",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "b23a62ebf80172588fefc60fd265ab5d882e506bac9cb362748931098006ebf8",
+            "card": "Survivor",
+            "upgrades": 0
+          },
+          {
+            "instance": "a52a32f66e04f95058d4f8b8d30df3abbce92ed8780fd612bf61abfad6323b1d",
+            "card": "Neutralize",
+            "upgrades": 0
+          },
+          {
+            "instance": "bb2ede898b4256b911d72921f3eb88b2d9336907427cf91c9cf8c270ec2de3cb",
+            "card": "Adrenaline",
+            "upgrades": 0
+          },
+          {
+            "instance": "197beb000a7c9df9299c9afb41847773af44282fd4b8681d212a453221c5f918",
+            "card": "Noxious Fumes",
+            "upgrades": 0
+          },
+          {
+            "instance": "1780a6155dfcc44c98b9a81090a6bb62ea5c51007ae0acb5ba3959a79c642669",
+            "card": "Flying Knee",
+            "upgrades": 0
+          },
+          {
+            "instance": "0eddd3f1ee4280f81d5d15ac5884af21ddd0e3c3e46fcc3643cdaa317d870d03",
+            "card": "Underhanded Strike",
+            "upgrades": 0
+          }
+        ],
+        "details": {
+          "confirm_up": false,
+          "for_upgrade": true,
+          "for_purge": false,
+          "num_cards": 1,
+          "choices": [
+            {
+              "instance": "1a8f931e68b893b6d6c391664fba56cb81bf0d6a00d401658800f7ce464bfab0",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "441cddb865e798eb49f078ec734818dd717179264f589451ea1fc93b26d78738",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "2616fdc057f6eb5170bf030aa59855f96b44c09f1c7bfc8a4659d1abe398aacf",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "fd7e2069b04dd5d7ec4ddcf97b8feac834632f1c53edcd955b278cc2b995886b",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "c3ef74dee7b1765cb3b99e5bfa68e926f23faa938b76e4eb63091c3f8d25cef2",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "fe9a96580d005c553ff3f50a7556f9320f31e56ab72667f4a2960b0772d7b864",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "4a0541d137448f4d663be8def086677ae642201441fe7bfa4efaa65b4fd9baae",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "3fee1ef8a4c684e8221fc8e1fd1e5fff4c67b50061c2ff6236396c105f28cc43",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "203ff50fb88be3214666fd4ea778b2957a4db9c2fb9efde5541c636bfa817bd2",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "b23a62ebf80172588fefc60fd265ab5d882e506bac9cb362748931098006ebf8",
+              "card": "Survivor",
+              "upgrades": 0
+            },
+            {
+              "instance": "a52a32f66e04f95058d4f8b8d30df3abbce92ed8780fd612bf61abfad6323b1d",
+              "card": "Neutralize",
+              "upgrades": 0
+            },
+            {
+              "instance": "bb2ede898b4256b911d72921f3eb88b2d9336907427cf91c9cf8c270ec2de3cb",
+              "card": "Adrenaline",
+              "upgrades": 0
+            },
+            {
+              "instance": "197beb000a7c9df9299c9afb41847773af44282fd4b8681d212a453221c5f918",
+              "card": "Noxious Fumes",
+              "upgrades": 0
+            },
+            {
+              "instance": "1780a6155dfcc44c98b9a81090a6bb62ea5c51007ae0acb5ba3959a79c642669",
+              "card": "Flying Knee",
+              "upgrades": 0
+            },
+            {
+              "instance": "0eddd3f1ee4280f81d5d15ac5884af21ddd0e3c3e46fcc3643cdaa317d870d03",
+              "card": "Underhanded Strike",
+              "upgrades": 0
+            }
+          ],
+          "selected": [],
+          "cancel_button_hidden": null
+        }
+      },
+      "after": {
+        "frame_digest": "eae68dadab4660b595f42da972e222d179bbabfa40fd8bd240abdfd401e30778",
+        "native_record_sequence": 445,
+        "stable": true,
+        "admissible": true,
+        "unknown_domains": [
+          "play",
+          "potion_use",
+          "potion_discard",
+          "choose",
+          "unchoose",
+          "end",
+          "proceed",
+          "confirm",
+          "cancel",
+          "return",
+          "skip",
+          "leave"
+        ],
+        "act": 1,
+        "floor": 6,
+        "room": "RestRoom",
+        "screen": "REST",
+        "commands": [
+          "choose",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "deck": [
+          {
+            "instance": "8a77641ece3f7208c16d86c142b4ca2940aee899f829644f8b1e91d9eb23297b",
+            "card": "AscendersBane",
+            "upgrades": 0
+          },
+          {
+            "instance": "1a8f931e68b893b6d6c391664fba56cb81bf0d6a00d401658800f7ce464bfab0",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "441cddb865e798eb49f078ec734818dd717179264f589451ea1fc93b26d78738",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "2616fdc057f6eb5170bf030aa59855f96b44c09f1c7bfc8a4659d1abe398aacf",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "fd7e2069b04dd5d7ec4ddcf97b8feac834632f1c53edcd955b278cc2b995886b",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "c3ef74dee7b1765cb3b99e5bfa68e926f23faa938b76e4eb63091c3f8d25cef2",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "fe9a96580d005c553ff3f50a7556f9320f31e56ab72667f4a2960b0772d7b864",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "4a0541d137448f4d663be8def086677ae642201441fe7bfa4efaa65b4fd9baae",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "3fee1ef8a4c684e8221fc8e1fd1e5fff4c67b50061c2ff6236396c105f28cc43",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "203ff50fb88be3214666fd4ea778b2957a4db9c2fb9efde5541c636bfa817bd2",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "b23a62ebf80172588fefc60fd265ab5d882e506bac9cb362748931098006ebf8",
+            "card": "Survivor",
+            "upgrades": 0
+          },
+          {
+            "instance": "a52a32f66e04f95058d4f8b8d30df3abbce92ed8780fd612bf61abfad6323b1d",
+            "card": "Neutralize",
+            "upgrades": 0
+          },
+          {
+            "instance": "bb2ede898b4256b911d72921f3eb88b2d9336907427cf91c9cf8c270ec2de3cb",
+            "card": "Adrenaline",
+            "upgrades": 0
+          },
+          {
+            "instance": "197beb000a7c9df9299c9afb41847773af44282fd4b8681d212a453221c5f918",
+            "card": "Noxious Fumes",
+            "upgrades": 0
+          },
+          {
+            "instance": "1780a6155dfcc44c98b9a81090a6bb62ea5c51007ae0acb5ba3959a79c642669",
+            "card": "Flying Knee",
+            "upgrades": 0
+          },
+          {
+            "instance": "0eddd3f1ee4280f81d5d15ac5884af21ddd0e3c3e46fcc3643cdaa317d870d03",
+            "card": "Underhanded Strike",
+            "upgrades": 0
+          }
+        ],
+        "details": {
+          "options": [
+            "rest",
+            "smith",
+            "recall"
+          ],
+          "has_rested": false
+        }
+      },
+      "candidate_before_legal": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        173
+      ],
+      "candidate_after": {
+        "original_input": "key CANCEL",
+        "candidate_action": 173,
+        "page": "DELEGATED",
+        "mask": [
+          110,
+          111,
+          112
+        ],
+        "differences": {}
+      }
+    },
+    {
+      "case": "CAMPFIRE_PREVIEW_CANCEL",
+      "original_journal_length": 260,
+      "decision": 75,
+      "command": "key CANCEL",
+      "original_excerpt_sha256": "3dfd2c31a63a3240e351d4e816d2e26e6d7a621fbcf83796fc618d19211a38a9",
+      "original_trace_sha256": "ec758e8ac6e7ed5b5b9b0f7c2fb19e1a962f9e48fbf866bd3c384b34c0ae71e7",
+      "original_command_log_sha256": "cd01e5d256769324a5e1753ef42260f6674705d62ba2bd5b66e7e920e35d0349",
+      "issued_command": {
+        "phase": 74,
+        "command": "key CANCEL",
+        "time": 153.938
+      },
+      "before": {
+        "frame_digest": "b643ff5665561653835de12eb7c1dbaa695b43629785860fba548488b3470530",
+        "native_record_sequence": 458,
+        "stable": true,
+        "admissible": true,
+        "unknown_domains": [
+          "cancel"
+        ],
+        "act": 1,
+        "floor": 6,
+        "room": "RestRoom",
+        "screen": "GRID",
+        "commands": [
+          "confirm",
+          "cancel",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "deck": [
+          {
+            "instance": "cc1ed002a8e54d42cd31965d1b548585ebdadb83eeb8b40a50aa809e09b20f21",
+            "card": "AscendersBane",
+            "upgrades": 0
+          },
+          {
+            "instance": "77f55c0fb76871564c0a81eedd58f2099bfd3715f899e8b48f79c36dc452b5be",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "d9afefdb39e2572575a9984dbf4575845631e68e2e8a49191b6acdf0ab4bec82",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "4d40020f23fdd8c417bd31459e5966f155be26ba064b240f0aa3c1ccdfc88fbe",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "c5d1d2fd82b08b3a533d705d8b84690dbd4460d886e3c7732e9c62ee3d1e643c",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "40fe2edf82d7b2bd3025d6629da454fcbbac352a8005733f0a62baee8b9f40d0",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "14e680fbac8e9af011b50af220caaf8411c1b50f58ef5547931333e9033e7405",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "77b715146c39d43adea6d809f665a3f3dfdffb0fc4048b9c9213adfa29fb5787",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "d740219533cced17d0f4fe0123afee5d50fd4979610da295cd5a63907f90bf79",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "c9fc068534da3ea2312c6fce7b46a84df8a2c28047f8d54ab83c0490594c27d0",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "ab0183586074eff7031ef6313115fba0941f90c67adaf6e26370f489ef53d60f",
+            "card": "Survivor",
+            "upgrades": 0
+          },
+          {
+            "instance": "452bef27979b67a19c95282d2ec73b4b45d597b06473badf9f2565391f9f6832",
+            "card": "Neutralize",
+            "upgrades": 0
+          },
+          {
+            "instance": "c13aaac5b341bf3ef312592238d706dc5ac90f1cb9730e4fd1c68328c6022b11",
+            "card": "Adrenaline",
+            "upgrades": 0
+          },
+          {
+            "instance": "4f8d636e775ef86ccbb7c64fd619ce1e9bd093b7f45c088239a3711e0e290a0d",
+            "card": "Noxious Fumes",
+            "upgrades": 0
+          },
+          {
+            "instance": "51cd77356a42f8198850134899f0b9f474d64a80a60e62f0231617fd329cec39",
+            "card": "Flying Knee",
+            "upgrades": 0
+          },
+          {
+            "instance": "cda72fb9ad4624cfc35e34f692c81e212952e22c223fc3aff7143f9401809639",
+            "card": "Underhanded Strike",
+            "upgrades": 0
+          }
+        ],
+        "details": {
+          "confirm_up": true,
+          "for_upgrade": true,
+          "for_purge": false,
+          "num_cards": 1,
+          "choices": [
+            {
+              "instance": "77f55c0fb76871564c0a81eedd58f2099bfd3715f899e8b48f79c36dc452b5be",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d9afefdb39e2572575a9984dbf4575845631e68e2e8a49191b6acdf0ab4bec82",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "4d40020f23fdd8c417bd31459e5966f155be26ba064b240f0aa3c1ccdfc88fbe",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "c5d1d2fd82b08b3a533d705d8b84690dbd4460d886e3c7732e9c62ee3d1e643c",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "40fe2edf82d7b2bd3025d6629da454fcbbac352a8005733f0a62baee8b9f40d0",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "14e680fbac8e9af011b50af220caaf8411c1b50f58ef5547931333e9033e7405",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "77b715146c39d43adea6d809f665a3f3dfdffb0fc4048b9c9213adfa29fb5787",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d740219533cced17d0f4fe0123afee5d50fd4979610da295cd5a63907f90bf79",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "c9fc068534da3ea2312c6fce7b46a84df8a2c28047f8d54ab83c0490594c27d0",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "ab0183586074eff7031ef6313115fba0941f90c67adaf6e26370f489ef53d60f",
+              "card": "Survivor",
+              "upgrades": 0
+            },
+            {
+              "instance": "452bef27979b67a19c95282d2ec73b4b45d597b06473badf9f2565391f9f6832",
+              "card": "Neutralize",
+              "upgrades": 0
+            },
+            {
+              "instance": "c13aaac5b341bf3ef312592238d706dc5ac90f1cb9730e4fd1c68328c6022b11",
+              "card": "Adrenaline",
+              "upgrades": 0
+            },
+            {
+              "instance": "4f8d636e775ef86ccbb7c64fd619ce1e9bd093b7f45c088239a3711e0e290a0d",
+              "card": "Noxious Fumes",
+              "upgrades": 0
+            },
+            {
+              "instance": "51cd77356a42f8198850134899f0b9f474d64a80a60e62f0231617fd329cec39",
+              "card": "Flying Knee",
+              "upgrades": 0
+            },
+            {
+              "instance": "cda72fb9ad4624cfc35e34f692c81e212952e22c223fc3aff7143f9401809639",
+              "card": "Underhanded Strike",
+              "upgrades": 0
+            }
+          ],
+          "selected": [],
+          "cancel_button_hidden": false
+        }
+      },
+      "after": {
+        "frame_digest": "720d62d5f04b4db371f6aa1d7e4ae6837ff6a8cb8460f9d21bad12aa1c655f36",
+        "native_record_sequence": 460,
+        "stable": true,
+        "admissible": true,
+        "unknown_domains": [
+          "cancel"
+        ],
+        "act": 1,
+        "floor": 6,
+        "room": "RestRoom",
+        "screen": "GRID",
+        "commands": [
+          "choose",
+          "cancel",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "deck": [
+          {
+            "instance": "cc1ed002a8e54d42cd31965d1b548585ebdadb83eeb8b40a50aa809e09b20f21",
+            "card": "AscendersBane",
+            "upgrades": 0
+          },
+          {
+            "instance": "77f55c0fb76871564c0a81eedd58f2099bfd3715f899e8b48f79c36dc452b5be",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "d9afefdb39e2572575a9984dbf4575845631e68e2e8a49191b6acdf0ab4bec82",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "4d40020f23fdd8c417bd31459e5966f155be26ba064b240f0aa3c1ccdfc88fbe",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "c5d1d2fd82b08b3a533d705d8b84690dbd4460d886e3c7732e9c62ee3d1e643c",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "40fe2edf82d7b2bd3025d6629da454fcbbac352a8005733f0a62baee8b9f40d0",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "14e680fbac8e9af011b50af220caaf8411c1b50f58ef5547931333e9033e7405",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "77b715146c39d43adea6d809f665a3f3dfdffb0fc4048b9c9213adfa29fb5787",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "d740219533cced17d0f4fe0123afee5d50fd4979610da295cd5a63907f90bf79",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "c9fc068534da3ea2312c6fce7b46a84df8a2c28047f8d54ab83c0490594c27d0",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "ab0183586074eff7031ef6313115fba0941f90c67adaf6e26370f489ef53d60f",
+            "card": "Survivor",
+            "upgrades": 0
+          },
+          {
+            "instance": "452bef27979b67a19c95282d2ec73b4b45d597b06473badf9f2565391f9f6832",
+            "card": "Neutralize",
+            "upgrades": 0
+          },
+          {
+            "instance": "c13aaac5b341bf3ef312592238d706dc5ac90f1cb9730e4fd1c68328c6022b11",
+            "card": "Adrenaline",
+            "upgrades": 0
+          },
+          {
+            "instance": "4f8d636e775ef86ccbb7c64fd619ce1e9bd093b7f45c088239a3711e0e290a0d",
+            "card": "Noxious Fumes",
+            "upgrades": 0
+          },
+          {
+            "instance": "51cd77356a42f8198850134899f0b9f474d64a80a60e62f0231617fd329cec39",
+            "card": "Flying Knee",
+            "upgrades": 0
+          },
+          {
+            "instance": "cda72fb9ad4624cfc35e34f692c81e212952e22c223fc3aff7143f9401809639",
+            "card": "Underhanded Strike",
+            "upgrades": 0
+          }
+        ],
+        "details": {
+          "confirm_up": false,
+          "for_upgrade": true,
+          "for_purge": false,
+          "num_cards": 1,
+          "choices": [
+            {
+              "instance": "77f55c0fb76871564c0a81eedd58f2099bfd3715f899e8b48f79c36dc452b5be",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d9afefdb39e2572575a9984dbf4575845631e68e2e8a49191b6acdf0ab4bec82",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "4d40020f23fdd8c417bd31459e5966f155be26ba064b240f0aa3c1ccdfc88fbe",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "c5d1d2fd82b08b3a533d705d8b84690dbd4460d886e3c7732e9c62ee3d1e643c",
+              "card": "Strike_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "40fe2edf82d7b2bd3025d6629da454fcbbac352a8005733f0a62baee8b9f40d0",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "14e680fbac8e9af011b50af220caaf8411c1b50f58ef5547931333e9033e7405",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "77b715146c39d43adea6d809f665a3f3dfdffb0fc4048b9c9213adfa29fb5787",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "d740219533cced17d0f4fe0123afee5d50fd4979610da295cd5a63907f90bf79",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "c9fc068534da3ea2312c6fce7b46a84df8a2c28047f8d54ab83c0490594c27d0",
+              "card": "Defend_G",
+              "upgrades": 0
+            },
+            {
+              "instance": "ab0183586074eff7031ef6313115fba0941f90c67adaf6e26370f489ef53d60f",
+              "card": "Survivor",
+              "upgrades": 0
+            },
+            {
+              "instance": "452bef27979b67a19c95282d2ec73b4b45d597b06473badf9f2565391f9f6832",
+              "card": "Neutralize",
+              "upgrades": 0
+            },
+            {
+              "instance": "c13aaac5b341bf3ef312592238d706dc5ac90f1cb9730e4fd1c68328c6022b11",
+              "card": "Adrenaline",
+              "upgrades": 0
+            },
+            {
+              "instance": "4f8d636e775ef86ccbb7c64fd619ce1e9bd093b7f45c088239a3711e0e290a0d",
+              "card": "Noxious Fumes",
+              "upgrades": 0
+            },
+            {
+              "instance": "51cd77356a42f8198850134899f0b9f474d64a80a60e62f0231617fd329cec39",
+              "card": "Flying Knee",
+              "upgrades": 0
+            },
+            {
+              "instance": "cda72fb9ad4624cfc35e34f692c81e212952e22c223fc3aff7143f9401809639",
+              "card": "Underhanded Strike",
+              "upgrades": 0
+            }
+          ],
+          "selected": [],
+          "cancel_button_hidden": null
+        }
+      },
+      "candidate_before_legal": [
+        172,
+        173
+      ],
+      "candidate_after": {
+        "original_input": "key CANCEL",
+        "candidate_action": 173,
+        "page": "GRID",
+        "mask": [
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          173
+        ],
+        "differences": {}
+      }
+    },
+    {
+      "case": "BOSS_CHEST_DIRECT_PROCEED",
+      "original_journal_length": 334,
+      "decision": 286,
+      "command": "proceed",
+      "original_excerpt_sha256": "92f900e814c474dcb78c8a0f310ed9e5386e95c77ed079f33b25d74b25e746f9",
+      "original_trace_sha256": "ae79a879c922491823e7bd317d14666e06ea58d25b19a9138ed829d0e71c75ae",
+      "original_command_log_sha256": "41c38a4d55fbcd73267da2652bce04c43555cd1edf3a44bd7b425cdffe4ddc52",
+      "issued_command": {
+        "phase": 285,
+        "command": "proceed",
+        "time": 664.205
+      },
+      "before": {
+        "frame_digest": "14a8ea3c08178ebaaf0f4d4de190a1862a026093285234ae2b88ec91dcaa3bb6",
+        "native_record_sequence": 1782,
+        "stable": true,
+        "admissible": true,
+        "unknown_domains": [
+          "play",
+          "potion_use",
+          "potion_discard",
+          "choose",
+          "unchoose",
+          "end",
+          "proceed",
+          "confirm",
+          "cancel",
+          "return",
+          "skip",
+          "leave"
+        ],
+        "act": 1,
+        "floor": 17,
+        "room": "TreasureRoomBoss",
+        "screen": "CHEST",
+        "commands": [
+          "choose",
+          "potion",
+          "proceed",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "deck": [
+          {
+            "instance": "717e014728f2e116b7f4ebdc32981318e872f6ca6d3b7b5221d433028ad72515",
+            "card": "AscendersBane",
+            "upgrades": 0
+          },
+          {
+            "instance": "3e447a4522dc1085df79856553973ade0fb258af2773a89425e4f1680aac349f",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "a7d16babcca41c4a581abf66c1e503a01d50e1ee458d28e07ae41e8598882607",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "67ab9e3c5a1c3be3105120dfdc21afb5c8bd3784a0ea653e246c67de9ccbf289",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "c1de5173124e6695bdb8ff0399f5c0c50a918e78c8b170fc13ae4211e6c85afd",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "9e98fc67e5cce7b539c5411aa17937765deba235be6163373c61d6176ca08312",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "a1e704d65e0a3bf7ca4cf4bdcbade78756593d454e2d0901ee82b556fce8d552",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "803060ceb94eece740b6f33b6ea0aae25b5b5397d56223e6284365081eb11794",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "3ddf9920ad07c7fdd5c5ba6f39cab15f091fa17635f2d2a6530e77a6a1b7dafe",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "bc8f9e6f832b1b38b7dbb9922012f9629e3ff0af591d5c203131b30a3f1897a3",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "82726dd9c9c45e8dc438bc95b1b96ca3927f6e401f94466f7d42bc6aec1fc9b2",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "a83c4b2479fa49def0680a13bb76fba4d5669ee4220f56bd3bd11fc794db4d3d",
+            "card": "Survivor",
+            "upgrades": 0
+          },
+          {
+            "instance": "26dd04037bb87e9988b555d45af1212bca6de9f93d34b54b65bd8bd06e11a65a",
+            "card": "Neutralize",
+            "upgrades": 0
+          },
+          {
+            "instance": "2f283cf07dca81daa8add1b5f2b772402e3a0d16296c47d591fe4c742ce45d71",
+            "card": "Dagger Spray",
+            "upgrades": 0
+          },
+          {
+            "instance": "9e533b4b7b32d401ae562d346575f1d1182087059dfc5fd0fbf8b5891eb65de3",
+            "card": "Footwork",
+            "upgrades": 0
+          },
+          {
+            "instance": "34ab5ce5f99b64cba03b084577cbd4a820f0f150b7e1460c2c1b085b73ca33d3",
+            "card": "Poisoned Stab",
+            "upgrades": 0
+          },
+          {
+            "instance": "32b168ba55fc1a6b55efb2c83217ababf4e414d9121023d2b79b774014b486bc",
+            "card": "Predator",
+            "upgrades": 0
+          },
+          {
+            "instance": "9f3592bf093d25ef0476800db9cc447aa90b80c59a2bd12558f8175c6c492fa5",
+            "card": "Leg Sweep",
+            "upgrades": 0
+          },
+          {
+            "instance": "ff7d6af22549c77ccf26edebf066c3223493381b597f781946146bc98a04b399",
+            "card": "Slice",
+            "upgrades": 0
+          },
+          {
+            "instance": "4ca8f0274f728904ad4dce3c00c7837a25d081c657d82b65de1719a245e5d970",
+            "card": "Poisoned Stab",
+            "upgrades": 0
+          },
+          {
+            "instance": "738cfde986125afa756ddba6bff6b5220ecc6e5d9ad85607e059eb506a8fc3fa",
+            "card": "Adrenaline",
+            "upgrades": 0
+          }
+        ],
+        "details": {
+          "chest_type": "BossChest",
+          "chest_open": false
+        }
+      },
+      "after": {
+        "frame_digest": "bdc71f22ce97ca5a05d51cfeb8fea42e9470cee32ffd95cc20d5c82c8475bff4",
+        "native_record_sequence": 1787,
+        "stable": true,
+        "admissible": true,
+        "unknown_domains": [
+          "play",
+          "potion_use",
+          "potion_discard",
+          "choose",
+          "unchoose",
+          "end",
+          "proceed",
+          "confirm",
+          "cancel",
+          "return",
+          "skip",
+          "leave"
+        ],
+        "act": 2,
+        "floor": 17,
+        "room": "EmptyRoom",
+        "screen": "MAP",
+        "commands": [
+          "choose",
+          "potion",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "deck": [
+          {
+            "instance": "717e014728f2e116b7f4ebdc32981318e872f6ca6d3b7b5221d433028ad72515",
+            "card": "AscendersBane",
+            "upgrades": 0
+          },
+          {
+            "instance": "3e447a4522dc1085df79856553973ade0fb258af2773a89425e4f1680aac349f",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "a7d16babcca41c4a581abf66c1e503a01d50e1ee458d28e07ae41e8598882607",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "67ab9e3c5a1c3be3105120dfdc21afb5c8bd3784a0ea653e246c67de9ccbf289",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "c1de5173124e6695bdb8ff0399f5c0c50a918e78c8b170fc13ae4211e6c85afd",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "9e98fc67e5cce7b539c5411aa17937765deba235be6163373c61d6176ca08312",
+            "card": "Strike_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "a1e704d65e0a3bf7ca4cf4bdcbade78756593d454e2d0901ee82b556fce8d552",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "803060ceb94eece740b6f33b6ea0aae25b5b5397d56223e6284365081eb11794",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "3ddf9920ad07c7fdd5c5ba6f39cab15f091fa17635f2d2a6530e77a6a1b7dafe",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "bc8f9e6f832b1b38b7dbb9922012f9629e3ff0af591d5c203131b30a3f1897a3",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "82726dd9c9c45e8dc438bc95b1b96ca3927f6e401f94466f7d42bc6aec1fc9b2",
+            "card": "Defend_G",
+            "upgrades": 0
+          },
+          {
+            "instance": "a83c4b2479fa49def0680a13bb76fba4d5669ee4220f56bd3bd11fc794db4d3d",
+            "card": "Survivor",
+            "upgrades": 0
+          },
+          {
+            "instance": "26dd04037bb87e9988b555d45af1212bca6de9f93d34b54b65bd8bd06e11a65a",
+            "card": "Neutralize",
+            "upgrades": 0
+          },
+          {
+            "instance": "2f283cf07dca81daa8add1b5f2b772402e3a0d16296c47d591fe4c742ce45d71",
+            "card": "Dagger Spray",
+            "upgrades": 0
+          },
+          {
+            "instance": "9e533b4b7b32d401ae562d346575f1d1182087059dfc5fd0fbf8b5891eb65de3",
+            "card": "Footwork",
+            "upgrades": 0
+          },
+          {
+            "instance": "34ab5ce5f99b64cba03b084577cbd4a820f0f150b7e1460c2c1b085b73ca33d3",
+            "card": "Poisoned Stab",
+            "upgrades": 0
+          },
+          {
+            "instance": "32b168ba55fc1a6b55efb2c83217ababf4e414d9121023d2b79b774014b486bc",
+            "card": "Predator",
+            "upgrades": 0
+          },
+          {
+            "instance": "9f3592bf093d25ef0476800db9cc447aa90b80c59a2bd12558f8175c6c492fa5",
+            "card": "Leg Sweep",
+            "upgrades": 0
+          },
+          {
+            "instance": "ff7d6af22549c77ccf26edebf066c3223493381b597f781946146bc98a04b399",
+            "card": "Slice",
+            "upgrades": 0
+          },
+          {
+            "instance": "4ca8f0274f728904ad4dce3c00c7837a25d081c657d82b65de1719a245e5d970",
+            "card": "Poisoned Stab",
+            "upgrades": 0
+          },
+          {
+            "instance": "738cfde986125afa756ddba6bff6b5220ecc6e5d9ad85607e059eb506a8fc3fa",
+            "card": "Adrenaline",
+            "upgrades": 0
+          }
+        ],
+        "details": {
+          "current_node": {
+            "x": 0,
+            "y": -1
+          },
+          "next_nodes": [
+            {
+              "symbol": "M",
+              "x": 0,
+              "y": 0
+            },
+            {
+              "symbol": "M",
+              "x": 1,
+              "y": 0
+            },
+            {
+              "symbol": "M",
+              "x": 3,
+              "y": 0
+            },
+            {
+              "symbol": "M",
+              "x": 5,
+              "y": 0
+            },
+            {
+              "symbol": "M",
+              "x": 6,
+              "y": 0
+            }
+          ],
+          "dismissable": false
+        }
+      },
+      "candidate_before_legal": [
+        105,
+        110,
+        171
+      ],
+      "candidate_after": {
+        "original_input": "proceed",
+        "candidate_action": 171,
+        "page": "DELEGATED",
+        "mask": [
+          105,
+          110,
+          111,
+          112,
+          113,
+          114
+        ],
+        "differences": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "seed": 54072728,
+  "edition": "experiments.sa_calibration_round7.first_act_bosses",
+  "signature": "505ff29a1ef5f93d746bb9169cc3d2aaa7dea66f34d1f59676b197488b2978a8",
+  "matched_inputs": 316,
+  "original_extra_confirmations": 4,
+  "boss_inputs": 59,
+  "termination": {
+    "seq": 888,
+    "matched": true,
+    "actual_screen": "GAME_OVER",
+    "hp": 0,
+    "gold": 233,
+    "model": {
+      "page": "DELEGATED",
+      "scene": "act1/BOSS/BATTLE/DELEGATED",
+      "engine_steps": 304,
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 233,
+      "floor": 16,
+      "act": 1,
+      "event": null,
+      "legal": [],
+      "gaps": [],
+      "complete": true,
+      "done": true,
+      "sha256": "114dddc8076204c5ff56550237d7a0a23c63e384769376a43de9ee861fe052c9"
+    }
+  },
+  "stop": null,
+  "original_frames": 334,
+  "checks": 6306,
+  "unequal": 23,
+  "groups": {
+    "pre-action": {
+      "frames": 316,
+      "checks": 6058,
+      "different": {
+        "map_xy": 1
+      }
+    },
+    "endpoint": {
+      "frames": 1,
+      "checks": 21,
+      "different": {}
+    },
+    "original status query": {
+      "frames": 13,
+      "checks": 195,
+      "different": {
+        "enemy_intents": 6,
+        "incoming": 5,
+        "deck": 7
+      }
+    },
+    "original confirmation": {
+      "frames": 4,
+      "checks": 32,
+      "different": {
+        "page": 4
+      }
+    },
+    "boss": {
+      "frames": 60,
+      "checks": 1313,
+      "different": {}
+    }
+  },
+  "decoded_unequal": 23,
+  "decoded_groups": {
+    "pre-action": {
+      "frames": 316,
+      "checks": 6058,
+      "different": {
+        "map_xy": 1
+      }
+    },
+    "endpoint": {
+      "frames": 1,
+      "checks": 21,
+      "different": {}
+    },
+    "original status query": {
+      "frames": 13,
+      "checks": 195,
+      "different": {
+        "enemy_intents": 6,
+        "incoming": 5,
+        "deck": 7
+      }
+    },
+    "original confirmation": {
+      "frames": 4,
+      "checks": 32,
+      "different": {
+        "page": 4
+      }
+    },
+    "boss": {
+      "frames": 60,
+      "checks": 1313,
+      "different": {}
+    }
+  }
+}

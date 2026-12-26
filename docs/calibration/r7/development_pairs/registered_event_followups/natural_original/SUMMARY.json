@@ -1,0 +1,844 @@
+{
+  "edition": "2670ac4ee1a7b489da83da2348a7dcfc3cd57b96efc0d6b98a0112bb9e798ae5",
+  "original": [
+    {
+      "index": 3494,
+      "tag": "first",
+      "original_inputs": 79,
+      "mapped": 78,
+      "extra": 1,
+      "floor": 6,
+      "hp": 0,
+      "natural": true,
+      "checked_groups": 1349,
+      "hand_decisions": 8,
+      "physical_changes": {},
+      "guessed_order_raw": 0,
+      "hand_geometries_verified": [],
+      "raw_differences": {},
+      "remaining": [],
+      "rejected": [],
+      "acquired_at_big_fish": [
+        {
+          "native_input": 58,
+          "curse": [
+            "Regret",
+            "d50133d4-ba1d-4749-bea0-2bfdf6bccc32",
+            0
+          ],
+          "prior_cards": 16,
+          "gained_relic": "Potion Belt",
+          "belt_before": 2,
+          "belt_after": 4
+        }
+      ],
+      "big_fish": [
+        [
+          58,
+          "choose 2"
+        ],
+        [
+          59,
+          "choose 0"
+        ]
+      ]
+    },
+    {
+      "index": 3839,
+      "tag": "first",
+      "original_inputs": 26,
+      "mapped": 26,
+      "extra": 0,
+      "floor": 1,
+      "hp": 48,
+      "natural": false,
+      "checked_groups": 487,
+      "hand_decisions": 3,
+      "physical_changes": {
+        "replace": 1
+      },
+      "guessed_order_raw": 1,
+      "hand_geometries_verified": [
+        16
+      ],
+      "raw_differences": {
+        "hand": 1
+      },
+      "remaining": [],
+      "rejected": [
+        {
+          "action": "replace",
+          "case": "wrong_target",
+          "rejected": "target slot has a different UUID"
+        },
+        {
+          "action": "replace",
+          "case": "wrong_session",
+          "rejected": "stale decision"
+        },
+        {
+          "action": "replace",
+          "case": "lost_card",
+          "rejected": "different physical hand order or selected target"
+        },
+        {
+          "action": "replace",
+          "case": "forged_receipt",
+          "rejected": "receipt disagrees with raw game"
+        }
+      ],
+      "acquired_at_big_fish": [],
+      "big_fish": []
+    },
+    {
+      "index": 3839,
+      "tag": "witnessed",
+      "original_inputs": 50,
+      "mapped": 50,
+      "extra": 0,
+      "floor": 3,
+      "hp": 39,
+      "natural": false,
+      "checked_groups": 951,
+      "hand_decisions": 13,
+      "physical_changes": {
+        "replace": 8
+      },
+      "guessed_order_raw": 5,
+      "hand_geometries_verified": [
+        16,
+        37,
+        47,
+        49
+      ],
+      "raw_differences": {
+        "hand": 5
+      },
+      "remaining": [
+        {
+          "native_after": 50,
+          "model_after": 50,
+          "fields": {
+            "hand": {
+              "model": [
+                [
+                  "Shiv",
+                  0
+                ],
+                [
+                  "Skewer",
+                  0
+                ],
+                [
+                  "Storm of Steel",
+                  0
+                ]
+              ],
+              "original": [
+                [
+                  "Shiv",
+                  0
+                ],
+                [
+                  "Storm of Steel",
+                  0
+                ],
+                [
+                  "Skewer",
+                  0
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "rejected": [
+        {
+          "action": "replace",
+          "case": "wrong_target",
+          "rejected": "target slot has a different UUID"
+        },
+        {
+          "action": "replace",
+          "case": "wrong_session",
+          "rejected": "stale decision"
+        },
+        {
+          "action": "replace",
+          "case": "lost_card",
+          "rejected": "different physical hand order or selected target"
+        },
+        {
+          "action": "replace",
+          "case": "forged_receipt",
+          "rejected": "receipt disagrees with raw game"
+        }
+      ],
+      "acquired_at_big_fish": [],
+      "big_fish": []
+    },
+    {
+      "index": 3839,
+      "tag": "published",
+      "original_inputs": 147,
+      "mapped": 147,
+      "extra": 0,
+      "floor": 6,
+      "hp": 13,
+      "natural": false,
+      "checked_groups": 2862,
+      "hand_decisions": 68,
+      "physical_changes": {
+        "replace": 36,
+        "undo": 10
+      },
+      "guessed_order_raw": 49,
+      "hand_geometries_verified": [
+        16,
+        37,
+        47,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        87,
+        88,
+        89,
+        90,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "raw_differences": {
+        "hand": 49
+      },
+      "remaining": [],
+      "rejected": [
+        {
+          "action": "replace",
+          "case": "wrong_target",
+          "rejected": "target slot has a different UUID"
+        },
+        {
+          "action": "replace",
+          "case": "wrong_session",
+          "rejected": "stale decision"
+        },
+        {
+          "action": "replace",
+          "case": "lost_card",
+          "rejected": "different physical hand order or selected target"
+        },
+        {
+          "action": "replace",
+          "case": "forged_receipt",
+          "rejected": "receipt disagrees with raw game"
+        },
+        {
+          "action": "undo",
+          "case": "wrong_target",
+          "rejected": "target slot has a different UUID"
+        },
+        {
+          "action": "undo",
+          "case": "wrong_session",
+          "rejected": "stale decision"
+        },
+        {
+          "action": "undo",
+          "case": "lost_card",
+          "rejected": "different physical hand order or selected target"
+        },
+        {
+          "action": "undo",
+          "case": "forged_receipt",
+          "rejected": "receipt disagrees with raw game"
+        }
+      ],
+      "acquired_at_big_fish": [
+        {
+          "native_input": 102,
+          "curse": [
+            "Regret",
+            "74e38145-5084-404c-8feb-79f22e4394b2",
+            0
+          ],
+          "prior_cards": 15,
+          "gained_relic": "Potion Belt",
+          "belt_before": 2,
+          "belt_after": 4
+        }
+      ],
+      "big_fish": [
+        [
+          102,
+          "choose 2"
+        ],
+        [
+          103,
+          "choose 0"
+        ]
+      ]
+    },
+    {
+      "index": 3839,
+      "tag": "smith",
+      "original_inputs": 155,
+      "mapped": 155,
+      "extra": 0,
+      "floor": 7,
+      "hp": 48,
+      "natural": false,
+      "checked_groups": 2928,
+      "hand_decisions": 68,
+      "physical_changes": {
+        "replace": 36,
+        "undo": 10
+      },
+      "guessed_order_raw": 49,
+      "hand_geometries_verified": [
+        16,
+        37,
+        47,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        87,
+        88,
+        89,
+        90,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "raw_differences": {
+        "hand": 49,
+        "page": 1
+      },
+      "remaining": [
+        {
+          "native_after": 155,
+          "model_after": 155,
+          "fields": {
+            "page": {
+              "model": 5,
+              "original": 1
+            }
+          }
+        }
+      ],
+      "rejected": [
+        {
+          "action": "replace",
+          "case": "wrong_target",
+          "rejected": "target slot has a different UUID"
+        },
+        {
+          "action": "replace",
+          "case": "wrong_session",
+          "rejected": "stale decision"
+        },
+        {
+          "action": "replace",
+          "case": "lost_card",
+          "rejected": "different physical hand order or selected target"
+        },
+        {
+          "action": "replace",
+          "case": "forged_receipt",
+          "rejected": "receipt disagrees with raw game"
+        },
+        {
+          "action": "undo",
+          "case": "wrong_target",
+          "rejected": "target slot has a different UUID"
+        },
+        {
+          "action": "undo",
+          "case": "wrong_session",
+          "rejected": "stale decision"
+        },
+        {
+          "action": "undo",
+          "case": "lost_card",
+          "rejected": "different physical hand order or selected target"
+        },
+        {
+          "action": "undo",
+          "case": "forged_receipt",
+          "rejected": "receipt disagrees with raw game"
+        }
+      ],
+      "acquired_at_big_fish": [
+        {
+          "native_input": 102,
+          "curse": [
+            "Regret",
+            "758a3b01-0bd9-4e9a-84a2-b44e59c36f28",
+            0
+          ],
+          "prior_cards": 15,
+          "gained_relic": "Potion Belt",
+          "belt_before": 2,
+          "belt_after": 4
+        }
+      ],
+      "big_fish": [
+        [
+          102,
+          "choose 2"
+        ],
+        [
+          103,
+          "choose 0"
+        ]
+      ]
+    },
+    {
+      "index": 3839,
+      "tag": "cleared",
+      "original_inputs": 188,
+      "mapped": 186,
+      "extra": 2,
+      "floor": 10,
+      "hp": 0,
+      "natural": true,
+      "checked_groups": 3520,
+      "hand_decisions": 70,
+      "physical_changes": {
+        "replace": 36,
+        "undo": 10
+      },
+      "guessed_order_raw": 49,
+      "hand_geometries_verified": [
+        16,
+        37,
+        47,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        87,
+        88,
+        89,
+        90,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "raw_differences": {
+        "hand": 49,
+        "keys": 1,
+        "all_player_powers": 1,
+        "enemy_intents": 1,
+        "incoming": 1
+      },
+      "remaining": [
+        {
+          "native_after": 163,
+          "model_after": 161,
+          "fields": {
+            "keys": {
+              "model": [
+                false,
+                false,
+                true
+              ],
+              "original": [
+                false,
+                false,
+                false
+              ]
+            }
+          }
+        },
+        {
+          "native_after": 170,
+          "model_after": 168,
+          "fields": {
+            "all_player_powers": {
+              "original": {
+                "infiniteblades": 1,
+                "duplicationpower": 1
+              },
+              "model": {
+                "duplication": 1,
+                "infiniteblades": 1
+              }
+            }
+          }
+        },
+        {
+          "native_after": 188,
+          "model_after": 186,
+          "fields": {
+            "enemy_intents": {
+              "model": [
+                [
+                  "sentry",
+                  6
+                ],
+                [
+                  "sentry",
+                  1
+                ],
+                [
+                  "sentry",
+                  6
+                ]
+              ],
+              "original": [
+                [
+                  "sentry",
+                  1
+                ],
+                [
+                  "sentry",
+                  6
+                ],
+                [
+                  "sentry",
+                  1
+                ]
+              ]
+            },
+            "incoming": {
+              "original": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  10,
+                  1
+                ]
+              ],
+              "model": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  10,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "rejected": [
+        {
+          "action": "replace",
+          "case": "wrong_target",
+          "rejected": "target slot has a different UUID"
+        },
+        {
+          "action": "replace",
+          "case": "wrong_session",
+          "rejected": "stale decision"
+        },
+        {
+          "action": "replace",
+          "case": "lost_card",
+          "rejected": "different physical hand order or selected target"
+        },
+        {
+          "action": "replace",
+          "case": "forged_receipt",
+          "rejected": "receipt disagrees with raw game"
+        },
+        {
+          "action": "undo",
+          "case": "wrong_target",
+          "rejected": "target slot has a different UUID"
+        },
+        {
+          "action": "undo",
+          "case": "wrong_session",
+          "rejected": "stale decision"
+        },
+        {
+          "action": "undo",
+          "case": "lost_card",
+          "rejected": "different physical hand order or selected target"
+        },
+        {
+          "action": "undo",
+          "case": "forged_receipt",
+          "rejected": "receipt disagrees with raw game"
+        }
+      ],
+      "acquired_at_big_fish": [
+        {
+          "native_input": 102,
+          "curse": [
+            "Regret",
+            "0630e923-ab37-4a4e-a9c9-cb42e7b507f8",
+            0
+          ],
+          "prior_cards": 15,
+          "gained_relic": "Potion Belt",
+          "belt_before": 2,
+          "belt_after": 4
+        }
+      ],
+      "big_fish": [
+        [
+          102,
+          "choose 2"
+        ],
+        [
+          103,
+          "choose 0"
+        ]
+      ]
+    }
+  ],
+  "assessment": {
+    "first_raw": {
+      "native_input": 16,
+      "field": "hand",
+      "resolved": "Encoded row ranks and original UUID order match."
+    },
+    "first_observable_state_difference": {
+      "native_input": 163,
+      "model_input": 161,
+      "field": "keys.sapphire",
+      "original": false,
+      "model": true,
+      "source_capture": 710,
+      "source_early": 709,
+      "source_auto_settle": 711,
+      "source_first_map": 713,
+      "available_controls": [
+        [
+          105,
+          "potion discard 0"
+        ],
+        [
+          171,
+          "proceed"
+        ]
+      ],
+      "delay_after_capture_ms": 185,
+      "elapsed_from_grant_to_input_ms": 219,
+      "actual_mapping": {
+        "at": 1795975593.400827,
+        "sequence": 167,
+        "index": 163,
+        "command": "proceed"
+      }
+    },
+    "power_name": {
+      "native_input": 170,
+      "actual": {
+        "amount": 1,
+        "name": "Duplication",
+        "id": "DuplicationPower"
+      },
+      "encoded": "duplication",
+      "amount": 1
+    },
+    "terminal": {
+      "native_input": 188,
+      "prior_hp": 6,
+      "current_hp": 0,
+      "model_legal": [],
+      "original_screen": "GAME_OVER",
+      "different_fields": [
+        "enemy_intents",
+        "incoming"
+      ]
+    },
+    "controls": {
+      "leave": {
+        "sha256": "409cf91398e2425bf8379245fe5c894e414c05c3399c903005a2be34269ea6f7",
+        "original_command": "proceed",
+        "keys_at_command": false,
+        "sapphire_before_and_after": [
+          false,
+          true
+        ],
+        "resulting_screen": "MAP",
+        "resulting_belt": [
+          "DuplicationPotion",
+          "Potion Slot",
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "choices": [
+          "x=1",
+          "x=4"
+        ],
+        "interval_ms": 1252
+      },
+      "discard": {
+        "sha256": "8b6fd231ab5c64c5d27509567d07f82963727bc19ae670a61a7d81f5182fc2fd",
+        "original_command": "potion discard 0",
+        "keys_at_command": false,
+        "sapphire_before_and_after": [
+          false,
+          true
+        ],
+        "resulting_screen": "COMBAT_REWARD",
+        "resulting_belt": [
+          "Potion Slot",
+          "Potion Slot",
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "choices": [],
+        "interval_ms": 893
+      }
+    },
+    "first_outcome_change_on_registered_route": null
+  },
+  "unpublished_original_undo": {
+    "last_transport_confirmed": 50,
+    "original_undo_applied": 51,
+    "ordered_hand": [
+      [
+        "Shiv",
+        "bf070798-df7d-42eb-844d-4e6541a0633a"
+      ],
+      [
+        "Storm of Steel",
+        "48d0d72e-74a1-47fd-a9ff-9ea95bc2b73c"
+      ],
+      [
+        "Skewer",
+        "370926ed-5e82-4ef5-ba63-6cd040b93472"
+      ],
+      [
+        "AscendersBane",
+        "06139567-2596-408c-b222-11e476085a0c"
+      ]
+    ],
+    "pending": "r7hand undo 0 06139567-2596-408c-b222-11e476085a0c",
+    "native_record": 261,
+    "native_log": "3bd75cedcc0bd666e83fedef902cf320d4c86b5dc11dedb44064993a5c36a4ee"
+  },
+  "transport_sources": {
+    "early_hand_handler": "2db682c074eda1e843aa0835e636bf41090c055ae956ed7b4d68706a4c4d9b02",
+    "notifying_hand_handler": "0c4e6ba9e3b9031e8b6f00fcf4ea58d9bbef1b2748740df2a3ef44cbd3388391",
+    "pre_smith_peer": "4012f65904c68d29ad2f0e8b04d6a0a5ba97bf46b16fe486d57c8291e4bbc750",
+    "smith_peer": "a956f770ab34a29288113de718c440db00cfb331affbb72c5af3f95a2a7c3190",
+    "pre_mushroom_driver": "04b0fa969aa562a72650d668885c4bd14f08d3855ae0fabb20e350d034fbd620",
+    "leave_driver": "af21f168eb0dd9fd844248dc7a4f0d904ba50b1d688abde11e879d87ea62dded"
+  }
+}

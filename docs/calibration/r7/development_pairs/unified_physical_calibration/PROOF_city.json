@@ -1,0 +1,349 @@
+{
+  "signature": "fffc853e2772305d1e2779e2fd07ff91e3c518520a0a68a371eabd9c53d73d68",
+  "results": [
+    {
+      "name": "aug_duplicates",
+      "raw": "12c3f1f3684eac426fbce3c344cea37e02daaf4989e49d0f9697fbfedfa80b2f",
+      "frames": 7,
+      "commands": [
+        {
+          "step": 0,
+          "script": "open",
+          "aid": 111,
+          "compressed": false
+        },
+        {
+          "step": 1,
+          "script": "slot1",
+          "aid": 110,
+          "compressed": false
+        },
+        {
+          "step": 2,
+          "script": "slot1",
+          "aid": 110,
+          "compressed": false
+        },
+        {
+          "step": 3,
+          "script": "slot2",
+          "aid": 111,
+          "compressed": false
+        },
+        {
+          "step": 4,
+          "script": "slot1",
+          "aid": 110,
+          "compressed": false
+        },
+        {
+          "step": 5,
+          "script": "leave",
+          "aid": 110,
+          "compressed": false
+        }
+      ],
+      "denied": 0,
+      "end_stats": [
+        2,
+        33,
+        74,
+        30
+      ],
+      "end_rng": [
+        670077950345774754,
+        425972438276407125,
+        2
+      ]
+    },
+    {
+      "name": "aug_special",
+      "raw": "651ab36a4faf6f5a0a310a84732e0c09de63e664371ebf05880eb5768de35aee",
+      "frames": 5,
+      "commands": [
+        {
+          "step": 0,
+          "script": "open",
+          "aid": 111,
+          "compressed": false
+        },
+        {
+          "step": 1,
+          "script": "slot28",
+          "aid": 137,
+          "compressed": false
+        },
+        {
+          "step": 2,
+          "script": "slot13",
+          "aid": 122,
+          "compressed": false
+        },
+        {
+          "step": 3,
+          "script": "leave",
+          "aid": 110,
+          "compressed": false
+        }
+      ],
+      "denied": 0,
+      "end_stats": [
+        2,
+        33,
+        74,
+        30
+      ],
+      "end_rng": [
+        670077950345774754,
+        425972438276407125,
+        2
+      ]
+    },
+    {
+      "name": "aug_reversed",
+      "raw": "deea96e9dc94da145d4386469f08cb57c658c7010682372049db4ae87e466389",
+      "frames": 5,
+      "commands": [
+        {
+          "step": 0,
+          "script": "open",
+          "aid": 111,
+          "compressed": false
+        },
+        {
+          "step": 1,
+          "script": "slot13",
+          "aid": 122,
+          "compressed": false
+        },
+        {
+          "step": 2,
+          "script": "slot28",
+          "aid": 137,
+          "compressed": false
+        },
+        {
+          "step": 3,
+          "script": "leave",
+          "aid": 110,
+          "compressed": false
+        }
+      ],
+      "denied": 0,
+      "end_stats": [
+        2,
+        33,
+        74,
+        30
+      ],
+      "end_rng": [
+        670077950345774754,
+        425972438276407125,
+        2
+      ]
+    },
+    {
+      "name": "aug_special_pair",
+      "raw": "4c6678d016e8ed3d71de63e1a80a75532dec669b58d405bbec4f3249859c050f",
+      "frames": 5,
+      "commands": [
+        {
+          "step": 0,
+          "script": "open",
+          "aid": 111,
+          "compressed": false
+        },
+        {
+          "step": 1,
+          "script": "slot29",
+          "aid": 138,
+          "compressed": false
+        },
+        {
+          "step": 2,
+          "script": "slot30",
+          "aid": 139,
+          "compressed": false
+        },
+        {
+          "step": 3,
+          "script": "leave",
+          "aid": 110,
+          "compressed": false
+        }
+      ],
+      "denied": 0,
+      "end_stats": [
+        2,
+        33,
+        74,
+        30
+      ],
+      "end_rng": [
+        670077950345774754,
+        425972438276407125,
+        2
+      ]
+    },
+    {
+      "name": "lib_same",
+      "raw": "1fee60005a7869cfb722d4449ff3feeaa5dc316dd42dad073371e8dba2b9a0cd",
+      "frames": 6,
+      "commands": [
+        {
+          "step": 0,
+          "script": "read",
+          "aid": 110,
+          "compressed": false
+        },
+        {
+          "step": 1,
+          "rejected": 70
+        },
+        {
+          "step": 2,
+          "rejected": 173
+        },
+        {
+          "step": 3,
+          "script": "pick9",
+          "aid": 119,
+          "compressed": false
+        },
+        {
+          "step": 4,
+          "script": "leave",
+          "aid": 110,
+          "compressed": false
+        }
+      ],
+      "denied": 2,
+      "end_stats": [
+        7,
+        65,
+        367,
+        22
+      ],
+      "end_rng": [
+        10301522984703974539,
+        6925178815526089284,
+        314,
+        0
+      ]
+    },
+    {
+      "name": "lib_drop",
+      "raw": "9a458f25089487dacccae608f23e75bdc9455a31c3db35751b4f0964dad3a782",
+      "frames": 5,
+      "commands": [
+        {
+          "step": 0,
+          "script": "read",
+          "aid": 110,
+          "compressed": false
+        },
+        {
+          "step": 1,
+          "script": "drop0",
+          "aid": 105,
+          "compressed": false
+        },
+        {
+          "step": 2,
+          "script": "pick0",
+          "aid": 110,
+          "compressed": false
+        },
+        {
+          "step": 3,
+          "script": "leave",
+          "aid": 110,
+          "compressed": false
+        }
+      ],
+      "denied": 0,
+      "end_stats": [
+        7,
+        65,
+        367,
+        22
+      ],
+      "end_rng": [
+        10301522984703974539,
+        6925178815526089284,
+        314,
+        0
+      ]
+    },
+    {
+      "name": "lib_last",
+      "raw": "a743e6362412c716c153ed49717b8649bee30edd18ecff9c96346160a3eb168b",
+      "frames": 4,
+      "commands": [
+        {
+          "step": 0,
+          "script": "read",
+          "aid": 110,
+          "compressed": false
+        },
+        {
+          "step": 1,
+          "script": "pick19",
+          "aid": 129,
+          "compressed": false
+        },
+        {
+          "step": 2,
+          "script": "leave",
+          "aid": 110,
+          "compressed": false
+        }
+      ],
+      "denied": 0,
+      "end_stats": [
+        7,
+        65,
+        367,
+        22
+      ],
+      "end_rng": [
+        10301522984703974539,
+        6925178815526089284,
+        314,
+        0
+      ]
+    },
+    {
+      "name": "lib_rest",
+      "raw": "e7e7ce0896bae77ed7a445192d87ef62fd26dba1ea251dc668621e9c0a28a078",
+      "frames": 3,
+      "commands": [
+        {
+          "step": 0,
+          "script": "rest",
+          "aid": 111,
+          "compressed": false
+        },
+        {
+          "step": 1,
+          "script": "leave",
+          "aid": 110,
+          "compressed": true
+        }
+      ],
+      "denied": 0,
+      "end_stats": [
+        20,
+        65,
+        367,
+        22
+      ],
+      "end_rng": [
+        6470768017691182271,
+        6799754127771159974,
+        268,
+        0
+      ]
+    }
+  ]
+}

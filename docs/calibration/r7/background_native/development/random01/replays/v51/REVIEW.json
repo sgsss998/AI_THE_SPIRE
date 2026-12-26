@@ -1,0 +1,45 @@
+{
+  "edition": "experiments.sa_calibration_round7.sentry_receipts",
+  "seed": 1867425719538396197,
+  "natural": true,
+  "original_inputs": 187,
+  "paired": 187,
+  "field_groups": 3650,
+  "mechanisms": {
+    "shuffle": 10,
+    "targeted_in_multi_enemy_fight": 18,
+    "simultaneous_multi_enemy_damage": 0,
+    "boss": 0,
+    "relic_counter": 0,
+    "random_event": 6,
+    "reward": 18,
+    "potion": 1
+  },
+  "exact_numeric_differences": [],
+  "acknowledgements": [
+    {
+      "index": 43,
+      "original_command": "choose 0",
+      "potion_slots": [],
+      "next_decisions": [
+        110,
+        111
+      ]
+    },
+    {
+      "index": 95,
+      "original_command": "proceed",
+      "potion_slots": [],
+      "next_decisions": [
+        110
+      ]
+    }
+  ],
+  "remaining_findings": [],
+  "all_exact_values_match": true,
+  "cleanup": {
+    "retail_game_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "method": "AbstractMonster.updateDeathAnimation",
+    "sha256": "b338adc4d18b1005a7a70aeeb802d9a6db4deab2f69cb3176a1837d3970255bf"
+  }
+}

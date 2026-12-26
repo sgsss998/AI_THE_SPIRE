@@ -1,0 +1,430 @@
+{
+  "kind": "observed macOS reference manifests; no binary payloads",
+  "sources": "independent Linux builds require their own receipt and loaded ELF hashes",
+  "macos_build_receipts": [
+    {
+      "path": "contracts/backend_build.json",
+      "reference_manifest_sha256": "dfde8a51a59e46d8f6b7e945ac79615956fb16ea6df1204123654289d7ea2b91",
+      "expected_parent_sha256": null,
+      "artifact_basename": "sts_env.cpython-312-darwin.so",
+      "reference_artifact_sha256": "5fc24728eb459a72c7c4ac2cfe9a63974cd876006e9700a41a71751c4b8afcd4",
+      "original_source_hashes": {
+        "vendor/sts_lightspeed/include/combat/ActionQueue.h": "6192a60744dced7e4b1475efaf4e728ae725ba2a931f721ead8083d1bb38a7c7",
+        "vendor/sts_lightspeed/include/combat/Actions.h": "a625f3a3450268b22cee21fcc7dc0ba412665ffe6efe47c2b978ac0b20fbc79e",
+        "vendor/sts_lightspeed/include/combat/BattleContext.h": "f559eadabf66afc5c6a83efb3b5234cba8af960b471d18640690941eb45e878f",
+        "vendor/sts_lightspeed/include/combat/CardInstance.h": "56d4e4424eac0e3c09acb23e8411a4a70a5544a22997a0a5c457e943d9d66b53",
+        "vendor/sts_lightspeed/include/combat/CardManager.h": "b07f28d4f20fba125809d7f3f253106187238ca548a6b431cd250ce310997b69",
+        "vendor/sts_lightspeed/include/combat/CardQueue.h": "adbc64091b5bc5ba070fab2c2d5e3e668dfdd4dd79bb72eed70151e52b11cded",
+        "vendor/sts_lightspeed/include/combat/CardSelectInfo.h": "5ce443062bd753882d3b4f033b9c7c2d7e4df17c2960ec733289464de955022c",
+        "vendor/sts_lightspeed/include/combat/InputState.h": "efc860b95db906e36189897b30f5daa44e1e6b1384ad04379bae5dcbddf53ea1",
+        "vendor/sts_lightspeed/include/combat/Monster.h": "f618342db848043b6b51f8f00dfa11ec64368c7c414bd0727bd3ac4a51c8cee1",
+        "vendor/sts_lightspeed/include/combat/MonsterGroup.h": "0158525396e040ce371d3c9ff65cbe8aee2021262476bf1097e4302388fa0479",
+        "vendor/sts_lightspeed/include/combat/Player.h": "c89e8b7dc6bcabb95bdfc2e64af0f2fff6491b64d061f914ebf99664845d2c34",
+        "vendor/sts_lightspeed/include/combat/Watcher.h": "cd8c040837e9ec257121fbc0c00895577d7fd62c75c7a103c13aad206eb01948",
+        "vendor/sts_lightspeed/include/constants/CardFacts.h": "62535b18e23b7708884e9f67bbac21e198b772a0347c5f8fd1fc6a9ed4a50cb5",
+        "vendor/sts_lightspeed/include/constants/CardPools.h": "0bd773a152cecc22f716a017a98f6506a5c45ca6cd3a635e86b99f8ac505378c",
+        "vendor/sts_lightspeed/include/constants/Cards.h": "5e8f919d88cee3272e5785f0f344496b8432f9e928ef0262a2e8e5ebde8e3923",
+        "vendor/sts_lightspeed/include/constants/CharacterClasses.h": "5f75e1d2072009e36df3c1af48047a2dce7ea417a84a7497b87fffaece759c82",
+        "vendor/sts_lightspeed/include/constants/Events.h": "286a6556f2ef7261f682bcf59752f3fb9dea6dc3b3b24a952295d2db65e69e38",
+        "vendor/sts_lightspeed/include/constants/Misc.h": "73df1c7991db8970ab0be6b83525723890006c008a4ceca2f88a1db1950fa04f",
+        "vendor/sts_lightspeed/include/constants/MonsterEncounters.h": "10fd2aaa1c1023c8c5164b257b8559575c99ef1f6f2dce86042c3aae5462f8cb",
+        "vendor/sts_lightspeed/include/constants/MonsterIds.h": "7403a5aa94ac3e512a81b6a9d0b54d615cfb2366079dffb9e270b624f2324978",
+        "vendor/sts_lightspeed/include/constants/MonsterIntents.h": "03c8e479a5cf22515a42c37dd36c220fd2643318d5fb0a059d1735a84f2e15a2",
+        "vendor/sts_lightspeed/include/constants/MonsterMoves.h": "729e01caaa629401a2fb41f338c3f34446bf43538116477c7a255a132808f2a4",
+        "vendor/sts_lightspeed/include/constants/MonsterStatusEffects.h": "f5ed044a379e21fd237df9118a551e5bd33408ec0a7d6f226948591b2dcd159b",
+        "vendor/sts_lightspeed/include/constants/PlayerStatusEffects.h": "c58266a9a90cb9d2a836820cbba82756a6e4c674645e21448bd4a0cacff8492a",
+        "vendor/sts_lightspeed/include/constants/Potions.h": "998ce625b620c1922222e5b1b7fdc904003d3cb8b765b783f8d9a1688dc7b134",
+        "vendor/sts_lightspeed/include/constants/RelicPools.h": "7a709ee1634065813d62c78fc0676e0551a8ffd6a00748d90161034996ab5929",
+        "vendor/sts_lightspeed/include/constants/RelicPotionFacts.h": "c1b6a270ef84dab5099c1f88ca839a4439c07ab11639f0a14c920acc737a65c8",
+        "vendor/sts_lightspeed/include/constants/Relics.h": "639044d25f699a83de7e8e3c7a88e9519ce8de35977b29e96805184f9f8924c7",
+        "vendor/sts_lightspeed/include/constants/Rooms.h": "e683f282b6f5312275f294a327a554e4b79015f1ee7a306536773eb60a525601",
+        "vendor/sts_lightspeed/include/constants/SaveFileMappings.h": "412fb5816e77d438fde21d693242830b7b8e2193aeb1a51d0bd26a65618a44dc",
+        "vendor/sts_lightspeed/include/data_structure/fixed_list.h": "5d36f3777adb36052c5b5d2311bac7dcbe8e77625978d729a2faf8f218cacf3f",
+        "vendor/sts_lightspeed/include/env/Env.h": "9bd3efc8b72df05c961e0b65a12a726a62c53d838479978761e774c34da411ae",
+        "vendor/sts_lightspeed/include/game/Card.h": "fd1bdd97b2efa40b69e5bc304220b1e27699baf7e9bbbeea2b336d73797f8872",
+        "vendor/sts_lightspeed/include/game/Deck.h": "f5b7f98d532633fee06e95c2b18fe14ed48292cf6be8a5a873f3fe11d6521910",
+        "vendor/sts_lightspeed/include/game/Game.h": "34ff7d64c1358a74e9c70255f2d0306a071c4b433157d9e9a40799b37e31a2da",
+        "vendor/sts_lightspeed/include/game/GameContext.h": "aab32346657c708b67d56a451b6e195aeb964f11e675df05bc5b13eebbff2fd0",
+        "vendor/sts_lightspeed/include/game/Map.h": "fd07968296a225f46881802da57b94d22547d9635e2a7f19b7341ecf3905bcac",
+        "vendor/sts_lightspeed/include/game/Neow.h": "d255477d460b59612e7a1e54ee1b686c5c5aeb0335851c8ff883cd8297f5ed57",
+        "vendor/sts_lightspeed/include/game/Random.h": "9b73b16024833c7257468edcb9ece04c0b3d30e25b7ed5974029348a50c6aeaf",
+        "vendor/sts_lightspeed/include/game/RelicContainer.h": "d36927739546820dad6d99d31d4a0485eac07246032ccf40bc05b05918bde439",
+        "vendor/sts_lightspeed/include/game/Rewards.h": "eb4a254e3561091d566f507e57e69c940064dab8988d54f9a87eff9917a36c44",
+        "vendor/sts_lightspeed/include/game/SaveFile.h": "1e02e379ccecb06049888749f79997dd92ead5b05af74e4da9886ec2926eddce",
+        "vendor/sts_lightspeed/include/game/Shop.h": "009f6d4737b4f5480a20c55fe3f212fa257e212c0eeaaa30f734bd5bfa732e67",
+        "vendor/sts_lightspeed/include/sim/BattleSimulator.h": "a3383edb27ce54f79e48dea769f5ffe0f4673fd1e37a530fdf8965061cd54a33",
+        "vendor/sts_lightspeed/include/sim/ConsoleSimulator.h": "430b5f80ad91992fb11cc9fcb4f8d46c28182f2a256e356b910b053948baec90",
+        "vendor/sts_lightspeed/include/sim/PrintHelpers.h": "16d185edcc8864c7447c9e475437cfec5511d31e22f9ff41d17a9728e6fc2c9c",
+        "vendor/sts_lightspeed/include/sim/RandomAgent.h": "6f68789106d85ad17a5dd7736edc96ba15c8c1a1b5b7864e9b8d56228324b56e",
+        "vendor/sts_lightspeed/include/sim/SimHelpers.h": "67c54535005e4caa1f8d1294eba7828ac965a60b7ac34db2fc757b17a3b5e16d",
+        "vendor/sts_lightspeed/include/sim/search/Action.h": "58e83bfd271afba1961be253bd55b18fa4ebcb599ad761c4b9ab5b55b01497b1",
+        "vendor/sts_lightspeed/include/sim/search/BattleScumSearcher2.h": "072ae2098b4c98410c39a45912f4494a138d26736c816148b7c8a4250314d524",
+        "vendor/sts_lightspeed/include/sim/search/ExpertKnowledge.h": "d263bbf81b404cb0a1e57870c18250da1e85f377d0a7ffcfa8b1c6d5a24e5702",
+        "vendor/sts_lightspeed/include/sim/search/GameAction.h": "8ee4c15aa3d3bafc5c43313c1b910a8af4cf23eef9fc791d8703e1b0d9110b81",
+        "vendor/sts_lightspeed/include/sim/search/ScumSearchAgent2.h": "5ba6a131717c97c2195c2e714e4af6d560e69f849bfbd5dc9442e5656f963af0",
+        "vendor/sts_lightspeed/include/sim/search/SimpleAgent.h": "813e13341a898bea2084411039b349ae1644bfea17f6cb79c37830a6af10fc5e",
+        "vendor/sts_lightspeed/include/sts_common.h": "db6eb73d3d55203a3fcf29a030a2893c7e7b732d6ce5a52f7efe403a03c3c365",
+        "vendor/sts_lightspeed/src/combat/Actions.cpp": "550dd4e0fbd429a5ba40926c3d1aa3e61869fe428956d342ba431540352f679f",
+        "vendor/sts_lightspeed/src/combat/BattleContext.cpp": "cd80e16f6ef3050fd12cf3db58eee3560ae19ec3a3159eb422b9385998b96106",
+        "vendor/sts_lightspeed/src/combat/CardInstance.cpp": "247eb1498e1ab9e5f9c6d9178d4470614185628422a8cfb5889d3c891e68719a",
+        "vendor/sts_lightspeed/src/combat/CardManager.cpp": "447b4d0fcb8b901fbfb10044ec25353c36bc1574281a7e5e562e86eb72e8f92c",
+        "vendor/sts_lightspeed/src/combat/CardQueue.cpp": "29de6abc10bb750b51c0f3c1f162387dc364253292867bcfa93999fd41b661c3",
+        "vendor/sts_lightspeed/src/combat/DefectCards.cpp": "47e725220f2cca6146508b16a4bf1732f4a6479439f600f03697d9c9b2f1f1c1",
+        "vendor/sts_lightspeed/src/combat/Monster.cpp": "27df35c335254be4870e18cbce929fa594e0b2088282b8c2d36d652cd747ec01",
+        "vendor/sts_lightspeed/src/combat/MonsterGroup.cpp": "eba36bd760fb1846fb2ccdec2f1c7dbac3c934d44b3e6011a3ccdc95899c3a5b",
+        "vendor/sts_lightspeed/src/combat/MonsterIntents.cpp": "86ed669a54dcfbf3fcfec513de211948ab3008e1431dbb61d61becba7ae5fb20",
+        "vendor/sts_lightspeed/src/combat/MonsterMoveDamage.cpp": "cab6194fcb68f5318981809085881fed40beb5057bc99f46d4a1374597076645",
+        "vendor/sts_lightspeed/src/combat/MonsterSpecific.cpp": "85a67cfdd9a8704fd1a1f6d8871484791e054ac4e38cda4fa441b697a9225de5",
+        "vendor/sts_lightspeed/src/combat/Orbs.cpp": "9bcfdbdf9d1e45bb20d798288166d28334345522381ed9e792bb9a343c800a96",
+        "vendor/sts_lightspeed/src/combat/Player.cpp": "e7337bf3d548d7a97a163879e4d4fa872cce92db3b978e4c669510ddcc16ef54",
+        "vendor/sts_lightspeed/src/combat/Watcher.cpp": "f9eafb86daa69581da47727593e1cbe2013315f0064d2ec9410e171b73dc68cb",
+        "vendor/sts_lightspeed/src/env/Env.cpp": "b8b41db797541a2c982153f54640a858c5cc0c9e87c7bfd9abd56ac84a61991a",
+        "vendor/sts_lightspeed/src/game/Card.cpp": "e026c59f7bb583d935a3d06bdccd7241510f2dc176687606ca981e582603dbf0",
+        "vendor/sts_lightspeed/src/game/CombatReward.cpp": "c59360fbe6d089b17a531a366c9b11a73eef71db6e280679274c1ac8a32a3a86",
+        "vendor/sts_lightspeed/src/game/Deck.cpp": "927a5ae2b662290f95396d3b659702b13deca2c4eb684f89da6a30120774466d",
+        "vendor/sts_lightspeed/src/game/Game.cpp": "3bc543118af326408adf408767463799f005dcff59615b94696545fa5647add4",
+        "vendor/sts_lightspeed/src/game/GameContext.cpp": "58239c60631a1d93a7b268aa1f24949f171851be4c383148b7bffcbc1678fb67",
+        "vendor/sts_lightspeed/src/game/Map.cpp": "5db5321c43c7b272a00a7154b079598f6d5dd758d623c8c85accf6070c6bcf31",
+        "vendor/sts_lightspeed/src/game/Neow.cpp": "ce1dc05380e50f58c48da4ee8f42a568b33f9a9ffa2fa449a8068ef33b3e8be7",
+        "vendor/sts_lightspeed/src/game/SaveFile.cpp": "bc53026e72154ae406cc730e0556b57a0bc6e0b4389989bb21afc339489af291",
+        "vendor/sts_lightspeed/src/game/Shop.cpp": "97c2bb761e04e38c0c0d717a8c6072141305ca822bad3d1d05838f0c2b510341",
+        "vendor/sts_lightspeed/src/sim/BattleSimulator.cpp": "5ab718f5b5a0d2ac117525ff8416fb11ff46dc791d642a7095baf5e6e65bcf81",
+        "vendor/sts_lightspeed/src/sim/ConsoleSimulator.cpp": "9c739420d9448d301a015d021d0f7e212a2b49a3fe03b96fd31af106b6122d6e",
+        "vendor/sts_lightspeed/src/sim/PrintHelpers.cpp": "9c89229a38b504936d6e5474758e7f24b0db24ceb29d2a7ca726ae3bcd7262f7",
+        "vendor/sts_lightspeed/src/sim/SimHelpers.cpp": "65ee69ce79960f4d14b81c4e23e60f2e909118ef28dcbac93e4b25a79e2df4af",
+        "vendor/sts_lightspeed/src/sim/search/Action.cpp": "28ebf9574745e07b4a5fc979b665e971647833afcc38028a25ccda65b21a5063",
+        "vendor/sts_lightspeed/src/sim/search/BattleScumSearcher2.cpp": "9fa0bce464dc02b7b26eae9cf8781236ba3783975abd0cd946f4155368266a5b",
+        "vendor/sts_lightspeed/src/sim/search/ExpertKnowledge.cpp": "9dbe4de71ddcdb6634f742dedc9ea55dca0d1410fcc344a668c3d032296f2c91",
+        "vendor/sts_lightspeed/src/sim/search/GameAction.cpp": "71d0c9c86ea457cb4d5015f85cc383597ebff7365be3a255543a43ed229acc47",
+        "vendor/sts_lightspeed/src/sim/search/ScumSearchAgent2.cpp": "46218dd3f9823241ef424ef83b88a0263202140c40450ce5091615b1dda40265",
+        "vendor/sts_lightspeed/src/sim/search/SimpleAgent.cpp": "caea05facca92de96cc97a2c771352ab52eade95fdaab47ac4e0d62e9c6a9869",
+        "vendor/sts_lightspeed/bindings/bindings-util.cpp": "48df7df9707621fa74a17d2041212fb04e06373b6d5b0aaa32a8e2074aab4f16",
+        "vendor/sts_lightspeed/bindings/slaythespire.cpp": "2b7220cb976205ee094143915825b3f004f2d3d69338e07dbaf27a56c8d45169",
+        "vendor/sts_lightspeed/bindings/slaythespire.h": "ec3d5e73fb9eb7e164a854a11010d8f35395fa4e74ae32eb74b99f31272bdbf9",
+        "vendor/sts_lightspeed/bindings/sts_env.cpp": "6eb12b84434fe1adde6864c3bdd1bf5d4203adc66550b40dd5450fa0e92cfee9",
+        "vendor/json_include/nlohmann/json.hpp": "10fd207ad0b4ad823a6fec69a4764d564a24692e617b893dd6d789c8273d47d6",
+        "cpp/bottle_binding_probe.cpp": "7607aadd598a3f443a9d56d8fb2057a9244299cffc2bc122a1baac016e44df74",
+        "cpp/dead_monster_probe.cpp": "97dd2a78c0d11f9b164615238216ba4adfc8684c142dcc69612312b580753cb9",
+        "cpp/observation_counterexamples.cpp": "f02eeef8ab9486dd2349656e051759c91ddf7a6c379733adbd9117d353d12edb",
+        "cpp/public_probe.cpp": "729810f0210e4179b3db2bd699bab998c0b69a96b5a2540a0b85bf8285eda51e",
+        "cpp/target_slot_probe.cpp": "b8d0ec5bd7aa0cca6d6708e7396f6215870760899248333846a70d99fcd934b6",
+        "CMakeLists.txt": "79608eb723ddca961f706a1fe943cc323b39d48e2d81ece5cc693d836434544c"
+      }
+    },
+    {
+      "path": "experiments/box_omamori193/build/76061f68-19c5-4434-9580-0304f25d71f1/BUILD.json",
+      "reference_manifest_sha256": "eed702b8eb1e6c270058e205cb5d4214bd6fd0566d7c87cc6c2576e9e68e8227",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_ordered_fish_box.cpython-312-darwin.so",
+      "reference_artifact_sha256": "4a3a741254cb5380952e8e7c73d3f8914b157b5b1277716a8ddde4b72934d421",
+      "original_source_hashes": {
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/sources/libsts_core.a": "99a4bb813305d6461ca783ee75c6381e5791d933062ac47f65e9955b0ad7a9d0",
+        "vendor/sts_lightspeed/src/game/GameContext.cpp": "58239c60631a1d93a7b268aa1f24949f171851be4c383148b7bffcbc1678fb67",
+        "experiments/box_omamori193/build.py": "2ff3746be0dbcb90266a1429c433727a0e00d238610a2d9cf972daa5fcaf409d",
+        "experiments/box_omamori193/kernel.cpp": "c2e8011a4d7fa3e829c9a95a1bf3cea08790eb21b5f0fe2b22a75f4513c60da0",
+        "experiments/box_omamori193/build/76061f68-19c5-4434-9580-0304f25d71f1/GameContext.cpp": "d02888de05f54922aa3bc0a2914a3b2d890f6d28f8162a52cc2c22e398fabc35",
+        "experiments/box_omamori193/build/76061f68-19c5-4434-9580-0304f25d71f1/libsts_core.a": "088df1048a2923103d4c4dab1c27dd68171b0967dc399ea388c0b8f849b762d1"
+      }
+    },
+    {
+      "path": "experiments/death_frontier_review193/build/fd488bfe-3175-4252-b7de-ed6712b9e46f/BUILD.json",
+      "reference_manifest_sha256": "2be874e82d9902baf88d72494bc2e62ee5cc6a234cf424b2fc07c17c8c7e9c52",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_review_death_frontier.cpython-312-darwin.so",
+      "reference_artifact_sha256": "8122b18a7c295e2678c85d94be070ddf4636ae223d0afa266f0dede3a69ffc4b",
+      "original_source_hashes": {
+        "experiments/death_frontier_review193/queue.cpp": "13b7cdfa64f46c37e1feba863395f9f60ddc40b586046c8f13bf74b824a869fc",
+        "experiments/death_frontier_review193/build.py": "6fe68347eb0cc8982d888100aab09f8b73cc5cde80a0494c66e2e3e104225a7a",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5"
+      }
+    },
+    {
+      "path": "experiments/death_semantics193/build/3d6c1389-52b5-40a4-a43d-39d8236d045a/BUILD.json",
+      "reference_manifest_sha256": "8eec0917c0437c75471c45b51a2db5488bb6a51e6c203d5f519d5023872ad760",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_death_semantics_queue.cpython-312-darwin.so",
+      "reference_artifact_sha256": "4cab7bee94b35cec82dbb0f7c2b3cdf100962d31cde1e2b9964779b7db943b1d",
+      "original_source_hashes": {
+        "experiments/death_semantics193/queue.cpp": "6627c11751e3a1ce3a1c8ddfc9d842d2a160defe0bbe8f0a7379a4c80eff9520",
+        "experiments/death_semantics193/build.py": "2d10d08809306eda849e5aa4d3fec9e921a2fb1d65e751f1d223e91a532231a3",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5"
+      }
+    },
+    {
+      "path": "experiments/hand_order_backend/stable_a146/build/70d5bb5f-8c71-4a32-9028-987c1cbb3877/BUILD.json",
+      "reference_manifest_sha256": "72f37a119778b61415427da6000ac1ac4cb14d9f8553b47411718c9c00f3435c",
+      "expected_parent_sha256": null,
+      "artifact_basename": null,
+      "reference_artifact_sha256": null,
+      "original_source_hashes": {}
+    },
+    {
+      "path": "experiments/natural_death_parity193/build/da07865d-d560-4731-8c7c-c3833dc1853a/BUILD.json",
+      "reference_manifest_sha256": "4c1215dcc9337e941621aff470a6b3363c1c944827c13e2e5f605e593c27b747",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_visible_spore_boundary.cpython-312-darwin.so",
+      "reference_artifact_sha256": "326683d1feaeabb17141f64bcd22685c8fb329288b3413dc84d240d691386c8e",
+      "original_source_hashes": {
+        "experiments/natural_death_parity193/queue.cpp": "4029fa0a6c002733c4e84cffbd58b057bc06e44406c257e6aed3d381947a72af",
+        "experiments/natural_death_parity193/build.py": "8db8503af90c2ea6593aef71cb4fd3ca27ddb912b650147d5c58e488d28610fc",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5"
+      }
+    },
+    {
+      "path": "experiments/neow_reward_640/build/b6d48204-5a55-4d74-8a6d-a425818c1895/BUILD.json",
+      "reference_manifest_sha256": "3af35222cf3d310afdc7a43be692206846f30682aef9bbaa17d07ba16f00b662",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_neow_curse_card_order.cpython-312-darwin.so",
+      "reference_artifact_sha256": "1e2db8a5c183972d8646efefd2c74933977dba0dd077194b56ff1f32b4138b74",
+      "original_source_hashes": {
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/sources/libsts_core.a": "99a4bb813305d6461ca783ee75c6381e5791d933062ac47f65e9955b0ad7a9d0",
+        "vendor/sts_lightspeed/src/game/GameContext.cpp": "58239c60631a1d93a7b268aa1f24949f171851be4c383148b7bffcbc1678fb67",
+        "experiments/neow_reward_640/build.py": "9aeafc0b17d8d272e278e4b33e23c4b929df2568e395dd1f3da26e36d50a27bd",
+        "experiments/neow_reward_640/kernel.cpp": "1a1fe99c7d7fc72e7170a9e097eeab17267f329703682794b241fc6e0cc8e66e",
+        "experiments/neow_reward_640/build/b6d48204-5a55-4d74-8a6d-a425818c1895/GameContext.cpp": "b494141b4ca723a379d28956e5d0b9f132a71b366f7f045af714b1611946711d",
+        "experiments/neow_reward_640/build/b6d48204-5a55-4d74-8a6d-a425818c1895/libsts_core.a": "595486a2dac9e6a6196fc3244ccc8bb44f595a73a834d764e7359aa70cc510f3"
+      }
+    },
+    {
+      "path": "experiments/neow_rules_patch/build/4accc6c1-b4e9-4109-8e4d-ad78150e8fb5/BUILD.json",
+      "reference_manifest_sha256": "7bd185352cf1a4e595522508e5332d7d6461a6aed1e9b2f398c96da17862b2d4",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_neow_rules_step.cpython-312-darwin.so",
+      "reference_artifact_sha256": "fa8b4241804d265669f9bba7f7c27a0e8610ab721f7293a9cee50b4b3a56a60d",
+      "original_source_hashes": {
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+        "experiments/neow_rules_patch/build.py": "33ae3722b0d3be29bd8ac98e455a56b55092a0b533ef0965738cf9a650530acf",
+        "vendor/sts_lightspeed/src/game/GameContext.cpp": "58239c60631a1d93a7b268aa1f24949f171851be4c383148b7bffcbc1678fb67",
+        "experiments/neow_rules_patch/neow_hp.patch": "b57575c332e121c1d922c4450b9b9baccc160b59f37c6a615781ac230a266506",
+        "experiments/neow_rules_patch/build/4accc6c1-b4e9-4109-8e4d-ad78150e8fb5/GameContext.cpp": "2f250adf1011a32f40acdb3277b1ea369567d91c2b6a5837751f5baa5f78e833",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/sources/libsts_core.a": "99a4bb813305d6461ca783ee75c6381e5791d933062ac47f65e9955b0ad7a9d0",
+        "experiments/neow_rules_patch/build/4accc6c1-b4e9-4109-8e4d-ad78150e8fb5/libsts_core.a": "afde1a1dfbdc9cb4d4d39ebda54d5adafa13c0e2925bda452ea0bf3f2d823bdb",
+        "experiments/neow_rules_patch/module.cpp": "058f55d39bb526e64c5bcfc83194978cd9926746b2c4b7ca8b1af749cd21531c"
+      }
+    },
+    {
+      "path": "experiments/neow_transform_two193/build/9b0d48b5-db74-45ea-b659-20754fa0f605/BUILD.json",
+      "reference_manifest_sha256": "224dc8ca0b6edb4a984e97f36f64acf5e8ef73a62a213e55050f99845f582436",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_neow_transform_two.cpython-312-darwin.so",
+      "reference_artifact_sha256": "82e5dbec107bfde8d01815fab6c7d1894771a205e03c735dab8e58a65d1e868a",
+      "original_source_hashes": {
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+        "experiments/neow_transform_two193/build.py": "bbf7d85f2dec69adffe4c3086e1d564f2cd75359e543ec4d2aa304353317d480",
+        "vendor/sts_lightspeed/src/game/GameContext.cpp": "58239c60631a1d93a7b268aa1f24949f171851be4c383148b7bffcbc1678fb67",
+        "experiments/neow_rules_patch/neow_hp.patch": "b57575c332e121c1d922c4450b9b9baccc160b59f37c6a615781ac230a266506",
+        "experiments/neow_transform_two193/transform.patch": "e9da19c3ffbe97c29b1e84f2acbf415963dfe154d8fa5b11f7955768c50c92bb",
+        "experiments/neow_transform_two193/build/9b0d48b5-db74-45ea-b659-20754fa0f605/GameContext.cpp": "09f205282ff2dd596f6e901f837c31a994ee37f5bc1487458adf02c0c61e00e6",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/sources/libsts_core.a": "99a4bb813305d6461ca783ee75c6381e5791d933062ac47f65e9955b0ad7a9d0",
+        "experiments/neow_transform_two193/build/9b0d48b5-db74-45ea-b659-20754fa0f605/libsts_core.a": "d2399438fb997f83b626a3c37a565790d8bdf4895e0c1749fec559e441f0a3a3",
+        "experiments/neow_transform_two193/module.cpp": "f6966ab51aa2c1186078b2934871cda1d7175f6a4956fd5befcc46afaca89659"
+      }
+    },
+    {
+      "path": "experiments/ordinary_death193/build/17b674ca-fe1b-468c-9223-31d46aaabca4/BUILD.json",
+      "reference_manifest_sha256": "082cb915c14ae90bb8a8572ad58a88fb13e89a3c3f45284cb3864fd825a1ae57",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_ordinary_death_queue.cpython-312-darwin.so",
+      "reference_artifact_sha256": "90a46d04a9a74e9d010b7f4f337aa32615b3dc2f4139d3d3942ad4b5708233bc",
+      "original_source_hashes": {
+        "experiments/ordinary_death193/queue.cpp": "ab387c05f78accf70d05218b63ce1f46dbb68b7a983ad055da7091d475e23c74",
+        "experiments/ordinary_death193/build.py": "1ea6a6484aa3e30215896368d1642de3416a12e631b6801dee10e4516e1c6b85",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5"
+      }
+    },
+    {
+      "path": "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json",
+      "reference_manifest_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "expected_parent_sha256": null,
+      "artifact_basename": null,
+      "reference_artifact_sha256": null,
+      "original_source_hashes": {
+        "experiments/hand_order_backend/stable_a146/build/70d5bb5f-8c71-4a32-9028-987c1cbb3877/BUILD.json": "72f37a119778b61415427da6000ac1ac4cb14d9f8553b47411718c9c00f3435c",
+        "cpp/public_probe.cpp": "729810f0210e4179b3db2bd699bab998c0b69a96b5a2540a0b85bf8285eda51e",
+        "vendor/sts_lightspeed/bindings/sts_env.cpp": "6eb12b84434fe1adde6864c3bdd1bf5d4203adc66550b40dd5450fa0e92cfee9",
+        "contracts/state_schema.json": "d7913ccff6e4ff92d382e4d552a30a134bfcf873d6866ef4b73c661b46af1fe9",
+        "src/silent_env/observation.py": "fab7d2f3e9b0b8b76d5333077c3b389527261e2c71810eb054c17f6c4c1271f6",
+        "src/silent_env/supplement_producer.py": "ce3a69e6e2bfeb7d83ea6484c6e6f1acc12fc68e673c5ad652efecccc2f480b4",
+        "experiments/policy_backend_hand_order/build.py": "979b06c5a6b00941899bfbd52a8eae6eefdae5158cbdac511c54ccbaa2e029fc",
+        "experiments/policy_backend_hand_order/fixture_pybind.cpp": "c740dcd5f9594070f905116c623ce915dcc57a2de9f15ed72a7ea549f21e07b8",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/sources/_fixture_setup.cpp": "c740dcd5f9594070f905116c623ce915dcc57a2de9f15ed72a7ea549f21e07b8",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/sources/sts_env.cpp": "6eb12b84434fe1adde6864c3bdd1bf5d4203adc66550b40dd5450fa0e92cfee9",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/sources/driver.cpp": "d4bf37e902f8743bac4b7d3dc483090ae94c81cdee05cc85f81ed6dfd07d8555",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/sources/sts_public_probe.cpp": "8ea60a8c793db1a99e327c87812f7d05597c82904a61021972056ae5698ef521",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/sources/libsts_core.a": "99a4bb813305d6461ca783ee75c6381e5791d933062ac47f65e9955b0ad7a9d0",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/sources/build_identity.h": "60815e38085299450644f1ce153e94cf4ff504d420edd1643a78f5c2806ed78c",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/sources/include/env/Env.h": "dac1cc16cb9eade52ad274b4ef666d5dc61f87b45462bc9967d85e3076fe5939"
+      }
+    },
+    {
+      "path": "experiments/policy_event_integration/build/9596188e-c696-41bb-afb5-36dfe2d7fa2f/BUILD.json",
+      "reference_manifest_sha256": "12d060739221cfd5c56094f1a0a3072196051de7371bc433fccd3b02c18d0586",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_hand_public_event_probe.cpython-312-darwin.so",
+      "reference_artifact_sha256": "55eb0f426a28c53fcfcf1c67fd23731f23e8f7dcf22d0602fce4106c5531e08c",
+      "original_source_hashes": {
+        "experiments/policy_event_integration/build.py": "206d8077138ec6c18a61eb5de59b0d124c67c94cb24fc2aaba44bb64c35da5c8",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/sources/sts_public_probe.cpp": "8ea60a8c793db1a99e327c87812f7d05597c82904a61021972056ae5698ef521",
+        "experiments/public_event_values/public_event.hpp": "7737e6f2cf5c2fe82ff5991f0b49a6afa9c7bf2185fb547dbb2be60219c859fe",
+        "experiments/policy_event_integration/build/9596188e-c696-41bb-afb5-36dfe2d7fa2f/_hand_public_event_probe.cpp": "1fd84023be419c82db577a3df8160bfbdb639bf87ca48641b405d3b153ca2591"
+      }
+    },
+    {
+      "path": "experiments/policy_setup_confirmation/build/fec3f4b4-b045-4d5d-a814-b19f08805b38/BUILD.json",
+      "reference_manifest_sha256": "8f5a381598588d9e64a94b7895daa6a11c676b3db7962d9211f30831a7a93044",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_setup_hand_commit.cpython-312-darwin.so",
+      "reference_artifact_sha256": "5e8fc204989fa6b99c8f77010f62cd3a2afba0692166187ca34cf654a9d2d145",
+      "original_source_hashes": {
+        "experiments/policy_setup_confirmation/commit.cpp": "02e1d0cc59ee4714f73e7b9283a92d878be1154702b5f48ec6989442351cb7d0",
+        "experiments/policy_setup_confirmation/build.py": "c5cfd1112de491b5fe28253927b68f8ba1f565ed43a32a15f3268d3a204e3883"
+      }
+    },
+    {
+      "path": "experiments/public_hand_fees/build/81e0867a-5c51-4a94-95e3-fc0a1cd27667/BUILD.json",
+      "reference_manifest_sha256": "7f8727395876f1d10cd8f7e89a7012d6f7403c9d6efdc6ced4d22e4d4e5fb784",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_ordinary_hand_icons.cpython-312-darwin.so",
+      "reference_artifact_sha256": "1d33fb24b47ba26d548bd9bb0cf74747bf2f92e2f6b91da03cbc88329629ae3d",
+      "original_source_hashes": {
+        "experiments/public_hand_fees/probe.cpp": "89c62af52aa0b155c321397a9d9c361695932741a56ba4c577c98587f113aa4d",
+        "experiments/public_hand_fees/icon.h": "af473e3cad372a0b9a1bcd712b83415843b21689894194f6d84a52187dd04fa9",
+        "experiments/public_hand_fees/build.py": "a1201c738126fad1e77f49f462aba14e8d51a8ac9e695e991ad606aff86f01a3"
+      }
+    },
+    {
+      "path": "experiments/runtime_death_boundary/build/586e3017-4c5e-419d-86ff-971b232a66f4/BUILD.json",
+      "reference_manifest_sha256": "c5d102e93d5ae6efb6af131076a51209953f46d1be3e9772fd2a524ff5587005",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_settled_death_queue.cpython-312-darwin.so",
+      "reference_artifact_sha256": "6deabc85148797df5dbf974f724787e9f97977e22571b44ac7749c7f0fa70dbb",
+      "original_source_hashes": {
+        "experiments/runtime_death_boundary/queue.cpp": "eaac1aca3465ab92e8c68e6d91d3e2805909814c7e05094842495f7295e99c2b",
+        "experiments/runtime_death_boundary/build.py": "9fb26a6cd985662accdab88d1fd40772535650e63e221ba304f3882c73958b11",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5"
+      }
+    },
+    {
+      "path": "experiments/sa_calibration_round1/privileged/build/BUILD.json",
+      "reference_manifest_sha256": "930fb6b6935bf2c5ef9e7325cebd7660fa32d9a79be49ca5321e0e2dceb16233",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_sa_r1_privileged_top_v1.cpython-312-darwin.so",
+      "reference_artifact_sha256": "25612cdff30d38dd3ed5e868b50dc97631ee2c4afd681ee1b07f8e0b55996ae2",
+      "original_source_hashes": {
+        "experiments/sa_calibration_round1/privileged/probe.cpp": "b6b8f6d627d8bca18ab5c501a449db38c7687bdddb74331693ea846426c10b31",
+        "experiments/sa_calibration_round1/privileged/build.py": "64a3f801d99190de6c7496165af94a7371b518a6eaa80a4f8773108c13b4d408",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5"
+      }
+    },
+    {
+      "path": "experiments/sa_calibration_round2/events/build/BUILD.json",
+      "reference_manifest_sha256": "df46d1f2de089b18c45f98543a8f541a842e0ff861e393dc3b6f60ae7fd98149",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_sa_round2_event_quotes.cpython-312-darwin.so",
+      "reference_artifact_sha256": "2525ecac2b3308d9ace7cf801685f619a13ad73246754a1092aa0c5cd1c4c7ee",
+      "original_source_hashes": {
+        "experiments/sa_calibration_round2/events/quote.cpp": "ec67ff91de86b369ca15c12da43ea92f76430acd9c22d13d5e44f0e3a51c3d47",
+        "experiments/sa_calibration_round2/events/build.py": "f338d24cc96104d31c7a45d4ca4cb59f39142b383a9d184d9d4f81768aa87700",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+        "vendor/sts_lightspeed/src/game/GameContext.cpp": "58239c60631a1d93a7b268aa1f24949f171851be4c383148b7bffcbc1678fb67"
+      }
+    },
+    {
+      "path": "experiments/sa_calibration_round2/tea_state/build/BUILD.json",
+      "reference_manifest_sha256": "68fa13b170aa461561da889c6ff19c749a83a5e14f47935717e41d27affea58f",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_sa_r2_tea_pending.cpython-312-darwin.so",
+      "reference_artifact_sha256": "37152906118ab01152c766d27f4c129855f0fe40c7c5714ffd6c28816919ed18",
+      "original_source_hashes": {
+        "experiments/sa_calibration_round2/tea_state/pending.cpp": "d3836242fa58ec5bbaff91d368a0b1492bdc598a02ac48235628ebac061bc0b4",
+        "experiments/sa_calibration_round2/tea_state/build.py": "e7fe020207babb981694770eaeb84ffe785eaa5113ceeac92b6b69f42b3e047d",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5"
+      }
+    },
+    {
+      "path": "experiments/sa_calibration_round5/wheel/build/BUILD.json",
+      "reference_manifest_sha256": "d5fe7fbd23f645b598c011a5fcef587e7809fc06335e72eb58baa332359b0b80",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_sa_r5_wheel.cpython-312-darwin.so",
+      "reference_artifact_sha256": "71e8c86dffc245b74ffaf88ed8a08fb3245d799d97053dff1c6ec93594800dc1",
+      "original_source_hashes": {
+        "experiments/sa_calibration_round5/wheel/offer.cpp": "3d87a186d4eb4d80afc74c96f0cd077c6d55a39a8f2097d515da84721a31a4e4",
+        "experiments/sa_calibration_round5/wheel/build.py": "bcaf8d1549371b4c6402b85e3073320a524c83f29f28f9a7197cab80006ac5d1",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+        "vendor/sts_lightspeed/src/game/GameContext.cpp": "58239c60631a1d93a7b268aa1f24949f171851be4c383148b7bffcbc1678fb67"
+      }
+    },
+    {
+      "path": "experiments/sa_calibration_round7/grids/curse/build/BUILD.json",
+      "reference_manifest_sha256": "5a528323b117e91ad8943d160e10789ce3600420b7ef0b4c34ec1b6e4041c191",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_r7_curse_draw.cpython-312-darwin.so",
+      "reference_artifact_sha256": "e4805aeae141b87bc8f5fc88d4148cfec76e27104e27fc2c535eb066ae93153e",
+      "original_source_hashes": {
+        "experiments/sa_calibration_round7/grids/curse/correction.cpp": "fefbc27ef0c759c5cbe151cb60dd2c2fe9e62485b67a3b31f84c6ba577d71401",
+        "experiments/sa_calibration_round7/grids/curse/build.py": "486ac6e5aa5f67ea18a3077419960c84fd7060c0072d73d74735938bb117b194"
+      }
+    },
+    {
+      "path": "experiments/stolen_gold193/build/f6cb6dd2-0333-44eb-9181-4a3d3a1ada8f/BUILD.json",
+      "reference_manifest_sha256": "b1758ac41f2868da217bce19159345c1f9a41bddcdd88adef5504e1358fbf905",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_indexed_gold_reward.cpython-312-darwin.so",
+      "reference_artifact_sha256": "edde2ff7d35b5be2cff1299796428e15b63bd39cff5f49ed4ca27b5c9d35175c",
+      "original_source_hashes": {
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+        "vendor/sts_lightspeed/src/sim/search/GameAction.cpp": "71d0c9c86ea457cb4d5015f85cc383597ebff7365be3a255543a43ed229acc47",
+        "experiments/stolen_gold193/build/f6cb6dd2-0333-44eb-9181-4a3d3a1ada8f/GameAction.cpp": "9bed9bb66702a5c7094b70e3d33282cf551028e02b6bd08e30e2de3ed1cf958c",
+        "experiments/stolen_gold193/module.cpp": "2736cedda2df8efcc7133ab20d6e77038fb5a383a31b883716ba90520c2dafe7",
+        "experiments/stolen_gold193/build.py": "a6ec4d8dac53dc320b589e1278df6d618e1940d5fa3a1493aabdfa1cb6b57266",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/sources/libsts_core.a": "99a4bb813305d6461ca783ee75c6381e5791d933062ac47f65e9955b0ad7a9d0"
+      }
+    },
+    {
+      "path": "experiments/wing_removal_640/build/eea5cb2d-e2dc-428e-9538-76b06196c782/BUILD.json",
+      "reference_manifest_sha256": "49ee460623a853c9168694f25321e7939ec5dda9bcf425bf3b311ed3f9056560",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_wing_physical.cpython-312-darwin.so",
+      "reference_artifact_sha256": "bcc5c638f92477eabc814413700fe80f8aab9f55b0f33f432c0b361025124002",
+      "original_source_hashes": {
+        "experiments/wing_removal_640/physical.cpp": "805e5f2720b7176e512e942c36d2174d3c7695abef2e77b8d479881d6a616820",
+        "experiments/wing_removal_640/build.py": "9756c8aebba119d5f3ab7a163151fa7d0a05ca46a8aff43e21f57125c9496a30",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5"
+      }
+    },
+    {
+      "path": "experiments/action193_grid/build/8f4e12fa-3863-4262-9de4-b3a25e920dbb/BUILD.json",
+      "reference_manifest_sha256": "c211ddcff632c8e463c76061977ba30bfb94bc7742cf8c8490cfd48ca6ce5a37",
+      "expected_parent_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "artifact_basename": "_public_grid193.cpython-312-darwin.so",
+      "reference_artifact_sha256": "ebcc95768f487192f50c6f1a18054c2e0946d8c05800b5d705f2d719960e2d06",
+      "original_source_hashes": {
+        "experiments/action193_grid/grid.cpp": "2ad88634a5f96a5f107087179917d1f18f55da2852cd177c4cb24b1f41d25d97",
+        "experiments/action193_grid/build.py": "efb0cac4696b8de0d274315c45c54eab8f1a25178263a0cb82946306a73b6676",
+        "experiments/policy_backend_hand_order/build/59283701-22d9-4b6c-a24d-dbb5b115cd55/BUILD.json": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5"
+      }
+    }
+  ],
+  "observed_extension_names": [
+    "_fixture_setup",
+    "_hand_public_event_probe",
+    "_neow_curse_card_order",
+    "_neow_rules_step",
+    "_neow_transform_two",
+    "_ordinary_hand_icons",
+    "_review_death_frontier",
+    "_sa_r1_privileged_top_v1",
+    "_sa_r2_tea_pending",
+    "_sa_round2_event_quotes",
+    "_setup_hand_commit",
+    "_wing_physical",
+    "sts_env",
+    "sts_public_probe"
+  ],
+  "format": 1,
+  "full_route_additional_extensions": [
+    "_public_grid193"
+  ]
+}

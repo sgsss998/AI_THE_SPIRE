@@ -1,0 +1,357 @@
+{
+  "game": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "historical_chest_rules": "2095a92fa2040d8f0925832cfe5f959a8f5321ccfe24a91a638c769758e95088",
+  "historical_original_captures": "c046dcb421a66ac6293e97e41e4549a5ae5c2c23c8c82fa3a07f0e0fcaf5aa49",
+  "executed": {
+    "PAINT": [
+      "7,12",
+      "7222548484867323959",
+      "17730830597644430364",
+      "1"
+    ],
+    "PREVIEW": [
+      "1",
+      "0",
+      "0"
+    ],
+    "PICK": [
+      "1"
+    ],
+    "TINY": [
+      "0"
+    ]
+  },
+  "paint": {
+    "seed": 8292781038578945733,
+    "prefix": 162,
+    "before": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        60,
+        0
+      ],
+      [
+        206,
+        0
+      ]
+    ],
+    "rng": [
+      4159825596579276575,
+      7222548484867323959,
+      0
+    ],
+    "expected_positions": [
+      7,
+      12
+    ],
+    "after_rng": [
+      7222548484867323959,
+      17730830597644430364,
+      1
+    ]
+  },
+  "equip_methods": {
+    "AbstractRelic": [
+      "0: RETURN"
+    ],
+    "WarPaint": [
+      "0: NEW java.util.ArrayList",
+      "3: DUP",
+      "4: INVOKESPECIAL java.util.ArrayList.<init>()V",
+      "7: ASTORE_1",
+      "8: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+      "11: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.masterDeck:Lcom/megacrit/cardcrawl/cards/CardGroup;",
+      "14: GETFIELD com.megacrit.cardcrawl.cards.CardGroup.group:Ljava/util/ArrayList;",
+      "17: INVOKEVIRTUAL java.util.ArrayList.iterator()Ljava/util/Iterator;",
+      "20: ASTORE_2",
+      "21: ALOAD_2",
+      "22: INVOKEINTERFACE java.util.Iterator.hasNext()Z",
+      "27: IFEQ ->66",
+      "30: ALOAD_2",
+      "31: INVOKEINTERFACE java.util.Iterator.next()Ljava/lang/Object;",
+      "36: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+      "39: ASTORE_3",
+      "40: ALOAD_3",
+      "41: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+      "44: IFEQ ->63",
+      "47: ALOAD_3",
+      "48: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.type:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+      "51: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.SKILL:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+      "54: IF_ACMPNE ->63",
+      "57: ALOAD_1",
+      "58: ALOAD_3",
+      "59: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+      "62: POP",
+      "63: GOTO ->21",
+      "66: ALOAD_1",
+      "67: NEW java.util.Random",
+      "70: DUP",
+      "71: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.miscRng:Lcom/megacrit/cardcrawl/random/Random;",
+      "74: INVOKEVIRTUAL com.megacrit.cardcrawl.random.Random.randomLong()J",
+      "77: INVOKESPECIAL java.util.Random.<init>(J)V",
+      "80: INVOKESTATIC java.util.Collections.shuffle(Ljava/util/List;Ljava/util/Random;)V",
+      "83: ALOAD_1",
+      "84: INVOKEVIRTUAL java.util.ArrayList.isEmpty()Z",
+      "87: IFEQ ->93",
+      "90: GOTO ->356",
+      "93: ALOAD_1",
+      "94: INVOKEVIRTUAL java.util.ArrayList.size()I",
+      "97: ICONST_1",
+      "98: IF_ICMPNE ->180",
+      "101: ALOAD_1",
+      "102: ICONST_0",
+      "103: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+      "106: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+      "109: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+      "112: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+      "115: ALOAD_1",
+      "116: ICONST_0",
+      "117: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+      "120: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+      "123: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.bottledCardUpgradeCheck(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+      "126: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.topLevelEffects:Ljava/util/ArrayList;",
+      "129: NEW com.megacrit.cardcrawl.vfx.cardManip.ShowCardBrieflyEffect",
+      "132: DUP",
+      "133: ALOAD_1",
+      "134: ICONST_0",
+      "135: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+      "138: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+      "141: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.makeStatEquivalentCopy()Lcom/megacrit/cardcrawl/cards/AbstractCard;",
+      "144: INVOKESPECIAL com.megacrit.cardcrawl.vfx.cardManip.ShowCardBrieflyEffect.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+      "147: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+      "150: POP",
+      "151: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.topLevelEffects:Ljava/util/ArrayList;",
+      "154: NEW com.megacrit.cardcrawl.vfx.UpgradeShineEffect",
+      "157: DUP",
+      "158: GETSTATIC com.megacrit.cardcrawl.core.Settings.WIDTH:I",
+      "161: I2F",
+      "162: FCONST_2",
+      "163: FDIV",
+      "164: GETSTATIC com.megacrit.cardcrawl.core.Settings.HEIGHT:I",
+      "167: I2F",
+      "168: FCONST_2",
+      "169: FDIV",
+      "170: INVOKESPECIAL com.megacrit.cardcrawl.vfx.UpgradeShineEffect.<init>(FF)V",
+      "173: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+      "176: POP",
+      "177: GOTO ->356",
+      "180: ALOAD_1",
+      "181: ICONST_0",
+      "182: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+      "185: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+      "188: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+      "191: ALOAD_1",
+      "192: ICONST_1",
+      "193: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+      "196: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+      "199: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+      "202: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+      "205: ALOAD_1",
+      "206: ICONST_0",
+      "207: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+      "210: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+      "213: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.bottledCardUpgradeCheck(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+      "216: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+      "219: ALOAD_1",
+      "220: ICONST_1",
+      "221: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+      "224: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+      "227: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.bottledCardUpgradeCheck(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+      "230: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.topLevelEffects:Ljava/util/ArrayList;",
+      "233: NEW com.megacrit.cardcrawl.vfx.cardManip.ShowCardBrieflyEffect",
+      "236: DUP",
+      "237: ALOAD_1",
+      "238: ICONST_0",
+      "239: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+      "242: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+      "245: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.makeStatEquivalentCopy()Lcom/megacrit/cardcrawl/cards/AbstractCard;",
+      "248: GETSTATIC com.megacrit.cardcrawl.core.Settings.WIDTH:I",
+      "251: I2F",
+      "252: FCONST_2",
+      "253: FDIV",
+      "254: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard.IMG_WIDTH:F",
+      "257: FCONST_2",
+      "258: FDIV",
+      "259: FSUB",
+      "260: LDC 20.0",
+      "262: GETSTATIC com.megacrit.cardcrawl.core.Settings.scale:F",
+      "265: FMUL",
+      "266: FSUB",
+      "267: GETSTATIC com.megacrit.cardcrawl.core.Settings.HEIGHT:I",
+      "270: I2F",
+      "271: FCONST_2",
+      "272: FDIV",
+      "273: INVOKESPECIAL com.megacrit.cardcrawl.vfx.cardManip.ShowCardBrieflyEffect.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;FF)V",
+      "276: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+      "279: POP",
+      "280: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.topLevelEffects:Ljava/util/ArrayList;",
+      "283: NEW com.megacrit.cardcrawl.vfx.cardManip.ShowCardBrieflyEffect",
+      "286: DUP",
+      "287: ALOAD_1",
+      "288: ICONST_1",
+      "289: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+      "292: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+      "295: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.makeStatEquivalentCopy()Lcom/megacrit/cardcrawl/cards/AbstractCard;",
+      "298: GETSTATIC com.megacrit.cardcrawl.core.Settings.WIDTH:I",
+      "301: I2F",
+      "302: FCONST_2",
+      "303: FDIV",
+      "304: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard.IMG_WIDTH:F",
+      "307: FCONST_2",
+      "308: FDIV",
+      "309: FADD",
+      "310: LDC 20.0",
+      "312: GETSTATIC com.megacrit.cardcrawl.core.Settings.scale:F",
+      "315: FMUL",
+      "316: FADD",
+      "317: GETSTATIC com.megacrit.cardcrawl.core.Settings.HEIGHT:I",
+      "320: I2F",
+      "321: FCONST_2",
+      "322: FDIV",
+      "323: INVOKESPECIAL com.megacrit.cardcrawl.vfx.cardManip.ShowCardBrieflyEffect.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;FF)V",
+      "326: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+      "329: POP",
+      "330: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.topLevelEffects:Ljava/util/ArrayList;",
+      "333: NEW com.megacrit.cardcrawl.vfx.UpgradeShineEffect",
+      "336: DUP",
+      "337: GETSTATIC com.megacrit.cardcrawl.core.Settings.WIDTH:I",
+      "340: I2F",
+      "341: FCONST_2",
+      "342: FDIV",
+      "343: GETSTATIC com.megacrit.cardcrawl.core.Settings.HEIGHT:I",
+      "346: I2F",
+      "347: FCONST_2",
+      "348: FDIV",
+      "349: INVOKESPECIAL com.megacrit.cardcrawl.vfx.UpgradeShineEffect.<init>(FF)V",
+      "352: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+      "355: POP",
+      "356: RETURN"
+    ],
+    "MoltenEgg2": [
+      "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.combatRewardScreen:Lcom/megacrit/cardcrawl/screens/CombatRewardScreen;",
+      "3: GETFIELD com.megacrit.cardcrawl.screens.CombatRewardScreen.rewards:Ljava/util/ArrayList;",
+      "6: INVOKEVIRTUAL java.util.ArrayList.iterator()Ljava/util/Iterator;",
+      "9: ASTORE_1",
+      "10: ALOAD_1",
+      "11: INVOKEINTERFACE java.util.Iterator.hasNext()Z",
+      "16: IFEQ ->76",
+      "19: ALOAD_1",
+      "20: INVOKEINTERFACE java.util.Iterator.next()Ljava/lang/Object;",
+      "25: CHECKCAST com.megacrit.cardcrawl.rewards.RewardItem",
+      "28: ASTORE_2",
+      "29: ALOAD_2",
+      "30: GETFIELD com.megacrit.cardcrawl.rewards.RewardItem.cards:Ljava/util/ArrayList;",
+      "33: IFNULL ->73",
+      "36: ALOAD_2",
+      "37: GETFIELD com.megacrit.cardcrawl.rewards.RewardItem.cards:Ljava/util/ArrayList;",
+      "40: INVOKEVIRTUAL java.util.ArrayList.iterator()Ljava/util/Iterator;",
+      "43: ASTORE_3",
+      "44: ALOAD_3",
+      "45: INVOKEINTERFACE java.util.Iterator.hasNext()Z",
+      "50: IFEQ ->73",
+      "53: ALOAD_3",
+      "54: INVOKEINTERFACE java.util.Iterator.next()Ljava/lang/Object;",
+      "59: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+      "62: ASTORE",
+      "64: ALOAD_0",
+      "65: ALOAD",
+      "67: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.MoltenEgg2.onPreviewObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+      "70: GOTO ->44",
+      "73: GOTO ->10",
+      "76: RETURN"
+    ],
+    "BagOfMarbles": null,
+    "TinyChest": [
+      "0: ALOAD_0",
+      "1: ICONST_0",
+      "2: PUTFIELD com.megacrit.cardcrawl.relics.TinyChest.counter:I",
+      "5: RETURN"
+    ],
+    "BronzeScales": null,
+    "WhiteBeast": null,
+    "Mango": [
+      "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+      "3: BIPUSH 14",
+      "5: ICONST_1",
+      "6: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+      "9: RETURN"
+    ],
+    "Strawberry": [
+      "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+      "3: BIPUSH 7",
+      "5: ICONST_1",
+      "6: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+      "9: RETURN"
+    ]
+  },
+  "egg_hooks": {
+    "onPreviewObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": [
+      "0: ALOAD_0",
+      "1: ALOAD_1",
+      "2: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.MoltenEgg2.onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+      "5: RETURN"
+    ],
+    "onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": [
+      "0: ALOAD_1",
+      "1: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.type:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+      "4: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.ATTACK:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+      "7: IF_ACMPNE ->28",
+      "10: ALOAD_1",
+      "11: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+      "14: IFEQ ->28",
+      "17: ALOAD_1",
+      "18: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.upgraded:Z",
+      "21: IFNE ->28",
+      "24: ALOAD_1",
+      "25: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+      "28: RETURN"
+    ]
+  }
+}

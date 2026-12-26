@@ -1,0 +1,357 @@
+{
+  "source": "https://github.com/sgsss998/laoming-task-os/issues/23#issuecomment-7385011830",
+  "baseline_commit": "84099bd89927f1e8a7190e9ed07708f3b356253b",
+  "mac_signature": "93793fab03357da2978babe0df14a8dfe19d66996cb15543bff8ae47b201f606",
+  "linux_signature_reported": "81bac29782d68bc0a4a16b87fa8248fcc16ca72cdab4dd88ed05a0185ee602b7",
+  "linux_archive_sha256_reported": "a827f66194814b023e0204d06d8051d02d5c1661711c66b83c2e89442a2127fe",
+  "mac_routes_digest_checked": 81,
+  "mac_outcomes": {
+    "loss": 39,
+    "step_error": 1,
+    "unsupported": 41
+  },
+  "linux_action_total_from_reported_route_lengths": 20934,
+  "linux_paths_reported_matching": 73,
+  "linux_raw_archive_reviewed": false,
+  "same_actions_cross_platform_verified": [],
+  "different_paths": [
+    {
+      "index": 1504,
+      "first_different_input": 240,
+      "mac_action": 13,
+      "linux_action": 1,
+      "mac_steps": 434,
+      "linux_steps": 435,
+      "linux_gzip_sha256": "6c0f7521b4fd6de43016395352aca8826d838137b16f47a1b7b80bb1280c4843",
+      "seed": 8462074131283152562,
+      "strategy": "act3_keys",
+      "mac_floor": 25,
+      "mac_end": "unsupported",
+      "mac_route_sha256": "1ebaf3367950a564ec7667fec223a6cb32659a43a157fa337a83e9de8bae0bcb"
+    },
+    {
+      "index": 2949,
+      "first_different_input": 116,
+      "mac_action": 31,
+      "linux_action": 11,
+      "mac_steps": 259,
+      "linux_steps": 262,
+      "linux_gzip_sha256": "3358f8c9b538963a1181146742aa0e3f93db47961c1863e7eaeb5bbf352f873f",
+      "seed": 7039902506553710290,
+      "strategy": "boss_relic_and_poison",
+      "mac_floor": 16,
+      "mac_end": "unsupported",
+      "mac_route_sha256": "62519a74dba9cb0d45c719afb64268b2593e688e715bf3982511a1b2457a248c"
+    },
+    {
+      "index": 2968,
+      "first_different_input": 145,
+      "mac_action": 21,
+      "linux_action": 10,
+      "mac_steps": 521,
+      "linux_steps": 519,
+      "linux_gzip_sha256": "2ec5d25e24cf69066cb3b5d0295e5d2629c53d5f920f675b6154b94fcbf66672",
+      "seed": 8240516227099935735,
+      "strategy": "act3_keys",
+      "mac_floor": 28,
+      "mac_end": "loss",
+      "mac_route_sha256": "dd5b70f088cf44fe7d0482911d3f5687a38ad2b729ae25bf4ff67ee5387b6534"
+    },
+    {
+      "index": 4425,
+      "first_different_input": 582,
+      "mac_action": 22,
+      "linux_action": 12,
+      "mac_steps": 595,
+      "linux_steps": 595,
+      "linux_gzip_sha256": "ad90662b6946f3c0333279bc38ac5cf77739f82268a2e33f4bb3e0451c1da845",
+      "seed": 6844366237555826776,
+      "strategy": "supplies",
+      "mac_floor": 31,
+      "mac_end": "loss",
+      "mac_route_sha256": "f79e45aedd7ee98c2b99438944f429a3daf00e1558f9d17f5908d87d36b8714b"
+    },
+    {
+      "index": 5976,
+      "first_different_input": 228,
+      "mac_action": 11,
+      "linux_action": 170,
+      "mac_steps": 359,
+      "linux_steps": 365,
+      "linux_gzip_sha256": "09d1a030ed708b93c3f1215f73b1205bfa01e0fc61c8825d4cde15c102714f5a",
+      "seed": 8699267188484692580,
+      "strategy": "supplies",
+      "mac_floor": 19,
+      "mac_end": "loss",
+      "mac_route_sha256": "f92a93950b0702496245cb4d8bcff2337cc0331c92e75febbe2b9bae70113022"
+    },
+    {
+      "index": 6226,
+      "first_different_input": 99,
+      "mac_action": 2,
+      "linux_action": 3,
+      "mac_steps": 236,
+      "linux_steps": 234,
+      "linux_gzip_sha256": "a554ae480e209d27215800e74661b14c160f0f075a7e8a3fccb9d46d54539eef",
+      "seed": 8434300078150834798,
+      "strategy": "act3_keys",
+      "mac_floor": 16,
+      "mac_end": "unsupported",
+      "mac_route_sha256": "536bbd5440b5c3db1418f33917682388e2fd24472643e860169d6b7ba17fd598"
+    },
+    {
+      "index": 7156,
+      "first_different_input": 41,
+      "mac_action": 22,
+      "linux_action": 4,
+      "mac_steps": 231,
+      "linux_steps": 231,
+      "linux_gzip_sha256": "e72bf062397bab9c1ca39a1413a018f21e07e5584fca1c30831f320d5210a0db",
+      "seed": 6491295516935807550,
+      "strategy": "supplies",
+      "mac_floor": 16,
+      "mac_end": "unsupported",
+      "mac_route_sha256": "5737914f8ff97f117e926bfa7d5e89172ab996c497a3ec7ba034658556bb7fc6"
+    },
+    {
+      "index": 8274,
+      "first_different_input": 295,
+      "mac_action": 22,
+      "linux_action": 24,
+      "mac_steps": 345,
+      "linux_steps": 351,
+      "linux_gzip_sha256": "6b9ad09fab5b141e552e46dbded5fb9badd502d5e8d3b9245748733b2d0c7d0f",
+      "seed": 814541190735967969,
+      "strategy": "attacks",
+      "mac_floor": 22,
+      "mac_end": "unsupported",
+      "mac_route_sha256": "76e67fd1c1f9c1fe0625652813e1a360d1bdee1b3fba1d295fde4f71a9df1a60"
+    }
+  ],
+  "death_boundary_first_stop": [
+    {
+      "index": 9266,
+      "seed": 1500686080558368821,
+      "floor": 3,
+      "input": 66,
+      "action": 3,
+      "mac_route_sha256": "cfe31bc74489208170cd10fb73ee2ce88ab51af8364706ea42ab7026db42941e"
+    },
+    {
+      "index": 2651,
+      "seed": 4466766772620698198,
+      "floor": 10,
+      "input": 95,
+      "action": 10,
+      "mac_route_sha256": "2d2cb7ce80a278f6c3551b61645b35cf82e41a49c3a16584631a4440e06002f0"
+    },
+    {
+      "index": 8696,
+      "seed": 6505375264460800778,
+      "floor": 5,
+      "input": 106,
+      "action": 0,
+      "mac_route_sha256": "9c0af48fde2cad15b66d97c08aed2d91697ba9fd123110bf29f1f11659ac25b6"
+    },
+    {
+      "index": 9111,
+      "seed": 3724723207666356040,
+      "floor": 5,
+      "input": 116,
+      "action": 111,
+      "mac_route_sha256": "ebc150f640ca01823ff2a945641cde849771913c182fc3e4e768cb0efbc51ac5"
+    },
+    {
+      "index": 6362,
+      "seed": 1378197631536153884,
+      "floor": 10,
+      "input": 148,
+      "action": 24,
+      "mac_route_sha256": "fa5384f0fe4830aba2567b52d4d47bdc082f2cb78866450046432b04de611c4f"
+    },
+    {
+      "index": 6058,
+      "seed": 305557209480837365,
+      "floor": 8,
+      "input": 152,
+      "action": 20,
+      "mac_route_sha256": "192eda1d37ce7acd87784a5113710ccf8aa4e04c8e502327a75be68db8df2cb9"
+    },
+    {
+      "index": 1047,
+      "seed": 3365909842821791963,
+      "floor": 10,
+      "input": 164,
+      "action": 22,
+      "mac_route_sha256": "2b27ae78b52e398be9b00a201c472433f7b0f66dd56984dce5745a6bed98dfa4"
+    },
+    {
+      "index": 4568,
+      "seed": 3786614108612646964,
+      "floor": 7,
+      "input": 167,
+      "action": 3,
+      "mac_route_sha256": "c4c27a19d40fe87c4f426e16a06144b0593555dad44b6fbf4fb82b1501a76e01"
+    },
+    {
+      "index": 8853,
+      "seed": 5584571610283108147,
+      "floor": 14,
+      "input": 168,
+      "action": 22,
+      "mac_route_sha256": "c0ea7992cfa71edc0b62bba6a81de35cacaf20a4177d9d4d94e53bd95feada8f"
+    },
+    {
+      "index": 7723,
+      "seed": 2213884404360840009,
+      "floor": 16,
+      "input": 190,
+      "action": 170,
+      "mac_route_sha256": "3694fc424311a529cae2bf6e4f6f858c86ef586928eb7a0660f2d858eb21c469"
+    },
+    {
+      "index": 6115,
+      "seed": 8321484001842894015,
+      "floor": 16,
+      "input": 198,
+      "action": 170,
+      "mac_route_sha256": "8fd2652d20fa77bd3e87b5175656277821ad69b8139fed5e9a47f0514c2d0733"
+    },
+    {
+      "index": 1826,
+      "seed": 266423933296449288,
+      "floor": 12,
+      "input": 201,
+      "action": 24,
+      "mac_route_sha256": "267b2ee95d151bebd1d369fabae20a36b15c988f7dff061267f45bd2bbe78281"
+    },
+    {
+      "index": 8895,
+      "seed": 368487480695794821,
+      "floor": 12,
+      "input": 222,
+      "action": 70,
+      "mac_route_sha256": "77e7539cbb6eda211fd4942dd339037e8999bf85bda4ac7c5eb2feb2e9f4f016"
+    },
+    {
+      "index": 5103,
+      "seed": 6838693204612162700,
+      "floor": 11,
+      "input": 230,
+      "action": 10,
+      "mac_route_sha256": "16b8a60b2d9f01ca6103a23611295671635ac242891f23f4ad1d9aa5ec00adcc"
+    },
+    {
+      "index": 7156,
+      "seed": 6491295516935807550,
+      "floor": 16,
+      "input": 231,
+      "action": 204,
+      "mac_route_sha256": "5737914f8ff97f117e926bfa7d5e89172ab996c497a3ec7ba034658556bb7fc6"
+    },
+    {
+      "index": 6226,
+      "seed": 8434300078150834798,
+      "floor": 16,
+      "input": 236,
+      "action": 170,
+      "mac_route_sha256": "536bbd5440b5c3db1418f33917682388e2fd24472643e860169d6b7ba17fd598"
+    },
+    {
+      "index": 5886,
+      "seed": 2253284244842954126,
+      "floor": 13,
+      "input": 244,
+      "action": 172,
+      "mac_route_sha256": "d8b895e97014dc3a1bbec71ab39e69983e149dc0f538ec8b92a6c42a66284c15"
+    },
+    {
+      "index": 1998,
+      "seed": 7744818539746720926,
+      "floor": 16,
+      "input": 259,
+      "action": 42,
+      "mac_route_sha256": "b59481cd6a4d9fc6a69b4030bd5cfcc3cbef45dcc2b1e870062fbedb758b1186"
+    },
+    {
+      "index": 2949,
+      "seed": 7039902506553710290,
+      "floor": 16,
+      "input": 259,
+      "action": 205,
+      "mac_route_sha256": "62519a74dba9cb0d45c719afb64268b2593e688e715bf3982511a1b2457a248c"
+    },
+    {
+      "index": 8100,
+      "seed": 2263007545877245095,
+      "floor": 16,
+      "input": 285,
+      "action": 12,
+      "mac_route_sha256": "88b413a4442aa6b4f364cac40ad124eea5d6497d3bf6f161eca4a0f786c93451"
+    },
+    {
+      "index": 5524,
+      "seed": 5541955715081668690,
+      "floor": 11,
+      "input": 286,
+      "action": 33,
+      "mac_route_sha256": "9a4979fbad0a4bf5f5f65ee499541f3ed7e468afa9d6b59ae1039aeaa042b502"
+    },
+    {
+      "index": 939,
+      "seed": 8497418039295604093,
+      "floor": 13,
+      "input": 289,
+      "action": 2,
+      "mac_route_sha256": "654a1f189fe578b37b567e90e3b81184683ed5b9607772ea559e26e420ea0635"
+    },
+    {
+      "index": 8274,
+      "seed": 814541190735967969,
+      "floor": 22,
+      "input": 345,
+      "action": 5,
+      "mac_route_sha256": "76e67fd1c1f9c1fe0625652813e1a360d1bdee1b3fba1d295fde4f71a9df1a60"
+    },
+    {
+      "index": 5691,
+      "seed": 7748973817738762052,
+      "floor": 16,
+      "input": 347,
+      "action": 170,
+      "mac_route_sha256": "40c8ec71f5eb07081e72136a0143512fe6baaa463036ae38338e9b769792603d"
+    },
+    {
+      "index": 7054,
+      "seed": 4176097764292815970,
+      "floor": 24,
+      "input": 361,
+      "action": 21,
+      "mac_route_sha256": "9262905a1387059d7d1dba19463d13195f1b737ed6734ce701ddf58b32220ba8"
+    },
+    {
+      "index": 5809,
+      "seed": 3055162152117886707,
+      "floor": 21,
+      "input": 365,
+      "action": 0,
+      "mac_route_sha256": "19c930a5554ced3d9bb09f0cfdd50ee31f5ce6d89e70a2c08c74ba020bddcffb"
+    },
+    {
+      "index": 4010,
+      "seed": 8791130483782361143,
+      "floor": 33,
+      "input": 389,
+      "action": 170,
+      "mac_route_sha256": "9745f3b458d4d61b164d7da477ac71a19c5978ecc70cb5658f0ae191df993e69"
+    },
+    {
+      "index": 8112,
+      "seed": 8236638705825061804,
+      "floor": 45,
+      "input": 687,
+      "action": 20,
+      "mac_route_sha256": "9ac8d87cc0056f37fb0ed530daf974f5cb068cbff1b81aa1ed86a7778d766e70"
+    }
+  ]
+}

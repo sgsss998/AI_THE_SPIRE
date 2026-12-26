@@ -1,0 +1,161 @@
+{
+  "edition": "experiments.sa_calibration_round7.courier_process_sales",
+  "seed": 16544079593803825481,
+  "original_inputs": 105,
+  "checked_original_inputs": 105,
+  "field_group_checks": 1905,
+  "naturally_replayed": true,
+  "first_problem": null,
+  "passing_in_measured_scope": true,
+  "original_sleep_state": [
+    {
+      "index": 61,
+      "phase": "after",
+      "original_object": "Lagavulin",
+      "original_move": 5,
+      "original_intent": "SLEEP",
+      "model_sleep_flag": 1,
+      "original_powers": {
+        "metallicize": 8
+      }
+    },
+    {
+      "index": 62,
+      "phase": "before",
+      "original_object": "Lagavulin",
+      "original_move": 5,
+      "original_intent": "SLEEP",
+      "model_sleep_flag": 1,
+      "original_powers": {
+        "metallicize": 8
+      }
+    },
+    {
+      "index": 62,
+      "phase": "after",
+      "original_object": "Lagavulin",
+      "original_move": 5,
+      "original_intent": "SLEEP",
+      "model_sleep_flag": 1,
+      "original_powers": {
+        "metallicize": 8
+      }
+    },
+    {
+      "index": 63,
+      "phase": "before",
+      "original_object": "Lagavulin",
+      "original_move": 5,
+      "original_intent": "SLEEP",
+      "model_sleep_flag": 1,
+      "original_powers": {
+        "metallicize": 8
+      }
+    },
+    {
+      "index": 63,
+      "phase": "after",
+      "original_object": "Lagavulin",
+      "original_move": 5,
+      "original_intent": "SLEEP",
+      "model_sleep_flag": 1,
+      "original_powers": {
+        "metallicize": 8
+      }
+    },
+    {
+      "index": 64,
+      "phase": "before",
+      "original_object": "Lagavulin",
+      "original_move": 5,
+      "original_intent": "SLEEP",
+      "model_sleep_flag": 1,
+      "original_powers": {
+        "metallicize": 8
+      }
+    },
+    {
+      "index": 64,
+      "phase": "after",
+      "original_object": "Lagavulin",
+      "original_move": 5,
+      "original_intent": "SLEEP",
+      "model_sleep_flag": 1,
+      "original_powers": {
+        "metallicize": 8
+      }
+    },
+    {
+      "index": 65,
+      "phase": "before",
+      "original_object": "Lagavulin",
+      "original_move": 5,
+      "original_intent": "SLEEP",
+      "model_sleep_flag": 1,
+      "original_powers": {
+        "metallicize": 8
+      }
+    }
+  ],
+  "automatic_end_of_turn": [
+    {
+      "index": 48,
+      "callback": 261,
+      "uuid": "bddf372a-65d1-4316-86fc-09afe67ee605",
+      "hand_position": 0,
+      "source": "AbstractPlayer.useCard",
+      "trigger": "Doubt.triggerOnEndOfTurnForPlayingCard",
+      "next_turn_weak": 1,
+      "extra_player_inputs": 0
+    },
+    {
+      "index": 75,
+      "callback": 410,
+      "uuid": "bddf372a-65d1-4316-86fc-09afe67ee605",
+      "hand_position": 1,
+      "source": "AbstractPlayer.useCard",
+      "trigger": "Doubt.triggerOnEndOfTurnForPlayingCard",
+      "next_turn_weak": 1,
+      "extra_player_inputs": 0
+    },
+    {
+      "index": 89,
+      "callback": 505,
+      "uuid": "bddf372a-65d1-4316-86fc-09afe67ee605",
+      "hand_position": 0,
+      "source": "AbstractPlayer.useCard",
+      "trigger": "Doubt.triggerOnEndOfTurnForPlayingCard",
+      "next_turn_weak": 1,
+      "extra_player_inputs": 0
+    },
+    {
+      "index": 93,
+      "callback": 534,
+      "uuid": "bddf372a-65d1-4316-86fc-09afe67ee605",
+      "hand_position": 1,
+      "source": "AbstractPlayer.useCard",
+      "trigger": "Doubt.triggerOnEndOfTurnForPlayingCard",
+      "next_turn_weak": 1,
+      "extra_player_inputs": 0
+    }
+  ],
+  "reviewed_corpse_display": [],
+  "acknowledged_only": [
+    {
+      "index": 5,
+      "original_command": "choose 0",
+      "potion_slots": [],
+      "next_decisions": [
+        110,
+        111,
+        112
+      ]
+    }
+  ],
+  "raw_difference_types": {
+    "unbound": 1,
+    "unmatched_model_actions": 1,
+    "additional_native_cast_needs_binding": 4,
+    "state": 8
+  }
+}

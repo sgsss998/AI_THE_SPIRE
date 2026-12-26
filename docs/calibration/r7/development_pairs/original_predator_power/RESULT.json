@@ -1,0 +1,373 @@
+{
+  "signature": "ad82f850fe82f06f397f942c1b686004f8506c53fd31d31909a2414858951bbd",
+  "source": "d6ce0b6ce18ddc6269bca08a37005293a2319c7b9691026d6ee424697a8bb786",
+  "compared_archive": "9c1de309d4db7747bcd09a665ab8ca5ad8b102bd617f367246766cc55b7acd0c",
+  "seed": 14884052790034469362,
+  "original_seed_signed": -3562691283675082254,
+  "seed_set": false,
+  "rules": {
+    "original": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "symbols": [
+      [
+        "DrawCardNextTurnPower.atStartOfTurnPostDraw",
+        "com.megacrit.cardcrawl.actions.common.DrawCardAction"
+      ],
+      [
+        "DrawCardNextTurnPower.atStartOfTurnPostDraw",
+        "com.megacrit.cardcrawl.actions.common.RemoveSpecificPowerAction"
+      ],
+      [
+        "ID",
+        "Draw Card"
+      ],
+      [
+        "Predator.use",
+        "com.megacrit.cardcrawl.powers.DrawCardNextTurnPower"
+      ]
+    ],
+    "inspector": "f1bcc504803908e3df43eb21fa52b1b41df91ce0fb6541c9fb8dd5b589cc0432",
+    "model_inputs": {
+      "BattleContext.cpp": "cd80e16f6ef3050fd12cf3db58eee3560ae19ec3a3159eb422b9385998b96106",
+      "Player.cpp": "e7337bf3d548d7a97a163879e4d4fa872cce92db3b978e4c669510ddcc16ef54"
+    }
+  },
+  "original_decisions": 199,
+  "native_to_model": 199,
+  "matched_ends": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 188,
+        "floor": 13,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 188,
+        "floor": 13,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "distinct_states": 200,
+  "field_checks": 3585,
+  "verified_labels": [
+    {
+      "index": 7,
+      "phase": "after",
+      "amount": 2
+    },
+    {
+      "index": 8,
+      "phase": "before",
+      "amount": 2
+    },
+    {
+      "index": 73,
+      "phase": "after",
+      "amount": 2
+    },
+    {
+      "index": 74,
+      "phase": "before",
+      "amount": 2
+    },
+    {
+      "index": 74,
+      "phase": "after",
+      "amount": 2
+    },
+    {
+      "index": 75,
+      "phase": "before",
+      "amount": 2
+    },
+    {
+      "index": 97,
+      "phase": "after",
+      "amount": 2
+    },
+    {
+      "index": 98,
+      "phase": "before",
+      "amount": 2
+    },
+    {
+      "index": 98,
+      "phase": "after",
+      "amount": 2
+    },
+    {
+      "index": 99,
+      "phase": "before",
+      "amount": 2
+    },
+    {
+      "index": 99,
+      "phase": "after",
+      "amount": 2
+    },
+    {
+      "index": 100,
+      "phase": "before",
+      "amount": 2
+    },
+    {
+      "index": 100,
+      "phase": "after",
+      "amount": 2
+    },
+    {
+      "index": 101,
+      "phase": "before",
+      "amount": 2
+    },
+    {
+      "index": 135,
+      "phase": "after",
+      "amount": 2
+    },
+    {
+      "index": 136,
+      "phase": "before",
+      "amount": 2
+    },
+    {
+      "index": 141,
+      "phase": "after",
+      "amount": 2
+    },
+    {
+      "index": 142,
+      "phase": "before",
+      "amount": 2
+    }
+  ],
+  "turns_with_extra_draw": [
+    {
+      "index": 8,
+      "extra": [
+        2
+      ],
+      "hand_after": [
+        "Strike_G",
+        "Defend_G",
+        "Strike_G",
+        "Survivor",
+        "Defend_G",
+        "Neutralize",
+        "AscendersBane"
+      ],
+      "draw_power_after": []
+    },
+    {
+      "index": 75,
+      "extra": [
+        2
+      ],
+      "hand_after": [
+        "Predator",
+        "Defend_G",
+        "Defend_G",
+        "Defend_G",
+        "Neutralize",
+        "Survivor",
+        "Defend_G"
+      ],
+      "draw_power_after": []
+    },
+    {
+      "index": 101,
+      "extra": [
+        2
+      ],
+      "hand_after": [
+        "Defend_G",
+        "Defend_G",
+        "Strike_G",
+        "Defend_G",
+        "Survivor",
+        "Strike_G",
+        "Predator"
+      ],
+      "draw_power_after": []
+    },
+    {
+      "index": 136,
+      "extra": [
+        2
+      ],
+      "hand_after": [
+        "Survivor",
+        "Neutralize",
+        "Backflip",
+        "Dagger Throw",
+        "Defend_G",
+        "Strike_G",
+        "Predator"
+      ],
+      "draw_power_after": []
+    },
+    {
+      "index": 142,
+      "extra": [
+        2
+      ],
+      "hand_after": [
+        "Defend_G",
+        "Wraith Form v2",
+        "Defend_G",
+        "Strike_G",
+        "Predator",
+        "Strike_G",
+        "Strike_G"
+      ],
+      "draw_power_after": []
+    }
+  ],
+  "raw_difference_count": 18,
+  "residual": [
+    {
+      "index": 99,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "fungus_hp_spores_strength": {
+          "model": [
+            [
+              18,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "original": [
+            [
+              18,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              5
+            ]
+          ]
+        },
+        "corpse_powers": {
+          "original": [
+            {
+              "sporecloud": 2,
+              "strength": 5,
+              "weakened": 2
+            }
+          ],
+          "model": [
+            {}
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 100,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "fungus_hp_spores_strength": {
+          "model": [
+            [
+              18,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "original": [
+            [
+              18,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              5
+            ]
+          ]
+        },
+        "corpse_powers": {
+          "original": [
+            {
+              "sporecloud": 2,
+              "strength": 5,
+              "weakened": 2
+            }
+          ],
+          "model": [
+            {}
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    }
+  ],
+  "first_remaining": {
+    "index": 99,
+    "phase": "after",
+    "kind": "state",
+    "fields": {
+      "fungus_hp_spores_strength": {
+        "model": [
+          [
+            18,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "original": [
+          [
+            18,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            5
+          ]
+        ]
+      },
+      "corpse_powers": {
+        "original": [
+          {
+            "sporecloud": 2,
+            "strength": 5,
+            "weakened": 2
+          }
+        ],
+        "model": [
+          {}
+        ]
+      }
+    },
+    "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+  }
+}

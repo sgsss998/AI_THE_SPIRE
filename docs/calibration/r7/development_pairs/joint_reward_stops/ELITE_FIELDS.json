@@ -1,0 +1,153 @@
+{
+  "registered_development_seed": 4216759971218490079,
+  "signature": "9e0c52c62f95cf620b7f1ceb8a56ddc72d8184d48a5eafea00524a1b422fe259",
+  "native": "4509777a118c9d713757913932029138cd9fd79a016acbac37d0c9fe31fc9db4",
+  "decisions": 43,
+  "states": 44,
+  "measured_fields": {
+    "deck": 44,
+    "terminal": 44,
+    "resources": 44,
+    "won": 44,
+    "keys": 44,
+    "page": 44,
+    "relics": 44,
+    "potions": 44,
+    "next_x": 6,
+    "map_xy": 6,
+    "selected_hand": 5,
+    "pile_counts": 5,
+    "hand": 5,
+    "discard_multiset": 5,
+    "enemies": 5,
+    "draw_multiset": 5,
+    "hand_cost_playable_target": 5,
+    "all_living_monster_powers": 5,
+    "all_player_powers": 5,
+    "turn_energy_block": 5,
+    "corpse_powers": 5,
+    "exhaust_multiset": 5,
+    "incoming": 5,
+    "enemy_intents": 5,
+    "rewards": 8,
+    "offered_cards": 2
+  },
+  "group_checks": 444,
+  "differences": [
+    {
+      "after_actions": 41,
+      "floor": 6,
+      "screen": "NONE",
+      "fields": {
+        "relics": {
+          "model": [
+            [
+              "ringofthesnake",
+              -1
+            ],
+            [
+              "neowslament",
+              -1
+            ]
+          ],
+          "original": [
+            [
+              "ringofthesnake",
+              -1
+            ],
+            [
+              "neowslament",
+              -2
+            ]
+          ]
+        },
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "after_actions": 42,
+      "floor": 6,
+      "screen": "NONE",
+      "fields": {
+        "relics": {
+          "model": [
+            [
+              "ringofthesnake",
+              -1
+            ],
+            [
+              "neowslament",
+              -1
+            ]
+          ],
+          "original": [
+            [
+              "ringofthesnake",
+              -1
+            ],
+            [
+              "neowslament",
+              -2
+            ]
+          ]
+        },
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8,
+              "weakened": 1
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "weakened": 1,
+              "asleep": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "after_actions": 43,
+      "floor": 6,
+      "screen": "COMBAT_REWARD",
+      "fields": {
+        "relics": {
+          "model": [
+            [
+              "ringofthesnake",
+              -1
+            ],
+            [
+              "neowslament",
+              -1
+            ]
+          ],
+          "original": [
+            [
+              "ringofthesnake",
+              -1
+            ],
+            [
+              "neowslament",
+              -2
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

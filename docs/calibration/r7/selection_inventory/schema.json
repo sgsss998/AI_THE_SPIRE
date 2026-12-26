@@ -1,0 +1,23 @@
+{
+  "parent": "experiments.sa_calibration_round7.city_inventory",
+  "parent_width": 3173,
+  "added_width": 150,
+  "observation_dimension": 3323,
+  "action_dimension": 193,
+  "effects": {
+    "offset": 3173,
+    "capacity": 50,
+    "order": "execution order in the battle action queue",
+    "zero": "no waiting hand-potion effect at this position",
+    "code": "potion wire id multiplied by 6 plus target code; target 0 means unassigned/area, 1 to 5 identify physical enemy slots",
+    "supported_potions": ["EXPLOSIVE_POTION", "DISTILLED_CHAOS"]
+  },
+  "autoplay": {
+    "offset": 3223, "capacity": 10, "stride": 10,
+    "order": "physical execution position in the native simulator card queue; non-autoplay or empty rows are zero",
+    "fields": ["card_id_plus_one","instance_id_plus_one","special_data","base_cost","turn_cost","card_flags","target_slot_plus_one","energy_on_use","use_flags","regret_card_count"],
+    "card_flags_lsb_first": ["upgraded","free_to_play_once","retain"],
+    "use_flags_lsb_first": ["end_turn","trigger_on_use","ignore_energy_total","free_to_play","card_free_to_play_once","random_target","purge_on_use","exhaust_on_use"],
+    "source": "battle.cardQueue, including cards enqueued by already consumed PlayTopCard actions"
+  }
+}

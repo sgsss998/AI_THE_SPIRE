@@ -1,0 +1,14 @@
+{
+  "parent_width": 3446,
+  "width": 3652,
+  "actions": 224,
+  "value": "current physical CardInstance.specialData, signed int16; zero for empty positions or outside live combat",
+  "blocks": [
+    {"name": "hand", "start": 3446, "count": 10, "order": "backing hand position; consult the displayed picker ranks when selecting"},
+    {"name": "draw", "start": 3456, "count": 64, "order": "same face rows as base draw; stable physical bottom-to-top order among equal faces"},
+    {"name": "discard", "start": 3520, "count": 64, "order": "physical pile index, same face rows as base discard"},
+    {"name": "exhaust", "start": 3584, "count": 64, "order": "physical pile index, same face rows as base exhaust"},
+    {"name": "pending_nightmare", "start": 3648, "count": 4, "order": "first through fourth pending physical template; same order as existing card, upgrade and number-of-copies fields"}
+  ],
+  "overflow": "Reject with the container, observed length and supported maximum, including a fifth pending template. No partial observations."
+}

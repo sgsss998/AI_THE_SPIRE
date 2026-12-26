@@ -1,0 +1,235 @@
+{
+  "signature": "f211be77927348e26dd962334e59ded6c37f27ea8ee7d2d5ae20ff8ed54cb7a2",
+  "original_seed": 7496550201211662109,
+  "archive": "5ea932d7a28182136e8cd3fabcc7994a27b053cb6f4099088e9274a5677618d7",
+  "journal": "5b74d8e4d152ce9593cccead1e0262d1924b2a68ecefa07ffda3be019551fdfe",
+  "parent": "af00becf7003201504685f109cfa859d085bac628de3e01dce3d69fb37f54c66",
+  "compared": "f67f725f80aa94087364b76e757c00b0fbd681f7c6ac05ee129519d726180faa",
+  "checks": 4892,
+  "inputs": 265,
+  "raw_remaining": [
+    {
+      "index": 265,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "incoming": {
+          "original": [
+            [
+              -1,
+              1
+            ]
+          ],
+          "model": [
+            [
+              36,
+              1
+            ]
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    }
+  ],
+  "terminal": {
+    "native": {
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 120,
+      "floor": 16,
+      "act": 1,
+      "won": false
+    },
+    "model": {
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 120,
+      "floor": 16,
+      "act": 1,
+      "won": false
+    }
+  },
+  "louse": [
+    {
+      "file": "e2f12d6a3b560407a3c3b8b7e71039a59b5ff8dc9e364909586a47476045d02f",
+      "slot": 0,
+      "physical_object": 796303997,
+      "amount": 10,
+      "body": [
+        15,
+        6,
+        6,
+        6
+      ],
+      "block": [
+        0,
+        0,
+        0,
+        10
+      ],
+      "visible": [
+        10,
+        10,
+        10,
+        0
+      ],
+      "hand_objects": 17,
+      "original_picker_frames": 2
+    },
+    {
+      "file": "a8d74bdcfd33e799968652b2fc37efe18fad360426af395f9ed1d1318bcdc88d",
+      "slot": 1,
+      "physical_object": 1559638646,
+      "amount": 0,
+      "body": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "block": [
+        12,
+        3,
+        3,
+        3
+      ],
+      "visible": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hand_objects": 17,
+      "original_picker_frames": 2
+    },
+    {
+      "file": "6d4bbe28bcddbe00cdeb168b4601c444d77e3c0aff69d3a10ef1261055868326",
+      "slot": 2,
+      "physical_object": 382001035,
+      "amount": 11,
+      "body": [
+        15,
+        6,
+        6,
+        6
+      ],
+      "block": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "visible": [
+        11,
+        11,
+        11,
+        0
+      ],
+      "hand_objects": 17,
+      "original_picker_frames": 2
+    }
+  ],
+  "guardian": [
+    {
+      "file": "c8317ff3eec2ccbb378bfcc8223960684c552dcc1006297c209bb583bcfbdd49",
+      "delta": 0,
+      "hp": 0,
+      "current_intent": "ATTACK",
+      "physical_damage": 36,
+      "wire_next_move_damage": -1,
+      "model_next": "THE_GUARDIAN_VENT_STEAM",
+      "ai": [
+        11194338558739304238,
+        2109041269963991321,
+        1
+      ],
+      "frames": 24
+    },
+    {
+      "file": "f27c895861dcfed3859e067df6db4d48d24d49f1a5b07d4663ada0b253176533",
+      "delta": 6,
+      "hp": 1,
+      "current_intent": "STRONG_DEBUFF",
+      "physical_damage": 36,
+      "wire_next_move_damage": -1,
+      "model_next": "THE_GUARDIAN_VENT_STEAM",
+      "ai": [
+        11194338558739304238,
+        2109041269963991321,
+        1
+      ],
+      "frames": 33
+    }
+  ],
+  "rejected": [
+    [
+      0,
+      "curl"
+    ],
+    [
+      0,
+      "hp"
+    ],
+    [
+      0,
+      "block"
+    ],
+    [
+      1,
+      "curl"
+    ],
+    [
+      1,
+      "hp"
+    ],
+    [
+      1,
+      "block"
+    ],
+    [
+      2,
+      "curl"
+    ],
+    [
+      2,
+      "hp"
+    ],
+    [
+      2,
+      "block"
+    ],
+    [
+      0,
+      "hp"
+    ],
+    [
+      0,
+      "ai"
+    ],
+    [
+      0,
+      "powers"
+    ],
+    [
+      0,
+      "move"
+    ],
+    [
+      6,
+      "hp"
+    ],
+    [
+      6,
+      "ai"
+    ],
+    [
+      6,
+      "powers"
+    ],
+    [
+      6,
+      "move"
+    ]
+  ],
+  "unexplained": 0
+}

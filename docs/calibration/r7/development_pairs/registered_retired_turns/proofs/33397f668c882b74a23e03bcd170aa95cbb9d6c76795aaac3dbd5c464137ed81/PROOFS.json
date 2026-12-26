@@ -1,0 +1,619 @@
+{
+  "signature": "33397f668c882b74a23e03bcd170aa95cbb9d6c76795aaac3dbd5c464137ed81",
+  "cases": [
+    {
+      "index": 4568,
+      "source": "1acd1b67d9014f0ef40a36c63e633d6cdf4688eab1bc1e7416c288b9fefc591e",
+      "steps": 149,
+      "turns": [
+        1,
+        2
+      ],
+      "physical_before": [
+        {},
+        {},
+        {
+          "WEAK": 1
+        },
+        {
+          "POISON": 4
+        }
+      ],
+      "cleared_slots": [
+        0,
+        3
+      ],
+      "live_actors_after": [
+        {
+          "id": "FAT_GREMLIN",
+          "hp": 18,
+          "max": 18,
+          "block": 11,
+          "half_dead": false,
+          "escaping": false,
+          "will_escape": false,
+          "targetable": true,
+          "powers": {}
+        },
+        {
+          "id": "SHIELD_GREMLIN",
+          "hp": 11,
+          "max": 17,
+          "block": 0,
+          "half_dead": false,
+          "escaping": false,
+          "will_escape": false,
+          "targetable": true,
+          "powers": {}
+        }
+      ],
+      "same_live_actors": true,
+      "same_rng": true,
+      "same_other_state": true,
+      "raw_after": [
+        {},
+        {
+          "POISON": 4
+        }
+      ],
+      "counterfactual_after": [
+        {},
+        {}
+      ],
+      "causal_pass": true,
+      "rejected_wrong_targets": [
+        {
+          "slot": 0,
+          "reason": "different turn"
+        },
+        {
+          "slot": 1,
+          "reason": "live"
+        },
+        {
+          "slot": 2,
+          "reason": "live"
+        },
+        {
+          "slot": 3,
+          "reason": "different turn"
+        }
+      ],
+      "menu": [
+        0,
+        2,
+        4,
+        21,
+        23,
+        31,
+        33,
+        170
+      ],
+      "gaps": []
+    },
+    {
+      "index": 5809,
+      "source": "3093a3bfc577f2df363354213b4094f8d30377410a345aa3b05033432a6f2278",
+      "steps": 329,
+      "turns": [
+        3,
+        4
+      ],
+      "physical_before": [
+        {
+          "POISON": 4,
+          "RITUAL": 5
+        },
+        {
+          "POISON": 2,
+          "SHACKLED": 6,
+          "VULNERABLE": 97,
+          "STRENGTH": -3
+        }
+      ],
+      "cleared_slots": [
+        0
+      ],
+      "live_actors_after": [
+        {
+          "id": "CHOSEN",
+          "hp": 44,
+          "max": 102,
+          "block": 0,
+          "half_dead": false,
+          "escaping": false,
+          "will_escape": false,
+          "targetable": true,
+          "powers": {
+            "POISON": 1,
+            "VULNERABLE": 96,
+            "STRENGTH": 3
+          }
+        }
+      ],
+      "same_live_actors": true,
+      "same_rng": true,
+      "same_other_state": true,
+      "raw_after": [
+        {
+          "POISON": 4,
+          "RITUAL": 5
+        }
+      ],
+      "counterfactual_after": [
+        {}
+      ],
+      "causal_pass": true,
+      "rejected_wrong_targets": [
+        {
+          "slot": 0,
+          "reason": "different turn"
+        },
+        {
+          "slot": 1,
+          "reason": "live"
+        }
+      ],
+      "menu": [
+        0,
+        2,
+        4,
+        23,
+        170
+      ],
+      "gaps": []
+    },
+    {
+      "index": 5886,
+      "source": "aaa37e5dfc3275771087d44cff308af97c7be05c2afcd565a3c01c92e59c723a",
+      "steps": 200,
+      "turns": [
+        3,
+        4
+      ],
+      "physical_before": [
+        {},
+        {
+          "POISON": 3,
+          "ANGRY": 2,
+          "STRENGTH": 2
+        },
+        {
+          "POISON": 3
+        },
+        {}
+      ],
+      "cleared_slots": [
+        0,
+        2,
+        3
+      ],
+      "live_actors_after": [
+        {
+          "id": "MAD_GREMLIN",
+          "hp": 11,
+          "max": 22,
+          "block": 0,
+          "half_dead": false,
+          "escaping": false,
+          "will_escape": false,
+          "targetable": true,
+          "powers": {
+            "POISON": 4,
+            "ANGRY": 2,
+            "STRENGTH": 2
+          }
+        }
+      ],
+      "same_live_actors": true,
+      "same_rng": true,
+      "same_other_state": true,
+      "raw_after": [
+        {},
+        {
+          "POISON": 3
+        },
+        {}
+      ],
+      "counterfactual_after": [
+        {},
+        {},
+        {}
+      ],
+      "causal_pass": true,
+      "rejected_wrong_targets": [
+        {
+          "slot": 0,
+          "reason": "different turn"
+        },
+        {
+          "slot": 1,
+          "reason": "live"
+        },
+        {
+          "slot": 2,
+          "reason": "different turn"
+        },
+        {
+          "slot": 3,
+          "reason": "different turn"
+        }
+      ],
+      "menu": [
+        1,
+        4,
+        22,
+        23,
+        170
+      ],
+      "gaps": []
+    },
+    {
+      "index": 6058,
+      "source": "9a6edec8b1d2a7409dfd998c014db1659fcc22a497b401628df43bdbe2ac8f7e",
+      "steps": 137,
+      "turns": [
+        2,
+        3
+      ],
+      "physical_before": [
+        {
+          "POISON": 1
+        },
+        {
+          "POISON": 3
+        },
+        {
+          "POISON": 3,
+          "ANGRY": 2
+        },
+        {
+          "POISON": 5
+        }
+      ],
+      "cleared_slots": [
+        0
+      ],
+      "live_actors_after": [
+        {
+          "id": "FAT_GREMLIN",
+          "hp": 9,
+          "max": 18,
+          "block": 0,
+          "half_dead": false,
+          "escaping": false,
+          "will_escape": false,
+          "targetable": true,
+          "powers": {
+            "POISON": 4
+          }
+        },
+        {
+          "id": "MAD_GREMLIN",
+          "hp": 17,
+          "max": 22,
+          "block": 0,
+          "half_dead": false,
+          "escaping": false,
+          "will_escape": false,
+          "targetable": true,
+          "powers": {
+            "POISON": 4,
+            "ANGRY": 2
+          }
+        },
+        {
+          "id": "GREMLIN_WIZARD",
+          "hp": 19,
+          "max": 26,
+          "block": 0,
+          "half_dead": false,
+          "escaping": false,
+          "will_escape": false,
+          "targetable": true,
+          "powers": {
+            "POISON": 6
+          }
+        }
+      ],
+      "same_live_actors": true,
+      "same_rng": true,
+      "same_other_state": true,
+      "raw_after": [
+        {
+          "POISON": 1
+        }
+      ],
+      "counterfactual_after": [
+        {}
+      ],
+      "causal_pass": true,
+      "rejected_wrong_targets": [
+        {
+          "slot": 0,
+          "reason": "different turn"
+        },
+        {
+          "slot": 1,
+          "reason": "live"
+        },
+        {
+          "slot": 2,
+          "reason": "live"
+        },
+        {
+          "slot": 3,
+          "reason": "live"
+        }
+      ],
+      "menu": [
+        1,
+        2,
+        20,
+        23,
+        24,
+        30,
+        33,
+        34,
+        40,
+        43,
+        44,
+        170
+      ],
+      "gaps": []
+    },
+    {
+      "index": 6362,
+      "source": "d047afc34911f2d472ff96b778de5b8cc286f5f545cbdb80ba22bf43ad476dfb",
+      "steps": 133,
+      "turns": [
+        1,
+        2
+      ],
+      "physical_before": [
+        {
+          "SPORE_CLOUD": 2,
+          "STRENGTH": 1
+        },
+        {
+          "POISON": 2,
+          "SPORE_CLOUD": 2,
+          "STRENGTH": 1
+        },
+        {
+          "POISON": 5,
+          "SPORE_CLOUD": 2,
+          "STRENGTH": 1
+        }
+      ],
+      "cleared_slots": [
+        0
+      ],
+      "live_actors_after": [
+        {
+          "id": "FUNGI_BEAST",
+          "hp": 12,
+          "max": 26,
+          "block": 0,
+          "half_dead": false,
+          "escaping": false,
+          "will_escape": false,
+          "targetable": true,
+          "powers": {
+            "POISON": 1,
+            "SPORE_CLOUD": 2,
+            "STRENGTH": 1
+          }
+        },
+        {
+          "id": "FUNGI_BEAST",
+          "hp": 13,
+          "max": 24,
+          "block": 0,
+          "half_dead": false,
+          "escaping": false,
+          "will_escape": false,
+          "targetable": true,
+          "powers": {
+            "POISON": 4,
+            "SPORE_CLOUD": 2,
+            "STRENGTH": 1
+          }
+        }
+      ],
+      "same_live_actors": true,
+      "same_rng": true,
+      "same_other_state": true,
+      "raw_after": [
+        {
+          "SPORE_CLOUD": 2,
+          "STRENGTH": 1
+        }
+      ],
+      "counterfactual_after": [
+        {}
+      ],
+      "causal_pass": true,
+      "rejected_wrong_targets": [
+        {
+          "slot": 0,
+          "reason": "different turn"
+        },
+        {
+          "slot": 1,
+          "reason": "live"
+        },
+        {
+          "slot": 2,
+          "reason": "live"
+        }
+      ],
+      "menu": [
+        2,
+        3,
+        4,
+        20,
+        21,
+        30,
+        31,
+        170
+      ],
+      "gaps": []
+    },
+    {
+      "index": 6743,
+      "source": "322fea71e8888d8a3ccafd1736fbea415cfd4794cf44ea087e5d83b188e7e4b8",
+      "steps": 143,
+      "turns": [
+        5,
+        6
+      ],
+      "physical_before": [
+        {
+          "WEAK": 1,
+          "STRENGTH": 10
+        },
+        {
+          "WEAK": 1
+        }
+      ],
+      "cleared_slots": [
+        1
+      ],
+      "live_actors_after": [
+        {
+          "id": "JAW_WORM",
+          "hp": 3,
+          "max": 44,
+          "block": 9,
+          "half_dead": false,
+          "escaping": false,
+          "will_escape": false,
+          "targetable": true,
+          "powers": {
+            "STRENGTH": 15
+          }
+        }
+      ],
+      "same_live_actors": true,
+      "same_rng": true,
+      "same_other_state": true,
+      "raw_after": [
+        {
+          "WEAK": 1
+        }
+      ],
+      "counterfactual_after": [
+        {}
+      ],
+      "causal_pass": true,
+      "rejected_wrong_targets": [
+        {
+          "slot": 0,
+          "reason": "live"
+        },
+        {
+          "slot": 1,
+          "reason": "different turn"
+        }
+      ],
+      "menu": [
+        0,
+        2,
+        3,
+        4,
+        11,
+        170
+      ],
+      "gaps": []
+    },
+    {
+      "index": 8853,
+      "source": "12798fd288d8d71e2a751cc9e1e63aaa377330b9f27c41097a3f67a5638fc296",
+      "steps": 144,
+      "turns": [
+        1,
+        2
+      ],
+      "physical_before": [
+        {
+          "CURL_UP": 11
+        },
+        {
+          "CURL_UP": 10
+        },
+        {
+          "STRENGTH": 4
+        }
+      ],
+      "cleared_slots": [
+        2
+      ],
+      "live_actors_after": [
+        {
+          "id": "GREEN_LOUSE",
+          "hp": 18,
+          "max": 18,
+          "block": 0,
+          "half_dead": false,
+          "escaping": false,
+          "will_escape": false,
+          "targetable": true,
+          "powers": {
+            "CURL_UP": 11
+          }
+        },
+        {
+          "id": "RED_LOUSE",
+          "hp": 15,
+          "max": 15,
+          "block": 0,
+          "half_dead": false,
+          "escaping": false,
+          "will_escape": false,
+          "targetable": true,
+          "powers": {
+            "CURL_UP": 10
+          }
+        }
+      ],
+      "same_live_actors": true,
+      "same_rng": true,
+      "same_other_state": true,
+      "raw_after": [
+        {
+          "STRENGTH": 4
+        }
+      ],
+      "counterfactual_after": [
+        {}
+      ],
+      "causal_pass": true,
+      "rejected_wrong_targets": [
+        {
+          "slot": 0,
+          "reason": "live"
+        },
+        {
+          "slot": 1,
+          "reason": "live"
+        },
+        {
+          "slot": 2,
+          "reason": "different turn"
+        }
+      ],
+      "menu": [
+        1,
+        2,
+        3,
+        10,
+        14,
+        20,
+        24,
+        170
+      ],
+      "gaps": []
+    }
+  ]
+}

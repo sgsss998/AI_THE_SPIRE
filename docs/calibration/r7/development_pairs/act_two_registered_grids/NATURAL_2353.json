@@ -1,0 +1,85 @@
+{
+  "index": 2353,
+  "seed": 5803374851224738638,
+  "strategy": "supplies",
+  "version": "cd60ff8b40e2245fce19c2dce7e1cce85bbc9c228da28cf518ca17a303609cc7",
+  "prior_inputs": 345,
+  "total_inputs": 442,
+  "floor": 30,
+  "reason": "loss",
+  "page": "DELEGATED",
+  "cause": [],
+  "first_partial": {
+    "step": 349,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act2/REST/REST_ROOM/DELEGATED",
+      "engine_steps": 302,
+      "hp": 7,
+      "max_hp": 65,
+      "gold": 367,
+      "floor": 23,
+      "act": 2,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "c4afe0c86996d366824f765486b634c87cccbbffcb89bc790a413daa096a6107"
+    },
+    "after": {
+      "page": "PERMANENT_CARD_GRID",
+      "scene": "act2/REST/CARD_SELECT/PERMANENT_CARD_GRID",
+      "engine_steps": 303,
+      "hp": 7,
+      "max_hp": 65,
+      "gold": 367,
+      "floor": 23,
+      "act": 2,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        173
+      ],
+      "gaps": [
+        "occupied_smith_inventory_controls_not_exhaustively_checked"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "e6bfe60498681830143f37c3ec70152c4aa850e922c9b65ea73fa427b92e0ae9"
+    }
+  },
+  "warnings": 3,
+  "trace": "8d3ca58229881b129e8a99db8aadff3e0479297898adda5610ae5e0670c7bd75",
+  "route": "edc526e95381a99aad83d7cf68b2b5e62f5b8dc4fc3e06546beaab0c5b77d313",
+  "repeat": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "loss",
+    "repeat_trace_sha256": "8d3ca58229881b129e8a99db8aadff3e0479297898adda5610ae5e0670c7bd75"
+  }
+}

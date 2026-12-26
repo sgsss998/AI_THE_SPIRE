@@ -1,0 +1,71 @@
+{
+  "label": "315",
+  "job": {
+    "index": 315,
+    "seed": 1053995961367044200,
+    "strategy": "survival",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        8312775743979549777,
+        8863291608922984486
+      ],
+      "shop_pitch": true
+    }
+  },
+  "version": "c8f81e15560d2755fc853012195cb64e05cae73132130c80d2460367bdff8315",
+  "after": {
+    "seed": 1053995961367044200,
+    "strategy": "survival",
+    "reason": "unsupported",
+    "floor": 8,
+    "page": "REWARD_UNVERIFIED",
+    "actions": 169,
+    "first_partial": {
+      "step": 169,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 154,
+        "hp": 11,
+        "max_hp": 66,
+        "gold": 83,
+        "floor": 8,
+        "act": 1,
+        "event": null,
+        "legal": [
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "5052312743b43b00ff95d1d440e51a89ba4b774712ab12257737d68908ddcaa7"
+      },
+      "after": {
+        "page": "REWARD_UNVERIFIED",
+        "scene": "act1/MONSTER/REWARDS/REWARD_UNVERIFIED",
+        "engine_steps": 155,
+        "hp": 11,
+        "max_hp": 66,
+        "gold": 83,
+        "floor": 8,
+        "act": 1,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "reward_page_semantics_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "f5efccc1587e62d57150d659fc62dc824b5cb6a2ffabf1c58ddf659d85ced85a"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "f4e48399a7a1fa51d7578904a34487abbe71ce1cdc05740fbec2e092f31ac830",
+    "repeat": true,
+    "cause": [
+      "reward_page_semantics_unverified"
+    ]
+  }
+}

@@ -1,0 +1,1362 @@
+{
+  "status": "natural_terminal",
+  "seed": 8216956446853847801,
+  "actions": 97,
+  "terminal": {
+    "raw": {
+      "available_commands": [
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "ready_for_command": true,
+      "in_game": true,
+      "game_state": {
+        "screen_type": "GAME_OVER",
+        "screen_state": {
+          "score": 96,
+          "victory": false
+        },
+        "seed": 8216956446853847801,
+        "combat_state": {
+          "draw_pile": [
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": 1,
+              "name": "Defend",
+              "id": "Defend_G",
+              "type": "SKILL",
+              "ethereal": false,
+              "uuid": "d5d46a72-795d-41c5-bc36-2f01ed85c2ba",
+              "upgrades": 0,
+              "rarity": "BASIC",
+              "has_target": false
+            },
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": 1,
+              "name": "Strike",
+              "id": "Strike_G",
+              "type": "ATTACK",
+              "ethereal": false,
+              "uuid": "8735edf7-74c6-444a-a06b-d640e0970844",
+              "upgrades": 0,
+              "rarity": "BASIC",
+              "has_target": true
+            },
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": 1,
+              "name": "Defend",
+              "id": "Defend_G",
+              "type": "SKILL",
+              "ethereal": false,
+              "uuid": "07bd6db9-307e-443c-b961-f6e1170001b7",
+              "upgrades": 0,
+              "rarity": "BASIC",
+              "has_target": false
+            },
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": 1,
+              "name": "Defend",
+              "id": "Defend_G",
+              "type": "SKILL",
+              "ethereal": false,
+              "uuid": "a0ffee99-1a9f-4969-baa7-3ef9ce07dee4",
+              "upgrades": 0,
+              "rarity": "BASIC",
+              "has_target": false
+            },
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": -2,
+              "name": "Regret",
+              "id": "Regret",
+              "type": "CURSE",
+              "ethereal": false,
+              "uuid": "b5b54a78-8b52-437f-9f72-324193398bea",
+              "upgrades": 0,
+              "rarity": "CURSE",
+              "has_target": false
+            },
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": 1,
+              "name": "Strike",
+              "id": "Strike_G",
+              "type": "ATTACK",
+              "ethereal": false,
+              "uuid": "b32e4f7e-f372-4392-89ce-c3e676673be6",
+              "upgrades": 0,
+              "rarity": "BASIC",
+              "has_target": true
+            },
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": 1,
+              "name": "Strike",
+              "id": "Strike_G",
+              "type": "ATTACK",
+              "ethereal": false,
+              "uuid": "b9ce482c-922e-4aa1-98dc-730c19c70652",
+              "upgrades": 0,
+              "rarity": "BASIC",
+              "has_target": true
+            },
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": 1,
+              "name": "Survivor",
+              "id": "Survivor",
+              "type": "SKILL",
+              "ethereal": false,
+              "uuid": "2065a324-1315-4656-b91f-c7e8049c383d",
+              "upgrades": 0,
+              "rarity": "BASIC",
+              "has_target": false
+            }
+          ],
+          "discard_pile": [
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": 1,
+              "name": "Strike",
+              "id": "Strike_G",
+              "type": "ATTACK",
+              "ethereal": false,
+              "uuid": "e9925c05-aeb5-43cb-aae7-616522154f56",
+              "upgrades": 0,
+              "rarity": "BASIC",
+              "has_target": true
+            },
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": 1,
+              "name": "Defend",
+              "id": "Defend_G",
+              "type": "SKILL",
+              "ethereal": false,
+              "uuid": "ba91d015-54f7-48fb-a4bd-da70e0d2d5c0",
+              "upgrades": 0,
+              "rarity": "BASIC",
+              "has_target": false
+            },
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": 1,
+              "name": "Defend",
+              "id": "Defend_G",
+              "type": "SKILL",
+              "ethereal": false,
+              "uuid": "86d3baa9-005f-46f4-b960-c2007e5195c6",
+              "upgrades": 0,
+              "rarity": "BASIC",
+              "has_target": false
+            },
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": 0,
+              "name": "Neutralize",
+              "id": "Neutralize",
+              "type": "ATTACK",
+              "ethereal": false,
+              "uuid": "08881213-2b01-41d3-921a-9fd0b4c627c9",
+              "upgrades": 0,
+              "rarity": "BASIC",
+              "has_target": true
+            },
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": 1,
+              "name": "Strike",
+              "id": "Strike_G",
+              "type": "ATTACK",
+              "ethereal": false,
+              "uuid": "2117b78a-a1e4-493b-a9a8-7548b5057327",
+              "upgrades": 0,
+              "rarity": "BASIC",
+              "has_target": true
+            }
+          ],
+          "exhaust_pile": [
+            {
+              "exhausts": false,
+              "is_playable": false,
+              "cost": -2,
+              "name": "Ascender's Bane",
+              "id": "AscendersBane",
+              "type": "CURSE",
+              "ethereal": true,
+              "uuid": "fddcd4e0-25de-48c1-bbf6-680aeb8a2a40",
+              "upgrades": 0,
+              "rarity": "SPECIAL",
+              "has_target": false
+            }
+          ],
+          "cards_discarded_this_turn": 1,
+          "times_damaged": 2,
+          "monsters": [
+            {
+              "is_gone": false,
+              "move_hits": 1,
+              "move_base_damage": 20,
+              "last_move_id": 4,
+              "half_dead": false,
+              "move_adjusted_damage": 15,
+              "max_hp": 112,
+              "intent": "ATTACK",
+              "second_last_move_id": 5,
+              "move_id": 3,
+              "name": "Lagavulin",
+              "current_hp": 99,
+              "block": 0,
+              "id": "Lagavulin",
+              "powers": [
+                {
+                  "amount": 1,
+                  "just_applied": false,
+                  "name": "Weakened",
+                  "id": "Weakened"
+                }
+              ]
+            }
+          ],
+          "turn": 3,
+          "limbo": [],
+          "hand": [],
+          "player": {
+            "orbs": [],
+            "current_hp": 0,
+            "block": 0,
+            "max_hp": 66,
+            "powers": [],
+            "energy": 0
+          }
+        },
+        "deck": [
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": -2,
+            "name": "Ascender's Bane",
+            "id": "AscendersBane",
+            "type": "CURSE",
+            "ethereal": true,
+            "uuid": "fddcd4e0-25de-48c1-bbf6-680aeb8a2a40",
+            "upgrades": 0,
+            "rarity": "SPECIAL",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Strike",
+            "id": "Strike_G",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "8735edf7-74c6-444a-a06b-d640e0970844",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Strike",
+            "id": "Strike_G",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "e9925c05-aeb5-43cb-aae7-616522154f56",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Strike",
+            "id": "Strike_G",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "b32e4f7e-f372-4392-89ce-c3e676673be6",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Strike",
+            "id": "Strike_G",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "2117b78a-a1e4-493b-a9a8-7548b5057327",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Strike",
+            "id": "Strike_G",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "b9ce482c-922e-4aa1-98dc-730c19c70652",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "07bd6db9-307e-443c-b961-f6e1170001b7",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "a0ffee99-1a9f-4969-baa7-3ef9ce07dee4",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "86d3baa9-005f-46f4-b960-c2007e5195c6",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "d5d46a72-795d-41c5-bc36-2f01ed85c2ba",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "ba91d015-54f7-48fb-a4bd-da70e0d2d5c0",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Survivor",
+            "id": "Survivor",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "2065a324-1315-4656-b91f-c7e8049c383d",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 0,
+            "name": "Neutralize",
+            "id": "Neutralize",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "08881213-2b01-41d3-921a-9fd0b4c627c9",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": -2,
+            "name": "Regret",
+            "id": "Regret",
+            "type": "CURSE",
+            "ethereal": false,
+            "uuid": "b5b54a78-8b52-437f-9f72-324193398bea",
+            "upgrades": 0,
+            "rarity": "CURSE",
+            "has_target": false
+          }
+        ],
+        "relics": [
+          {
+            "name": "Ring of the Snake",
+            "id": "Ring of the Snake",
+            "counter": -1
+          },
+          {
+            "name": "Neow's Lament",
+            "id": "NeowsBlessing",
+            "counter": -2
+          },
+          {
+            "name": "Art of War",
+            "id": "Art of War",
+            "counter": -1
+          }
+        ],
+        "max_hp": 66,
+        "act_boss": "Hexaghost",
+        "gold": 130,
+        "action_phase": "EXECUTING_ACTIONS",
+        "act": 1,
+        "screen_name": "DEATH",
+        "room_phase": "COMBAT",
+        "is_screen_up": true,
+        "potions": [
+          {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": false,
+            "name": "Potion Slot",
+            "id": "Potion Slot"
+          },
+          {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": false,
+            "name": "Potion Slot",
+            "id": "Potion Slot"
+          }
+        ],
+        "current_hp": 0,
+        "floor": 8,
+        "ascension_level": 20,
+        "class": "THE_SILENT",
+        "map": [
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 2,
+                "y": 1
+              }
+            ],
+            "x": 1,
+            "y": 0,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 3,
+                "y": 1
+              }
+            ],
+            "x": 2,
+            "y": 0,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 4,
+                "y": 1
+              }
+            ],
+            "x": 3,
+            "y": 0,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 6,
+                "y": 1
+              }
+            ],
+            "x": 6,
+            "y": 0,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 2,
+                "y": 2
+              },
+              {
+                "x": 3,
+                "y": 2
+              }
+            ],
+            "x": 2,
+            "y": 1,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 3,
+                "y": 2
+              }
+            ],
+            "x": 3,
+            "y": 1,
+            "parents": []
+          },
+          {
+            "symbol": "?",
+            "children": [
+              {
+                "x": 3,
+                "y": 2
+              },
+              {
+                "x": 5,
+                "y": 2
+              }
+            ],
+            "x": 4,
+            "y": 1,
+            "parents": []
+          },
+          {
+            "symbol": "?",
+            "children": [
+              {
+                "x": 5,
+                "y": 2
+              }
+            ],
+            "x": 6,
+            "y": 1,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 3,
+                "y": 3
+              }
+            ],
+            "x": 2,
+            "y": 2,
+            "parents": []
+          },
+          {
+            "symbol": "?",
+            "children": [
+              {
+                "x": 4,
+                "y": 3
+              }
+            ],
+            "x": 3,
+            "y": 2,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 6,
+                "y": 3
+              }
+            ],
+            "x": 5,
+            "y": 2,
+            "parents": []
+          },
+          {
+            "symbol": "?",
+            "children": [
+              {
+                "x": 2,
+                "y": 4
+              }
+            ],
+            "x": 3,
+            "y": 3,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 3,
+                "y": 4
+              },
+              {
+                "x": 5,
+                "y": 4
+              }
+            ],
+            "x": 4,
+            "y": 3,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 6,
+                "y": 4
+              }
+            ],
+            "x": 6,
+            "y": 3,
+            "parents": []
+          },
+          {
+            "symbol": "?",
+            "children": [
+              {
+                "x": 2,
+                "y": 5
+              }
+            ],
+            "x": 2,
+            "y": 4,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 2,
+                "y": 5
+              },
+              {
+                "x": 4,
+                "y": 5
+              }
+            ],
+            "x": 3,
+            "y": 4,
+            "parents": []
+          },
+          {
+            "symbol": "?",
+            "children": [
+              {
+                "x": 5,
+                "y": 5
+              }
+            ],
+            "x": 5,
+            "y": 4,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 5,
+                "y": 5
+              }
+            ],
+            "x": 6,
+            "y": 4,
+            "parents": []
+          },
+          {
+            "symbol": "R",
+            "children": [
+              {
+                "x": 1,
+                "y": 6
+              },
+              {
+                "x": 3,
+                "y": 6
+              }
+            ],
+            "x": 2,
+            "y": 5,
+            "parents": []
+          },
+          {
+            "symbol": "E",
+            "children": [
+              {
+                "x": 3,
+                "y": 6
+              }
+            ],
+            "x": 4,
+            "y": 5,
+            "parents": []
+          },
+          {
+            "symbol": "E",
+            "children": [
+              {
+                "x": 4,
+                "y": 6
+              },
+              {
+                "x": 6,
+                "y": 6
+              }
+            ],
+            "x": 5,
+            "y": 5,
+            "parents": []
+          },
+          {
+            "symbol": "?",
+            "children": [
+              {
+                "x": 0,
+                "y": 7
+              }
+            ],
+            "x": 1,
+            "y": 6,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 2,
+                "y": 7
+              },
+              {
+                "x": 3,
+                "y": 7
+              }
+            ],
+            "x": 3,
+            "y": 6,
+            "parents": []
+          },
+          {
+            "symbol": "R",
+            "children": [
+              {
+                "x": 4,
+                "y": 7
+              }
+            ],
+            "x": 4,
+            "y": 6,
+            "parents": []
+          },
+          {
+            "symbol": "?",
+            "children": [
+              {
+                "x": 5,
+                "y": 7
+              },
+              {
+                "x": 6,
+                "y": 7
+              }
+            ],
+            "x": 6,
+            "y": 6,
+            "parents": []
+          },
+          {
+            "symbol": "R",
+            "children": [
+              {
+                "x": 0,
+                "y": 8
+              }
+            ],
+            "x": 0,
+            "y": 7,
+            "parents": []
+          },
+          {
+            "symbol": "R",
+            "children": [
+              {
+                "x": 2,
+                "y": 8
+              }
+            ],
+            "x": 2,
+            "y": 7,
+            "parents": []
+          },
+          {
+            "symbol": "E",
+            "children": [
+              {
+                "x": 3,
+                "y": 8
+              }
+            ],
+            "x": 3,
+            "y": 7,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 3,
+                "y": 8
+              }
+            ],
+            "x": 4,
+            "y": 7,
+            "parents": []
+          },
+          {
+            "symbol": "$",
+            "children": [
+              {
+                "x": 5,
+                "y": 8
+              }
+            ],
+            "x": 5,
+            "y": 7,
+            "parents": []
+          },
+          {
+            "symbol": "?",
+            "children": [
+              {
+                "x": 6,
+                "y": 8
+              }
+            ],
+            "x": 6,
+            "y": 7,
+            "parents": []
+          },
+          {
+            "symbol": "T",
+            "children": [
+              {
+                "x": 1,
+                "y": 9
+              }
+            ],
+            "x": 0,
+            "y": 8,
+            "parents": []
+          },
+          {
+            "symbol": "T",
+            "children": [
+              {
+                "x": 2,
+                "y": 9
+              }
+            ],
+            "x": 2,
+            "y": 8,
+            "parents": []
+          },
+          {
+            "symbol": "T",
+            "children": [
+              {
+                "x": 3,
+                "y": 9
+              },
+              {
+                "x": 4,
+                "y": 9
+              }
+            ],
+            "x": 3,
+            "y": 8,
+            "parents": []
+          },
+          {
+            "symbol": "T",
+            "children": [
+              {
+                "x": 4,
+                "y": 9
+              }
+            ],
+            "x": 5,
+            "y": 8,
+            "parents": []
+          },
+          {
+            "symbol": "T",
+            "children": [
+              {
+                "x": 5,
+                "y": 9
+              }
+            ],
+            "x": 6,
+            "y": 8,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 0,
+                "y": 10
+              }
+            ],
+            "x": 1,
+            "y": 9,
+            "parents": []
+          },
+          {
+            "symbol": "E",
+            "children": [
+              {
+                "x": 2,
+                "y": 10
+              }
+            ],
+            "x": 2,
+            "y": 9,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 4,
+                "y": 10
+              }
+            ],
+            "x": 3,
+            "y": 9,
+            "parents": []
+          },
+          {
+            "symbol": "E",
+            "children": [
+              {
+                "x": 5,
+                "y": 10
+              }
+            ],
+            "x": 4,
+            "y": 9,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 6,
+                "y": 10
+              }
+            ],
+            "x": 5,
+            "y": 9,
+            "parents": []
+          },
+          {
+            "symbol": "?",
+            "children": [
+              {
+                "x": 0,
+                "y": 11
+              }
+            ],
+            "x": 0,
+            "y": 10,
+            "parents": []
+          },
+          {
+            "symbol": "R",
+            "children": [
+              {
+                "x": 1,
+                "y": 11
+              }
+            ],
+            "x": 2,
+            "y": 10,
+            "parents": []
+          },
+          {
+            "symbol": "$",
+            "children": [
+              {
+                "x": 4,
+                "y": 11
+              }
+            ],
+            "x": 4,
+            "y": 10,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 5,
+                "y": 11
+              },
+              {
+                "x": 6,
+                "y": 11
+              }
+            ],
+            "x": 5,
+            "y": 10,
+            "parents": []
+          },
+          {
+            "symbol": "E",
+            "children": [
+              {
+                "x": 6,
+                "y": 11
+              }
+            ],
+            "x": 6,
+            "y": 10,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 0,
+                "y": 12
+              }
+            ],
+            "x": 0,
+            "y": 11,
+            "parents": []
+          },
+          {
+            "symbol": "E",
+            "children": [
+              {
+                "x": 1,
+                "y": 12
+              }
+            ],
+            "x": 1,
+            "y": 11,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 3,
+                "y": 12
+              }
+            ],
+            "x": 4,
+            "y": 11,
+            "parents": []
+          },
+          {
+            "symbol": "R",
+            "children": [
+              {
+                "x": 5,
+                "y": 12
+              }
+            ],
+            "x": 5,
+            "y": 11,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 5,
+                "y": 12
+              },
+              {
+                "x": 6,
+                "y": 12
+              }
+            ],
+            "x": 6,
+            "y": 11,
+            "parents": []
+          },
+          {
+            "symbol": "?",
+            "children": [
+              {
+                "x": 0,
+                "y": 13
+              }
+            ],
+            "x": 0,
+            "y": 12,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 0,
+                "y": 13
+              }
+            ],
+            "x": 1,
+            "y": 12,
+            "parents": []
+          },
+          {
+            "symbol": "?",
+            "children": [
+              {
+                "x": 3,
+                "y": 13
+              }
+            ],
+            "x": 3,
+            "y": 12,
+            "parents": []
+          },
+          {
+            "symbol": "$",
+            "children": [
+              {
+                "x": 4,
+                "y": 13
+              },
+              {
+                "x": 5,
+                "y": 13
+              }
+            ],
+            "x": 5,
+            "y": 12,
+            "parents": []
+          },
+          {
+            "symbol": "R",
+            "children": [
+              {
+                "x": 6,
+                "y": 13
+              }
+            ],
+            "x": 6,
+            "y": 12,
+            "parents": []
+          },
+          {
+            "symbol": "E",
+            "children": [
+              {
+                "x": 0,
+                "y": 14
+              },
+              {
+                "x": 1,
+                "y": 14
+              }
+            ],
+            "x": 0,
+            "y": 13,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 2,
+                "y": 14
+              }
+            ],
+            "x": 3,
+            "y": 13,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 5,
+                "y": 14
+              }
+            ],
+            "x": 4,
+            "y": 13,
+            "parents": []
+          },
+          {
+            "symbol": "?",
+            "children": [
+              {
+                "x": 5,
+                "y": 14
+              }
+            ],
+            "x": 5,
+            "y": 13,
+            "parents": []
+          },
+          {
+            "symbol": "M",
+            "children": [
+              {
+                "x": 6,
+                "y": 14
+              }
+            ],
+            "x": 6,
+            "y": 13,
+            "parents": []
+          },
+          {
+            "symbol": "R",
+            "children": [
+              {
+                "x": 3,
+                "y": 16
+              }
+            ],
+            "x": 0,
+            "y": 14,
+            "parents": []
+          },
+          {
+            "symbol": "R",
+            "children": [
+              {
+                "x": 3,
+                "y": 16
+              }
+            ],
+            "x": 1,
+            "y": 14,
+            "parents": []
+          },
+          {
+            "symbol": "R",
+            "children": [
+              {
+                "x": 3,
+                "y": 16
+              }
+            ],
+            "x": 2,
+            "y": 14,
+            "parents": []
+          },
+          {
+            "symbol": "R",
+            "children": [
+              {
+                "x": 3,
+                "y": 16
+              }
+            ],
+            "x": 5,
+            "y": 14,
+            "parents": []
+          },
+          {
+            "symbol": "R",
+            "children": [
+              {
+                "x": 3,
+                "y": 16
+              }
+            ],
+            "x": 6,
+            "y": 14,
+            "parents": []
+          }
+        ],
+        "current_action": "DamageAction",
+        "room_type": "MonsterRoomElite"
+      },
+      "capture_alignment": {
+        "schema": "native-capture-alignment-v1",
+        "native_session": "native_1795982336185_689254510868084",
+        "capture_id": "native_1795982336185_689254510868084:capture:101",
+        "capture_sequence": 101,
+        "native_record_sequence": 556,
+        "status": "recorded_equal"
+      }
+    },
+    "session": "4b59c247-909c-46a8-9b22-7b5fd86d5d56",
+    "sequence": 101,
+    "raw_hash": "c90ca7cc3364e87c6ae93f6aa7175d2a79bbb52d6edbaefb971397e1e0a1116d",
+    "decision_hash": "5bfce8c8384bd3435ba3b45f952f946139d3e9f4f5e65a5c6278ef9d19659872"
+  },
+  "original_launch": "c4d4c1ab-931d-4f06-aa2f-6b5ad070880e",
+  "files": {
+    "ACTIONS.jsonl.gz": "ddd512a8d71063dd6c24e3dc8c3a53b68eee8c882b0841644fbaec4618fda172",
+    "wire.jsonl.gz": "b2b9ff8d28bc0eadccad96e5521457d54503f0b418a1eeaa752541b444595380",
+    "packets.jsonl.gz": "ca540ec30c45f1994e3734671882f45cb5d65b961922ec6e949d84e4105b612d",
+    "native_oracle.jsonl.gz": "09cc7de309d28a6dc04ac688625e3f66fc69c2957cb1c8ff9cad3a677ea8983f",
+    "CONTROLS.json.gz": "772be9bfed9748afcfba3dde246b15f67720477b47314b806ba80885613e3281"
+  },
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "renderer": "45ece2b6dbbea4b630570471d65868431493dbc1146ccc119db8226d90499803",
+  "plan": "d3d4f2ca8bb894a1d04bcdf6c6cf581c8af82835b6fba726b624f4e18e500a27",
+  "alignment": "cf9a204cd0ff40dfd665eac9b6e992e4bb63e3a3629d3a5fcd3accf68e31394b",
+  "inputs": 97,
+  "model_steps": 96,
+  "extra": 1,
+  "floor": 8,
+  "hp": 0,
+  "screen": "GAME_OVER"
+}

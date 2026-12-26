@@ -1,0 +1,69 @@
+{
+  "seed": 54072728,
+  "prefix": 567,
+  "old": 0,
+  "new": [
+    0,
+    1,
+    170
+  ],
+  "physical": [
+    {
+      "id": "BYRD",
+      "hp": 31,
+      "max": 31,
+      "block": 0,
+      "half_dead": false,
+      "escaping": false,
+      "will_escape": false,
+      "targetable": true,
+      "powers": {
+        "FLIGHT": 4,
+        "STRENGTH": 1
+      }
+    },
+    {
+      "id": "CHOSEN",
+      "hp": 0,
+      "max": 100,
+      "block": 0,
+      "half_dead": false,
+      "escaping": false,
+      "will_escape": false,
+      "targetable": false,
+      "powers": {
+        "VULNERABLE": 1,
+        "STRENGTH": 3
+      }
+    }
+  ],
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "death_method": [
+    "0: ALOAD_0",
+    "1: INVOKESPECIAL com.megacrit.cardcrawl.monsters.AbstractMonster.die()V",
+    "4: GETSTATIC com.megacrit.cardcrawl.core.CardCrawlGame.sound:Lcom/megacrit/cardcrawl/audio/SoundMaster;",
+    "7: LDC CHOSEN_DEATH",
+    "9: INVOKEVIRTUAL com.megacrit.cardcrawl.audio.SoundMaster.play(Ljava/lang/String;)J",
+    "12: POP2",
+    "13: RETURN"
+  ],
+  "end": {
+    "page": "DELEGATED",
+    "scene": "act2/MONSTER/BATTLE/DELEGATED",
+    "engine_steps": 576,
+    "hp": 0,
+    "max_hp": 66,
+    "gold": 20,
+    "floor": 31,
+    "act": 2,
+    "event": null,
+    "legal": [],
+    "gaps": [],
+    "complete": true,
+    "done": true,
+    "sha256": "515fe0d00c9bf76cc803315af441201ea95f86f3cd309f62ddbfda338ae16484"
+  },
+  "inputs": 599,
+  "peak": 31,
+  "replay": true
+}

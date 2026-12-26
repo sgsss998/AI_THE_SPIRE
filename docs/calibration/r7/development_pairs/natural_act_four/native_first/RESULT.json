@@ -1,0 +1,169 @@
+{
+  "seed": 991784430,
+  "submitted": 336,
+  "ending_floor": 27,
+  "ordinary_original": true,
+  "game_digest": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "source": "ACT4_NATIVE_SOURCE.json",
+  "raw": "original-inputs-991784430-three-keys.jsonl.raw.gz",
+  "public_actions_at_336": [
+    110,
+    111,
+    112,
+    177
+  ],
+  "original_actions_at_336": [
+    "choose",
+    "skip",
+    "key",
+    "click",
+    "wait",
+    "state"
+  ],
+  "original_cards": [
+    [
+      "Caltrops",
+      0
+    ],
+    [
+      "After Image",
+      0
+    ],
+    [
+      "Well Laid Plans",
+      0
+    ]
+  ],
+  "simulator_cards": [
+    [
+      "Caltrops",
+      0
+    ],
+    [
+      "After Image",
+      0
+    ],
+    [
+      "Well Laid Plans",
+      0
+    ]
+  ],
+  "skip": true,
+  "reason": "Both present the same three cards in the same order and the same skip. The original client labels this screen CARD_REWARD and the simulator labels it a pending combat selection.",
+  "available_additional_checks": 1712,
+  "unavailable_initial_intents": [
+    {
+      "step": 5,
+      "raw": [
+        "DEBUG",
+        "DEBUG"
+      ],
+      "hud": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "simulation": [
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "step": 335,
+      "raw": [
+        "DEBUG",
+        "DEBUG",
+        "DEBUG"
+      ],
+      "hud": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "simulation": [
+        [
+          13,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "step": 336,
+      "raw": [
+        "DEBUG",
+        "DEBUG",
+        "DEBUG"
+      ],
+      "hud": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "simulation": [
+        [
+          13,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    }
+  ],
+  "extras": {
+    "draw_multiset": 208,
+    "discard_multiset": 208,
+    "exhaust_multiset": 208,
+    "incoming": 208,
+    "all_player_powers": 208,
+    "all_living_monster_powers": 208,
+    "corpse_powers": 208,
+    "playable_card_target_pairs": 197,
+    "rewards": 48,
+    "offered_cards": 14
+  },
+  "unexplained_extra_differences": {},
+  "next": "Ordinary full-route original replay uses the actual displayed card identities at the same three choices."
+}

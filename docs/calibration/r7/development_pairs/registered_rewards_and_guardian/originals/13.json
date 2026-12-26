@@ -1,0 +1,98 @@
+{
+  "seed": 542380710360107854,
+  "original_inputs": 132,
+  "checked_original_inputs": 132,
+  "field_group_checks": 2425,
+  "first_problem": {
+    "index": 132,
+    "phase": "after",
+    "kind": "state",
+    "fields": {
+      "incoming": {
+        "original": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "model": [
+          [
+            11,
+            1
+          ]
+        ]
+      }
+    },
+    "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+  },
+  "passing_in_measured_scope": false,
+  "timer_mismatches": 0,
+  "terminal_pairs": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 61,
+        "floor": 7,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 61,
+        "floor": 7,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "last_decision_pair": {
+    "before": {
+      "done": false,
+      "legal_actions": [
+        170
+      ],
+      "hp": 1,
+      "max_hp": 66,
+      "gold": 81,
+      "floor": 7,
+      "act": 1,
+      "original_screen": "NONE",
+      "original_commands": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    },
+    "after": {
+      "done": true,
+      "legal_actions": [],
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 61,
+      "floor": 7,
+      "act": 1,
+      "original_screen": "GAME_OVER",
+      "original_commands": [
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    }
+  },
+  "version": "d13963a77d2f3a20c67d6bd58211653cdc5c672f885a0a8f57350dcd7cbc9a31",
+  "seed_set": false,
+  "terminal": {
+    "score": 86,
+    "victory": false
+  },
+  "source_sha256": "d68044b26da24b807f96ef28ef1935cc78d2e89958034f6d252c1af5cf0e6783",
+  "full_sha256": "2d6d8638cf1dd5858e6bd65f77e297a15726a6ac8e604888d8dfe193bec449fb"
+}

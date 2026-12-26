@@ -1,0 +1,45 @@
+{
+  "cleanup": {
+    "method": "updateDeathAnimation()V",
+    "instructions": [
+      "9: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.deathTimer:F",
+      "15: INVOKEINTERFACE com.badlogic.gdx.Graphics.getDeltaTime()F",
+      "21: PUTFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.deathTimer:F",
+      "25: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.deathTimer:F",
+      "55: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.deathTimer:F",
+      "65: PUTFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.isDead:Z",
+      "106: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.powers:Ljava/util/ArrayList;",
+      "109: INVOKEVIRTUAL java.util.ArrayList.clear()V"
+    ],
+    "method_dump": "ce7c7c66bec6d2177ce35894446ef47b4986c63630062189d00270249c1be07c"
+  },
+  "class_sha256": {
+    "com.megacrit.cardcrawl.monsters.AbstractMonster": "f151a738203895a585dcaab36204d0f9704b57216a3feeda890604d0f88a68ff",
+    "com.megacrit.cardcrawl.monsters.exordium.LouseNormal": "5b823d508b6fd172c0b192229e95c5d9d94a0e1adb6c75011e530bbe86bdeefa",
+    "com.megacrit.cardcrawl.monsters.exordium.LouseDefensive": "d52fd6c34b3a440def271bd0fb33d5ccc76cd01e670c26a4af2e1abe417f3f7d"
+  },
+  "exordium.LouseNormal": {
+    "inherits_cleanup": true,
+    "declared_methods": [
+      "CLASS com.megacrit.cardcrawl.monsters.exordium.LouseNormal",
+      "<init>(FF)V",
+      "<clinit>()V",
+      "usePreBattleAction()V",
+      "takeTurn()V",
+      "changeState(Ljava/lang/String;)V",
+      "getMove(I)V"
+    ]
+  },
+  "exordium.LouseDefensive": {
+    "inherits_cleanup": true,
+    "declared_methods": [
+      "CLASS com.megacrit.cardcrawl.monsters.exordium.LouseDefensive",
+      "<init>(FF)V",
+      "<clinit>()V",
+      "usePreBattleAction()V",
+      "takeTurn()V",
+      "changeState(Ljava/lang/String;)V",
+      "getMove(I)V"
+    ]
+  }
+}

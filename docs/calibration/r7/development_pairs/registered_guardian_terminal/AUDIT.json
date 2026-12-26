@@ -1,0 +1,197 @@
+{
+  "signature": "d13963a77d2f3a20c67d6bd58211653cdc5c672f885a0a8f57350dcd7cbc9a31",
+  "journal": "f6ba2e586038705f9191a07aaea2d108e66220d39dbcc42282e58d9aec5f56bb",
+  "replay": "613ad5437865e92d6c0041b3d6888dae25b7f62759aa72c49402467d1f284249",
+  "original_inputs": 307,
+  "original_state_count": 308,
+  "field_group_checks": 5837,
+  "terminal": {
+    "native": {
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 106,
+      "floor": 16,
+      "act": 1,
+      "won": false
+    },
+    "model": {
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 106,
+      "floor": 16,
+      "act": 1,
+      "won": false
+    }
+  },
+  "controls": [
+    {
+      "added_hp": 0,
+      "original_hp": 0,
+      "physical_hp": 0,
+      "powers": {
+        "Sharp Hide": 4,
+        "Weakened": 1
+      },
+      "actual_move_hits": 2,
+      "next_move": 5,
+      "next_move_hits": 4,
+      "public_intent": [
+        2.0,
+        6.0,
+        2.0
+      ],
+      "original_intent": "ATTACK_BUFF",
+      "ai": [
+        1980306545767013298,
+        7424764612591974354,
+        1
+      ],
+      "original_ticks_with_changes": 27,
+      "physical_pending": 1
+    },
+    {
+      "added_hp": 4,
+      "original_hp": 1,
+      "physical_hp": 1,
+      "powers": {
+        "Mode Shift": 60
+      },
+      "actual_move_hits": 2,
+      "next_move": 5,
+      "next_move_hits": 4,
+      "public_intent": [
+        1.0,
+        5.0,
+        4.0
+      ],
+      "original_intent": "ATTACK",
+      "ai": [
+        1980306545767013298,
+        7424764612591974354,
+        1
+      ],
+      "original_ticks_with_changes": 42,
+      "physical_pending": 0
+    }
+  ],
+  "reverted_original_bug_rejected": true,
+  "rejected_corruptions": [
+    [
+      0,
+      "powers"
+    ],
+    [
+      0,
+      "hp"
+    ],
+    [
+      0,
+      "ai"
+    ],
+    [
+      0,
+      "move"
+    ],
+    [
+      4,
+      "powers"
+    ],
+    [
+      4,
+      "hp"
+    ],
+    [
+      4,
+      "ai"
+    ],
+    [
+      4,
+      "move"
+    ]
+  ],
+  "raw_remaining": [
+    {
+      "index": 106,
+      "phase": "after",
+      "kind": "uncertain_corpse_powers",
+      "evidence": {
+        "index": 106,
+        "phase": "after",
+        "floor": 7,
+        "actors": [
+          {
+            "id": "FuzzyLouseNormal",
+            "hp": 0,
+            "dying": true,
+            "dead": false,
+            "native": {
+              "curlup": 10
+            },
+            "model": {}
+          }
+        ]
+      }
+    },
+    {
+      "index": 107,
+      "phase": "before",
+      "kind": "uncertain_corpse_powers",
+      "evidence": {
+        "index": 107,
+        "phase": "before",
+        "floor": 7,
+        "actors": [
+          {
+            "id": "FuzzyLouseNormal",
+            "hp": 0,
+            "dying": true,
+            "dead": false,
+            "native": {
+              "curlup": 10
+            },
+            "model": {}
+          }
+        ]
+      }
+    },
+    {
+      "index": 307,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "incoming": {
+          "original": [
+            [
+              6,
+              4
+            ]
+          ],
+          "model": [
+            [
+              6,
+              2
+            ]
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    }
+  ],
+  "louse_witness": "9f316d6b17a2cc4962f6d178103bd77dc905c4f978712d37f5517d0165915bf9",
+  "wire_converter": {
+    "jar": "12b99249eccfd5245ddb0b6b7575e1a1dfba0ce0ed6fad5bd5bbd4a303897ef5",
+    "class_sha": "e657e40c64347eb19c242d22fc86335c3321e46500741fe37412dfbf82fa0fcc",
+    "method": "convertMonsterToJson(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)Ljava/util/HashMap;",
+    "offsets": [
+      91,
+      123,
+      134,
+      138,
+      168,
+      172,
+      187,
+      191
+    ]
+  },
+  "remaining_unexplained_differences": 0
+}

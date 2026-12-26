@@ -1,0 +1,94 @@
+{
+  "schema": "silent-policy-action-contract-v2",
+  "version": "silent-canonical-row-a193-v1",
+  "native_version": "communicationmod-193-v1",
+  "size": 193,
+  "coordinates": "observation_monster_row",
+  "canonical_rows": 5,
+  "inherits": {
+    "policy": "silent-canonical-row-a189-v1",
+    "source": "contracts/policy_actions.json",
+    "source_sha256": "9656a4a29d070e070a7f7d4a9c05976455261229a9e15b1ab8997bba132c445a",
+    "native_source": "contracts/actions.json",
+    "native_source_sha256": "c7d4f6be948eb57d979a64743f630d9c2a29493224c0397c7fe3f49def94ed05",
+    "preserved_action_ids": [
+      0,
+      188
+    ]
+  },
+  "displayed_choices": {
+    "count": 64,
+    "zero_based": true,
+    "segments": [
+      {
+        "slots": [
+          0,
+          59
+        ],
+        "action_ids": [
+          110,
+          169
+        ]
+      },
+      {
+        "slots": [
+          60,
+          63
+        ],
+        "action_ids": [
+          189,
+          192
+        ]
+      }
+    ],
+    "slot_order": "current visible choice order after applying this screen's semantics",
+    "overflow": "fail closed for the whole page when 65 or more explicit choices require this mapping"
+  },
+  "existing_controls": {
+    "end_turn": 170,
+    "confirm": 172
+  },
+  "simulator": {
+    "observation_dimension": 1761,
+    "action_count": 146,
+    "internal_choice_range": [
+      81,
+      144
+    ],
+    "binding": "same-frame verified game object, context and position; display slot is not a universal engine index"
+  },
+  "state": {
+    "observation_dimension": 3118,
+    "slot_capacity": 64,
+    "version": "silent-compact-neow-black-star-v7+public-hand-cost-icons-v1",
+    "representation_sources": [
+      "contracts/state_schema.json",
+      "experiments/public_hand_fees/session.py",
+      "experiments/public_hand_fees/icon.h",
+      "experiments/public_hand_fees/probe.cpp",
+      "experiments/public_card_attributes_v3/attributes.py",
+      "experiments/public_action_memory_v1/policy.py",
+      "experiments/policy_setup_confirmation/session.py",
+      "experiments/public_shop/session.py",
+      "experiments/policy_composed/current.py",
+      "experiments/policy_grid_integration/session.py",
+      "experiments/policy_neow_opening/opening_v2.py",
+      "experiments/policy_neow_cards/session.py",
+      "experiments/policy_neow_gold/session.py",
+      "experiments/neow_black_star/session.py",
+      "experiments/reward_relic_scope/session.py"
+    ]
+  },
+  "mask": {
+    "full_width": 193,
+    "provisional_subset_is_not_a_full_mask": true
+  },
+  "migration": "Retain canonical A189 labels only after checking origin, action coordinate version and state semantics. Extra mask bits require contemporaneous evidence.",
+  "training_eligible": false,
+  "action_sources": [
+    "src/silent_env/policy_actions.py",
+    "src/silent_env/action193.py",
+    "experiments/action193_grid/session.py",
+    "experiments/action193_grid/grid.cpp"
+  ]
+}

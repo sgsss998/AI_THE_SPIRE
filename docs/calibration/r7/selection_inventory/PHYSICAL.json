@@ -1,0 +1,1664 @@
+{
+  "original_rules": {
+    "vanilla_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "gamble_zero_or_any": true,
+    "methods": {
+      "screens.select.HandCardSelectScreen": {
+        "update()V": "84c8706ef10e18a8c2e7e941a9386a986e1abe310ebcc7329381cd362cd1591f",
+        "selectHoveredCard()V": "f6c9ce03d7dca418e44fb35b0450018aa0a4a799be8a18a3384f340758d88f46",
+        "updateSelectedCards()V": "fa178eb98c00b3b4da90e95aa1f54167ed09b8bfd3558d58098648b77239857e"
+      },
+      "actions.common.DiscardAction": {
+        "update()V": "c11d70dacfb1538181ae8cd6ca8b0042244230c96b46b3a726e412d8d6422866"
+      },
+      "actions.unique.RetainCardsAction": {
+        "update()V": "5b70f7d1843eb9c6737c181c317ac2f516bfdff34f7ffaad99063763f5a84a4a"
+      },
+      "potions.ExplosivePotion": {
+        "use(Lcom/megacrit/cardcrawl/core/AbstractCreature;)V": "b912cd93ff6f745c17c29bbf3700fcb47773504d091dc78e4ddfedc98c5e7c72"
+      },
+      "potions.DistilledChaosPotion": {
+        "use(Lcom/megacrit/cardcrawl/core/AbstractCreature;)V": "aa453718e4d0e79aa1533cc1edf3f889a621109f0c4a628f1655d33fde1f81ff"
+      },
+      "potions.AbstractPotion": {
+        "use(Lcom/megacrit/cardcrawl/core/AbstractCreature;)V": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "canDiscard()Z": "7d3355f33239c675bfd290aa8aecb825a54f33635c2ed37cf4ee58248ce4b6bc",
+        "canUse()Z": "b0736e90e37108af72343651d51ba6a8bd13d7b1550c92e56d913a95f4d3acb1",
+        "update()V": "9caf0eaabd6509113e45f91ee41ab1f276eb20cab7b977812838d863ba1f95a7"
+      },
+      "potions.FairyPotion": {
+        "use(Lcom/megacrit/cardcrawl/core/AbstractCreature;)V": "55bd81a4a163d24c8f4ccf9b65e97765240b997ce207c365795749133cf19a98",
+        "canUse()Z": "1125b825de451fbb66cc55aa35641056fd80ddcf3d085bec1c92340f160bf53d"
+      },
+      "actions.unique.GamblingChipAction": {
+        "update()V": "8950ce1eafc2c8231b97d6846b3d38a8501031d1fbdc03464576c02ae67c2bc0"
+      }
+    }
+  },
+  "multi": {
+    "GAMBLE": {
+      "seed": 5663850945332881782,
+      "rows": [
+        {
+          "index": 309,
+          "task": "GAMBLE",
+          "input": 110,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "old_selected": [],
+          "physical_target": 0,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 309,
+          "task": "GAMBLE",
+          "input": 111,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "old_selected": [],
+          "physical_target": 1,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 309,
+          "task": "GAMBLE",
+          "input": 112,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "old_selected": [],
+          "physical_target": 2,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 309,
+          "task": "GAMBLE",
+          "input": 113,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "old_selected": [],
+          "physical_target": 3,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 309,
+          "task": "GAMBLE",
+          "input": 114,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "old_selected": [],
+          "physical_target": 4,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 309,
+          "task": "GAMBLE",
+          "input": 115,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "old_selected": [],
+          "physical_target": 5,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 309,
+          "task": "GAMBLE",
+          "input": 116,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "old_selected": [],
+          "physical_target": 6,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 309,
+          "task": "GAMBLE",
+          "input": 172,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "old_selected": [],
+          "physical_target": null,
+          "confirm": true,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 310,
+          "task": "GAMBLE",
+          "input": 110,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6
+          ],
+          "physical_target": 0,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 310,
+          "task": "GAMBLE",
+          "input": 111,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6
+          ],
+          "physical_target": 1,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 310,
+          "task": "GAMBLE",
+          "input": 112,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6
+          ],
+          "physical_target": 2,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 310,
+          "task": "GAMBLE",
+          "input": 113,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6
+          ],
+          "physical_target": 3,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 310,
+          "task": "GAMBLE",
+          "input": 114,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6
+          ],
+          "physical_target": 4,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 310,
+          "task": "GAMBLE",
+          "input": 115,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6
+          ],
+          "physical_target": 5,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 310,
+          "task": "GAMBLE",
+          "input": 172,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6
+          ],
+          "physical_target": null,
+          "confirm": true,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 310,
+          "task": "GAMBLE",
+          "input": 179,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6
+          ],
+          "physical_target": 6,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 311,
+          "task": "GAMBLE",
+          "input": 110,
+          "old_remaining": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1
+          ],
+          "physical_target": 0,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 311,
+          "task": "GAMBLE",
+          "input": 111,
+          "old_remaining": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1
+          ],
+          "physical_target": 2,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 311,
+          "task": "GAMBLE",
+          "input": 112,
+          "old_remaining": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1
+          ],
+          "physical_target": 3,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 311,
+          "task": "GAMBLE",
+          "input": 113,
+          "old_remaining": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1
+          ],
+          "physical_target": 4,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 311,
+          "task": "GAMBLE",
+          "input": 114,
+          "old_remaining": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1
+          ],
+          "physical_target": 5,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 311,
+          "task": "GAMBLE",
+          "input": 172,
+          "old_remaining": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1
+          ],
+          "physical_target": null,
+          "confirm": true,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 311,
+          "task": "GAMBLE",
+          "input": 179,
+          "old_remaining": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1
+          ],
+          "physical_target": 6,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 311,
+          "task": "GAMBLE",
+          "input": 180,
+          "old_remaining": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1
+          ],
+          "physical_target": 1,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 312,
+          "task": "GAMBLE",
+          "input": 110,
+          "old_remaining": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3
+          ],
+          "physical_target": 0,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 312,
+          "task": "GAMBLE",
+          "input": 111,
+          "old_remaining": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3
+          ],
+          "physical_target": 2,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 312,
+          "task": "GAMBLE",
+          "input": 112,
+          "old_remaining": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3
+          ],
+          "physical_target": 4,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 312,
+          "task": "GAMBLE",
+          "input": 113,
+          "old_remaining": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3
+          ],
+          "physical_target": 5,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 312,
+          "task": "GAMBLE",
+          "input": 172,
+          "old_remaining": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3
+          ],
+          "physical_target": null,
+          "confirm": true,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 312,
+          "task": "GAMBLE",
+          "input": 179,
+          "old_remaining": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3
+          ],
+          "physical_target": 6,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 312,
+          "task": "GAMBLE",
+          "input": 180,
+          "old_remaining": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3
+          ],
+          "physical_target": 1,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 312,
+          "task": "GAMBLE",
+          "input": 181,
+          "old_remaining": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3
+          ],
+          "physical_target": 3,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 313,
+          "task": "GAMBLE",
+          "input": 110,
+          "old_remaining": [
+            0,
+            2,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4
+          ],
+          "physical_target": 0,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 313,
+          "task": "GAMBLE",
+          "input": 111,
+          "old_remaining": [
+            0,
+            2,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4
+          ],
+          "physical_target": 2,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 313,
+          "task": "GAMBLE",
+          "input": 112,
+          "old_remaining": [
+            0,
+            2,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4
+          ],
+          "physical_target": 5,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 313,
+          "task": "GAMBLE",
+          "input": 172,
+          "old_remaining": [
+            0,
+            2,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4
+          ],
+          "physical_target": null,
+          "confirm": true,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 313,
+          "task": "GAMBLE",
+          "input": 179,
+          "old_remaining": [
+            0,
+            2,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4
+          ],
+          "physical_target": 6,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 313,
+          "task": "GAMBLE",
+          "input": 180,
+          "old_remaining": [
+            0,
+            2,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4
+          ],
+          "physical_target": 1,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 313,
+          "task": "GAMBLE",
+          "input": 181,
+          "old_remaining": [
+            0,
+            2,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4
+          ],
+          "physical_target": 3,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 313,
+          "task": "GAMBLE",
+          "input": 182,
+          "old_remaining": [
+            0,
+            2,
+            5
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4
+          ],
+          "physical_target": 4,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 314,
+          "task": "GAMBLE",
+          "input": 110,
+          "old_remaining": [
+            0,
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5
+          ],
+          "physical_target": 0,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 314,
+          "task": "GAMBLE",
+          "input": 111,
+          "old_remaining": [
+            0,
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5
+          ],
+          "physical_target": 2,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 314,
+          "task": "GAMBLE",
+          "input": 172,
+          "old_remaining": [
+            0,
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5
+          ],
+          "physical_target": null,
+          "confirm": true,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 314,
+          "task": "GAMBLE",
+          "input": 179,
+          "old_remaining": [
+            0,
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5
+          ],
+          "physical_target": 6,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 314,
+          "task": "GAMBLE",
+          "input": 180,
+          "old_remaining": [
+            0,
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5
+          ],
+          "physical_target": 1,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 314,
+          "task": "GAMBLE",
+          "input": 181,
+          "old_remaining": [
+            0,
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5
+          ],
+          "physical_target": 3,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 314,
+          "task": "GAMBLE",
+          "input": 182,
+          "old_remaining": [
+            0,
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5
+          ],
+          "physical_target": 4,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 314,
+          "task": "GAMBLE",
+          "input": 183,
+          "old_remaining": [
+            0,
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5
+          ],
+          "physical_target": 5,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 315,
+          "task": "GAMBLE",
+          "input": 110,
+          "old_remaining": [
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0
+          ],
+          "physical_target": 2,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 315,
+          "task": "GAMBLE",
+          "input": 172,
+          "old_remaining": [
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0
+          ],
+          "physical_target": null,
+          "confirm": true,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 315,
+          "task": "GAMBLE",
+          "input": 179,
+          "old_remaining": [
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0
+          ],
+          "physical_target": 6,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 315,
+          "task": "GAMBLE",
+          "input": 180,
+          "old_remaining": [
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0
+          ],
+          "physical_target": 1,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 315,
+          "task": "GAMBLE",
+          "input": 181,
+          "old_remaining": [
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0
+          ],
+          "physical_target": 3,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 315,
+          "task": "GAMBLE",
+          "input": 182,
+          "old_remaining": [
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0
+          ],
+          "physical_target": 4,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 315,
+          "task": "GAMBLE",
+          "input": 183,
+          "old_remaining": [
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0
+          ],
+          "physical_target": 5,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 315,
+          "task": "GAMBLE",
+          "input": 184,
+          "old_remaining": [
+            2
+          ],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0
+          ],
+          "physical_target": 0,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 316,
+          "task": "GAMBLE",
+          "input": 172,
+          "old_remaining": [],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0,
+            2
+          ],
+          "physical_target": null,
+          "confirm": true,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 316,
+          "task": "GAMBLE",
+          "input": 179,
+          "old_remaining": [],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0,
+            2
+          ],
+          "physical_target": 6,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 316,
+          "task": "GAMBLE",
+          "input": 180,
+          "old_remaining": [],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0,
+            2
+          ],
+          "physical_target": 1,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 316,
+          "task": "GAMBLE",
+          "input": 181,
+          "old_remaining": [],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0,
+            2
+          ],
+          "physical_target": 3,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 316,
+          "task": "GAMBLE",
+          "input": 182,
+          "old_remaining": [],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0,
+            2
+          ],
+          "physical_target": 4,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 316,
+          "task": "GAMBLE",
+          "input": 183,
+          "old_remaining": [],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0,
+            2
+          ],
+          "physical_target": 5,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 316,
+          "task": "GAMBLE",
+          "input": 184,
+          "old_remaining": [],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0,
+            2
+          ],
+          "physical_target": 0,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 316,
+          "task": "GAMBLE",
+          "input": 185,
+          "old_remaining": [],
+          "old_selected": [
+            6,
+            1,
+            3,
+            4,
+            5,
+            0,
+            2
+          ],
+          "physical_target": 2,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        }
+      ]
+    },
+    "DISCARD": {
+      "seed": 9052047585755580131,
+      "rows": [
+        {
+          "index": 98,
+          "task": "DISCARD",
+          "input": 110,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "old_selected": [],
+          "physical_target": 0,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 98,
+          "task": "DISCARD",
+          "input": 111,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "old_selected": [],
+          "physical_target": 1,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 98,
+          "task": "DISCARD",
+          "input": 112,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "old_selected": [],
+          "physical_target": 2,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 98,
+          "task": "DISCARD",
+          "input": 113,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "old_selected": [],
+          "physical_target": 3,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 98,
+          "task": "DISCARD",
+          "input": 114,
+          "old_remaining": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "old_selected": [],
+          "physical_target": 4,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 99,
+          "task": "DISCARD",
+          "input": 110,
+          "old_remaining": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "old_selected": [
+            1
+          ],
+          "physical_target": 0,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 99,
+          "task": "DISCARD",
+          "input": 111,
+          "old_remaining": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "old_selected": [
+            1
+          ],
+          "physical_target": 2,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 99,
+          "task": "DISCARD",
+          "input": 112,
+          "old_remaining": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "old_selected": [
+            1
+          ],
+          "physical_target": 3,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 99,
+          "task": "DISCARD",
+          "input": 113,
+          "old_remaining": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "old_selected": [
+            1
+          ],
+          "physical_target": 4,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 99,
+          "task": "DISCARD",
+          "input": 179,
+          "old_remaining": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "old_selected": [
+            1
+          ],
+          "physical_target": 1,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 100,
+          "task": "DISCARD",
+          "input": 110,
+          "old_remaining": [
+            2,
+            3,
+            4
+          ],
+          "old_selected": [
+            1,
+            0
+          ],
+          "physical_target": 2,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 100,
+          "task": "DISCARD",
+          "input": 111,
+          "old_remaining": [
+            2,
+            3,
+            4
+          ],
+          "old_selected": [
+            1,
+            0
+          ],
+          "physical_target": 3,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 100,
+          "task": "DISCARD",
+          "input": 112,
+          "old_remaining": [
+            2,
+            3,
+            4
+          ],
+          "old_selected": [
+            1,
+            0
+          ],
+          "physical_target": 4,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 100,
+          "task": "DISCARD",
+          "input": 179,
+          "old_remaining": [
+            2,
+            3,
+            4
+          ],
+          "old_selected": [
+            1,
+            0
+          ],
+          "physical_target": 1,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 100,
+          "task": "DISCARD",
+          "input": 180,
+          "old_remaining": [
+            2,
+            3,
+            4
+          ],
+          "old_selected": [
+            1,
+            0
+          ],
+          "physical_target": 0,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 101,
+          "task": "DISCARD",
+          "input": 172,
+          "old_remaining": [
+            3,
+            4
+          ],
+          "old_selected": [
+            1,
+            0,
+            2
+          ],
+          "physical_target": null,
+          "confirm": true,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 101,
+          "task": "DISCARD",
+          "input": 179,
+          "old_remaining": [
+            3,
+            4
+          ],
+          "old_selected": [
+            1,
+            0,
+            2
+          ],
+          "physical_target": 1,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 101,
+          "task": "DISCARD",
+          "input": 180,
+          "old_remaining": [
+            3,
+            4
+          ],
+          "old_selected": [
+            1,
+            0,
+            2
+          ],
+          "physical_target": 0,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        },
+        {
+          "index": 101,
+          "task": "DISCARD",
+          "input": 181,
+          "old_remaining": [
+            3,
+            4
+          ],
+          "old_selected": [
+            1,
+            0,
+            2
+          ],
+          "physical_target": 2,
+          "confirm": false,
+          "next_page": "DELEGATED"
+        }
+      ]
+    }
+  },
+  "chaos": {
+    "seed": 5148787310191655521,
+    "original_prefix": 178,
+    "steps": [
+      {
+        "action": 70,
+        "page": "SETUP_HAND",
+        "queue_effects": [
+          [
+            1,
+            85
+          ],
+          [
+            2,
+            85
+          ],
+          [
+            3,
+            85
+          ]
+        ],
+        "queued_cards": []
+      },
+      {
+        "action": 179,
+        "page": "SETUP_HAND",
+        "queue_effects": [
+          [
+            1,
+            85
+          ],
+          [
+            2,
+            85
+          ],
+          [
+            3,
+            85
+          ]
+        ],
+        "queued_cards": []
+      },
+      {
+        "action": 110,
+        "page": "SETUP_HAND",
+        "queue_effects": [
+          [
+            1,
+            85
+          ],
+          [
+            2,
+            85
+          ],
+          [
+            3,
+            85
+          ]
+        ],
+        "queued_cards": []
+      },
+      {
+        "action": 172,
+        "page": "DELEGATED",
+        "queue_effects": [],
+        "queued_cards": [
+          [
+            0,
+            [
+              16,
+              1,
+              0,
+              -3,
+              -3,
+              0,
+              1,
+              2,
+              10,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "action": 110,
+        "next_page": "DELEGATED",
+        "queued_card_count": 1
+      },
+      {
+        "action": 172,
+        "next_page": "DELEGATED",
+        "queued_card_count": 0
+      }
+    ],
+    "source": "seeded simulator with original PlayTopCard and potion methods independently inspected"
+  }
+}

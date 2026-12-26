@@ -1,0 +1,96 @@
+{
+  "seed": 14547290002565799326,
+  "original_inputs": 117,
+  "checked_original_inputs": 117,
+  "field_group_checks": 2135,
+  "first_problem": {
+    "index": 52,
+    "phase": "after",
+    "kind": "state",
+    "fields": {
+      "all_player_powers": {
+        "original": {
+          "noxiousfumes": 2,
+          "frail": 1,
+          "drawcard": 2
+        },
+        "model": {
+          "frail": 1,
+          "drawcardnextturn": 2,
+          "noxiousfumes": 2
+        }
+      }
+    },
+    "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+  },
+  "passing_in_measured_scope": false,
+  "timer_mismatches": 0,
+  "terminal_pairs": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 10,
+        "floor": 8,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 10,
+        "floor": 8,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "last_decision_pair": {
+    "before": {
+      "done": false,
+      "legal_actions": [
+        170
+      ],
+      "hp": 10,
+      "max_hp": 66,
+      "gold": 10,
+      "floor": 8,
+      "act": 1,
+      "original_screen": "NONE",
+      "original_commands": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    },
+    "after": {
+      "done": true,
+      "legal_actions": [],
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 10,
+      "floor": 8,
+      "act": 1,
+      "original_screen": "GAME_OVER",
+      "original_commands": [
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    }
+  },
+  "version": "a39a3a7311e009bc4fe09b96fc168d5f288ec381253d7a8c9fd67caf0c2925a7",
+  "seed_set": false,
+  "terminal": {
+    "score": 88,
+    "victory": false
+  },
+  "source_sha256": "3d3fc41edecd3bdf1072fcb53860b12930fc61aabd0456918fb55c3c8a860053",
+  "full_sha256": "6a1230abda9d8ee323f528688e6511dcaf42e4b7db7a74320509b36f5416ed6e"
+}

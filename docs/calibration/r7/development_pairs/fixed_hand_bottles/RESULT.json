@@ -1,0 +1,2002 @@
+{
+  "edition": "197f4c32b5ab0f0187b8aeae2768a928c66fbfde5334161d2753a0966ff5ea21",
+  "routes": {
+    "3000036": {
+      "exact_states": 193,
+      "floor": 8,
+      "terminal": "death",
+      "resolved": [
+        {
+          "index": 18,
+          "old": [
+            106,
+            110,
+            111,
+            172
+          ],
+          "now": [
+            71,
+            106,
+            110,
+            111,
+            172
+          ],
+          "packet": "4b1d0757447c6bee08490dfd458d83c2f9dea63440d1e8995bcc58b125c99a9c"
+        },
+        {
+          "index": 19,
+          "old": [
+            106,
+            110,
+            172,
+            179
+          ],
+          "now": [
+            71,
+            106,
+            110,
+            172,
+            179
+          ],
+          "packet": "166092affa07299f0565c30e0acdccadf09a1e4a8970634d0d1123467534da75"
+        }
+      ]
+    },
+    "7000006": {
+      "exact_states": 205,
+      "floor": 12,
+      "terminal": "death",
+      "resolved": [
+        {
+          "index": 8,
+          "old": [
+            70,
+            76,
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "now": [
+            70,
+            76,
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "packet": "0f5701df86aa8889efdc944fec7a98d3e6d43af98a0d78cc5add893838e1cbc9"
+        }
+      ]
+    },
+    "17000036": {
+      "exact_states": 206,
+      "floor": 6,
+      "terminal": "death",
+      "resolved": [
+        {
+          "index": 143,
+          "old": [
+            105,
+            110,
+            172
+          ],
+          "now": [
+            70,
+            105,
+            110,
+            172
+          ],
+          "packet": "ae9b0fb6aaca98bead666d3638efe890c16429d10d2ce8b820dd652ea2e91ce1"
+        },
+        {
+          "index": 144,
+          "old": [
+            105,
+            172,
+            179
+          ],
+          "now": [
+            70,
+            105,
+            172,
+            179
+          ],
+          "packet": "5af724c1b250ff34b044b6290aab95ec44d59ee59b56da5b54c38e0c0cf06697"
+        }
+      ]
+    }
+  },
+  "branches": {
+    "purity-gamble": {
+      "original_states": 7,
+      "uuids": 14,
+      "rejected_targets": 0,
+      "rows": [
+        {
+          "step": 0,
+          "task": null,
+          "belt": [
+            "Potion Slot",
+            "GamblersBrew"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            2,
+            71,
+            106,
+            170
+          ]
+        },
+        {
+          "step": 1,
+          "task": "EXHAUST_MANY",
+          "belt": [
+            "Potion Slot",
+            "GamblersBrew"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            71,
+            106,
+            110,
+            111,
+            172
+          ]
+        },
+        {
+          "step": 2,
+          "task": "EXHAUST_MANY",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [
+            168
+          ],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ],
+            [
+              "GamblingChipAction",
+              -1,
+              -1
+            ]
+          ],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            110,
+            111,
+            172
+          ]
+        },
+        {
+          "step": 3,
+          "task": "EXHAUST_MANY",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [
+            168
+          ],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ],
+            [
+              "GamblingChipAction",
+              -1,
+              -1
+            ]
+          ],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            110,
+            172,
+            179
+          ]
+        },
+        {
+          "step": 4,
+          "task": "GAMBLE",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "HandCheckAction",
+              0,
+              -1
+            ],
+            [
+              "WaitAction",
+              0,
+              -1
+            ]
+          ],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            110,
+            172
+          ]
+        },
+        {
+          "step": 5,
+          "task": "GAMBLE",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "HandCheckAction",
+              0,
+              -1
+            ],
+            [
+              "WaitAction",
+              0,
+              -1
+            ]
+          ],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            172,
+            179
+          ]
+        },
+        {
+          "step": 6,
+          "task": null,
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            170
+          ]
+        }
+      ]
+    },
+    "purity-all": {
+      "original_states": 6,
+      "uuids": 14,
+      "rejected_targets": 0,
+      "rows": [
+        {
+          "step": 0,
+          "task": null,
+          "belt": [
+            "Potion Slot",
+            "GamblersBrew"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            2,
+            71,
+            106,
+            170
+          ]
+        },
+        {
+          "step": 1,
+          "task": "EXHAUST_MANY",
+          "belt": [
+            "Potion Slot",
+            "GamblersBrew"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            71,
+            106,
+            110,
+            111,
+            172
+          ]
+        },
+        {
+          "step": 2,
+          "task": "EXHAUST_MANY",
+          "belt": [
+            "Potion Slot",
+            "GamblersBrew"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            71,
+            106,
+            110,
+            172,
+            179
+          ]
+        },
+        {
+          "step": 3,
+          "task": "EXHAUST_MANY",
+          "belt": [
+            "Potion Slot",
+            "GamblersBrew"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            71,
+            106,
+            172,
+            179,
+            180
+          ]
+        },
+        {
+          "step": 4,
+          "task": "EXHAUST_MANY",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            172,
+            179,
+            180
+          ]
+        },
+        {
+          "step": 5,
+          "task": null,
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            170
+          ]
+        }
+      ]
+    },
+    "purity-drop": {
+      "original_states": 5,
+      "uuids": 14,
+      "rejected_targets": 0,
+      "rows": [
+        {
+          "step": 0,
+          "task": null,
+          "belt": [
+            "Potion Slot",
+            "GamblersBrew"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            2,
+            71,
+            106,
+            170
+          ]
+        },
+        {
+          "step": 1,
+          "task": "EXHAUST_MANY",
+          "belt": [
+            "Potion Slot",
+            "GamblersBrew"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            71,
+            106,
+            110,
+            111,
+            172
+          ]
+        },
+        {
+          "step": 2,
+          "task": "EXHAUST_MANY",
+          "belt": [
+            "Potion Slot",
+            "GamblersBrew"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            71,
+            106,
+            110,
+            172,
+            179
+          ]
+        },
+        {
+          "step": 3,
+          "task": "EXHAUST_MANY",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            110,
+            172,
+            179
+          ]
+        },
+        {
+          "step": 4,
+          "task": null,
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 54,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            170
+          ]
+        }
+      ]
+    },
+    "survivor-two": {
+      "original_states": 6,
+      "uuids": 13,
+      "rejected_targets": 0,
+      "rows": [
+        {
+          "step": 0,
+          "task": null,
+          "belt": [
+            "EntropicBrew",
+            "Poison Potion"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            0,
+            1,
+            2,
+            13,
+            14,
+            70,
+            76,
+            105,
+            106,
+            170
+          ]
+        },
+        {
+          "step": 1,
+          "task": "DISCARD",
+          "belt": [
+            "EntropicBrew",
+            "Poison Potion"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            70,
+            76,
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        {
+          "step": 2,
+          "task": "DISCARD",
+          "belt": [
+            "Potion Slot",
+            "Poison Potion"
+          ],
+          "queue": [
+            525,
+            544
+          ],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ],
+            [
+              "ObtainPotionAction",
+              0,
+              -1
+            ],
+            [
+              "ObtainPotionAction",
+              0,
+              -1
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            76,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        {
+          "step": 3,
+          "task": "DISCARD",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [
+            525,
+            544,
+            199
+          ],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ],
+            [
+              "ObtainPotionAction",
+              0,
+              -1
+            ],
+            [
+              "ObtainPotionAction",
+              0,
+              -1
+            ],
+            [
+              "ApplyPowerAction",
+              6,
+              0
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        {
+          "step": 4,
+          "task": "DISCARD",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [
+            525,
+            544,
+            199
+          ],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ],
+            [
+              "ObtainPotionAction",
+              0,
+              -1
+            ],
+            [
+              "ObtainPotionAction",
+              0,
+              -1
+            ],
+            [
+              "ApplyPowerAction",
+              6,
+              0
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            110,
+            111,
+            112,
+            113,
+            172,
+            179
+          ]
+        },
+        {
+          "step": 5,
+          "task": null,
+          "belt": [
+            "Dexterity Potion",
+            "LiquidMemories"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            0,
+            11,
+            12,
+            70,
+            71,
+            105,
+            106,
+            170
+          ]
+        }
+      ]
+    },
+    "survivor-target": {
+      "original_states": 6,
+      "uuids": 13,
+      "rejected_targets": 1,
+      "rows": [
+        {
+          "step": 0,
+          "task": null,
+          "belt": [
+            "EntropicBrew",
+            "Poison Potion"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            0,
+            1,
+            2,
+            13,
+            14,
+            70,
+            76,
+            105,
+            106,
+            170
+          ]
+        },
+        {
+          "step": 1,
+          "task": "DISCARD",
+          "belt": [
+            "EntropicBrew",
+            "Poison Potion"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            70,
+            76,
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        {
+          "step": 2,
+          "task": "DISCARD",
+          "belt": [
+            "EntropicBrew",
+            "Poison Potion"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            70,
+            76,
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        {
+          "step": 3,
+          "task": "DISCARD",
+          "belt": [
+            "EntropicBrew",
+            "Potion Slot"
+          ],
+          "queue": [
+            199
+          ],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ],
+            [
+              "ApplyPowerAction",
+              6,
+              0
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            70,
+            105,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        {
+          "step": 4,
+          "task": "DISCARD",
+          "belt": [
+            "EntropicBrew",
+            "Potion Slot"
+          ],
+          "queue": [
+            199
+          ],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ],
+            [
+              "ApplyPowerAction",
+              6,
+              0
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            70,
+            105,
+            110,
+            111,
+            112,
+            113,
+            172,
+            179
+          ]
+        },
+        {
+          "step": 5,
+          "task": null,
+          "belt": [
+            "EntropicBrew",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            0,
+            1,
+            12,
+            13,
+            70,
+            105,
+            170
+          ]
+        }
+      ]
+    },
+    "survivor-reverse": {
+      "original_states": 6,
+      "uuids": 13,
+      "rejected_targets": 0,
+      "rows": [
+        {
+          "step": 0,
+          "task": null,
+          "belt": [
+            "EntropicBrew",
+            "Poison Potion"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            0,
+            1,
+            2,
+            13,
+            14,
+            70,
+            76,
+            105,
+            106,
+            170
+          ]
+        },
+        {
+          "step": 1,
+          "task": "DISCARD",
+          "belt": [
+            "EntropicBrew",
+            "Poison Potion"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            70,
+            76,
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        {
+          "step": 2,
+          "task": "DISCARD",
+          "belt": [
+            "EntropicBrew",
+            "Poison Potion"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            70,
+            76,
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            172,
+            179
+          ]
+        },
+        {
+          "step": 3,
+          "task": "DISCARD",
+          "belt": [
+            "EntropicBrew",
+            "Potion Slot"
+          ],
+          "queue": [
+            199
+          ],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ],
+            [
+              "ApplyPowerAction",
+              6,
+              0
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            70,
+            105,
+            110,
+            111,
+            112,
+            113,
+            172,
+            179
+          ]
+        },
+        {
+          "step": 4,
+          "task": "DISCARD",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [
+            199,
+            525,
+            544
+          ],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ],
+            [
+              "ApplyPowerAction",
+              6,
+              0
+            ],
+            [
+              "ObtainPotionAction",
+              0,
+              -1
+            ],
+            [
+              "ObtainPotionAction",
+              0,
+              -1
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            110,
+            111,
+            112,
+            113,
+            172,
+            179
+          ]
+        },
+        {
+          "step": 5,
+          "task": null,
+          "belt": [
+            "Dexterity Potion",
+            "LiquidMemories"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            0,
+            11,
+            12,
+            70,
+            71,
+            105,
+            106,
+            170
+          ]
+        }
+      ]
+    },
+    "survivor-full": {
+      "original_states": 5,
+      "uuids": 13,
+      "rejected_targets": 0,
+      "rows": [
+        {
+          "step": 0,
+          "task": null,
+          "belt": [
+            "EntropicBrew",
+            "Poison Potion"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            0,
+            1,
+            2,
+            13,
+            14,
+            70,
+            76,
+            105,
+            106,
+            170
+          ]
+        },
+        {
+          "step": 1,
+          "task": "DISCARD",
+          "belt": [
+            "EntropicBrew",
+            "Poison Potion"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            70,
+            76,
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        {
+          "step": 2,
+          "task": "DISCARD",
+          "belt": [
+            "Potion Slot",
+            "Poison Potion"
+          ],
+          "queue": [
+            525,
+            544
+          ],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ],
+            [
+              "ObtainPotionAction",
+              0,
+              -1
+            ],
+            [
+              "ObtainPotionAction",
+              0,
+              -1
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            76,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        {
+          "step": 3,
+          "task": "DISCARD",
+          "belt": [
+            "Potion Slot",
+            "Poison Potion"
+          ],
+          "queue": [
+            525,
+            544
+          ],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ],
+            [
+              "ObtainPotionAction",
+              0,
+              -1
+            ],
+            [
+              "ObtainPotionAction",
+              0,
+              -1
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            76,
+            106,
+            110,
+            111,
+            112,
+            113,
+            172,
+            179
+          ]
+        },
+        {
+          "step": 4,
+          "task": null,
+          "belt": [
+            "Dexterity Potion",
+            "Poison Potion"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            0,
+            1,
+            12,
+            70,
+            76,
+            105,
+            106,
+            170
+          ]
+        }
+      ]
+    },
+    "survivor-discard": {
+      "original_states": 6,
+      "uuids": 13,
+      "rejected_targets": 0,
+      "rows": [
+        {
+          "step": 0,
+          "task": null,
+          "belt": [
+            "EntropicBrew",
+            "Poison Potion"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            0,
+            1,
+            2,
+            13,
+            14,
+            70,
+            76,
+            105,
+            106,
+            170
+          ]
+        },
+        {
+          "step": 1,
+          "task": "DISCARD",
+          "belt": [
+            "EntropicBrew",
+            "Poison Potion"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            70,
+            76,
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        {
+          "step": 2,
+          "task": "DISCARD",
+          "belt": [
+            "Potion Slot",
+            "Poison Potion"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            76,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        {
+          "step": 3,
+          "task": "DISCARD",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        {
+          "step": 4,
+          "task": "DISCARD",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "UseCardAction",
+              1,
+              -1
+            ]
+          ],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            110,
+            111,
+            112,
+            113,
+            172,
+            179
+          ]
+        },
+        {
+          "step": 5,
+          "task": null,
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 59,
+          "regen": 0,
+          "gold": 99,
+          "mask": [
+            0,
+            1,
+            12,
+            170
+          ]
+        }
+      ]
+    },
+    "retain-brew": {
+      "original_states": 5,
+      "uuids": 13,
+      "rejected_targets": 0,
+      "rows": [
+        {
+          "step": 0,
+          "task": null,
+          "belt": [
+            "Regen Potion",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 34,
+          "regen": 0,
+          "gold": 136,
+          "mask": [
+            70,
+            105,
+            170
+          ]
+        },
+        {
+          "step": 1,
+          "task": "RETAIN",
+          "belt": [
+            "Regen Potion",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "ClearCardQueueAction",
+              0,
+              -1
+            ],
+            [
+              "DiscardAtEndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "",
+              0,
+              -1
+            ],
+            [
+              "EndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "WaitAction",
+              0,
+              -1
+            ]
+          ],
+          "hp": 34,
+          "regen": 0,
+          "gold": 136,
+          "mask": [
+            70,
+            105,
+            110,
+            172
+          ]
+        },
+        {
+          "step": 2,
+          "task": "RETAIN",
+          "belt": [
+            "Regen Potion",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "ClearCardQueueAction",
+              0,
+              -1
+            ],
+            [
+              "DiscardAtEndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "",
+              0,
+              -1
+            ],
+            [
+              "EndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "WaitAction",
+              0,
+              -1
+            ]
+          ],
+          "hp": 34,
+          "regen": 0,
+          "gold": 136,
+          "mask": [
+            70,
+            105,
+            172,
+            179
+          ]
+        },
+        {
+          "step": 3,
+          "task": "RETAIN",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [
+            216
+          ],
+          "original_queue": [
+            [
+              "ClearCardQueueAction",
+              0,
+              -1
+            ],
+            [
+              "DiscardAtEndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "",
+              0,
+              -1
+            ],
+            [
+              "EndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "WaitAction",
+              0,
+              -1
+            ],
+            [
+              "ApplyPowerAction",
+              5,
+              -1
+            ]
+          ],
+          "hp": 34,
+          "regen": 0,
+          "gold": 136,
+          "mask": [
+            172,
+            179
+          ]
+        },
+        {
+          "step": 4,
+          "task": null,
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 34,
+          "regen": 5,
+          "gold": 116,
+          "mask": [
+            0,
+            1,
+            4,
+            12,
+            13,
+            15,
+            170
+          ]
+        }
+      ]
+    },
+    "retain-no-card": {
+      "original_states": 4,
+      "uuids": 13,
+      "rejected_targets": 0,
+      "rows": [
+        {
+          "step": 0,
+          "task": null,
+          "belt": [
+            "Regen Potion",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 34,
+          "regen": 0,
+          "gold": 136,
+          "mask": [
+            70,
+            105,
+            170
+          ]
+        },
+        {
+          "step": 1,
+          "task": "RETAIN",
+          "belt": [
+            "Regen Potion",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "ClearCardQueueAction",
+              0,
+              -1
+            ],
+            [
+              "DiscardAtEndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "",
+              0,
+              -1
+            ],
+            [
+              "EndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "WaitAction",
+              0,
+              -1
+            ]
+          ],
+          "hp": 34,
+          "regen": 0,
+          "gold": 136,
+          "mask": [
+            70,
+            105,
+            110,
+            172
+          ]
+        },
+        {
+          "step": 2,
+          "task": "RETAIN",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [
+            216
+          ],
+          "original_queue": [
+            [
+              "ClearCardQueueAction",
+              0,
+              -1
+            ],
+            [
+              "DiscardAtEndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "",
+              0,
+              -1
+            ],
+            [
+              "EndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "WaitAction",
+              0,
+              -1
+            ],
+            [
+              "ApplyPowerAction",
+              5,
+              -1
+            ]
+          ],
+          "hp": 34,
+          "regen": 0,
+          "gold": 136,
+          "mask": [
+            110,
+            172
+          ]
+        },
+        {
+          "step": 3,
+          "task": null,
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 34,
+          "regen": 5,
+          "gold": 116,
+          "mask": [
+            0,
+            3,
+            11,
+            12,
+            14,
+            170
+          ]
+        }
+      ]
+    },
+    "retain-drop": {
+      "original_states": 5,
+      "uuids": 13,
+      "rejected_targets": 0,
+      "rows": [
+        {
+          "step": 0,
+          "task": null,
+          "belt": [
+            "Regen Potion",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 34,
+          "regen": 0,
+          "gold": 136,
+          "mask": [
+            70,
+            105,
+            170
+          ]
+        },
+        {
+          "step": 1,
+          "task": "RETAIN",
+          "belt": [
+            "Regen Potion",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "ClearCardQueueAction",
+              0,
+              -1
+            ],
+            [
+              "DiscardAtEndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "",
+              0,
+              -1
+            ],
+            [
+              "EndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "WaitAction",
+              0,
+              -1
+            ]
+          ],
+          "hp": 34,
+          "regen": 0,
+          "gold": 136,
+          "mask": [
+            70,
+            105,
+            110,
+            172
+          ]
+        },
+        {
+          "step": 2,
+          "task": "RETAIN",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "ClearCardQueueAction",
+              0,
+              -1
+            ],
+            [
+              "DiscardAtEndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "",
+              0,
+              -1
+            ],
+            [
+              "EndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "WaitAction",
+              0,
+              -1
+            ]
+          ],
+          "hp": 34,
+          "regen": 0,
+          "gold": 136,
+          "mask": [
+            110,
+            172
+          ]
+        },
+        {
+          "step": 3,
+          "task": "RETAIN",
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [
+            [
+              "ClearCardQueueAction",
+              0,
+              -1
+            ],
+            [
+              "DiscardAtEndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "",
+              0,
+              -1
+            ],
+            [
+              "EndOfTurnAction",
+              0,
+              -1
+            ],
+            [
+              "WaitAction",
+              0,
+              -1
+            ]
+          ],
+          "hp": 34,
+          "regen": 0,
+          "gold": 136,
+          "mask": [
+            172,
+            179
+          ]
+        },
+        {
+          "step": 4,
+          "task": null,
+          "belt": [
+            "Potion Slot",
+            "Potion Slot"
+          ],
+          "queue": [],
+          "original_queue": [],
+          "hp": 34,
+          "regen": 0,
+          "gold": 116,
+          "mask": [
+            0,
+            1,
+            4,
+            12,
+            13,
+            15,
+            170
+          ]
+        }
+      ]
+    }
+  }
+}

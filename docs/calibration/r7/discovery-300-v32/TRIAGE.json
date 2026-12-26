@@ -1,0 +1,701 @@
+{
+  "episodes": 300,
+  "counts": {
+    "natural": 286,
+    "natural_clean": 188,
+    "natural_with_issue": 98,
+    "unfinished": 14,
+    "unfinished_with_issue": 14
+  },
+  "decisions": 44859,
+  "deterministic_matches": 300,
+  "by_policy": {
+    "fixed": {
+      "loss": 117,
+      "unsupported": 1
+    },
+    "survival": {
+      "loss": 115,
+      "unsupported": 13
+    },
+    "explore": {
+      "loss": 54
+    }
+  },
+  "reached_by_act": {
+    "act1": 300
+  },
+  "episodes_by_scene": {
+    "act1/BOSS/BATTLE/DELEGATED": 5,
+    "act1/ELITE/BATTLE/DELEGATED": 172,
+    "act1/ELITE/BATTLE/LIQUID_MEMORIES_DISCARD": 2,
+    "act1/ELITE/BATTLE/R7_COMBAT_SINGLE_HAND": 2,
+    "act1/ELITE/BATTLE/SETUP_HAND": 2,
+    "act1/ELITE/CARD_SELECT/ELITE_BOTTLE_SKILL": 1,
+    "act1/ELITE/MAP_SCREEN/DELEGATED": 20,
+    "act1/ELITE/NATIVE_CARD_REWARD_OVERLAY/CARD_REWARD": 18,
+    "act1/ELITE/REWARDS/COMBAT_REWARD": 20,
+    "act1/EVENT/BATTLE/DELEGATED": 2,
+    "act1/EVENT/CARD_SELECT/GRID": 5,
+    "act1/EVENT/CARD_SELECT/GRID_CONFIRM": 5,
+    "act1/EVENT/CARD_SELECT/GRID_UNVERIFIED": 2,
+    "act1/EVENT/CARD_SELECT/PERMANENT_CARD_GRID": 49,
+    "act1/EVENT/CARD_SELECT/PERMANENT_CARD_PREVIEW": 49,
+    "act1/EVENT/CARD_SELECT/PERMANENT_UPGRADE_CONFIRM": 2,
+    "act1/EVENT/CARD_SELECT/PERMANENT_UPGRADE_GRID": 2,
+    "act1/EVENT/CARD_SELECT/WALL_REMOVE_GRID": 9,
+    "act1/EVENT/CARD_SELECT/WALL_REMOVE_PREVIEW": 9,
+    "act1/EVENT/CARD_SELECT/WING_REMOVE_GRID": 6,
+    "act1/EVENT/CARD_SELECT/WING_REMOVE_PREVIEW": 6,
+    "act1/EVENT/EVENT_SCREEN/DELEGATED": 201,
+    "act1/EVENT/EVENT_SCREEN/EVENT_RESULT": 76,
+    "act1/EVENT/EVENT_SCREEN/GRID_RESULT": 5,
+    "act1/EVENT/EVENT_SCREEN/MATCH_BOARD": 11,
+    "act1/EVENT/EVENT_SCREEN/MATCH_COMPLETE": 11,
+    "act1/EVENT/EVENT_SCREEN/MATCH_INTRO": 11,
+    "act1/EVENT/EVENT_SCREEN/MATCH_RULES": 11,
+    "act1/EVENT/EVENT_SCREEN/MUSHROOMS_FIGHT_CONFIRM": 1,
+    "act1/EVENT/EVENT_SCREEN/PERMANENT_CARD_LEAVE": 49,
+    "act1/EVENT/EVENT_SCREEN/PERMANENT_CARD_SHRINE_ACCEPT": 3,
+    "act1/EVENT/EVENT_SCREEN/PERMANENT_CARD_SHRINE_INTRO": 2,
+    "act1/EVENT/EVENT_SCREEN/PERMANENT_UPGRADE_RESULT": 2,
+    "act1/EVENT/EVENT_SCREEN/SERPENT_ACCEPTED_CONTINUE": 18,
+    "act1/EVENT/EVENT_SCREEN/SERPENT_LEAVE": 27,
+    "act1/EVENT/EVENT_SCREEN/WALL_REMOVE_LEAVE": 9,
+    "act1/EVENT/INVALID/GAME_OVER": 5,
+    "act1/EVENT/MAP_SCREEN/DELEGATED": 206,
+    "act1/EVENT/NATIVE_CARD_REWARD_OVERLAY/CARD_REWARD": 1,
+    "act1/EVENT/REWARDS/COMBAT_REWARD": 10,
+    "act1/INVALID/CARD_SELECT/ASTROLABE_GRID": 7,
+    "act1/INVALID/CARD_SELECT/GRID": 28,
+    "act1/INVALID/CARD_SELECT/GRID_CONFIRM": 28,
+    "act1/INVALID/CARD_SELECT/NEOW_BELL_CURSE_CONFIRM": 4,
+    "act1/INVALID/CARD_SELECT/NEOW_PANDORA_CONFIRM": 1,
+    "act1/INVALID/CARD_SELECT/NEOW_TRANSFORM_GRID": 11,
+    "act1/INVALID/CARD_SELECT/REMOVE_GRID": 16,
+    "act1/INVALID/CARD_SELECT/SINGLE_TRANSFORM_GRID": 13,
+    "act1/INVALID/CARD_SELECT/SINGLE_TRANSFORM_PREVIEW": 13,
+    "act1/INVALID/EVENT_SCREEN/ASTROLABE_LEAVE": 7,
+    "act1/INVALID/EVENT_SCREEN/GRID_RESULT": 28,
+    "act1/INVALID/EVENT_SCREEN/NEOW_CARD_LEAVE": 50,
+    "act1/INVALID/EVENT_SCREEN/NEOW_OFFERS": 300,
+    "act1/INVALID/EVENT_SCREEN/NEOW_RESULT": 154,
+    "act1/INVALID/EVENT_SCREEN/NEOW_TALK": 300,
+    "act1/INVALID/EVENT_SCREEN/NEOW_TRANSFORM_LEAVE": 11,
+    "act1/INVALID/EVENT_SCREEN/REMOVE_LEAVE": 16,
+    "act1/INVALID/MAP_SCREEN/DELEGATED": 300,
+    "act1/INVALID/NATIVE_CARD_REWARD_OVERLAY/CARD_REWARD": 4,
+    "act1/INVALID/NATIVE_CARD_REWARD_OVERLAY/NEOW_CARD_OFFER": 50,
+    "act1/INVALID/REWARDS/COMBAT_REWARD": 8,
+    "act1/INVALID/REWARDS/NEOW_POTION_REWARD": 13,
+    "act1/MONSTER/BATTLE/DELEGATED": 300,
+    "act1/MONSTER/BATTLE/LIQUID_MEMORIES_DISCARD": 4,
+    "act1/MONSTER/BATTLE/R7_COMBAT_SINGLE_HAND": 5,
+    "act1/MONSTER/BATTLE/SETUP_HAND": 4,
+    "act1/MONSTER/MAP_SCREEN/DELEGATED": 287,
+    "act1/MONSTER/NATIVE_CARD_REWARD_OVERLAY/CARD_REWARD": 258,
+    "act1/MONSTER/REWARDS/COMBAT_REWARD": 287,
+    "act1/MONSTER/REWARDS/REWARD_UNVERIFIED": 4,
+    "act1/REST/CARD_SELECT/GRID": 13,
+    "act1/REST/CARD_SELECT/GRID_CONFIRM": 13,
+    "act1/REST/CARD_SELECT/PERMANENT_CARD_GRID": 29,
+    "act1/REST/CARD_SELECT/PERMANENT_CARD_PREVIEW": 28,
+    "act1/REST/CARD_SELECT/PERMANENT_UPGRADE_CONFIRM": 1,
+    "act1/REST/CARD_SELECT/PERMANENT_UPGRADE_GRID": 1,
+    "act1/REST/MAP_SCREEN/DELEGATED": 99,
+    "act1/REST/REST_ROOM/DELEGATED": 99,
+    "act1/REST/REST_ROOM/GRID_RESULT": 12,
+    "act1/REST/REST_ROOM/PERMANENT_CARD_LEAVE": 28,
+    "act1/SHOP/CARD_SELECT/SHOP_GRID": 3,
+    "act1/SHOP/CARD_SELECT/SHOP_GRID_CONFIRM": 3,
+    "act1/SHOP/MAP_SCREEN/DELEGATED": 114,
+    "act1/SHOP/NATIVE_CARD_REWARD_OVERLAY/CARD_REWARD": 1,
+    "act1/SHOP/REWARDS/COMBAT_REWARD": 1,
+    "act1/SHOP/SHOP_ROOM/SHOP_ROOM": 114,
+    "act1/SHOP/SHOP_ROOM/SHOP_SCREEN": 89,
+    "act1/TREASURE/CARD_SELECT/CHEST_BOTTLE_POWER": 1,
+    "act1/TREASURE/MAP_SCREEN/DELEGATED": 54,
+    "act1/TREASURE/REWARDS/COMBAT_REWARD": 48,
+    "act1/TREASURE/REWARDS/REWARD_UNVERIFIED": 2,
+    "act1/TREASURE/TREASURE_ROOM/DELEGATED": 55
+  },
+  "groups": [
+    {
+      "signature": [
+        "incomplete_or_error",
+        "native_reward_legal_oracle_partial"
+      ],
+      "affected_games": 37,
+      "examples": [
+        {
+          "seed": 263912614919812764,
+          "strategy": "survival",
+          "shard": "shard-0002.jsonl.gz",
+          "first_step": 2,
+          "replay_length": 2,
+          "floor": 10
+        },
+        {
+          "seed": 2296005143570689359,
+          "strategy": "fixed",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 2,
+          "replay_length": 2,
+          "floor": 5
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "inventory_or_claim_actions_unverified"
+      ],
+      "affected_games": 25,
+      "examples": [
+        {
+          "seed": 7701612588646641355,
+          "strategy": "survival",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 56,
+          "replay_length": 56,
+          "floor": 9
+        },
+        {
+          "seed": 9026790924800902058,
+          "strategy": "survival",
+          "shard": "shard-0002.jsonl.gz",
+          "first_step": 77,
+          "replay_length": 77,
+          "floor": 7
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "source_bound_simple_chest"
+      ],
+      "affected_games": 19,
+      "examples": [
+        {
+          "seed": 7701612588646641355,
+          "strategy": "survival",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 56,
+          "replay_length": 56,
+          "floor": 9
+        },
+        {
+          "seed": 9026790924800902058,
+          "strategy": "survival",
+          "shard": "shard-0002.jsonl.gz",
+          "first_step": 77,
+          "replay_length": 77,
+          "floor": 7
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_without_reason",
+        "DELEGATED"
+      ],
+      "affected_games": 17,
+      "examples": [
+        {
+          "seed": 1495232531364015022,
+          "strategy": "explore",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 33,
+          "replay_length": 33,
+          "floor": 4
+        },
+        {
+          "seed": 8073000914014537053,
+          "strategy": "survival",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 34,
+          "replay_length": 34,
+          "floor": 6
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "other_inputs_not_independently_enumerated"
+      ],
+      "affected_games": 14,
+      "examples": [
+        {
+          "seed": 2110871244981845473,
+          "strategy": "explore",
+          "shard": "shard-0002.jsonl.gz",
+          "first_step": 4,
+          "replay_length": 4,
+          "floor": 2
+        },
+        {
+          "seed": 3044286718119986802,
+          "strategy": "fixed",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 4,
+          "replay_length": 4,
+          "floor": 4
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "single_transform_optional_controls_unverified"
+      ],
+      "affected_games": 13,
+      "examples": [
+        {
+          "seed": 947273524953067643,
+          "strategy": "survival",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 2,
+          "replay_length": 2,
+          "floor": 6
+        },
+        {
+          "seed": 1056591395715609970,
+          "strategy": "fixed",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 2,
+          "replay_length": 2,
+          "floor": 4
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "neow_transform_optional_inputs_unverified"
+      ],
+      "affected_games": 11,
+      "examples": [
+        {
+          "seed": 1291450281685592284,
+          "strategy": "fixed",
+          "shard": "shard-0002.jsonl.gz",
+          "first_step": 4,
+          "replay_length": 4,
+          "floor": 1
+        },
+        {
+          "seed": 3216868323737746638,
+          "strategy": "explore",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 4,
+          "replay_length": 4,
+          "floor": 2
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "serpent_optional_potions_unverified"
+      ],
+      "affected_games": 6,
+      "examples": [
+        {
+          "seed": 651233364104800296,
+          "strategy": "survival",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 39,
+          "replay_length": 39,
+          "floor": 7
+        },
+        {
+          "seed": 7513754288619466874,
+          "strategy": "fixed",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 57,
+          "replay_length": 57,
+          "floor": 7
+        }
+      ]
+    },
+    {
+      "signature": [
+        "stop",
+        "REWARD_UNVERIFIED",
+        "",
+        [
+          "reward_page_semantics_unverified"
+        ]
+      ],
+      "affected_games": 6,
+      "examples": [
+        {
+          "seed": 7701612588646641355,
+          "strategy": "survival",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 128,
+          "replay_length": 128,
+          "floor": 9
+        },
+        {
+          "seed": 8786035302659186389,
+          "strategy": "survival",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 148,
+          "replay_length": 148,
+          "floor": 10
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "reward_page_semantics_unverified"
+      ],
+      "affected_games": 6,
+      "examples": [
+        {
+          "seed": 4040746387462698126,
+          "strategy": "survival",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 153,
+          "replay_length": 153,
+          "floor": 5
+        },
+        {
+          "seed": 3535945554764495046,
+          "strategy": "survival",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 240,
+          "replay_length": 240,
+          "floor": 9
+        }
+      ]
+    },
+    {
+      "signature": [
+        "stop",
+        "DELEGATED",
+        "",
+        [
+          "death_boundary_unknown"
+        ]
+      ],
+      "affected_games": 6,
+      "examples": [
+        {
+          "seed": 4790239287397999150,
+          "strategy": "survival",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 77,
+          "replay_length": 77,
+          "floor": 8
+        },
+        {
+          "seed": 2856971783406888876,
+          "strategy": "fixed",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 106,
+          "replay_length": 106,
+          "floor": 4
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "death_boundary_unknown"
+      ],
+      "affected_games": 6,
+      "examples": [
+        {
+          "seed": 4790239287397999150,
+          "strategy": "survival",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 77,
+          "replay_length": 77,
+          "floor": 8
+        },
+        {
+          "seed": 2856971783406888876,
+          "strategy": "fixed",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 106,
+          "replay_length": 106,
+          "floor": 4
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "setup_optional_controls_outside_observed_scope"
+      ],
+      "affected_games": 5,
+      "examples": [
+        {
+          "seed": 7022650434474225702,
+          "strategy": "explore",
+          "shard": "shard-0002.jsonl.gz",
+          "first_step": 33,
+          "replay_length": 33,
+          "floor": 7
+        },
+        {
+          "seed": 4943499724843862747,
+          "strategy": "survival",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 86,
+          "replay_length": 86,
+          "floor": 4
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "match_optional_inputs_unverified"
+      ],
+      "affected_games": 4,
+      "examples": [
+        {
+          "seed": 6106168765203051949,
+          "strategy": "fixed",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 37,
+          "replay_length": 37,
+          "floor": 6
+        },
+        {
+          "seed": 6626824767373353716,
+          "strategy": "fixed",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 37,
+          "replay_length": 37,
+          "floor": 4
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "permanent_upgrade_optional_inputs_unverified"
+      ],
+      "affected_games": 3,
+      "examples": [
+        {
+          "seed": 5075127767058040536,
+          "strategy": "fixed",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 69,
+          "replay_length": 69,
+          "floor": 6
+        },
+        {
+          "seed": 6015524606251546261,
+          "strategy": "survival",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 75,
+          "replay_length": 75,
+          "floor": 7
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "additional_hand_replacement_unverified"
+      ],
+      "affected_games": 2,
+      "examples": [
+        {
+          "seed": 8364314038295134292,
+          "strategy": "survival",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 95,
+          "replay_length": 95,
+          "floor": 10
+        },
+        {
+          "seed": 5663850945332881782,
+          "strategy": "survival",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 172,
+          "replay_length": 172,
+          "floor": 12
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "shop_potions_relics_cancel_and_full_native_mask_unverified"
+      ],
+      "affected_games": 2,
+      "examples": [
+        {
+          "seed": 2730160568601386960,
+          "strategy": "survival",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 153,
+          "replay_length": 153,
+          "floor": 16
+        },
+        {
+          "seed": 5012333222302594762,
+          "strategy": "survival",
+          "shard": "shard-0002.jsonl.gz",
+          "first_step": null,
+          "replay_length": 150,
+          "floor": 11
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "permanent_grid_task_origin_or_occurrence_binding_unverified"
+      ],
+      "affected_games": 2,
+      "examples": [
+        {
+          "seed": 8563747669033768009,
+          "strategy": "survival",
+          "shard": "shard-0002.jsonl.gz",
+          "first_step": 229,
+          "replay_length": 229,
+          "floor": 14
+        },
+        {
+          "seed": 8323056033720579327,
+          "strategy": "survival",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": null,
+          "replay_length": 330,
+          "floor": 13
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "wing_optional_controls_not_verified"
+      ],
+      "affected_games": 2,
+      "examples": [
+        {
+          "seed": 8587706814981782053,
+          "strategy": "survival",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 94,
+          "replay_length": 94,
+          "floor": 8
+        },
+        {
+          "seed": 5012333222302594762,
+          "strategy": "survival",
+          "shard": "shard-0002.jsonl.gz",
+          "first_step": 102,
+          "replay_length": 102,
+          "floor": 11
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "spore_full_mask_unverified"
+      ],
+      "affected_games": 1,
+      "examples": [
+        {
+          "seed": 4535564510540005395,
+          "strategy": "survival",
+          "shard": "shard-0000.jsonl.gz",
+          "first_step": 127,
+          "replay_length": 127,
+          "floor": 10
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "unverified_potion_on_elite_skill_picker"
+      ],
+      "affected_games": 1,
+      "examples": [
+        {
+          "seed": 6813203758410623883,
+          "strategy": "fixed",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 109,
+          "replay_length": 109,
+          "floor": 8
+        }
+      ]
+    },
+    {
+      "signature": [
+        "incomplete_or_error",
+        "native_grid_cancel_potions_and_other_optional_controls_unverified"
+      ],
+      "affected_games": 1,
+      "examples": [
+        {
+          "seed": 2710528183698877394,
+          "strategy": "explore",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 60,
+          "replay_length": 60,
+          "floor": 6
+        }
+      ]
+    },
+    {
+      "signature": [
+        "stop",
+        "GRID_UNVERIFIED",
+        "TRANSMORGRIFIER",
+        [
+          "permanent_grid_task_origin_or_occurrence_binding_unverified"
+        ]
+      ],
+      "affected_games": 1,
+      "examples": [
+        {
+          "seed": 8323056033720579327,
+          "strategy": "survival",
+          "shard": "shard-0001.jsonl.gz",
+          "first_step": 330,
+          "replay_length": 330,
+          "floor": 13
+        }
+      ]
+    },
+    {
+      "signature": [
+        "stop",
+        "GRID_UNVERIFIED",
+        "WING_STATUE",
+        [
+          "permanent_grid_task_origin_or_occurrence_binding_unverified"
+        ]
+      ],
+      "affected_games": 1,
+      "examples": [
+        {
+          "seed": 8563747669033768009,
+          "strategy": "survival",
+          "shard": "shard-0002.jsonl.gz",
+          "first_step": 229,
+          "replay_length": 229,
+          "floor": 14
+        }
+      ]
+    }
+  ],
+  "note": "Repeated signatures are leads. Establish the root cause using a replay before merging or fixing groups."
+}

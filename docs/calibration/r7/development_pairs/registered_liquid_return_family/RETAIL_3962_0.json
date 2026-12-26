@@ -1,0 +1,1778 @@
+{
+  "status": "settled",
+  "rows": [
+    {
+      "command": "potion use 0",
+      "rights": [
+        "end",
+        "potion",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "63d3db05-1b22-44a9-8d11-fc6d438fbc81",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "febd9c87-d6a6-46f8-815b-db84469c01bc",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "d949946b-3b9c-4b53-a217-3273e04cf2e8",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "f5bb8eb9-bba5-4767-bff9-02b12088c904",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "a275cbd4-bb74-4b24-96ea-c43cb57b93dd",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "40b68744-57e3-4659-861c-942f4592e70b",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "7e60f418-9cd8-4dda-8672-404ebd49d02a",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "96ebcb6b-0415-4940-8ec7-de928f2fa254",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "4661deb4-c3dc-4527-9e12-f38ffc67b1e8",
+            "Blade Dance",
+            0,
+            1,
+            false
+          ],
+          [
+            "5d338caa-980e-4a18-b090-01b0c6003254",
+            "Underhanded Strike",
+            0,
+            2,
+            false
+          ],
+          [
+            "67ca1891-88d2-4090-b345-6b1bdba20dc3",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "d7551510-42b6-465a-ad70-b02660d200db",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "9ce2ae56-25be-4de1-9b77-16d6c52a8870",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "112ed35e-f3f0-4eb5-a51d-7f02afbf845a",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "287122c5-a61e-4edb-8164-0ab0c10f2e1b",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "180d9b7f-384c-4818-b609-7d97e823df54",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "40b74b19-d050-4c32-8d06-6f70effed4fc",
+            "Backstab",
+            0,
+            0,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {},
+        "ui": "NONE",
+        "turn": 1,
+        "enemies": [
+          {
+            "id": "SpikeSlime_S",
+            "hp": 13,
+            "gone": false,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_S",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_S",
+            "hp": 13,
+            "gone": false,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_S",
+            "hp": 1,
+            "gone": false,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_S",
+            "hp": 12,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "LiquidMemories",
+          "Potion Slot"
+        ],
+        "queue": [],
+        "ai": [
+          "16362890903991737908",
+          "14659426742807157440",
+          5
+        ],
+        "card": [
+          "6912648332476704365",
+          "12125094814485561440",
+          0
+        ],
+        "shuffle": [
+          "12125094814485561440",
+          "8351650349497266160",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 6,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 13,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Spike Slime (S)",
+          "current_hp": 13,
+          "block": 0,
+          "id": "SpikeSlime_S",
+          "powers": []
+        },
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 11,
+          "intent": "DEBUFF",
+          "move_id": 2,
+          "name": "Acid Slime (S)",
+          "current_hp": 0,
+          "block": 0,
+          "id": "AcidSlime_S",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 13,
+          "intent": "DEBUFF",
+          "move_id": 2,
+          "name": "Acid Slime (S)",
+          "current_hp": 13,
+          "block": 0,
+          "id": "AcidSlime_S",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 6,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 12,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Spike Slime (S)",
+          "current_hp": 1,
+          "block": 0,
+          "id": "SpikeSlime_S",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 6,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 12,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Spike Slime (S)",
+          "current_hp": 12,
+          "block": 0,
+          "id": "SpikeSlime_S",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 46,
+        "block": 10,
+        "max_hp": 66,
+        "powers": [],
+        "energy": 0
+      },
+      "inventory": [
+        [
+          "LiquidMemories",
+          true,
+          true
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 46,
+      "maximum": 66,
+      "gold": 159,
+      "turn": 1,
+      "act": 1,
+      "floor": 5,
+      "held": [
+        [
+          "Ring of the Snake",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "end",
+          "potion",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "NONE",
+          "screen_state": {},
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": true,
+              "can_discard": true,
+              "name": "Liquid Memories",
+              "id": "LiquidMemories"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "63d3db05-1b22-44a9-8d11-fc6d438fbc81",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "febd9c87-d6a6-46f8-815b-db84469c01bc",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 6,
+                "half_dead": false,
+                "move_adjusted_damage": 6,
+                "max_hp": 13,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Spike Slime (S)",
+                "current_hp": 13,
+                "block": 0,
+                "id": "SpikeSlime_S",
+                "powers": []
+              },
+              {
+                "is_gone": true,
+                "move_hits": 1,
+                "move_base_damage": -1,
+                "half_dead": false,
+                "move_adjusted_damage": -1,
+                "max_hp": 11,
+                "intent": "DEBUFF",
+                "move_id": 2,
+                "name": "Acid Slime (S)",
+                "current_hp": 0,
+                "block": 0,
+                "id": "AcidSlime_S",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": -1,
+                "half_dead": false,
+                "move_adjusted_damage": -1,
+                "max_hp": 13,
+                "intent": "DEBUFF",
+                "move_id": 2,
+                "name": "Acid Slime (S)",
+                "current_hp": 13,
+                "block": 0,
+                "id": "AcidSlime_S",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 6,
+                "half_dead": false,
+                "move_adjusted_damage": 6,
+                "max_hp": 12,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Spike Slime (S)",
+                "current_hp": 1,
+                "block": 0,
+                "id": "SpikeSlime_S",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 6,
+                "half_dead": false,
+                "move_adjusted_damage": 6,
+                "max_hp": 12,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Spike Slime (S)",
+                "current_hp": 12,
+                "block": 0,
+                "id": "SpikeSlime_S",
+                "powers": []
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "command": "choose 0",
+      "rights": [
+        "choose",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "GRID",
+      "menu": {
+        "cards": [
+          {
+            "exhausts": false,
+            "is_playable": true,
+            "cost": 0,
+            "name": "Neutralize",
+            "id": "Neutralize",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "d7551510-42b6-465a-ad70-b02660d200db",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "9ce2ae56-25be-4de1-9b77-16d6c52a8870",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Strike",
+            "id": "Strike_G",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "112ed35e-f3f0-4eb5-a51d-7f02afbf845a",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Dagger Throw",
+            "id": "Dagger Throw",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "287122c5-a61e-4edb-8164-0ab0c10f2e1b",
+            "upgrades": 0,
+            "rarity": "COMMON",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": 1,
+            "name": "Defend",
+            "id": "Defend_G",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "180d9b7f-384c-4818-b609-7d97e823df54",
+            "upgrades": 0,
+            "rarity": "BASIC",
+            "has_target": false
+          }
+        ],
+        "selected_cards": [],
+        "for_transform": false,
+        "confirm_up": false,
+        "any_number": false,
+        "for_upgrade": false,
+        "num_cards": 1,
+        "for_purge": false
+      },
+      "witness": {
+        "hand": [
+          [
+            "63d3db05-1b22-44a9-8d11-fc6d438fbc81",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "febd9c87-d6a6-46f8-815b-db84469c01bc",
+            "Strike_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "d949946b-3b9c-4b53-a217-3273e04cf2e8",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "f5bb8eb9-bba5-4767-bff9-02b12088c904",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "a275cbd4-bb74-4b24-96ea-c43cb57b93dd",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "40b68744-57e3-4659-861c-942f4592e70b",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "7e60f418-9cd8-4dda-8672-404ebd49d02a",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "96ebcb6b-0415-4940-8ec7-de928f2fa254",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "4661deb4-c3dc-4527-9e12-f38ffc67b1e8",
+            "Blade Dance",
+            0,
+            1,
+            false
+          ],
+          [
+            "5d338caa-980e-4a18-b090-01b0c6003254",
+            "Underhanded Strike",
+            0,
+            2,
+            false
+          ],
+          [
+            "67ca1891-88d2-4090-b345-6b1bdba20dc3",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "d7551510-42b6-465a-ad70-b02660d200db",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "9ce2ae56-25be-4de1-9b77-16d6c52a8870",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "112ed35e-f3f0-4eb5-a51d-7f02afbf845a",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "287122c5-a61e-4edb-8164-0ab0c10f2e1b",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "180d9b7f-384c-4818-b609-7d97e823df54",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "40b74b19-d050-4c32-8d06-6f70effed4fc",
+            "Backstab",
+            0,
+            0,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {},
+        "ui": "GRID",
+        "turn": 1,
+        "enemies": [
+          {
+            "id": "SpikeSlime_S",
+            "hp": 13,
+            "gone": false,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_S",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_S",
+            "hp": 13,
+            "gone": false,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_S",
+            "hp": 1,
+            "gone": false,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_S",
+            "hp": 12,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [],
+        "ai": [
+          "16362890903991737908",
+          "14659426742807157440",
+          5
+        ],
+        "card": [
+          "6912648332476704365",
+          "12125094814485561440",
+          0
+        ],
+        "shuffle": [
+          "12125094814485561440",
+          "8351650349497266160",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 6,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 13,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Spike Slime (S)",
+          "current_hp": 13,
+          "block": 0,
+          "id": "SpikeSlime_S",
+          "powers": []
+        },
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 11,
+          "intent": "DEBUFF",
+          "move_id": 2,
+          "name": "Acid Slime (S)",
+          "current_hp": 0,
+          "block": 0,
+          "id": "AcidSlime_S",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 13,
+          "intent": "DEBUFF",
+          "move_id": 2,
+          "name": "Acid Slime (S)",
+          "current_hp": 13,
+          "block": 0,
+          "id": "AcidSlime_S",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 6,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 12,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Spike Slime (S)",
+          "current_hp": 1,
+          "block": 0,
+          "id": "SpikeSlime_S",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 6,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 12,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Spike Slime (S)",
+          "current_hp": 12,
+          "block": 0,
+          "id": "SpikeSlime_S",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 46,
+        "block": 10,
+        "max_hp": 66,
+        "powers": [],
+        "energy": 0
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 46,
+      "maximum": 66,
+      "gold": 159,
+      "turn": 1,
+      "act": 1,
+      "floor": 5,
+      "held": [
+        [
+          "Ring of the Snake",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "choose",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "GRID",
+          "screen_state": {
+            "cards": [
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 0,
+                "name": "Neutralize",
+                "id": "Neutralize",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "d7551510-42b6-465a-ad70-b02660d200db",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Defend",
+                "id": "Defend_G",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "9ce2ae56-25be-4de1-9b77-16d6c52a8870",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "112ed35e-f3f0-4eb5-a51d-7f02afbf845a",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Dagger Throw",
+                "id": "Dagger Throw",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "287122c5-a61e-4edb-8164-0ab0c10f2e1b",
+                "upgrades": 0,
+                "rarity": "COMMON",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Defend",
+                "id": "Defend_G",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "180d9b7f-384c-4818-b609-7d97e823df54",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": false
+              }
+            ],
+            "selected_cards": [],
+            "for_transform": false,
+            "confirm_up": false,
+            "any_number": false,
+            "for_upgrade": false,
+            "num_cards": 1,
+            "for_purge": false
+          },
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "63d3db05-1b22-44a9-8d11-fc6d438fbc81",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "febd9c87-d6a6-46f8-815b-db84469c01bc",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 6,
+                "half_dead": false,
+                "move_adjusted_damage": 6,
+                "max_hp": 13,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Spike Slime (S)",
+                "current_hp": 13,
+                "block": 0,
+                "id": "SpikeSlime_S",
+                "powers": []
+              },
+              {
+                "is_gone": true,
+                "move_hits": 1,
+                "move_base_damage": -1,
+                "half_dead": false,
+                "move_adjusted_damage": -1,
+                "max_hp": 11,
+                "intent": "DEBUFF",
+                "move_id": 2,
+                "name": "Acid Slime (S)",
+                "current_hp": 0,
+                "block": 0,
+                "id": "AcidSlime_S",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": -1,
+                "half_dead": false,
+                "move_adjusted_damage": -1,
+                "max_hp": 13,
+                "intent": "DEBUFF",
+                "move_id": 2,
+                "name": "Acid Slime (S)",
+                "current_hp": 13,
+                "block": 0,
+                "id": "AcidSlime_S",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 6,
+                "half_dead": false,
+                "move_adjusted_damage": 6,
+                "max_hp": 12,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Spike Slime (S)",
+                "current_hp": 1,
+                "block": 0,
+                "id": "SpikeSlime_S",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 6,
+                "half_dead": false,
+                "move_adjusted_damage": 6,
+                "max_hp": 12,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Spike Slime (S)",
+                "current_hp": 12,
+                "block": 0,
+                "id": "SpikeSlime_S",
+                "powers": []
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "command": "stop",
+      "rights": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "63d3db05-1b22-44a9-8d11-fc6d438fbc81",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "febd9c87-d6a6-46f8-815b-db84469c01bc",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "d7551510-42b6-465a-ad70-b02660d200db",
+            "Neutralize",
+            0,
+            0,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "d949946b-3b9c-4b53-a217-3273e04cf2e8",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "f5bb8eb9-bba5-4767-bff9-02b12088c904",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "a275cbd4-bb74-4b24-96ea-c43cb57b93dd",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "40b68744-57e3-4659-861c-942f4592e70b",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "7e60f418-9cd8-4dda-8672-404ebd49d02a",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "96ebcb6b-0415-4940-8ec7-de928f2fa254",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "4661deb4-c3dc-4527-9e12-f38ffc67b1e8",
+            "Blade Dance",
+            0,
+            1,
+            false
+          ],
+          [
+            "5d338caa-980e-4a18-b090-01b0c6003254",
+            "Underhanded Strike",
+            0,
+            2,
+            false
+          ],
+          [
+            "67ca1891-88d2-4090-b345-6b1bdba20dc3",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "9ce2ae56-25be-4de1-9b77-16d6c52a8870",
+            "Defend_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "112ed35e-f3f0-4eb5-a51d-7f02afbf845a",
+            "Strike_G",
+            0,
+            1,
+            false
+          ],
+          [
+            "287122c5-a61e-4edb-8164-0ab0c10f2e1b",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "180d9b7f-384c-4818-b609-7d97e823df54",
+            "Defend_G",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [
+          [
+            "40b74b19-d050-4c32-8d06-6f70effed4fc",
+            "Backstab",
+            0,
+            0,
+            false
+          ]
+        ],
+        "selected": [],
+        "powers": {},
+        "ui": "NONE",
+        "turn": 1,
+        "enemies": [
+          {
+            "id": "SpikeSlime_S",
+            "hp": 13,
+            "gone": false,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_S",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "AcidSlime_S",
+            "hp": 13,
+            "gone": false,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_S",
+            "hp": 1,
+            "gone": false,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_S",
+            "hp": 12,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [],
+        "ai": [
+          "16362890903991737908",
+          "14659426742807157440",
+          5
+        ],
+        "card": [
+          "6912648332476704365",
+          "12125094814485561440",
+          0
+        ],
+        "shuffle": [
+          "12125094814485561440",
+          "8351650349497266160",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 6,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 13,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Spike Slime (S)",
+          "current_hp": 13,
+          "block": 0,
+          "id": "SpikeSlime_S",
+          "powers": []
+        },
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 11,
+          "intent": "DEBUFF",
+          "move_id": 2,
+          "name": "Acid Slime (S)",
+          "current_hp": 0,
+          "block": 0,
+          "id": "AcidSlime_S",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 13,
+          "intent": "DEBUFF",
+          "move_id": 2,
+          "name": "Acid Slime (S)",
+          "current_hp": 13,
+          "block": 0,
+          "id": "AcidSlime_S",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 6,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 12,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Spike Slime (S)",
+          "current_hp": 1,
+          "block": 0,
+          "id": "SpikeSlime_S",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 6,
+          "half_dead": false,
+          "move_adjusted_damage": 6,
+          "max_hp": 12,
+          "intent": "ATTACK",
+          "move_id": 1,
+          "name": "Spike Slime (S)",
+          "current_hp": 12,
+          "block": 0,
+          "id": "SpikeSlime_S",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 46,
+        "block": 10,
+        "max_hp": 66,
+        "powers": [],
+        "energy": 0
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 46,
+      "maximum": 66,
+      "gold": 159,
+      "turn": 1,
+      "act": 1,
+      "floor": 5,
+      "held": [
+        [
+          "Ring of the Snake",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "play",
+          "end",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "NONE",
+          "screen_state": {},
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "63d3db05-1b22-44a9-8d11-fc6d438fbc81",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": false,
+                "cost": 1,
+                "name": "Strike",
+                "id": "Strike_G",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "febd9c87-d6a6-46f8-815b-db84469c01bc",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 0,
+                "name": "Neutralize",
+                "id": "Neutralize",
+                "type": "ATTACK",
+                "ethereal": false,
+                "uuid": "d7551510-42b6-465a-ad70-b02660d200db",
+                "upgrades": 0,
+                "rarity": "BASIC",
+                "has_target": true
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 6,
+                "half_dead": false,
+                "move_adjusted_damage": 6,
+                "max_hp": 13,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Spike Slime (S)",
+                "current_hp": 13,
+                "block": 0,
+                "id": "SpikeSlime_S",
+                "powers": []
+              },
+              {
+                "is_gone": true,
+                "move_hits": 1,
+                "move_base_damage": -1,
+                "half_dead": false,
+                "move_adjusted_damage": -1,
+                "max_hp": 11,
+                "intent": "DEBUFF",
+                "move_id": 2,
+                "name": "Acid Slime (S)",
+                "current_hp": 0,
+                "block": 0,
+                "id": "AcidSlime_S",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": -1,
+                "half_dead": false,
+                "move_adjusted_damage": -1,
+                "max_hp": 13,
+                "intent": "DEBUFF",
+                "move_id": 2,
+                "name": "Acid Slime (S)",
+                "current_hp": 13,
+                "block": 0,
+                "id": "AcidSlime_S",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 6,
+                "half_dead": false,
+                "move_adjusted_damage": 6,
+                "max_hp": 12,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Spike Slime (S)",
+                "current_hp": 1,
+                "block": 0,
+                "id": "SpikeSlime_S",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 6,
+                "half_dead": false,
+                "move_adjusted_damage": 6,
+                "max_hp": 12,
+                "intent": "ATTACK",
+                "move_id": 1,
+                "name": "Spike Slime (S)",
+                "current_hp": 12,
+                "block": 0,
+                "id": "SpikeSlime_S",
+                "powers": []
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "seed": 9026997533843966284,
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "fixture_sources": {
+    "CurlRoom.java": "32d72f67b4490fec2da6974ce2a1760d7b716969d5acdd586c6833243c03905c",
+    "FixtureHand.java": "f43aa25ba964f48aa26b0549c1dbe9da8d4264bcc98cce9ae1f845c7ffbf81a1",
+    "PriorCasualty.java": "cbbc307c54e1accab198adbed1593e5eeddea433aa83526f3f8109b0f91ec4e7"
+  },
+  "case": "2bfbfa7b34b914e6a4b05e39d16080e3e680fef6586c4e3d71b922a440764e08",
+  "peer": "b515e64c81057331bcb181bfabaa44fd7cc2787083300adb2f053e267a9c9475",
+  "inputs": {
+    "index": 3962,
+    "seed": 9026997533843966284,
+    "floor": 5,
+    "actors": [
+      {
+        "id": "SPIKE_SLIME_S",
+        "hp": 13,
+        "max": 13,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {},
+        "move": "SPIKE_SLIME_S_TACKLE"
+      },
+      {
+        "id": "ACID_SLIME_S",
+        "hp": 0,
+        "max": 11,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": false,
+        "powers": {
+          "WEAK": 1
+        },
+        "move": "ACID_SLIME_S_LICK"
+      },
+      {
+        "id": "ACID_SLIME_S",
+        "hp": 13,
+        "max": 13,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {},
+        "move": "ACID_SLIME_S_LICK"
+      },
+      {
+        "id": "SPIKE_SLIME_S",
+        "hp": 1,
+        "max": 12,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {},
+        "move": "SPIKE_SLIME_S_TACKLE"
+      },
+      {
+        "id": "SPIKE_SLIME_S",
+        "hp": 12,
+        "max": 12,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {},
+        "move": "SPIKE_SLIME_S_TACKLE"
+      }
+    ],
+    "stats": [
+      46.0,
+      66.0,
+      159.0
+    ],
+    "piles": [
+      [
+        [
+          "Strike_G",
+          4,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          5,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          "Neutralize",
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          7,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          2,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Dagger Throw",
+          16,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          10,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          "AscendersBane",
+          0,
+          0,
+          -3,
+          -3,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          9,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Strike_G",
+          3,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Survivor",
+          11,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          6,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Blade Dance",
+          14,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Underhanded Strike",
+          13,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          "Defend_G",
+          8,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ]
+    ],
+    "exhaust": [
+      [
+        "Backstab",
+        15,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "held": [
+      [
+        "Ring of the Snake",
+        -1
+      ]
+    ],
+    "belt": [
+      "LiquidMemories",
+      null
+    ],
+    "energy": 0,
+    "block": 10,
+    "turn": 1,
+    "powers": {},
+    "commands": [
+      "potion use 0",
+      "choose 0",
+      "stop"
+    ],
+    "ai": [
+      16362890903991737908,
+      14659426742807157440,
+      5
+    ],
+    "shuffle": [
+      12125094814485561440,
+      8351650349497266160,
+      1
+    ],
+    "card": [
+      6912648332476704365,
+      12125094814485561440,
+      0
+    ]
+  }
+}

@@ -1,0 +1,472 @@
+{
+  "edition": "experiments.sa_calibration_round7.city_and_endgame",
+  "seed": 16544079593803825481,
+  "natural": true,
+  "original_inputs": 105,
+  "paired": 105,
+  "field_groups": 1905,
+  "mechanisms": {
+    "shuffle": 4,
+    "targeted_in_multi_enemy_fight": 2,
+    "simultaneous_multi_enemy_damage": 0,
+    "boss": 0,
+    "relic_counter": 0,
+    "random_event": 5,
+    "reward": 9,
+    "potion": 1
+  },
+  "exact_numeric_differences": [
+    {
+      "index": 61,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 62,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 62,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 63,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 63,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 64,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 64,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 65,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    }
+  ],
+  "acknowledgements": [
+    {
+      "index": 5,
+      "original_command": "choose 0",
+      "potion_slots": [],
+      "next_decisions": [
+        110,
+        111,
+        112
+      ]
+    }
+  ],
+  "remaining_findings": [
+    {
+      "index": 33,
+      "kind": "missing",
+      "evidence": [
+        {
+          "retail_action": 118,
+          "model_action": 118,
+          "evidence": {
+            "binding": "same typed shop row, object and price",
+            "retail_id": "Art of War",
+            "price": 171
+          }
+        }
+      ],
+      "diagnosis": "An original action has no executable public model option."
+    },
+    {
+      "index": 34,
+      "kind": "missing",
+      "evidence": [
+        {
+          "retail_action": 116,
+          "model_action": 116,
+          "evidence": {
+            "binding": "same typed shop row, object and price",
+            "retail_id": "Art of War",
+            "price": 171
+          }
+        }
+      ],
+      "diagnosis": "An original action has no executable public model option."
+    },
+    {
+      "index": 48,
+      "kind": "additional_native_cast_needs_binding",
+      "callbacks": [
+        261
+      ],
+      "diagnosis": "Additional native callback needs physical binding."
+    },
+    {
+      "index": 57,
+      "kind": "missing",
+      "evidence": [
+        {
+          "retail_action": 119,
+          "model_action": 119,
+          "evidence": {
+            "binding": "same typed shop row, object and price",
+            "retail_id": "Ancient Tea Set",
+            "price": 158
+          }
+        }
+      ],
+      "diagnosis": "An original action has no executable public model option."
+    },
+    {
+      "index": 58,
+      "kind": "missing",
+      "evidence": [
+        {
+          "retail_action": 118,
+          "model_action": 118,
+          "evidence": {
+            "binding": "same typed shop row, object and price",
+            "retail_id": "Ancient Tea Set",
+            "price": 158
+          }
+        }
+      ],
+      "diagnosis": "An original action has no executable public model option."
+    },
+    {
+      "index": 61,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 62,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 62,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 63,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 63,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 64,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 64,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 65,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "all_living_monster_powers": {
+          "original": [
+            {
+              "metallicize": 8
+            }
+          ],
+          "model": [
+            {
+              "metallicize": 8,
+              "asleep": 1
+            }
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 75,
+      "kind": "additional_native_cast_needs_binding",
+      "callbacks": [
+        410
+      ],
+      "diagnosis": "Additional native callback needs physical binding."
+    },
+    {
+      "index": 89,
+      "kind": "additional_native_cast_needs_binding",
+      "callbacks": [
+        505
+      ],
+      "diagnosis": "Additional native callback needs physical binding."
+    },
+    {
+      "index": 93,
+      "kind": "additional_native_cast_needs_binding",
+      "callbacks": [
+        534
+      ],
+      "diagnosis": "Additional native callback needs physical binding."
+    }
+  ],
+  "all_exact_values_match": false,
+  "cleanup": {
+    "retail_game_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "method": "AbstractMonster.updateDeathAnimation",
+    "sha256": "b338adc4d18b1005a7a70aeeb802d9a6db4deab2f69cb3176a1837d3970255bf"
+  }
+}

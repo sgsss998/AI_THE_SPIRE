@@ -1,0 +1,285 @@
+{
+  "signature": "540e28e113dd654959938d0f142ac410393063f35c8188629d32ae91fe690c27",
+  "branches": [
+    {
+      "label": "first",
+      "frames": 6,
+      "original": "b7fe86d30bf2b36483cf883b45659713f54cd6145a48f5933eea53c5a13453ca",
+      "decisions": [
+        {
+          "cmd": "play 2 0",
+          "action": 11
+        },
+        {
+          "cmd": "cancel",
+          "rejected": "Invalid command: cancel. Possible commands: [choose, key, click, wait, state]"
+        },
+        {
+          "cmd": "confirm",
+          "rejected": "Invalid command: confirm. Possible commands: [choose, key, click, wait, state]"
+        },
+        {
+          "cmd": "choose 0",
+          "action": 110
+        },
+        {
+          "cmd": "confirm",
+          "action": 172
+        }
+      ],
+      "discarded_id": 4,
+      "four": [
+        [
+          "Strike_G",
+          0,
+          "64ac36e8-eed4-4437-bad3-dd90065807be",
+          4
+        ],
+        [
+          "Defend_G",
+          0,
+          "de909439-3061-4a99-993f-82cfe6bc2b03",
+          8
+        ],
+        [
+          "Underhanded Strike",
+          0,
+          "38936844-d2c1-41ea-96dc-6dc2e328cbb8",
+          18
+        ],
+        [
+          "Strike_G",
+          0,
+          "f4a76132-83e1-45f9-a494-d0726d899ebb",
+          5
+        ]
+      ],
+      "final_hand_ids": [
+        8,
+        18,
+        5
+      ]
+    },
+    {
+      "label": "defend",
+      "frames": 4,
+      "original": "a203a1cff5ea946c619bb550edc93aa5612a4749ed027169229dab944e52a071",
+      "decisions": [
+        {
+          "cmd": "play 2 0",
+          "action": 11
+        },
+        {
+          "cmd": "choose 1",
+          "action": 111
+        },
+        {
+          "cmd": "confirm",
+          "action": 172
+        }
+      ],
+      "discarded_id": 8,
+      "four": [
+        [
+          "Strike_G",
+          0,
+          "91dae1e4-69f8-40f2-b7dd-68779fcbb0d6",
+          4
+        ],
+        [
+          "Defend_G",
+          0,
+          "40dd4902-141e-47c9-80f0-287ff63092cd",
+          8
+        ],
+        [
+          "Underhanded Strike",
+          0,
+          "ac33173a-94cd-4ea8-9553-72f514d82fdb",
+          18
+        ],
+        [
+          "Strike_G",
+          0,
+          "828268b1-400b-4f9f-b015-2162b1be5c38",
+          5
+        ]
+      ],
+      "final_hand_ids": [
+        4,
+        18,
+        5
+      ]
+    },
+    {
+      "label": "sneaky",
+      "frames": 4,
+      "original": "143dade6cf7084a662d9c070c526cb5c9b10acd2d4a9e21cb2e5eb7ddd1a7dfe",
+      "decisions": [
+        {
+          "cmd": "play 2 0",
+          "action": 11
+        },
+        {
+          "cmd": "choose 2",
+          "action": 112
+        },
+        {
+          "cmd": "confirm",
+          "action": 172
+        }
+      ],
+      "discarded_id": 18,
+      "four": [
+        [
+          "Strike_G",
+          0,
+          "a2f2011a-8bd1-4886-846e-92162403243b",
+          4
+        ],
+        [
+          "Defend_G",
+          0,
+          "b604cb13-7d2d-476e-bca0-e86d9f5affef",
+          8
+        ],
+        [
+          "Underhanded Strike",
+          0,
+          "e50864f0-9cf8-4cf5-99cb-2e33403877cc",
+          18
+        ],
+        [
+          "Strike_G",
+          0,
+          "6e7dec81-87bb-4514-9f24-206c0267930b",
+          5
+        ]
+      ],
+      "final_hand_ids": [
+        4,
+        8,
+        5
+      ]
+    },
+    {
+      "label": "second_strike",
+      "frames": 4,
+      "original": "18726dca9b6f6c37878ca29c7b10646d8ad7736afbda673031260600f2d29a81",
+      "decisions": [
+        {
+          "cmd": "play 2 0",
+          "action": 11
+        },
+        {
+          "cmd": "choose 3",
+          "action": 113
+        },
+        {
+          "cmd": "confirm",
+          "action": 172
+        }
+      ],
+      "discarded_id": 5,
+      "four": [
+        [
+          "Strike_G",
+          0,
+          "2c187388-f926-4de0-8ac7-fbe500746ee1",
+          4
+        ],
+        [
+          "Defend_G",
+          0,
+          "655c5f97-1068-4d6e-918f-e358499237a0",
+          8
+        ],
+        [
+          "Underhanded Strike",
+          0,
+          "5c49ed00-8004-477d-87be-5110d8e871b7",
+          18
+        ],
+        [
+          "Strike_G",
+          0,
+          "8116beab-a2f4-4e3a-8fb1-31c203f6a980",
+          5
+        ]
+      ],
+      "final_hand_ids": [
+        4,
+        8,
+        18
+      ]
+    },
+    {
+      "label": "undo_replace",
+      "frames": 8,
+      "original": "3f9060841e727ac7b18ade125834bc589c4a191d0193322283ef4ea7083dfa59",
+      "decisions": [
+        {
+          "cmd": "play 2 0",
+          "action": 11
+        },
+        {
+          "cmd": "choose 0",
+          "action": 110
+        },
+        {
+          "cmd": "undo",
+          "action": 179
+        },
+        {
+          "cmd": "choose 0",
+          "action": 110
+        },
+        {
+          "cmd": "replace 1",
+          "action": 111
+        },
+        {
+          "cmd": "replace 0",
+          "action": 110
+        },
+        {
+          "cmd": "confirm",
+          "action": 172
+        }
+      ],
+      "discarded_id": 18,
+      "four": [
+        [
+          "Strike_G",
+          0,
+          "352ad809-a2c7-4009-817e-af027c09baeb",
+          4
+        ],
+        [
+          "Defend_G",
+          0,
+          "46e2496d-9a59-49dd-8fa1-8292643a9dfd",
+          8
+        ],
+        [
+          "Underhanded Strike",
+          0,
+          "082c75fe-ad2e-4bb2-8c4a-9f57a1f5535b",
+          18
+        ],
+        [
+          "Strike_G",
+          0,
+          "3af5d25a-6dbb-4754-9445-fd508b961a3a",
+          5
+        ]
+      ],
+      "final_hand_ids": [
+        4,
+        8,
+        5
+      ]
+    }
+  ],
+  "frame_count": 26
+}

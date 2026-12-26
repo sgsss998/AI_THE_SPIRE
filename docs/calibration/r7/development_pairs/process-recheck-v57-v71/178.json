@@ -1,0 +1,92 @@
+{
+  "job": {
+    "index": 178,
+    "seed": 6356892510162581920,
+    "strategy": "fixed",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        10523082025256607209,
+        16647301003204002800
+      ],
+      "shop_pitch": true
+    }
+  },
+  "before": {
+    "seed": 6356892510162581920,
+    "strategy": "fixed",
+    "reason": "loss",
+    "floor": 6,
+    "page": "DELEGATED",
+    "actions": 158,
+    "first_partial": {
+      "step": 112,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 118,
+        "hp": 28,
+        "max_hp": 66,
+        "gold": 110,
+        "floor": 4,
+        "act": 1,
+        "event": null,
+        "legal": [
+          2,
+          10,
+          11,
+          13,
+          20,
+          21,
+          23,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "deb5731fff4af1622a351da4eeaa3bafc81922cdb3996c357f2c0825b7913969"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 119,
+        "hp": 28,
+        "max_hp": 66,
+        "gold": 110,
+        "floor": 4,
+        "act": 1,
+        "event": null,
+        "legal": [
+          1,
+          22,
+          170
+        ],
+        "gaps": [
+          "ordinary_death_other_actions_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "6f1631de87c4191e232bcdf998c040770aa201870efdbd61f658592b8dcece25"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "6932790f546e9821c4cace1624a4d119eb0059b9438e6ce28722c93be3eaaf26",
+    "repeat": true,
+    "cause": []
+  },
+  "after": {
+    "seed": 6356892510162581920,
+    "strategy": "fixed",
+    "reason": "loss",
+    "floor": 8,
+    "page": "DELEGATED",
+    "actions": 178,
+    "first_partial": null,
+    "first_semantic": null,
+    "flagged": false,
+    "trace": "d05ef861565b8d42772b5496ec38f1b51218d229c959b9dd841caa8b156a3e4b",
+    "repeat": true,
+    "cause": []
+  }
+}

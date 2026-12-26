@@ -1,0 +1,157 @@
+{
+  "signature": "c0dd96d633208ef235dc5874bc49043e2f05cc163c520c26ab39757a1b8ab9b5",
+  "manifest": "11b2af3086cdd17963f99fb1d65ebcb73e633a2aa0057087bc9c0631c5f2520c",
+  "retail_branches": 19,
+  "retail_decisions": 155,
+  "all_target_and_timing_pairs": 126,
+  "negatives": [
+    "stale grid frame",
+    "out-of-range slots",
+    "nonexistent confirm",
+    "third landing",
+    "undone mark kept every card in discard"
+  ],
+  "gym": [
+    {
+      "waits": 0,
+      "cost": 1,
+      "before_energy": 2.0,
+      "after_energy": 1.0,
+      "damage": 6
+    },
+    {
+      "waits": 1,
+      "cost": 0,
+      "before_energy": 2.0,
+      "after_energy": 2.0,
+      "damage": 6
+    },
+    {
+      "waits": 2,
+      "cost": 0,
+      "before_energy": 2.0,
+      "after_energy": 2.0,
+      "damage": 6
+    }
+  ],
+  "complete_first": 34,
+  "whole_games_without_gaps": 32,
+  "remaining_later": [
+    {
+      "index": 1471,
+      "first_partial": {
+        "step": 287,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 271,
+          "hp": 50,
+          "max_hp": 66,
+          "gold": 188,
+          "floor": 14,
+          "act": 1,
+          "event": null,
+          "legal": [
+            1,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            70,
+            105,
+            170
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "c1a0a02217a138519f3c1fd7659d9ee7e31335e685121fc237aeb1c5ed22a33e"
+        },
+        "after": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 272,
+          "hp": 50,
+          "max_hp": 66,
+          "gold": 188,
+          "floor": 14,
+          "act": 1,
+          "event": null,
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ],
+          "gaps": [
+            "hand_belt_effect_or_target_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "353a281f6fa637edd49793a5bb073b90ed6d866da7cd37b26b5a53274a22c441"
+        }
+      },
+      "count": 2
+    },
+    {
+      "index": 9005,
+      "first_partial": {
+        "step": 21,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 13,
+          "hp": 59,
+          "max_hp": 66,
+          "gold": 99,
+          "floor": 1,
+          "act": 1,
+          "event": null,
+          "legal": [
+            70,
+            71,
+            105,
+            106,
+            170
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "49a25435d904bc76f4eb90d1f76679d7886befb61fd223e23a9bddca3d2fa810"
+        },
+        "after": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 14,
+          "hp": 59,
+          "max_hp": 66,
+          "gold": 99,
+          "floor": 1,
+          "act": 1,
+          "event": null,
+          "legal": [
+            110,
+            111,
+            112
+          ],
+          "gaps": [
+            "combat_offer_inventory_actions_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "a916f7018f25914862cce31c00e42aa294f0fe628e56ef61659b463f3f0f03a4"
+        }
+      },
+      "count": 1
+    }
+  ],
+  "original_jobs": 34,
+  "decisions": 7812,
+  "reason_counts": {
+    "loss": 34
+  }
+}

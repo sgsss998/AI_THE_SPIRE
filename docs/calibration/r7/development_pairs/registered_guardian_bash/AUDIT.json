@@ -1,0 +1,152 @@
+{
+  "signature": "d13963a77d2f3a20c67d6bd58211653cdc5c672f885a0a8f57350dcd7cbc9a31",
+  "journal": "f331fe0cb9e9690c18958e2554bfb6a2dc601171f596730af153fb93754ce0eb",
+  "replay": "d98355b60780ee42eb8ddbf1b036e5add34c06948c69bf7aa215fdb55bcefe7e",
+  "original_inputs": 258,
+  "states": 259,
+  "checked_fields": 4747,
+  "terminal": {
+    "native": {
+      "hp": 0,
+      "max_hp": 76,
+      "gold": 70,
+      "floor": 16,
+      "act": 1,
+      "won": false
+    },
+    "model": {
+      "hp": 0,
+      "max_hp": 76,
+      "gold": 70,
+      "floor": 16,
+      "act": 1,
+      "won": false
+    }
+  },
+  "raw": {
+    "index": 258,
+    "phase": "after",
+    "kind": "state",
+    "fields": {
+      "incoming": {
+        "original": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "model": [
+          [
+            36,
+            1
+          ]
+        ]
+      }
+    },
+    "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+  },
+  "controls": [
+    {
+      "source": "4d713a0c4cdc613d36de91446477e5bdfc6c34b406be0cc78f8c6d8894a6ae00",
+      "added_hp": 0,
+      "physical_hp": 0,
+      "original_hp": 0,
+      "original_shown": "ATTACK",
+      "original_shown_damage": 36,
+      "wire_damage": -1,
+      "original_next_move": 7,
+      "model_next_move": "THE_GUARDIAN_VENT_STEAM",
+      "original_powers": {
+        "Vulnerable": 92,
+        "Mode Shift": 11
+      },
+      "public_intent": [
+        1.0,
+        36.0,
+        1.0
+      ],
+      "ai": [
+        8343415150193355881,
+        17221749092984318532,
+        1
+      ],
+      "run_changes": 23
+    },
+    {
+      "source": "1ec25f35de369cadd8712c339232e7d5d99fa4a931ddf369b29b1405489d0179",
+      "added_hp": 4,
+      "physical_hp": 1,
+      "original_hp": 1,
+      "original_shown": "STRONG_DEBUFF",
+      "original_shown_damage": 36,
+      "wire_damage": -1,
+      "original_next_move": 7,
+      "model_next_move": "THE_GUARDIAN_VENT_STEAM",
+      "original_powers": {
+        "Vulnerable": 91,
+        "Mode Shift": 11
+      },
+      "public_intent": [
+        7.0,
+        0.0,
+        0.0
+      ],
+      "ai": [
+        8343415150193355881,
+        17221749092984318532,
+        1
+      ],
+      "run_changes": 30
+    }
+  ],
+  "converter": {
+    "jar": "12b99249eccfd5245ddb0b6b7575e1a1dfba0ce0ed6fad5bd5bbd4a303897ef5",
+    "class_sha": "e657e40c64347eb19c242d22fc86335c3321e46500741fe37412dfbf82fa0fcc",
+    "method": "convertMonsterToJson(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)Ljava/util/HashMap;",
+    "offsets": [
+      91,
+      123,
+      134,
+      138,
+      168,
+      172,
+      187,
+      191
+    ]
+  },
+  "rejected": [
+    [
+      0,
+      "hp"
+    ],
+    [
+      0,
+      "ai"
+    ],
+    [
+      0,
+      "powers"
+    ],
+    [
+      0,
+      "move"
+    ],
+    [
+      4,
+      "hp"
+    ],
+    [
+      4,
+      "ai"
+    ],
+    [
+      4,
+      "powers"
+    ],
+    [
+      4,
+      "move"
+    ]
+  ],
+  "unexplained": 0
+}

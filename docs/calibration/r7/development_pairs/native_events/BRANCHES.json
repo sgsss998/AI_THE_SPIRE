@@ -1,0 +1,1564 @@
+{
+  "edition": "experiments.sa_calibration_round7.process_room_decisions",
+  "adapter_sha256": "d64fa2259df6fce0e474c3adf22e80f32f87a4e62ce820ee8327eae24262116d",
+  "original_inputs": 211,
+  "journal_sha256": "592b8f9ea010ef0cf9403a8e6f2714e086415b96fdab2a75bfa4aa4888f1df05",
+  "original": [
+    {
+      "before_command": 93,
+      "raw_hash": "ee0d969224804643591c9c8895ac0dd680351b0794901370191e801556ffa097",
+      "state": {
+        "hp": 66,
+        "max_hp": 66,
+        "gold": 35,
+        "floor": 6,
+        "screen": "REST",
+        "choices": [],
+        "commands": [
+          "potion",
+          "proceed",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "potions": [
+          {
+            "id": "EntropicBrew",
+            "drink": true,
+            "drop": true
+          },
+          {
+            "id": "Potion Slot",
+            "drink": false,
+            "drop": false
+          }
+        ]
+      }
+    },
+    {
+      "before_command": 96,
+      "raw_hash": "44d16e57f8bd6b568e1e942c537fbf157de11c20f12f738d50b4302c888ca691",
+      "state": {
+        "hp": 66,
+        "max_hp": 66,
+        "gold": 35,
+        "floor": 7,
+        "screen": "EVENT",
+        "choices": [
+          "leave"
+        ],
+        "commands": [
+          "choose",
+          "potion",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "potions": [
+          {
+            "id": "EntropicBrew",
+            "drink": true,
+            "drop": true
+          },
+          {
+            "id": "Potion Slot",
+            "drink": false,
+            "drop": false
+          }
+        ]
+      }
+    },
+    {
+      "before_command": 98,
+      "raw_hash": "de557fa42ecb1724654da339f5a098d291676203cf91315e5ed6a4e056540601",
+      "state": {
+        "hp": 66,
+        "max_hp": 66,
+        "gold": 35,
+        "floor": 8,
+        "screen": "EVENT",
+        "choices": [
+          "continue"
+        ],
+        "commands": [
+          "choose",
+          "potion",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "potions": [
+          {
+            "id": "EntropicBrew",
+            "drink": true,
+            "drop": true
+          },
+          {
+            "id": "Potion Slot",
+            "drink": false,
+            "drop": false
+          }
+        ]
+      }
+    },
+    {
+      "before_command": 100,
+      "raw_hash": "fef81161ed5fb9b917e5fd55e08eb8140106cbad4896c7001a0266f373f2cc92",
+      "state": {
+        "hp": 66,
+        "max_hp": 66,
+        "gold": 35,
+        "floor": 8,
+        "screen": "EVENT",
+        "choices": [
+          "leave"
+        ],
+        "commands": [
+          "choose",
+          "potion",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "potions": [
+          {
+            "id": "EntropicBrew",
+            "drink": true,
+            "drop": true
+          },
+          {
+            "id": "Potion Slot",
+            "drink": false,
+            "drop": false
+          }
+        ]
+      }
+    }
+  ],
+  "interlude_actions": [
+    {
+      "stage": "REST_PROCEED",
+      "action": 70,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 6.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            12606319092214926969,
+            5279980159158058057,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 6.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          10.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            14727144738524773255,
+            17615782727530010920,
+            26
+          ],
+          [
+            12606319092214926969,
+            5279980159158058057,
+            0
+          ]
+        ]
+      },
+      "after_page": "REST_PROCEED",
+      "after_controls": [
+        70,
+        105,
+        106,
+        171
+      ]
+    },
+    {
+      "stage": "REST_PROCEED",
+      "action": 105,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 6.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            12606319092214926969,
+            5279980159158058057,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 6.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          0.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            12606319092214926969,
+            5279980159158058057,
+            0
+          ]
+        ]
+      },
+      "after_page": "REST_PROCEED",
+      "after_controls": [
+        171
+      ]
+    },
+    {
+      "stage": "REST_PROCEED",
+      "action": 171,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 6.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            12606319092214926969,
+            5279980159158058057,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 6.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            12606319092214926969,
+            5279980159158058057,
+            0
+          ]
+        ]
+      },
+      "after_page": "DELEGATED",
+      "after_controls": [
+        70,
+        105,
+        110
+      ]
+    },
+    {
+      "stage": "OOZE_LEAVE",
+      "action": 70,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 7.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            4377059131027405727,
+            16346668557676860223,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 7.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          10.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            14727144738524773255,
+            17615782727530010920,
+            26
+          ],
+          [
+            4377059131027405727,
+            16346668557676860223,
+            0
+          ]
+        ]
+      },
+      "after_page": "OOZE_LEAVE",
+      "after_controls": [
+        70,
+        105,
+        106,
+        110
+      ]
+    },
+    {
+      "stage": "OOZE_LEAVE",
+      "action": 105,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 7.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            4377059131027405727,
+            16346668557676860223,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 7.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          0.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            4377059131027405727,
+            16346668557676860223,
+            0
+          ]
+        ]
+      },
+      "after_page": "OOZE_LEAVE",
+      "after_controls": [
+        110
+      ]
+    },
+    {
+      "stage": "OOZE_LEAVE",
+      "action": 110,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 7.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            4377059131027405727,
+            16346668557676860223,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 7.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            4377059131027405727,
+            16346668557676860223,
+            0
+          ]
+        ]
+      },
+      "after_page": "DELEGATED",
+      "after_controls": [
+        70,
+        105,
+        110,
+        111
+      ]
+    },
+    {
+      "stage": "FACE_INTRO",
+      "action": 70,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          10.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            14727144738524773255,
+            17615782727530010920,
+            26
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after_page": "FACE_INTRO",
+      "after_controls": [
+        70,
+        105,
+        106,
+        110
+      ]
+    },
+    {
+      "stage": "FACE_INTRO",
+      "action": 105,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          0.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after_page": "FACE_INTRO",
+      "after_controls": [
+        110
+      ]
+    },
+    {
+      "stage": "FACE_INTRO",
+      "action": 110,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after_page": "DELEGATED",
+      "after_controls": [
+        70,
+        105,
+        110,
+        111,
+        112
+      ]
+    },
+    {
+      "stage": "FACE_LEAVE",
+      "action": 70,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          10.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            14727144738524773255,
+            17615782727530010920,
+            26
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after_page": "FACE_LEAVE",
+      "after_controls": [
+        70,
+        105,
+        106,
+        110
+      ]
+    },
+    {
+      "stage": "FACE_LEAVE",
+      "action": 105,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          0.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after_page": "FACE_LEAVE",
+      "after_controls": [
+        110
+      ]
+    },
+    {
+      "stage": "FACE_LEAVE",
+      "action": 110,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after_page": "DELEGATED",
+      "after_controls": [
+        70,
+        105,
+        110
+      ]
+    }
+  ],
+  "face_choices": [
+    {
+      "action": 110,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 60.0,
+        "max_hp": 66.0,
+        "gold": 85.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "exit_controls": [
+        70,
+        105,
+        110
+      ],
+      "cloned_observation": "47eb3a9d3a7fe6b3772e9cf55e867c634690e3f98cbaeb336fc5f75b95568450"
+    },
+    {
+      "action": 111,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE",
+          "SSSERPENT_HEAD"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            9640006574166298945,
+            7817551543068192576,
+            1
+          ]
+        ]
+      },
+      "exit_controls": [
+        70,
+        105,
+        110
+      ],
+      "cloned_observation": "51927f67815c8fefa90cd5441a2c966905ef1ebeaaac02cb864f4c264468d329"
+    },
+    {
+      "action": 112,
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 8.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            8272707031754948366,
+            9640006574166298945,
+            0
+          ]
+        ]
+      },
+      "exit_controls": [
+        70,
+        105,
+        110
+      ],
+      "cloned_observation": "7fea766fddde036b78dbce712981f09c356485df0fce76f7f260088ffa3ee5bf"
+    }
+  ],
+  "alternate_room_choices": [
+    {
+      "branch": "rest",
+      "actions": [
+        {
+          "action": 110,
+          "page": "REST_PROCEED",
+          "controls": [
+            70,
+            105,
+            171
+          ]
+        }
+      ],
+      "before": {
+        "hp": 48.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 6.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            12606319092214926969,
+            5279980159158058057,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 6.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            12606319092214926969,
+            5279980159158058057,
+            0
+          ]
+        ]
+      },
+      "raw_after": "e3c9863f847dcca395b21a3c45f6fdd91fc38b0bd89ab44d3784ca47e0d6af2f"
+    },
+    {
+      "branch": "recall",
+      "actions": [
+        {
+          "action": 112,
+          "page": "REST_PROCEED",
+          "controls": [
+            70,
+            105,
+            171
+          ]
+        }
+      ],
+      "before": {
+        "hp": 48.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 6.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            12606319092214926969,
+            5279980159158058057,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 48.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 6.0,
+        "keys": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            12606319092214926969,
+            5279980159158058057,
+            0
+          ]
+        ]
+      },
+      "raw_after": "4d5e47c2b5fdcc90602b453ecc91bc416f7bf0313c3122fa617a5c32719a8b5a"
+    },
+    {
+      "branch": "smith",
+      "actions": [
+        {
+          "action": 111,
+          "page": "PERMANENT_CARD_GRID",
+          "controls": [
+            70,
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            173
+          ]
+        },
+        {
+          "action": 110,
+          "page": "PERMANENT_CARD_PREVIEW",
+          "controls": [
+            70,
+            105,
+            172,
+            173
+          ]
+        },
+        {
+          "action": 172,
+          "page": "PERMANENT_CARD_LEAVE",
+          "controls": [
+            70,
+            105,
+            171
+          ]
+        }
+      ],
+      "before": {
+        "hp": 48.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 6.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            12606319092214926969,
+            5279980159158058057,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 48.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 6.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "00bcc7db4ada2b29641a41782092dd0a16d7b2c14909969533afb88e24bba7be",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            12606319092214926969,
+            5279980159158058057,
+            0
+          ]
+        ]
+      },
+      "raw_after": "d72eddb5f1b97840d5303395995edd7646cc2519943d42782ef903015c5b615c"
+    },
+    {
+      "branch": "reach_twice",
+      "before": {
+        "hp": 66.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 7.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            4377059131027405727,
+            16346668557676860223,
+            0
+          ]
+        ]
+      },
+      "after": {
+        "hp": 55.0,
+        "max_hp": 66.0,
+        "gold": 35.0,
+        "floor": 7.0,
+        "keys": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "belt": [
+          18.0,
+          0.0
+        ],
+        "relics": [
+          "RING_OF_THE_SNAKE",
+          "THE_BOOT"
+        ],
+        "deck_sha256": "8ca214bf6c6cdd01b2c1dcc520a170b23d25b02d52b08e94770afdde32f1fa0e",
+        "rng": [
+          [
+            2893078383298205175,
+            8900957175878957060,
+            18
+          ],
+          [
+            15348691868967991290,
+            1092778871309164659,
+            2
+          ]
+        ]
+      },
+      "steps": [
+        110,
+        110,
+        110
+      ],
+      "raw_after": "3a6f4068de9c31429d3e35c6cb16f43bed98272ab8b9a7cf827e5e1202a5e0e8"
+    }
+  ]
+}

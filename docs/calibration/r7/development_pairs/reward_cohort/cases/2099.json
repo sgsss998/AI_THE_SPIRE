@@ -1,0 +1,505 @@
+{
+  "index": 2099,
+  "job": {
+    "index": 2099,
+    "seed": 6584384942638473803,
+    "strategy": "boss_relic_and_poison",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        8952195237311354408,
+        13960798541585004605
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "c8f81e15560d2755fc853012195cb64e05cae73132130c80d2460367bdff8315",
+  "source_trace": "6bf8166593ad4a73dc9e56bccaf58c31a54419fff61e99942fd36c5fb3472ba5",
+  "actions": [
+    110,
+    113,
+    110,
+    111,
+    12,
+    12,
+    170,
+    12,
+    12,
+    12,
+    0,
+    170,
+    13,
+    0,
+    11,
+    11,
+    0,
+    170,
+    0,
+    12,
+    12,
+    110,
+    111,
+    111,
+    110,
+    171,
+    110,
+    70,
+    0,
+    110,
+    110,
+    110,
+    171,
+    110,
+    3,
+    11,
+    0,
+    0,
+    170,
+    21,
+    21,
+    21,
+    21,
+    110,
+    110,
+    110,
+    171,
+    110,
+    4,
+    21,
+    21,
+    21,
+    170,
+    2,
+    20,
+    20,
+    1,
+    170,
+    0,
+    11,
+    0,
+    110,
+    172,
+    170,
+    3,
+    13,
+    14,
+    170,
+    10,
+    110,
+    111,
+    111,
+    110,
+    171,
+    110,
+    22,
+    20,
+    70,
+    0,
+    170,
+    30,
+    3,
+    10,
+    170,
+    13,
+    11,
+    2,
+    42,
+    2,
+    110,
+    110,
+    110,
+    171,
+    110,
+    110,
+    125,
+    172,
+    171,
+    110,
+    111,
+    110,
+    110,
+    110,
+    124,
+    172,
+    171,
+    110,
+    110,
+    110,
+    171,
+    111,
+    111,
+    110,
+    110,
+    171,
+    110,
+    11,
+    0,
+    0,
+    71,
+    111,
+    2,
+    170,
+    0,
+    12,
+    12,
+    0,
+    170,
+    10,
+    11,
+    11,
+    0,
+    170,
+    16,
+    110,
+    110,
+    111,
+    111,
+    110
+  ],
+  "source_status": "loss",
+  "previous_scene": "act1/ELITE/REWARDS/COMBAT_REWARD",
+  "original_problem": {
+    "step": 139,
+    "before": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/ELITE/REWARDS/COMBAT_REWARD",
+      "engine_steps": 125,
+      "hp": 19,
+      "max_hp": 71,
+      "gold": 131,
+      "floor": 11,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        171
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "fda22795d4b2198d8d77825bdeb047e755c56c31005c733fefd90bd66259ebef"
+    },
+    "after": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/ELITE/REWARDS/COMBAT_REWARD",
+      "engine_steps": 126,
+      "hp": 19,
+      "max_hp": 71,
+      "gold": 131,
+      "floor": 11,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        106,
+        171
+      ],
+      "gaps": [
+        "native_reward_legal_oracle_partial",
+        "inventory_or_claim_actions_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "f3537c8bdf7e611913b3d564cec19184167f5cdbe0ad731825d32b236b8f01e1"
+    }
+  },
+  "previous_page": "COMBAT_REWARD",
+  "page": "COMBAT_REWARD",
+  "before": {
+    "resources": [
+      19.0,
+      71.0,
+      131.0,
+      11.0,
+      1.0,
+      20.0
+    ],
+    "floor": 11.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      4.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        1
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        1
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        91,
+        0
+      ],
+      [
+        91,
+        0
+      ],
+      [
+        253,
+        1
+      ],
+      [
+        96,
+        1
+      ],
+      [
+        91,
+        0
+      ],
+      [
+        20,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "COFFEE_DRIPPER",
+        0
+      ],
+      [
+        "ETERNAL_FEATHER",
+        0
+      ],
+      [
+        "WHETSTONE",
+        0
+      ]
+    ],
+    "belt": [
+      "GAMBLERS_BREW",
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        3.0,
+        18.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 125,
+    "packet": "2f070affaa3416f9b42442cdd5fabfe988392cd724d41d2c7b4ee5f239cf9ee0"
+  },
+  "after": {
+    "resources": [
+      19.0,
+      71.0,
+      131.0,
+      11.0,
+      1.0,
+      20.0
+    ],
+    "floor": 11.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      4.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        1
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        1
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        91,
+        0
+      ],
+      [
+        91,
+        0
+      ],
+      [
+        253,
+        1
+      ],
+      [
+        96,
+        1
+      ],
+      [
+        91,
+        0
+      ],
+      [
+        20,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "COFFEE_DRIPPER",
+        0
+      ],
+      [
+        "ETERNAL_FEATHER",
+        0
+      ],
+      [
+        "WHETSTONE",
+        0
+      ]
+    ],
+    "belt": [
+      "GAMBLERS_BREW",
+      "ENTROPIC_BREW"
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 126,
+    "packet": "f67d71ee9d369898ac6f33bf849e2a69d43d7880b215686366540c783ecc6f63"
+  },
+  "owner": "experiments.sa_calibration_round7.reward_family.certified.Elite",
+  "public_actions": [
+    105,
+    106,
+    171
+  ],
+  "public_rewards": [],
+  "underlying": [
+    {
+      "slot": 0,
+      "kind": "SKIP",
+      "legal": true,
+      "attributes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "original_rights": [
+    55,
+    75,
+    76,
+    81
+  ]
+}

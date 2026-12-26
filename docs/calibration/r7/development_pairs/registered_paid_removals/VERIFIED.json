@@ -1,0 +1,243 @@
+{
+  "signature": "b4b93d1d308c128b8b8021654cd41e8c4f58c7b96582b9d8d4ac458e26204f28",
+  "parent": "fb82d618cc9038099f1e0f056208594a27880f7e72028f525303be921b984cff",
+  "game": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "native_paths": {
+    "beggar_second": {
+      "states": 7,
+      "native": "eb73f7d1edfe60104b26d24832ae306083e052f4cecc5118698f0230ae358b3a",
+      "stats": [
+        62,
+        72,
+        33,
+        19,
+        2
+      ],
+      "denials": [
+        [
+          "deny_cancel",
+          "Invalid command: cancel. Possible commands: [choose, key, click, wait, state]"
+        ],
+        [
+          "deny_past_end",
+          "Index 23 out of bounds in command \"choose 23\""
+        ]
+      ]
+    },
+    "beggar_leave": {
+      "states": 3,
+      "native": "19a238b912aef7eef4c3f49b9a43f7b566ec1e13f088795a2269b79588615661",
+      "stats": [
+        62,
+        72,
+        108,
+        19,
+        2
+      ],
+      "denials": []
+    },
+    "beggar_parasite": {
+      "states": 7,
+      "native": "5e50a2f44e2341db0d3b81d8e3e05c4b34d758949fb4921e1c4a3dce7f244ee2",
+      "stats": [
+        62,
+        69,
+        33,
+        19,
+        2
+      ],
+      "denials": []
+    },
+    "beggar_belt": {
+      "states": 9,
+      "native": "0e20ef5a917f2d3c14f46187ab08996275f6d6cf2c36326c71e01b524753e420",
+      "stats": [
+        41,
+        71,
+        35,
+        21,
+        2
+      ],
+      "denials": [
+        [
+          "deny_use",
+          "Selected potion cannot be used."
+        ]
+      ]
+    },
+    "cleric_curse": {
+      "states": 7,
+      "native": "6e055386a85a956c946f1b55034875b944ad578eae4a18fc47a2f2fdd7a16226",
+      "stats": [
+        30,
+        66,
+        74,
+        4,
+        1
+      ],
+      "denials": []
+    },
+    "cleric_second": {
+      "states": 6,
+      "native": "0d0744a8ced946744f0fe1be3cf18880e8dcbcf5331c1355c9e524f1b0c01ca3",
+      "stats": [
+        30,
+        66,
+        74,
+        4,
+        1
+      ],
+      "denials": [
+        [
+          "deny_confirm",
+          "Invalid command: confirm. Possible commands: [choose, key, click, wait, state]"
+        ]
+      ]
+    },
+    "cleric_heal": {
+      "states": 3,
+      "native": "1a085bd9e63fe9083e6d51d5642490251a50932236d4e071bdf02ebc90b770a2",
+      "stats": [
+        46,
+        66,
+        114,
+        4,
+        1
+      ],
+      "denials": []
+    }
+  },
+  "whole_simulation": {
+    "2741": {
+      "previous": 275,
+      "steps": 452,
+      "floor": 33,
+      "reason": "loss",
+      "gaps": 0,
+      "warning_counts": {},
+      "first_warning": null,
+      "slots": 23,
+      "negative": 18,
+      "archive": "713237c2e1a6b78a9db77d1499c4a7dc174a0b5d1283e9fcc12c0a35891ae8d8"
+    },
+    "4425": {
+      "previous": 338,
+      "steps": 595,
+      "floor": 31,
+      "reason": "loss",
+      "gaps": 9,
+      "warning_counts": {
+        "native_reward_legal_oracle_partial": 2,
+        "inventory_or_claim_actions_unverified": 2,
+        "hand_belt_effect_or_target_unverified": 7
+      },
+      "first_warning": {
+        "step": 405,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/TREASURE/TREASURE_ROOM/DELEGATED",
+          "engine_steps": 373,
+          "hp": 31,
+          "max_hp": 71,
+          "gold": 35,
+          "floor": 26,
+          "act": 2,
+          "event": null,
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "431b8582bea203590a9fbf96b5382f559f0538d2392e0ac5cc06b14bde367c71"
+        },
+        "after": {
+          "page": "COMBAT_REWARD",
+          "scene": "act2/TREASURE/REWARDS/COMBAT_REWARD",
+          "engine_steps": 374,
+          "hp": 31,
+          "max_hp": 71,
+          "gold": 35,
+          "floor": 26,
+          "act": 2,
+          "event": null,
+          "legal": [
+            105,
+            106,
+            111,
+            112,
+            171
+          ],
+          "gaps": [
+            "native_reward_legal_oracle_partial",
+            "inventory_or_claim_actions_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "66faf37f71029f38e7748b9c95bdb59d95ecec2d7667f3de68be9a470da8f087"
+        }
+      },
+      "slots": 24,
+      "negative": 18,
+      "archive": "61ba31e0de759a0ea3154e3ab6b8fdb8fa6ac25764e6f9a147c8d0c6bb941a62"
+    },
+    "3064": {
+      "previous": 221,
+      "steps": 229,
+      "floor": 5,
+      "reason": "unsupported",
+      "gaps": 0,
+      "warning_counts": {
+        "permanent_grid_task_origin_or_occurrence_binding_unverified": 1
+      },
+      "first_warning": {
+        "step": 229,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 338,
+          "hp": 30,
+          "max_hp": 66,
+          "gold": 74,
+          "floor": 5,
+          "act": 1,
+          "event": "WHEEL_OF_CHANGE",
+          "legal": [
+            110
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "3eba0d6ccb7766df22a25d6e166b2c4acac3f3d89204e276a21a1f7481c27258"
+        },
+        "after": {
+          "page": "GRID_UNVERIFIED",
+          "scene": "act1/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+          "engine_steps": 339,
+          "hp": 30,
+          "max_hp": 66,
+          "gold": 74,
+          "floor": 5,
+          "act": 1,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "permanent_grid_task_origin_or_occurrence_binding_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "db702e1113b9d0ff2662317e015363fa0369bee43dc8621d201cd97cb5f2061e"
+        }
+      },
+      "slots": 16,
+      "negative": 18,
+      "archive": "8ed1d339d6355f2e230e3bf0fb226ffa8bc20fa8471ba0ac73f87bb4a02b4779"
+    }
+  },
+  "controlled_native_states": 42,
+  "physical_slot_tests": 63,
+  "negative_tests": 54
+}

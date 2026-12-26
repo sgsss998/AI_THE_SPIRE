@@ -1,0 +1,153 @@
+{
+  "source": "370adb45f6851295ecd10e45c8eb7b37fe57b6ec1a9de5456a21ae58eef6981b",
+  "signature": "4b2ae2e3795fd931cddb8ddb27e09c33773d2e1b32debdb20762609aaf4fe926",
+  "checked": 428,
+  "journal": "75379f442cfc0ae017196d076953103bbc2e36de8a525add640709b2fbee68c2",
+  "verified": [
+    {
+      "index": 361,
+      "casts": [
+        {
+          "callback": 2059,
+          "original_uuid": "4d0f64d1-3854-43ee-8d67-ca13bfa8c5b6",
+          "model_instance": 3,
+          "card": "Strike_G",
+          "kind": "ATTACK",
+          "card_target": "ENEMY",
+          "callback_target": "TheGuardian",
+          "physical_enemy_slot": 0
+        },
+        {
+          "callback": 2061,
+          "original_uuid": "979c9420-8c2a-47ec-91cc-f22213dd6560",
+          "model_instance": 18,
+          "card": "Underhanded Strike",
+          "kind": "ATTACK",
+          "card_target": "ENEMY",
+          "callback_target": "TheGuardian",
+          "physical_enemy_slot": 0
+        },
+        {
+          "callback": 2063,
+          "original_uuid": "7270463e-3a9b-45a3-877b-df54adf06c83",
+          "model_instance": 9,
+          "card": "Survivor",
+          "kind": "SKILL",
+          "card_target": "SELF",
+          "callback_target": "TheGuardian",
+          "physical_enemy_slot": 0
+        }
+      ],
+      "damage_including_block": 18,
+      "added_player_block": 12,
+      "energy_spent": 0,
+      "discard_choice": [
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "settled_after": 363
+    }
+  ],
+  "remaining": [
+    {
+      "index": 99,
+      "phase": "after",
+      "kind": "uncertain_corpse_powers",
+      "evidence": {
+        "index": 99,
+        "phase": "after",
+        "floor": 5,
+        "actors": [
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 0,
+            "dying": true,
+            "dead": false,
+            "native": {
+              "weakened": 1
+            },
+            "model": {}
+          }
+        ]
+      }
+    },
+    {
+      "index": 100,
+      "phase": "before",
+      "kind": "uncertain_corpse_powers",
+      "evidence": {
+        "index": 100,
+        "phase": "before",
+        "floor": 5,
+        "actors": [
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 0,
+            "dying": true,
+            "dead": false,
+            "native": {
+              "weakened": 1
+            },
+            "model": {}
+          }
+        ]
+      }
+    },
+    {
+      "index": 234,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "keys": {
+          "model": [
+            false,
+            true,
+            false
+          ],
+          "original": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 235,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "keys": {
+          "model": [
+            false,
+            true,
+            false
+          ],
+          "original": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    }
+  ],
+  "negative": [
+    {
+      "index": 361,
+      "refused": {
+        "wrong_duplicate": true,
+        "wrong_target": true,
+        "permuted": true,
+        "manual_play": true,
+        "wrong_simulator_instance": true
+      }
+    }
+  ],
+  "native_trace": "e04b5176195426212ff6bc44baf136ca91332d9c816a80c0e5d6f0240119f772"
+}

@@ -1,0 +1,224 @@
+{
+  "index": 5308,
+  "signature": "3e45b0cee34b42c8a4b940f5356c958b2b96842e0ecaecf6d0b6bbb7088c1595",
+  "case": "a2f7d4e86cbd0d9052f89a350e216f62b40442ee58f6a5795b4356f39354ae7b",
+  "retail": "211786a8f39e43ec96d7281ea63c319d8210573595cf262df459c8934c31ee1c",
+  "object_ids": {
+    "b51f83b6-63a9-42a3-8869-8ff2eaf846e6": 7,
+    "eb3825fe-fd5f-48e5-a7dc-8e4cea9ff590": 2,
+    "0f36457a-462a-46db-879b-119275d5aab3": 24,
+    "06db5a37-f890-4c32-b923-52fc63a0f099": 16,
+    "4d83a4a4-8ecb-432a-a68a-c268a80c8c81": 11,
+    "37f82052-7645-4c77-8c85-9001da68377c": 15,
+    "9240b2d6-fcd9-41cf-8cbb-36c9ca1d9066": 4,
+    "7291cc98-e424-4cda-a0dd-17fb4461468b": 9,
+    "c02c0d84-67c8-4a41-95ef-598da49515d3": 13,
+    "77ee8c2f-27d1-4dfa-ad26-b560b04f251a": 5,
+    "cf6416d4-aff6-4ae3-b420-cb699c6a5006": 10,
+    "e86e41cc-18bb-42c8-8604-68133a42bb77": 21,
+    "8cd64218-81d2-4848-b4cd-625e7c1d5406": 20,
+    "ad16aaf1-4e40-42bf-8cd4-44bc0d54d302": 3,
+    "35aa27dc-5c01-46e3-aba8-a313c01418cc": 19,
+    "1c31400f-9799-425a-b485-bd0277e674fb": 17,
+    "6c53f9a7-e41e-44eb-b51a-fc319ba478ad": 12,
+    "fadbde3d-93c2-414e-aed3-2d5fb9731fb1": 14,
+    "f030739f-583d-428b-9904-010f9a3f4acb": 0,
+    "7a9c49df-09d4-4f5b-be4b-3a774bceba70": 23,
+    "186589cc-38cb-40a7-b7e3-bb1575c28206": 1,
+    "dd4babab-260e-4761-93bb-a1665089d238": 6,
+    "3da984c4-10af-4626-8926-893696a5511b": 22
+  },
+  "rows": [
+    {
+      "command": "play 1",
+      "action": 0,
+      "screen": "NONE",
+      "hp": 14,
+      "powers": {
+        "Noxious Fumes": 5
+      },
+      "selected": [],
+      "original_queue": [],
+      "model_queue": [],
+      "rights": [
+        0,
+        2,
+        3,
+        11,
+        14,
+        21,
+        24,
+        71,
+        106,
+        170
+      ]
+    },
+    {
+      "command": "choose 0",
+      "action": 110,
+      "screen": "HAND_SELECT",
+      "hp": 14,
+      "powers": {
+        "Noxious Fumes": 5
+      },
+      "selected": [],
+      "original_queue": [
+        [
+          "UseCardAction",
+          1,
+          -1
+        ]
+      ],
+      "model_queue": [],
+      "rights": [
+        71,
+        106,
+        110,
+        111,
+        112,
+        113
+      ]
+    },
+    {
+      "command": "potion use 1",
+      "action": 71,
+      "screen": "HAND_SELECT",
+      "hp": 14,
+      "powers": {
+        "Noxious Fumes": 5
+      },
+      "selected": [
+        2
+      ],
+      "original_queue": [
+        [
+          "UseCardAction",
+          1,
+          -1
+        ]
+      ],
+      "model_queue": [],
+      "rights": [
+        71,
+        106,
+        110,
+        111,
+        112,
+        172,
+        179
+      ]
+    },
+    {
+      "command": "confirm",
+      "action": 172,
+      "screen": "HAND_SELECT",
+      "hp": 14,
+      "powers": {
+        "Noxious Fumes": 5
+      },
+      "selected": [
+        2
+      ],
+      "original_queue": [
+        [
+          "UseCardAction",
+          1,
+          -1
+        ],
+        [
+          "GamblingChipAction",
+          -1,
+          -1
+        ]
+      ],
+      "model_queue": [
+        168
+      ],
+      "rights": [
+        110,
+        111,
+        112,
+        172,
+        179
+      ]
+    },
+    {
+      "command": "choose 0",
+      "action": 110,
+      "screen": "HAND_SELECT",
+      "hp": 14,
+      "powers": {
+        "Noxious Fumes": 5
+      },
+      "selected": [],
+      "original_queue": [
+        [
+          "HandCheckAction",
+          0,
+          -1
+        ],
+        [
+          "WaitAction",
+          0,
+          -1
+        ]
+      ],
+      "model_queue": [],
+      "rights": [
+        110,
+        111,
+        112,
+        172
+      ]
+    },
+    {
+      "command": "confirm",
+      "action": 172,
+      "screen": "HAND_SELECT",
+      "hp": 14,
+      "powers": {
+        "Noxious Fumes": 5
+      },
+      "selected": [
+        24
+      ],
+      "original_queue": [
+        [
+          "HandCheckAction",
+          0,
+          -1
+        ],
+        [
+          "WaitAction",
+          0,
+          -1
+        ]
+      ],
+      "model_queue": [],
+      "rights": [
+        110,
+        111,
+        172,
+        179
+      ]
+    },
+    {
+      "command": "stop_after",
+      "action": null,
+      "screen": "NONE",
+      "hp": 14,
+      "powers": {
+        "Noxious Fumes": 5
+      },
+      "selected": [],
+      "original_queue": [],
+      "model_queue": [],
+      "rights": [
+        0,
+        12,
+        22,
+        170
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "seed": 6051314170203450659,
+  "signature": "93793fab03357da2978babe0df14a8dfe19d66996cb15543bff8ae47b201f606",
+  "game": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "source": "d499f0bd7fbe19ca18a76128e7520ebd0ae398dd8fea22d6d2d466f45ca3c9c5",
+  "comparison": "415a80e1dee78a3a8e205bdff00d6436f30aeeed112d9c159e346b8b3fd344df",
+  "branches": [
+    {
+      "branch": "first_defend",
+      "original": "df0dc56cafd851e8be50a6f154dfbda07efb4465ebc909b6e6a573326a846154",
+      "selected": "f957bd4a-b7eb-45d6-aafc-47886a81369c",
+      "model_instance": 7,
+      "slot": 0,
+      "card": "Defend_G",
+      "copy_template": "db7ca002-070b-4abe-a28b-22120e9046b6",
+      "copies": 3,
+      "steps": 2
+    },
+    {
+      "branch": "second_defend",
+      "original": "5e454d9640986b75794ae89b5ec9eeaf5970ef193634a312d4251aaa6bf9a159",
+      "selected": "845cb8d5-ad8f-430d-8277-dd5d3b368aaf",
+      "model_instance": 9,
+      "slot": 1,
+      "card": "Defend_G",
+      "copy_template": "ac0906e9-ad3b-4011-8f7a-bd645b4f9430",
+      "copies": 3,
+      "steps": 2
+    },
+    {
+      "branch": "first_strike",
+      "original": "509630c6b432b50ed58d4aae0a0be01544d1c4ab427e5152d4e1e7facf82e322",
+      "selected": "c44a41d7-76a1-43ac-ad7f-ad15da67eb14",
+      "model_instance": 2,
+      "slot": 2,
+      "card": "Strike_G",
+      "copy_template": "0a9b0c5c-fa3f-48dc-904d-fa93a8c90706",
+      "copies": 3,
+      "steps": 2
+    },
+    {
+      "branch": "second_strike",
+      "original": "fd41fec21b4eaf34866009943b82b428e2d92049d5b5725c1519d561fa9e6a9a",
+      "selected": "1a94656f-cf05-4da1-8c6e-a6edfffce24c",
+      "model_instance": 1,
+      "slot": 3,
+      "card": "Strike_G",
+      "copy_template": "237b9306-b500-4277-bf9a-a651371b839c",
+      "copies": 3,
+      "steps": 2
+    },
+    {
+      "branch": "replace_strike_one",
+      "original": "80a783a16ea7e97db4ad4db70570da282d8bb47a45098093234e0e2c04b6b367",
+      "selected": "3e10a210-9877-4d5f-a9f6-b750bc8d0214",
+      "model_instance": 2,
+      "slot": 2,
+      "card": "Strike_G",
+      "copy_template": "95321138-a006-4277-8d1e-46266ad79f1c",
+      "copies": 3,
+      "steps": 3
+    },
+    {
+      "branch": "replace_strike_two",
+      "original": "833510048d0da4e97a33f920f4ce8c1157419ab511ff158dffebbe4b911de318",
+      "selected": "4f7d8ebc-69ca-4ae2-a34d-d8767304466b",
+      "model_instance": 1,
+      "slot": 3,
+      "card": "Strike_G",
+      "copy_template": "81b8c4af-201b-4714-9936-a9f5ef51ff9a",
+      "copies": 3,
+      "steps": 3
+    },
+    {
+      "branch": "undo",
+      "original": "8566a6f1628af92dc5f1be74fc9045e1fa09b1be11b8c7396c1f7d26294d6b37",
+      "selected": "78c5a905-db0d-4954-a3b4-d39c20e9f506",
+      "model_instance": 7,
+      "slot": 0,
+      "card": "Defend_G",
+      "copy_template": "500de180-5b2b-4c11-83ac-3ac8b1a2514e",
+      "copies": 3,
+      "steps": 4
+    }
+  ],
+  "remaining": [
+    {
+      "index": 119,
+      "kind": "additional_native_cast_needs_binding",
+      "callbacks": [
+        721
+      ],
+      "diagnosis": "Additional native callback needs physical binding."
+    }
+  ],
+  "first": {
+    "index": 119,
+    "kind": "additional_native_cast_needs_binding",
+    "callbacks": [
+      721
+    ],
+    "diagnosis": "Additional native callback needs physical binding."
+  }
+}

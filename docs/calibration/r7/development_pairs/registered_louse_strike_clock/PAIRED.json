@@ -1,0 +1,67 @@
+{
+  "signature": "2813098ec48d9242b04bc379b2234814ab95cfbc674361a22507acddfa881fc2",
+  "branches": {
+    "immediate": {
+      "original": "2c1f792676ae9c5ccce2198008e4e7a2089b252ada4111b701fb7b4ba60fcd9d",
+      "original_prefix": 15,
+      "observed_updates": 294,
+      "clock_transitions": [],
+      "public_wait_receipts": [],
+      "original_target": 0
+    },
+    "split": {
+      "original": "4edcd52dee6a51c097ad1b6ac12090c390bf25f8b85b539f464977d910f86e23",
+      "original_prefix": 15,
+      "observed_updates": 435,
+      "clock_transitions": [
+        [
+          52,
+          "flight"
+        ],
+        [
+          70,
+          "landed"
+        ],
+        [
+          99,
+          "faded"
+        ]
+      ],
+      "public_wait_receipts": [
+        {
+          "index": 0,
+          "action": 223,
+          "source": "9e24fd19a56f7350e80ad69b1fc0df9c94c21e36217537bd872e09418130501e",
+          "after": "aac3b610b66d04ef46e661d76a317589d587672307628f7d8058cbe9bed79f97",
+          "operation": "wait_discard_landing",
+          "pending": [
+            1
+          ],
+          "remaining": [],
+          "selected": -1
+        },
+        {
+          "index": 1,
+          "action": 223,
+          "operation": "wait_struck_creature_death_timer",
+          "slot": 0,
+          "monster": 24,
+          "maximum": 14,
+          "status": 23,
+          "stacks": 1,
+          "source": "aac3b610b66d04ef46e661d76a317589d587672307628f7d8058cbe9bed79f97",
+          "after": "9b5bc9f939d5da0969fa33f099cf4b6911cafd46fcbc67c50237a82f709eebd1"
+        }
+      ],
+      "original_target": 0
+    },
+    "other": {
+      "original": "767f2e95e30ab2de82e5ab2794be7d4df921a39e5c8c20ca54edc0bd478af0d3",
+      "original_prefix": 13,
+      "observed_updates": 64,
+      "clock_transitions": [],
+      "public_wait_receipts": [],
+      "original_target": 1
+    }
+  }
+}

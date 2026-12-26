@@ -1,0 +1,1339 @@
+{
+  "status": "settled",
+  "error": null,
+  "rows": [
+    {
+      "page": "SHOP_ROOM",
+      "commands": [
+        "choose",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "choices": [
+        "shop"
+      ],
+      "shop": {},
+      "physical": {
+        "gold": 208,
+        "max_orbs": 0,
+        "bank_active": true,
+        "bank_counter": -1,
+        "prism": false,
+        "room": "ShopRoom",
+        "card": [
+          "4346331387959012769",
+          "14349495328545867033",
+          68
+        ],
+        "merchant": [
+          "11825006754608321646",
+          "5612159814972855161",
+          16
+        ],
+        "potion": [
+          "10883325696475220628",
+          "1579185862288770427",
+          18
+        ],
+        "relic": [
+          "12574832867374257190",
+          "11002522422926624497",
+          3
+        ],
+        "bias": -3
+      },
+      "hp": 38,
+      "max_hp": 66,
+      "gold": 208,
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "Dream Catcher",
+          -1
+        ],
+        [
+          "Matryoshka",
+          1
+        ],
+        [
+          "Tiny Chest",
+          0
+        ],
+        [
+          "MawBank",
+          -1
+        ]
+      ],
+      "deck": [
+        [
+          "AscendersBane",
+          0,
+          "dda49cf8-1a01-4fc7-a93c-2ba4b3991679"
+        ],
+        [
+          "Strike_G",
+          0,
+          "09a7ef05-e371-4688-89d8-8270d4a091c7"
+        ],
+        [
+          "Strike_G",
+          0,
+          "a3656ef4-e2f1-43ae-b3d1-5719aeea02c8"
+        ],
+        [
+          "Strike_G",
+          0,
+          "07d9cb3e-cb78-4cf6-8764-cca5383101f9"
+        ],
+        [
+          "Strike_G",
+          0,
+          "4b702a16-438e-4ad5-900d-a07a9ed6e057"
+        ],
+        [
+          "Strike_G",
+          0,
+          "f14ce0b7-b41d-4971-b6b4-73ba97d1e303"
+        ],
+        [
+          "Defend_G",
+          1,
+          "8b450d95-8267-4613-8bd0-33993cd095dd"
+        ],
+        [
+          "Defend_G",
+          0,
+          "2d9dd67e-b492-4a70-82b0-3561c222d514"
+        ],
+        [
+          "Defend_G",
+          0,
+          "2eedad31-449c-4131-87c9-19775035e8da"
+        ],
+        [
+          "Defend_G",
+          0,
+          "63a9d4e3-86a4-4d70-97fb-b011d6b10974"
+        ],
+        [
+          "Defend_G",
+          0,
+          "dee8ee03-0a34-4976-b6f4-77242ec36231"
+        ],
+        [
+          "Survivor",
+          0,
+          "fe8f30e3-ab6b-4ae6-8647-199846210944"
+        ],
+        [
+          "Noxious Fumes",
+          1,
+          "82075a37-6a7a-499d-8793-03e65a9d1f35"
+        ],
+        [
+          "Bane",
+          0,
+          "e99529c0-2b52-4507-896f-c6a34666bf4b"
+        ],
+        [
+          "Blade Dance",
+          0,
+          "c3c945db-46ed-4144-af45-ae7fd8d73c31"
+        ],
+        [
+          "PiercingWail",
+          0,
+          "b5047429-f099-4a07-99ef-3b40913fd89b"
+        ],
+        [
+          "Flying Knee",
+          0,
+          "36755f86-a439-48ec-b455-3dbff8659b2a"
+        ],
+        [
+          "Acrobatics",
+          0,
+          "4201d932-f5f4-45c6-929e-96ad44fbac0d"
+        ]
+      ],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "cmd": "choose 0",
+      "label": "open"
+    },
+    {
+      "page": "SHOP_SCREEN",
+      "commands": [
+        "choose",
+        "leave",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "choices": [
+        "purge",
+        "backstab",
+        "dagger spray",
+        "deadly poison",
+        "deflect",
+        "caltrops",
+        "dramatic entrance",
+        "transmutation",
+        "prismatic shard",
+        "liquid bronze",
+        "strength potion",
+        "poison potion"
+      ],
+      "shop": {
+        "cards": [
+          {
+            "exhausts": true,
+            "cost": 0,
+            "price": 39,
+            "name": "Backstab",
+            "id": "Backstab",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "13c1851c-50fc-461f-9b61-7e0292186acc",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "cost": 1,
+            "price": 57,
+            "name": "Dagger Spray",
+            "id": "Dagger Spray",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "acc70104-6692-4054-b5d3-88931f371005",
+            "upgrades": 0,
+            "rarity": "COMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "cost": 1,
+            "price": 53,
+            "name": "Deadly Poison",
+            "id": "Deadly Poison",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "9c09210b-fce8-4c02-9a01-0946c62d5878",
+            "upgrades": 0,
+            "rarity": "COMMON",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "cost": 0,
+            "price": 57,
+            "name": "Deflect",
+            "id": "Deflect",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "7de26810-0e5d-47e9-b29e-e95b16da61c9",
+            "upgrades": 0,
+            "rarity": "COMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "cost": 1,
+            "price": 89,
+            "name": "Caltrops",
+            "id": "Caltrops",
+            "type": "POWER",
+            "ethereal": false,
+            "uuid": "a2e2ebc8-8611-4b5d-9550-b65f2c8dda8f",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": true,
+            "cost": 0,
+            "price": 96,
+            "name": "Dramatic Entrance",
+            "id": "Dramatic Entrance",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "55c61b25-3537-49c2-8c86-65551ce90316",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": true,
+            "cost": -1,
+            "price": 184,
+            "name": "Transmutation",
+            "id": "Transmutation",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "96e67661-0386-46ec-803b-9e45c6b95914",
+            "upgrades": 0,
+            "rarity": "RARE",
+            "has_target": false
+          }
+        ],
+        "purge_cost": 75,
+        "potions": [
+          {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "price": 83,
+            "name": "Liquid Bronze",
+            "id": "LiquidBronze"
+          },
+          {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "price": 55,
+            "name": "Strength Potion",
+            "id": "Strength Potion"
+          },
+          {
+            "requires_target": true,
+            "can_use": false,
+            "can_discard": true,
+            "price": 57,
+            "name": "Poison Potion",
+            "id": "Poison Potion"
+          }
+        ],
+        "relics": [
+          {
+            "price": 331,
+            "name": "Lizard Tail",
+            "id": "Lizard Tail",
+            "counter": -1
+          },
+          {
+            "price": 282,
+            "name": "Pear",
+            "id": "Pear",
+            "counter": -1
+          },
+          {
+            "price": 163,
+            "name": "Prismatic Shard",
+            "id": "PrismaticShard",
+            "counter": -1
+          }
+        ],
+        "purge_available": true
+      },
+      "physical": {
+        "gold": 208,
+        "max_orbs": 0,
+        "bank_active": true,
+        "bank_counter": -1,
+        "prism": false,
+        "room": "ShopRoom",
+        "card": [
+          "4346331387959012769",
+          "14349495328545867033",
+          68
+        ],
+        "merchant": [
+          "11825006754608321646",
+          "5612159814972855161",
+          16
+        ],
+        "potion": [
+          "10883325696475220628",
+          "1579185862288770427",
+          18
+        ],
+        "relic": [
+          "12574832867374257190",
+          "11002522422926624497",
+          3
+        ],
+        "bias": -3
+      },
+      "hp": 38,
+      "max_hp": 66,
+      "gold": 208,
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "Dream Catcher",
+          -1
+        ],
+        [
+          "Matryoshka",
+          1
+        ],
+        [
+          "Tiny Chest",
+          0
+        ],
+        [
+          "MawBank",
+          -1
+        ]
+      ],
+      "deck": [
+        [
+          "AscendersBane",
+          0,
+          "dda49cf8-1a01-4fc7-a93c-2ba4b3991679"
+        ],
+        [
+          "Strike_G",
+          0,
+          "09a7ef05-e371-4688-89d8-8270d4a091c7"
+        ],
+        [
+          "Strike_G",
+          0,
+          "a3656ef4-e2f1-43ae-b3d1-5719aeea02c8"
+        ],
+        [
+          "Strike_G",
+          0,
+          "07d9cb3e-cb78-4cf6-8764-cca5383101f9"
+        ],
+        [
+          "Strike_G",
+          0,
+          "4b702a16-438e-4ad5-900d-a07a9ed6e057"
+        ],
+        [
+          "Strike_G",
+          0,
+          "f14ce0b7-b41d-4971-b6b4-73ba97d1e303"
+        ],
+        [
+          "Defend_G",
+          1,
+          "8b450d95-8267-4613-8bd0-33993cd095dd"
+        ],
+        [
+          "Defend_G",
+          0,
+          "2d9dd67e-b492-4a70-82b0-3561c222d514"
+        ],
+        [
+          "Defend_G",
+          0,
+          "2eedad31-449c-4131-87c9-19775035e8da"
+        ],
+        [
+          "Defend_G",
+          0,
+          "63a9d4e3-86a4-4d70-97fb-b011d6b10974"
+        ],
+        [
+          "Defend_G",
+          0,
+          "dee8ee03-0a34-4976-b6f4-77242ec36231"
+        ],
+        [
+          "Survivor",
+          0,
+          "fe8f30e3-ab6b-4ae6-8647-199846210944"
+        ],
+        [
+          "Noxious Fumes",
+          1,
+          "82075a37-6a7a-499d-8793-03e65a9d1f35"
+        ],
+        [
+          "Bane",
+          0,
+          "e99529c0-2b52-4507-896f-c6a34666bf4b"
+        ],
+        [
+          "Blade Dance",
+          0,
+          "c3c945db-46ed-4144-af45-ae7fd8d73c31"
+        ],
+        [
+          "PiercingWail",
+          0,
+          "b5047429-f099-4a07-99ef-3b40913fd89b"
+        ],
+        [
+          "Flying Knee",
+          0,
+          "36755f86-a439-48ec-b455-3dbff8659b2a"
+        ],
+        [
+          "Acrobatics",
+          0,
+          "4201d932-f5f4-45c6-929e-96ad44fbac0d"
+        ]
+      ],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "cmd": "choose 8",
+      "label": "prismatic shard"
+    },
+    {
+      "page": "SHOP_SCREEN",
+      "commands": [
+        "choose",
+        "leave",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "choices": [
+        "backstab"
+      ],
+      "shop": {
+        "cards": [
+          {
+            "exhausts": true,
+            "cost": 0,
+            "price": 39,
+            "name": "Backstab",
+            "id": "Backstab",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "13c1851c-50fc-461f-9b61-7e0292186acc",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "cost": 1,
+            "price": 57,
+            "name": "Dagger Spray",
+            "id": "Dagger Spray",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "acc70104-6692-4054-b5d3-88931f371005",
+            "upgrades": 0,
+            "rarity": "COMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "cost": 1,
+            "price": 53,
+            "name": "Deadly Poison",
+            "id": "Deadly Poison",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "9c09210b-fce8-4c02-9a01-0946c62d5878",
+            "upgrades": 0,
+            "rarity": "COMMON",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "cost": 0,
+            "price": 57,
+            "name": "Deflect",
+            "id": "Deflect",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "7de26810-0e5d-47e9-b29e-e95b16da61c9",
+            "upgrades": 0,
+            "rarity": "COMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "cost": 1,
+            "price": 89,
+            "name": "Caltrops",
+            "id": "Caltrops",
+            "type": "POWER",
+            "ethereal": false,
+            "uuid": "a2e2ebc8-8611-4b5d-9550-b65f2c8dda8f",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": true,
+            "cost": 0,
+            "price": 96,
+            "name": "Dramatic Entrance",
+            "id": "Dramatic Entrance",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "55c61b25-3537-49c2-8c86-65551ce90316",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": true,
+            "cost": -1,
+            "price": 184,
+            "name": "Transmutation",
+            "id": "Transmutation",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "96e67661-0386-46ec-803b-9e45c6b95914",
+            "upgrades": 0,
+            "rarity": "RARE",
+            "has_target": false
+          }
+        ],
+        "purge_cost": 75,
+        "potions": [
+          {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "price": 83,
+            "name": "Liquid Bronze",
+            "id": "LiquidBronze"
+          },
+          {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "price": 55,
+            "name": "Strength Potion",
+            "id": "Strength Potion"
+          },
+          {
+            "requires_target": true,
+            "can_use": false,
+            "can_discard": true,
+            "price": 57,
+            "name": "Poison Potion",
+            "id": "Poison Potion"
+          }
+        ],
+        "relics": [
+          {
+            "price": 331,
+            "name": "Lizard Tail",
+            "id": "Lizard Tail",
+            "counter": -1
+          },
+          {
+            "price": 282,
+            "name": "Pear",
+            "id": "Pear",
+            "counter": -1
+          }
+        ],
+        "purge_available": true
+      },
+      "physical": {
+        "gold": 45,
+        "max_orbs": 1,
+        "bank_active": false,
+        "bank_counter": -2,
+        "prism": true,
+        "room": "ShopRoom",
+        "card": [
+          "4346331387959012769",
+          "14349495328545867033",
+          68
+        ],
+        "merchant": [
+          "11825006754608321646",
+          "5612159814972855161",
+          16
+        ],
+        "potion": [
+          "10883325696475220628",
+          "1579185862288770427",
+          18
+        ],
+        "relic": [
+          "12574832867374257190",
+          "11002522422926624497",
+          3
+        ],
+        "bias": -3
+      },
+      "hp": 38,
+      "max_hp": 66,
+      "gold": 45,
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "Dream Catcher",
+          -1
+        ],
+        [
+          "Matryoshka",
+          1
+        ],
+        [
+          "Tiny Chest",
+          0
+        ],
+        [
+          "MawBank",
+          -2
+        ],
+        [
+          "PrismaticShard",
+          -1
+        ]
+      ],
+      "deck": [
+        [
+          "AscendersBane",
+          0,
+          "dda49cf8-1a01-4fc7-a93c-2ba4b3991679"
+        ],
+        [
+          "Strike_G",
+          0,
+          "09a7ef05-e371-4688-89d8-8270d4a091c7"
+        ],
+        [
+          "Strike_G",
+          0,
+          "a3656ef4-e2f1-43ae-b3d1-5719aeea02c8"
+        ],
+        [
+          "Strike_G",
+          0,
+          "07d9cb3e-cb78-4cf6-8764-cca5383101f9"
+        ],
+        [
+          "Strike_G",
+          0,
+          "4b702a16-438e-4ad5-900d-a07a9ed6e057"
+        ],
+        [
+          "Strike_G",
+          0,
+          "f14ce0b7-b41d-4971-b6b4-73ba97d1e303"
+        ],
+        [
+          "Defend_G",
+          1,
+          "8b450d95-8267-4613-8bd0-33993cd095dd"
+        ],
+        [
+          "Defend_G",
+          0,
+          "2d9dd67e-b492-4a70-82b0-3561c222d514"
+        ],
+        [
+          "Defend_G",
+          0,
+          "2eedad31-449c-4131-87c9-19775035e8da"
+        ],
+        [
+          "Defend_G",
+          0,
+          "63a9d4e3-86a4-4d70-97fb-b011d6b10974"
+        ],
+        [
+          "Defend_G",
+          0,
+          "dee8ee03-0a34-4976-b6f4-77242ec36231"
+        ],
+        [
+          "Survivor",
+          0,
+          "fe8f30e3-ab6b-4ae6-8647-199846210944"
+        ],
+        [
+          "Noxious Fumes",
+          1,
+          "82075a37-6a7a-499d-8793-03e65a9d1f35"
+        ],
+        [
+          "Bane",
+          0,
+          "e99529c0-2b52-4507-896f-c6a34666bf4b"
+        ],
+        [
+          "Blade Dance",
+          0,
+          "c3c945db-46ed-4144-af45-ae7fd8d73c31"
+        ],
+        [
+          "PiercingWail",
+          0,
+          "b5047429-f099-4a07-99ef-3b40913fd89b"
+        ],
+        [
+          "Flying Knee",
+          0,
+          "36755f86-a439-48ec-b455-3dbff8659b2a"
+        ],
+        [
+          "Acrobatics",
+          0,
+          "4201d932-f5f4-45c6-929e-96ad44fbac0d"
+        ]
+      ],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "cmd": "choose 0",
+      "label": "backstab"
+    },
+    {
+      "page": "SHOP_SCREEN",
+      "commands": [
+        "leave",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "choices": [],
+      "shop": {
+        "cards": [
+          {
+            "exhausts": false,
+            "cost": 1,
+            "price": 57,
+            "name": "Dagger Spray",
+            "id": "Dagger Spray",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "acc70104-6692-4054-b5d3-88931f371005",
+            "upgrades": 0,
+            "rarity": "COMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "cost": 1,
+            "price": 53,
+            "name": "Deadly Poison",
+            "id": "Deadly Poison",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "9c09210b-fce8-4c02-9a01-0946c62d5878",
+            "upgrades": 0,
+            "rarity": "COMMON",
+            "has_target": true
+          },
+          {
+            "exhausts": false,
+            "cost": 0,
+            "price": 57,
+            "name": "Deflect",
+            "id": "Deflect",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "7de26810-0e5d-47e9-b29e-e95b16da61c9",
+            "upgrades": 0,
+            "rarity": "COMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "cost": 1,
+            "price": 89,
+            "name": "Caltrops",
+            "id": "Caltrops",
+            "type": "POWER",
+            "ethereal": false,
+            "uuid": "a2e2ebc8-8611-4b5d-9550-b65f2c8dda8f",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": true,
+            "cost": 0,
+            "price": 96,
+            "name": "Dramatic Entrance",
+            "id": "Dramatic Entrance",
+            "type": "ATTACK",
+            "ethereal": false,
+            "uuid": "55c61b25-3537-49c2-8c86-65551ce90316",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": true,
+            "cost": -1,
+            "price": 184,
+            "name": "Transmutation",
+            "id": "Transmutation",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "96e67661-0386-46ec-803b-9e45c6b95914",
+            "upgrades": 0,
+            "rarity": "RARE",
+            "has_target": false
+          }
+        ],
+        "purge_cost": 75,
+        "potions": [
+          {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "price": 83,
+            "name": "Liquid Bronze",
+            "id": "LiquidBronze"
+          },
+          {
+            "requires_target": false,
+            "can_use": false,
+            "can_discard": true,
+            "price": 55,
+            "name": "Strength Potion",
+            "id": "Strength Potion"
+          },
+          {
+            "requires_target": true,
+            "can_use": false,
+            "can_discard": true,
+            "price": 57,
+            "name": "Poison Potion",
+            "id": "Poison Potion"
+          }
+        ],
+        "relics": [
+          {
+            "price": 331,
+            "name": "Lizard Tail",
+            "id": "Lizard Tail",
+            "counter": -1
+          },
+          {
+            "price": 282,
+            "name": "Pear",
+            "id": "Pear",
+            "counter": -1
+          }
+        ],
+        "purge_available": true
+      },
+      "physical": {
+        "gold": 6,
+        "max_orbs": 1,
+        "bank_active": false,
+        "bank_counter": -2,
+        "prism": true,
+        "room": "ShopRoom",
+        "card": [
+          "4346331387959012769",
+          "14349495328545867033",
+          68
+        ],
+        "merchant": [
+          "11825006754608321646",
+          "5612159814972855161",
+          16
+        ],
+        "potion": [
+          "10883325696475220628",
+          "1579185862288770427",
+          18
+        ],
+        "relic": [
+          "12574832867374257190",
+          "11002522422926624497",
+          3
+        ],
+        "bias": -3
+      },
+      "hp": 38,
+      "max_hp": 66,
+      "gold": 6,
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "Dream Catcher",
+          -1
+        ],
+        [
+          "Matryoshka",
+          1
+        ],
+        [
+          "Tiny Chest",
+          0
+        ],
+        [
+          "MawBank",
+          -2
+        ],
+        [
+          "PrismaticShard",
+          -1
+        ]
+      ],
+      "deck": [
+        [
+          "AscendersBane",
+          0,
+          "dda49cf8-1a01-4fc7-a93c-2ba4b3991679"
+        ],
+        [
+          "Strike_G",
+          0,
+          "09a7ef05-e371-4688-89d8-8270d4a091c7"
+        ],
+        [
+          "Strike_G",
+          0,
+          "a3656ef4-e2f1-43ae-b3d1-5719aeea02c8"
+        ],
+        [
+          "Strike_G",
+          0,
+          "07d9cb3e-cb78-4cf6-8764-cca5383101f9"
+        ],
+        [
+          "Strike_G",
+          0,
+          "4b702a16-438e-4ad5-900d-a07a9ed6e057"
+        ],
+        [
+          "Strike_G",
+          0,
+          "f14ce0b7-b41d-4971-b6b4-73ba97d1e303"
+        ],
+        [
+          "Defend_G",
+          1,
+          "8b450d95-8267-4613-8bd0-33993cd095dd"
+        ],
+        [
+          "Defend_G",
+          0,
+          "2d9dd67e-b492-4a70-82b0-3561c222d514"
+        ],
+        [
+          "Defend_G",
+          0,
+          "2eedad31-449c-4131-87c9-19775035e8da"
+        ],
+        [
+          "Defend_G",
+          0,
+          "63a9d4e3-86a4-4d70-97fb-b011d6b10974"
+        ],
+        [
+          "Defend_G",
+          0,
+          "dee8ee03-0a34-4976-b6f4-77242ec36231"
+        ],
+        [
+          "Survivor",
+          0,
+          "fe8f30e3-ab6b-4ae6-8647-199846210944"
+        ],
+        [
+          "Noxious Fumes",
+          1,
+          "82075a37-6a7a-499d-8793-03e65a9d1f35"
+        ],
+        [
+          "Bane",
+          0,
+          "e99529c0-2b52-4507-896f-c6a34666bf4b"
+        ],
+        [
+          "Blade Dance",
+          0,
+          "c3c945db-46ed-4144-af45-ae7fd8d73c31"
+        ],
+        [
+          "PiercingWail",
+          0,
+          "b5047429-f099-4a07-99ef-3b40913fd89b"
+        ],
+        [
+          "Flying Knee",
+          0,
+          "36755f86-a439-48ec-b455-3dbff8659b2a"
+        ],
+        [
+          "Acrobatics",
+          0,
+          "4201d932-f5f4-45c6-929e-96ad44fbac0d"
+        ],
+        [
+          "Backstab",
+          0,
+          "13c1851c-50fc-461f-9b61-7e0292186acc"
+        ]
+      ],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "cmd": "leave",
+      "label": "leave"
+    },
+    {
+      "page": "SHOP_ROOM",
+      "commands": [
+        "choose",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "choices": [
+        "shop"
+      ],
+      "shop": {},
+      "physical": {
+        "gold": 6,
+        "max_orbs": 1,
+        "bank_active": false,
+        "bank_counter": -2,
+        "prism": true,
+        "room": "ShopRoom",
+        "card": [
+          "4346331387959012769",
+          "14349495328545867033",
+          68
+        ],
+        "merchant": [
+          "11825006754608321646",
+          "5612159814972855161",
+          16
+        ],
+        "potion": [
+          "10883325696475220628",
+          "1579185862288770427",
+          18
+        ],
+        "relic": [
+          "12574832867374257190",
+          "11002522422926624497",
+          3
+        ],
+        "bias": -3
+      },
+      "hp": 38,
+      "max_hp": 66,
+      "gold": 6,
+      "relics": [
+        [
+          "Ring of the Snake",
+          -1
+        ],
+        [
+          "Dream Catcher",
+          -1
+        ],
+        [
+          "Matryoshka",
+          1
+        ],
+        [
+          "Tiny Chest",
+          0
+        ],
+        [
+          "MawBank",
+          -2
+        ],
+        [
+          "PrismaticShard",
+          -1
+        ]
+      ],
+      "deck": [
+        [
+          "AscendersBane",
+          0,
+          "dda49cf8-1a01-4fc7-a93c-2ba4b3991679"
+        ],
+        [
+          "Strike_G",
+          0,
+          "09a7ef05-e371-4688-89d8-8270d4a091c7"
+        ],
+        [
+          "Strike_G",
+          0,
+          "a3656ef4-e2f1-43ae-b3d1-5719aeea02c8"
+        ],
+        [
+          "Strike_G",
+          0,
+          "07d9cb3e-cb78-4cf6-8764-cca5383101f9"
+        ],
+        [
+          "Strike_G",
+          0,
+          "4b702a16-438e-4ad5-900d-a07a9ed6e057"
+        ],
+        [
+          "Strike_G",
+          0,
+          "f14ce0b7-b41d-4971-b6b4-73ba97d1e303"
+        ],
+        [
+          "Defend_G",
+          1,
+          "8b450d95-8267-4613-8bd0-33993cd095dd"
+        ],
+        [
+          "Defend_G",
+          0,
+          "2d9dd67e-b492-4a70-82b0-3561c222d514"
+        ],
+        [
+          "Defend_G",
+          0,
+          "2eedad31-449c-4131-87c9-19775035e8da"
+        ],
+        [
+          "Defend_G",
+          0,
+          "63a9d4e3-86a4-4d70-97fb-b011d6b10974"
+        ],
+        [
+          "Defend_G",
+          0,
+          "dee8ee03-0a34-4976-b6f4-77242ec36231"
+        ],
+        [
+          "Survivor",
+          0,
+          "fe8f30e3-ab6b-4ae6-8647-199846210944"
+        ],
+        [
+          "Noxious Fumes",
+          1,
+          "82075a37-6a7a-499d-8793-03e65a9d1f35"
+        ],
+        [
+          "Bane",
+          0,
+          "e99529c0-2b52-4507-896f-c6a34666bf4b"
+        ],
+        [
+          "Blade Dance",
+          0,
+          "c3c945db-46ed-4144-af45-ae7fd8d73c31"
+        ],
+        [
+          "PiercingWail",
+          0,
+          "b5047429-f099-4a07-99ef-3b40913fd89b"
+        ],
+        [
+          "Flying Knee",
+          0,
+          "36755f86-a439-48ec-b455-3dbff8659b2a"
+        ],
+        [
+          "Acrobatics",
+          0,
+          "4201d932-f5f4-45c6-929e-96ad44fbac0d"
+        ],
+        [
+          "Backstab",
+          0,
+          "13c1851c-50fc-461f-9b61-7e0292186acc"
+        ]
+      ],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "label": null
+    }
+  ],
+  "errors": [],
+  "last": {
+    "page": "SHOP_ROOM",
+    "commands": [
+      "choose",
+      "proceed",
+      "key",
+      "click",
+      "wait",
+      "state"
+    ],
+    "choices": [
+      "shop"
+    ]
+  },
+  "seed": 6970783215755153654,
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "fixture_sources": {
+    "ShardShop.java": "f7d7713c8b95b65a5156ea7d0b19ebd8ba089174a471944d6e977e5690f9f25a"
+  },
+  "plan": [
+    "open",
+    "prismatic shard",
+    "backstab",
+    "leave"
+  ],
+  "position_sha256": "0e8e7fae2ff8a60447c41ab224ad0a5f5df74d8e3855456f94f9b50972ada042",
+  "peer_sha256": "a0ceeb7b210a1bff87bd26a526d6212b547ed38b257a93deea381aef5abb68a8"
+}

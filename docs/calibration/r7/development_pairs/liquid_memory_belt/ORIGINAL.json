@@ -1,0 +1,156 @@
+{
+  "jar_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "cases": [
+    {
+      "file": "ExplosivePotion-use.json.gz",
+      "sha256": "5587f9d7697e89c47ca0049cd0ee33958eb7ca95077cd5e8cbff69709c37090c",
+      "original_commands": [
+        "play 1",
+        "play 1",
+        "potion use 0",
+        "potion use 1",
+        "choose 1"
+      ],
+      "permissions": [
+        true,
+        true
+      ],
+      "same_grid_after_inventory": true,
+      "initial_hp": 51,
+      "first_settled": "NONE",
+      "target_uuid": "efe70e2c-0a79-4722-b0f2-8b21d5f91e5d",
+      "target_id": "Defend_G",
+      "returned_to_hand": true,
+      "final_hp": 41
+    },
+    {
+      "file": "ExplosivePotion-discard.json.gz",
+      "sha256": "9b1031b54e8ceb188ca7ea2f3a7ab7a0ffea5f8989afbc4c59586d7c32291b30",
+      "original_commands": [
+        "play 1",
+        "play 1",
+        "potion use 0",
+        "potion discard 1",
+        "choose 1"
+      ],
+      "permissions": [
+        true,
+        true
+      ],
+      "same_grid_after_inventory": true,
+      "initial_hp": 51,
+      "first_settled": "NONE",
+      "target_uuid": "7b28b854-bb63-4393-b752-9e790af0076b",
+      "target_id": "Defend_G",
+      "returned_to_hand": true,
+      "final_hp": 51
+    },
+    {
+      "file": "ExplosivePotion-lethal.json.gz",
+      "sha256": "6145230a92786b434703df2d6d0ff7c60afcd57f3fd04d7e2add3d3f6da4448e",
+      "original_commands": [
+        "play 1",
+        "play 1",
+        "potion use 0",
+        "potion use 1",
+        "choose 1"
+      ],
+      "permissions": [
+        true,
+        true
+      ],
+      "same_grid_after_inventory": true,
+      "initial_hp": 1,
+      "first_settled": "COMBAT_REWARD",
+      "rewards": [
+        {
+          "gold": 17,
+          "reward_type": "GOLD"
+        },
+        {
+          "reward_type": "CARD"
+        }
+      ]
+    },
+    {
+      "file": "GamblersBrew-use.json.gz",
+      "sha256": "53216ca1a848fd0609e13b4881bbdba3265f2d241b1129196d449535b7d26dbc",
+      "original_commands": [
+        "play 1",
+        "play 1",
+        "potion use 0",
+        "potion use 1",
+        "choose 1",
+        "choose 0",
+        "key CONFIRM"
+      ],
+      "permissions": [
+        true,
+        true
+      ],
+      "same_grid_after_inventory": true,
+      "initial_hp": 51,
+      "first_settled": "HAND_SELECT",
+      "target_uuid": "108ee162-37e9-45ae-b237-8a1b3ff5d367",
+      "target_id": "Defend_G",
+      "returned_to_hand": true,
+      "final_hp": 51,
+      "gambler_discarded": "356cfe7c-ea95-45b5-8f07-9afda4cec717",
+      "new_card": "034a29f1-88f1-42b3-b752-8912691c6cc4",
+      "final_page": "NONE"
+    },
+    {
+      "file": "GamblersBrew-discard.json.gz",
+      "sha256": "6ee24cd5aee46cbd0adf2b5252f316624cd43f4e80da8d40188487babb0849d1",
+      "original_commands": [
+        "play 1",
+        "play 1",
+        "potion use 0",
+        "potion discard 1",
+        "choose 1"
+      ],
+      "permissions": [
+        true,
+        true
+      ],
+      "same_grid_after_inventory": true,
+      "initial_hp": 51,
+      "first_settled": "NONE",
+      "target_uuid": "a68d81ea-276b-433d-bbc4-ab33f003b97c",
+      "target_id": "Defend_G",
+      "returned_to_hand": true,
+      "final_hp": 51
+    },
+    {
+      "file": "FairyPotion-use.json.gz",
+      "sha256": "7b3453fc413f96f7492af2c7c25cd91bccf8d6f250694934bc7bca6d3c798b84",
+      "original_commands": [
+        "play 1",
+        "play 1",
+        "potion use 0",
+        "potion discard 1",
+        "choose 1"
+      ],
+      "permissions": [
+        false,
+        true
+      ],
+      "same_grid_after_inventory": true,
+      "initial_hp": 51,
+      "first_settled": "NONE",
+      "target_uuid": "6913eedb-1169-453d-8f73-e419793cfb80",
+      "target_id": "Defend_G",
+      "returned_to_hand": true,
+      "final_hp": 51
+    }
+  ],
+  "previous_original_cost_checks": {
+    "retail_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "probe_sha256": "08974d4b0bd9834767815f6f17d825f275b323d32cbe8f0f0c0a9d259e7caf14",
+    "selected_occurrences": 135,
+    "min_discard_size": 2,
+    "max_discard_size": 16,
+    "choice_count": 1,
+    "assertion": "Every chosen physical object in the native grid entered the hand once. Other objects kept their order. Negative costs stayed negative and all other costs became zero."
+  }
+}

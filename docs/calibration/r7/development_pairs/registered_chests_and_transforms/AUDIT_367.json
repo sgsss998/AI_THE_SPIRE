@@ -1,0 +1,186 @@
+{
+  "signature": "4b2ae2e3795fd931cddb8ddb27e09c33773d2e1b32debdb20762609aaf4fe926",
+  "runner": "74c0a79b030319c437392c7f76072a74dd2aa9ee3bc6562cb50db020791b0c79",
+  "report_sha256": "e7f5f8bef1341588872b198dc7fa746fa5ceda29d2c9719c3a1a7eb75b527c1e",
+  "source_manifest": "398fdd7b2619bd56eb14e3fb6cb3fb82a1ad54d957ac9a8681ae2c266e272b03",
+  "unique_jobs": 367,
+  "counts": {
+    "clean": 142,
+    "incomplete": 104,
+    "hard+incomplete": 119,
+    "hard+incomplete+semantic": 1,
+    "semantic": 1
+  },
+  "clean_prefix_comparison": {
+    "same_old_action_prefix": 134,
+    "changed_before_original_problem": 8
+  },
+  "previous": "66d5d611765080da293c17662edb96fd56d4bc6a034b8059670dd17361c08f46",
+  "compared_to": "bd6bf3a5a48c01db476083b51841e4f9fa77a24b20836cadbb164d0e32d4c193",
+  "migrations": {
+    "clean -> clean": 126,
+    "incomplete -> clean": 2,
+    "incomplete -> incomplete": 104,
+    "hard+incomplete -> hard+incomplete": 119,
+    "hard+incomplete -> clean": 14,
+    "hard+incomplete -> hard+incomplete+semantic": 1,
+    "incomplete -> semantic": 1
+  },
+  "changed_games": [
+    {
+      "index": 524,
+      "before": "incomplete",
+      "after": "clean",
+      "old_first": 56,
+      "original_prefix": 56
+    },
+    {
+      "index": 1194,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 76,
+      "original_prefix": 76
+    },
+    {
+      "index": 1301,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 90,
+      "original_prefix": 90
+    },
+    {
+      "index": 1471,
+      "before": "incomplete",
+      "after": "clean",
+      "old_first": 230,
+      "original_prefix": 398
+    },
+    {
+      "index": 1581,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 81,
+      "original_prefix": 81
+    },
+    {
+      "index": 3916,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 161,
+      "original_prefix": 161
+    },
+    {
+      "index": 4900,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 402,
+      "original_prefix": 402
+    },
+    {
+      "index": 5030,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 298,
+      "original_prefix": 298
+    },
+    {
+      "index": 5199,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 313,
+      "original_prefix": 313
+    },
+    {
+      "index": 5500,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 275,
+      "original_prefix": 275
+    },
+    {
+      "index": 5798,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 92,
+      "original_prefix": 92
+    },
+    {
+      "index": 5887,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 178,
+      "original_prefix": 178
+    },
+    {
+      "index": 6997,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 149,
+      "original_prefix": 149
+    },
+    {
+      "index": 7054,
+      "before": "hard+incomplete",
+      "after": "hard+incomplete+semantic",
+      "old_first": 159,
+      "original_prefix": 159
+    },
+    {
+      "index": 7408,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 259,
+      "original_prefix": 259
+    },
+    {
+      "index": 9005,
+      "before": "incomplete",
+      "after": "semantic",
+      "old_first": 16,
+      "original_prefix": 161
+    },
+    {
+      "index": 9438,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 139,
+      "original_prefix": 139
+    },
+    {
+      "index": 9901,
+      "before": "hard+incomplete",
+      "after": "clean",
+      "old_first": 238,
+      "original_prefix": 238
+    }
+  ],
+  "first_issues": {
+    "menu: death_boundary_unknown | end: death_boundary_unknown": 48,
+    "menu: reward_page_semantics_unverified | end: reward_page_semantics_unverified": 41,
+    "menu: combat_selection_inventory_unverified": 32,
+    "menu: shop_potions_relics_cancel_and_full_native_mask_unverified": 24,
+    "menu: remaining_grid_inventory_actions_unverified": 13,
+    "menu: event_outcome_page_unverified | end: event_outcome_page_unverified": 10,
+    "menu: spore_full_mask_unverified": 8,
+    "menu: native_reward_legal_oracle_partial": 7,
+    "menu: permanent_grid_task_origin_or_occurrence_binding_unverified | end: permanent_grid_task_origin_or_occurrence_binding_unverified": 5,
+    "menu: occupied_smith_inventory_controls_not_exhaustively_checked": 4,
+    "menu: combat_offer_inventory_actions_unverified": 4,
+    "menu: native_reward_legal_oracle_partial, inventory_or_claim_actions_unverified": 4,
+    "menu: additional_hand_replacement_unverified": 4,
+    "menu: real_reward_inventory_actions_lack_verified_transitions": 3,
+    "menu: setup_optional_controls_outside_observed_scope, death_boundary_unknown | end: setup_optional_controls_outside_observed_scope, death_boundary_unknown": 3,
+    "menu: gremlin_replaced_or_overflowed_rows | end: gremlin_replaced_or_overflowed_rows": 2,
+    "menu: serpent_optional_potions_unverified": 2,
+    "semantic: inactive flight changed parent state": 2,
+    "menu: other_inputs_not_independently_enumerated": 1,
+    "menu: native_reward_legal_oracle_partial, inventory_or_claim_actions_unverified, source_bound_simple_chest": 1,
+    "menu: match_optional_inputs_unverified": 1,
+    "menu: wheel_potion_choices_unverified": 1,
+    "menu: wall_potion_controls_unverified": 1,
+    "menu: unresolved_choice_boundary:NIGHTMARE, unmapped_simulator_ids:81,82,83,84,85,86,87 | end: unresolved_choice_boundary:NIGHTMARE, unmapped_simulator_ids:81,82,83,84,85,86,87": 1,
+    "menu: hand_belt_effect_or_target_unverified": 1,
+    "menu: remaining_grid_inventory_actions_unverified, death_boundary_unknown | end: remaining_grid_inventory_actions_unverified, death_boundary_unknown": 1,
+    "menu: unresolved_choice_boundary:FORETHOUGHT, unmapped_simulator_ids:81,82,83 | end: unresolved_choice_boundary:FORETHOUGHT, unmapped_simulator_ids:81,82,83": 1
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "signature": "7e01e36012ab31a08ce7ddb0c77d119f7608f824364c8ab30da25115e6998f10",
+  "source": "dac05118cb34c9a5a7b97b1c4bb755d2f95cbd351034e97b25bf45313ba1c313",
+  "step": 357,
+  "trigger": 110,
+  "before": {
+    "page": "COMBAT_REWARD",
+    "gaps": [],
+    "legal": [
+      110,
+      171
+    ],
+    "stats": [
+      73.0,
+      91.0,
+      63.0,
+      27.0,
+      2.0,
+      20.0
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "held": [
+      [
+        "Runic Dome",
+        -1
+      ],
+      [
+        "Centennial Puzzle",
+        -1
+      ],
+      [
+        "Calling Bell",
+        -1
+      ],
+      [
+        "Boot",
+        -1
+      ],
+      [
+        "Pear",
+        -1
+      ],
+      [
+        "Turnip",
+        -1
+      ],
+      [
+        "Singing Bowl",
+        -1
+      ]
+    ],
+    "deck": [
+      [
+        "AscendersBane",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Survivor",
+        0
+      ],
+      [
+        "Dagger Throw",
+        1
+      ],
+      [
+        "Underhanded Strike",
+        0
+      ],
+      [
+        "Poisoned Stab",
+        0
+      ],
+      [
+        "Backflip",
+        0
+      ],
+      [
+        "Flying Knee",
+        0
+      ],
+      [
+        "Bouncing Flask",
+        0
+      ],
+      [
+        "Deadly Poison",
+        0
+      ],
+      [
+        "Underhanded Strike",
+        0
+      ],
+      [
+        "CurseOfTheBell",
+        0
+      ],
+      [
+        "Crippling Poison",
+        0
+      ],
+      [
+        "Poisoned Stab",
+        0
+      ],
+      [
+        "Poisoned Stab",
+        0
+      ],
+      [
+        "Blade Dance",
+        0
+      ]
+    ],
+    "belt": [
+      "Potion Slot",
+      "Potion Slot"
+    ],
+    "rng": [
+      14653836735272136294,
+      15543240617396038848,
+      0
+    ],
+    "offers": [
+      [
+        3,
+        27,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "physics": "28c94bb1b4dedc494651aea1597d59b09aa5f907195a40508ecb49555c859464",
+    "scene": [
+      2.0,
+      0.0,
+      5.0,
+      0.0
+    ],
+    "choices": [
+      {
+        "slot": 0,
+        "sim_action": 81,
+        "kind": 3,
+        "kind_name": "POTION",
+        "described": true,
+        "parameters": [
+          27.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 0,
+          "base_offset": 322,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_reward_actions"
+        }
+      },
+      {
+        "slot": 1,
+        "sim_action": 82,
+        "kind": 6,
+        "kind_name": "SKIP",
+        "described": true,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 1,
+          "base_offset": 328,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_reward_actions"
+        }
+      }
+    ]
+  },
+  "after": {
+    "page": "COMBAT_REWARD",
+    "gaps": [
+      "native_reward_legal_oracle_partial",
+      "inventory_or_claim_actions_unverified"
+    ],
+    "legal": [
+      105,
+      171
+    ],
+    "stats": [
+      73.0,
+      91.0,
+      63.0,
+      27.0,
+      2.0,
+      20.0
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "held": [
+      [
+        "Runic Dome",
+        -1
+      ],
+      [
+        "Centennial Puzzle",
+        -1
+      ],
+      [
+        "Calling Bell",
+        -1
+      ],
+      [
+        "Boot",
+        -1
+      ],
+      [
+        "Pear",
+        -1
+      ],
+      [
+        "Turnip",
+        -1
+      ],
+      [
+        "Singing Bowl",
+        -1
+      ]
+    ],
+    "deck": [
+      [
+        "AscendersBane",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Strike_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Defend_G",
+        0
+      ],
+      [
+        "Survivor",
+        0
+      ],
+      [
+        "Dagger Throw",
+        1
+      ],
+      [
+        "Underhanded Strike",
+        0
+      ],
+      [
+        "Poisoned Stab",
+        0
+      ],
+      [
+        "Backflip",
+        0
+      ],
+      [
+        "Flying Knee",
+        0
+      ],
+      [
+        "Bouncing Flask",
+        0
+      ],
+      [
+        "Deadly Poison",
+        0
+      ],
+      [
+        "Underhanded Strike",
+        0
+      ],
+      [
+        "CurseOfTheBell",
+        0
+      ],
+      [
+        "Crippling Poison",
+        0
+      ],
+      [
+        "Poisoned Stab",
+        0
+      ],
+      [
+        "Poisoned Stab",
+        0
+      ],
+      [
+        "Blade Dance",
+        0
+      ]
+    ],
+    "belt": [
+      "Fruit Juice",
+      "Potion Slot"
+    ],
+    "rng": [
+      14653836735272136294,
+      15543240617396038848,
+      0
+    ],
+    "offers": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "physics": "5a2f2445ed7c9203ca1af6693a7c57dae831c1e3d6bdfa6abbdb4aeb344a27f6",
+    "scene": [
+      2.0,
+      0.0,
+      5.0,
+      0.0
+    ],
+    "choices": [
+      {
+        "slot": 0,
+        "sim_action": 81,
+        "kind": 6,
+        "kind_name": "SKIP",
+        "described": true,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+        "legal": true,
+        "source_ref": {
+          "public_slot": 0,
+          "base_offset": 322,
+          "definition": "Env::observe/choice block",
+          "container": "displayed_reward_actions"
+        }
+      }
+    ]
+  }
+}

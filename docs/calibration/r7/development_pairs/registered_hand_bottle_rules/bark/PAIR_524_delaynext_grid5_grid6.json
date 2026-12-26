@@ -1,0 +1,280 @@
+{
+  "signature": "c0dd96d633208ef235dc5874bc49043e2f05cc163c520c26ab39757a1b8ab9b5",
+  "retail": "c13d556a5c8b24b4d02c7a92b8771e66b49ea6a2553608b4ab35d00884251bae",
+  "uuid_to_instance": {
+    "d32d970e-de21-4a6c-bc61-8dd518703627": 5,
+    "21b68991-50e4-4dc3-9e67-43c65f438112": 10,
+    "82c7ed9f-bbd3-44fd-abab-f935030fe10e": 0,
+    "7da69bc1-79dd-41f9-ae80-7da72caf805f": 11,
+    "3040db40-d78f-44d3-8259-6233e972f59f": 8,
+    "24028a41-aa54-4410-91e9-f4c1bc65201e": 6,
+    "0958a211-f5ff-48bb-94d2-be46f5cb4cad": 3,
+    "e7849478-35a1-4b5d-817f-8493c425714d": 9,
+    "a06a2551-a8e6-49f8-ac2c-4dbb1c889434": 2,
+    "cb5806b6-d510-4189-843c-cc49e4bc069c": 1,
+    "beac2497-0f8d-426c-af1f-7ce07a53d842": 7,
+    "18aa32f5-4213-4c1f-a08b-f36a50483cdc": 12,
+    "d7289ab9-7ba6-4734-94b9-368b3f5fa999": 4
+  },
+  "observations": [
+    {
+      "command": "play 4",
+      "screen": "NONE",
+      "legal": [
+        1,
+        3,
+        4,
+        10,
+        70,
+        105,
+        170
+      ],
+      "selected_grid": -1,
+      "costs": [
+        [
+          5,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "energy": 3
+    },
+    {
+      "command": "choose 0",
+      "screen": "HAND_SELECT",
+      "legal": [
+        70,
+        105,
+        110,
+        111,
+        112,
+        113
+      ],
+      "selected_grid": -1,
+      "costs": [
+        [
+          5,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "energy": 2
+    },
+    {
+      "command": "potion use 0",
+      "screen": "HAND_SELECT",
+      "legal": [
+        70,
+        105,
+        110,
+        111,
+        112,
+        172,
+        179
+      ],
+      "selected_grid": -1,
+      "costs": [
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "energy": 2
+    },
+    {
+      "command": "confirm",
+      "screen": "HAND_SELECT",
+      "legal": [
+        110,
+        111,
+        112,
+        172,
+        179
+      ],
+      "selected_grid": -1,
+      "costs": [
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "energy": 2
+    },
+    {
+      "command": "delay next",
+      "screen": "GRID",
+      "legal": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        223
+      ],
+      "selected_grid": -1,
+      "costs": [
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "energy": 2
+    },
+    {
+      "command": "grid 5",
+      "screen": "GRID",
+      "legal": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116
+      ],
+      "selected_grid": -1,
+      "costs": [
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "energy": 2
+    },
+    {
+      "command": "grid 6",
+      "screen": "GRID",
+      "legal": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116
+      ],
+      "selected_grid": 5,
+      "costs": [
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "energy": 2
+    },
+    {
+      "command": "stop_after",
+      "screen": "NONE",
+      "legal": [
+        0,
+        2,
+        4,
+        13,
+        170
+      ],
+      "selected_grid": -1,
+      "costs": [
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          11,
+          0
+        ]
+      ],
+      "energy": 2
+    }
+  ],
+  "natural_landings": [
+    {
+      "reason": "retail decision 5",
+      "instance": 5
+    },
+    {
+      "reason": "retail decision 5",
+      "instance": 11
+    }
+  ],
+  "original_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b"
+}

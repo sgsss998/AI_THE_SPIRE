@@ -1,0 +1,159 @@
+{
+  "signature": "40438f0024826aea355df813b6c84b74fc5057a249996905ba3617cab46b825f",
+  "source": "f759693c50bb2719c67c177e2d92f8bb6c4d842e83ef344057972063a2bf881c",
+  "checks": [
+    {
+      "command": "play 4 1",
+      "action": 23,
+      "supported": [
+        4,
+        21,
+        22,
+        23,
+        170
+      ],
+      "screen": "NONE",
+      "selected": [],
+      "hand_order": [
+        0,
+        5,
+        16,
+        14,
+        11
+      ],
+      "discard_order": []
+    },
+    {
+      "command": "choose 1",
+      "action": 111,
+      "supported": [
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "screen": "HAND_SELECT",
+      "selected": [],
+      "hand_order": [
+        0,
+        5,
+        16,
+        11,
+        13
+      ],
+      "discard_order": []
+    },
+    {
+      "command": "undo",
+      "action": 179,
+      "supported": [
+        110,
+        111,
+        112,
+        113,
+        172,
+        179
+      ],
+      "screen": "HAND_SELECT",
+      "selected": [
+        5
+      ],
+      "hand_order": [
+        0,
+        16,
+        11,
+        13
+      ],
+      "discard_order": []
+    },
+    {
+      "command": "choose 1",
+      "action": 111,
+      "supported": [
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "screen": "HAND_SELECT",
+      "selected": [],
+      "hand_order": [
+        0,
+        16,
+        11,
+        13,
+        5
+      ],
+      "discard_order": []
+    },
+    {
+      "command": "confirm",
+      "action": 172,
+      "supported": [
+        110,
+        111,
+        112,
+        113,
+        172,
+        179
+      ],
+      "screen": "HAND_SELECT",
+      "selected": [
+        16
+      ],
+      "hand_order": [
+        0,
+        11,
+        13,
+        5
+      ],
+      "discard_order": []
+    },
+    {
+      "command": "stop",
+      "action": null,
+      "supported": [
+        1,
+        22,
+        23,
+        170
+      ],
+      "screen": "NONE",
+      "selected": [],
+      "hand_order": [
+        0,
+        11,
+        13,
+        5
+      ],
+      "discard_order": [
+        16,
+        14
+      ]
+    }
+  ],
+  "object_ids": {
+    "8f42d6b8-00ea-4c41-8474-911c883a3416": 0,
+    "121f025e-0154-45ca-9b04-d3b25d3d9ce4": 5,
+    "943342d0-c34f-4369-b487-a2cd8b4e333d": 16,
+    "ff9e8114-0db0-46e0-b8f6-9e7e70c996b3": 14,
+    "93d4f109-0579-4df1-b02c-5c0769edcf64": 11,
+    "7bd235da-59cd-4199-99f2-21449aa15302": 2,
+    "4a35c768-0dda-471b-bc92-792ca152a346": 9,
+    "36c6d332-0a26-4bb3-adbf-9011152fcf40": 6,
+    "ae2c74ef-f234-4260-83b6-87afb91defd7": 10,
+    "c5301558-a785-4c49-8dff-a84de9daee99": 3,
+    "fa288300-f7f5-4470-93ce-f80d9241be9e": 8,
+    "9e5c102e-8915-496f-b86c-bd7d88486fd1": 1,
+    "d77bbcdd-6716-4913-b9c7-2c699abf4089": 7,
+    "88429d3d-06d8-4c27-9746-608679f1c637": 17,
+    "c0984210-4fac-4324-9c5f-65fa92bf49ae": 12,
+    "db970f59-654a-4002-a1be-62f4ef5c2be4": 18,
+    "21dd91ed-828e-4373-b676-8771d948f4b3": 19,
+    "7136cd32-4ed7-407b-9d86-0dae261afbc3": 15,
+    "a35bff75-fd9c-4cb8-b774-86082b91ae09": 4,
+    "6306b297-44ba-4edb-9bcb-f46703132407": 13
+  }
+}

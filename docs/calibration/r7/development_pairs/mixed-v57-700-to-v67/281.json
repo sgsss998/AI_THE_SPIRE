@@ -1,0 +1,72 @@
+{
+  "index": 281,
+  "before": {
+    "seed": 6052978645707300996,
+    "strategy": "boss_relic_and_poison",
+    "reason": "unsupported",
+    "floor": 16,
+    "page": "REWARD_UNVERIFIED",
+    "actions": 285,
+    "first_partial": {
+      "step": 285,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/BOSS/BATTLE/DELEGATED",
+        "engine_steps": 258,
+        "hp": 36,
+        "max_hp": 66,
+        "gold": 19,
+        "floor": 16,
+        "act": 1,
+        "event": null,
+        "legal": [
+          10,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "9665d09e47487fb5a4d2041ff8d8e4c8cf59a37ba3cb954e330bf65ae77a1b2d"
+      },
+      "after": {
+        "page": "REWARD_UNVERIFIED",
+        "scene": "act1/BOSS/REWARDS/REWARD_UNVERIFIED",
+        "engine_steps": 259,
+        "hp": 36,
+        "max_hp": 66,
+        "gold": 19,
+        "floor": 16,
+        "act": 1,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "reward_page_semantics_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "7632f8f58dc6c42cc8aad693665fb2863478ff846def376dabe1be2484da1c91"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "7b05fb168b7821b4c049f85da073b0536c47be0db7bf49775d4717591b91d977",
+    "repeat": true,
+    "cause": [
+      "reward_page_semantics_unverified"
+    ]
+  },
+  "after": {
+    "seed": 6052978645707300996,
+    "strategy": "boss_relic_and_poison",
+    "reason": "loss",
+    "floor": 30,
+    "page": "DELEGATED",
+    "actions": 492,
+    "first_partial": null,
+    "first_semantic": null,
+    "flagged": false,
+    "trace": "dd461edeb2cdc131084826d19ec98c78fb995fe4fafa78caddf756d40bf3a17a",
+    "repeat": true,
+    "cause": []
+  }
+}

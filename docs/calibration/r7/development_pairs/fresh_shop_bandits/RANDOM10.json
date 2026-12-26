@@ -1,0 +1,211 @@
+{
+  "purpose": "development only",
+  "seed": 3031831059401513777,
+  "game_generated": true,
+  "version": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "model": "b4cd99103279db4b7c6ec85c1728d2e478e28e5ad81cd280beb6c7c116bde1ea",
+  "original_commands": 117,
+  "executed": 117,
+  "floor": 6,
+  "hp": 0,
+  "gold": 85,
+  "agreement": false,
+  "field_groups": 2214,
+  "natural_replay": true,
+  "first": {
+    "index": 117,
+    "phase": "after",
+    "kind": "state",
+    "fields": {
+      "enemy_intents": {
+        "model": [
+          [
+            "sentry",
+            6
+          ]
+        ],
+        "original": [
+          [
+            "sentry",
+            1
+          ]
+        ]
+      },
+      "incoming": {
+        "original": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "model": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "corpse_powers": {
+        "original": [
+          {},
+          {}
+        ],
+        "model": [
+          {
+            "poison": 4
+          },
+          {}
+        ]
+      }
+    },
+    "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+  },
+  "situations": {
+    "shuffle": {
+      "original_indices": [
+        16,
+        24,
+        43,
+        58,
+        87,
+        104
+      ],
+      "officially_replayed_indices": [
+        16,
+        24,
+        43,
+        58,
+        87,
+        104
+      ]
+    },
+    "targeted_in_multi_enemy_fight": {
+      "original_indices": [
+        9,
+        11,
+        38,
+        42,
+        45,
+        46,
+        81,
+        82,
+        98,
+        99,
+        103,
+        107,
+        108,
+        109,
+        114
+      ],
+      "officially_replayed_indices": [
+        9,
+        11,
+        38,
+        42,
+        45,
+        46,
+        81,
+        82,
+        98,
+        99,
+        103,
+        107,
+        108,
+        109,
+        114
+      ]
+    },
+    "simultaneous_multi_enemy_damage": {
+      "original_indices": [
+        86,
+        92
+      ],
+      "officially_replayed_indices": [
+        86,
+        92
+      ]
+    },
+    "boss": {
+      "original_indices": [],
+      "officially_replayed_indices": []
+    },
+    "relic_counter": {
+      "original_indices": [],
+      "officially_replayed_indices": []
+    },
+    "random_event": {
+      "original_indices": [
+        1,
+        2,
+        5,
+        32,
+        33,
+        76,
+        77
+      ],
+      "officially_replayed_indices": [
+        1,
+        2,
+        32,
+        33,
+        76
+      ]
+    },
+    "reward": {
+      "original_indices": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        66,
+        67,
+        68,
+        69,
+        70,
+        106
+      ],
+      "officially_replayed_indices": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        66,
+        67,
+        68,
+        69,
+        70,
+        106
+      ]
+    },
+    "potion": {
+      "original_indices": [
+        96,
+        105
+      ],
+      "officially_replayed_indices": [
+        96,
+        105
+      ]
+    }
+  },
+  "archive": "random10-portable.tar.gz",
+  "archive_sha256": "55738364884e7c09ccf3bc582e76d1b1b9a22225e860fcba2444be0c335df73e"
+}

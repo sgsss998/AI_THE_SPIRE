@@ -1,0 +1,176 @@
+{
+  "original": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "methods": {
+    "powers.ThousandCutsPower.onAfterCardPlayed(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": "405393061e7a384162410029128ead28ec447fbac4218e14264bf91b2c757a65",
+    "cards.tempCards.Shiv.use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": "d80046cbdc383d8123caf5343c6650b01f85c668ba11e927e1f161541ac2f4c6",
+    "monsters.beyond.Darkling.damage(Lcom/megacrit/cardcrawl/cards/DamageInfo;)V": "6cc5caf7e15486f6868091c017cc9b42c4cb574249336df0b1432109e016ec19"
+  },
+  "original_regrow": {
+    "jar_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "original_targetable_both_states": true,
+    "original_revive_heals": [
+      [
+        52,
+        26
+      ],
+      [
+        55,
+        27
+      ],
+      [
+        56,
+        28
+      ]
+    ],
+    "inspected": [
+      "Darkling.damage",
+      "Darkling.getMove"
+    ],
+    "executed": [
+      "AbstractCreature.isDeadOrEscaped",
+      "Darkling.takeTurn",
+      "HealAction.<init>"
+    ]
+  },
+  "cases": [
+    {
+      "source": "1718091506-physical-fresh-669-resume-boss-relic-690-105-boss-relic-758-110-boss-relic-807-resume-boss-relic.json",
+      "policy_inputs": 818,
+      "choice": null,
+      "path": [
+        171
+      ],
+      "purse": 23.0,
+      "keys": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "deck_size": 33.0
+    },
+    {
+      "source": "1718091506-physical-fresh-669-resume-boss-relic-690-105-boss-relic-758-110-boss-relic-807-resume-boss-relic.json",
+      "policy_inputs": 818,
+      "choice": 0,
+      "path": [
+        110,
+        110,
+        110,
+        171
+      ],
+      "purse": 48.0,
+      "keys": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "deck_size": 34.0
+    },
+    {
+      "source": "1718091506-physical-fresh-669-resume-boss-relic-690-105-boss-relic-758-110-boss-relic-807-resume-boss-relic.json",
+      "policy_inputs": 818,
+      "choice": 1,
+      "path": [
+        110,
+        110,
+        111,
+        171
+      ],
+      "purse": 48.0,
+      "keys": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "deck_size": 34.0
+    },
+    {
+      "source": "1718091506-physical-fresh-669-resume-boss-relic-690-105-boss-relic-758-110-boss-relic-807-resume-boss-relic.json",
+      "policy_inputs": 818,
+      "choice": 2,
+      "path": [
+        110,
+        110,
+        112,
+        171
+      ],
+      "purse": 48.0,
+      "keys": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "deck_size": 34.0
+    },
+    {
+      "source": "1718091506-physical-fresh-669-resume-boss-relic-690-105-boss-relic-753-110-boss-relic-798-resume-boss-relic.json",
+      "policy_inputs": 817,
+      "choice": null,
+      "path": [
+        171
+      ],
+      "purse": 51.0,
+      "keys": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "deck_size": 32.0
+    },
+    {
+      "source": "1718091506-physical-fresh-669-resume-boss-relic-690-105-boss-relic-753-110-boss-relic-798-resume-boss-relic.json",
+      "policy_inputs": 817,
+      "choice": 0,
+      "path": [
+        110,
+        110,
+        110,
+        171
+      ],
+      "purse": 76.0,
+      "keys": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "deck_size": 33.0
+    },
+    {
+      "source": "1718091506-physical-fresh-669-resume-boss-relic-690-105-boss-relic-753-110-boss-relic-798-resume-boss-relic.json",
+      "policy_inputs": 817,
+      "choice": 1,
+      "path": [
+        110,
+        110,
+        111,
+        171
+      ],
+      "purse": 76.0,
+      "keys": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "deck_size": 33.0
+    },
+    {
+      "source": "1718091506-physical-fresh-669-resume-boss-relic-690-105-boss-relic-753-110-boss-relic-798-resume-boss-relic.json",
+      "policy_inputs": 817,
+      "choice": 2,
+      "path": [
+        110,
+        110,
+        112,
+        171
+      ],
+      "purse": 76.0,
+      "keys": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "deck_size": 33.0
+    }
+  ],
+  "session_hash": "c030063dbff1103f763cdedcd149c47dbca82a6a7f53a0a59caa144521330d07"
+}

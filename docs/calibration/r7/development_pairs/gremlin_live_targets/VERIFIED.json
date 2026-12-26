@@ -1,0 +1,432 @@
+{
+  "seed": 8519542179590132809,
+  "observed_waves": {
+    "7": {
+      "killed_historical_ids": [
+        2,
+        4,
+        5
+      ],
+      "draws_compared": 64,
+      "eligible": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "restored_slots": [
+        0,
+        1,
+        3,
+        6
+      ]
+    },
+    "9": {
+      "killed_historical_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "draws_compared": 64,
+      "eligible": [
+        0,
+        6,
+        7,
+        8
+      ],
+      "restored_slots": [
+        0,
+        1,
+        4,
+        8
+      ],
+      "damage": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "poison": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "command": "play 1 8"
+    },
+    "11": {
+      "killed_historical_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "draws_compared": 64,
+      "eligible": [
+        0,
+        6,
+        9,
+        10
+      ],
+      "restored_slots": [
+        0,
+        1,
+        5,
+        10
+      ],
+      "damage": [
+        8,
+        8,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      "poison": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "command": "play 4"
+    },
+    "13": {
+      "killed_historical_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "draws_compared": 64,
+      "eligible": [
+        6,
+        11,
+        12
+      ],
+      "restored_slots": [
+        0,
+        1,
+        6,
+        12
+      ],
+      "damage": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "poison": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "command": "play 4"
+    }
+  },
+  "model_hand": [
+    [
+      "Dash",
+      1
+    ],
+    [
+      "Defend_G",
+      1
+    ],
+    [
+      "Parasite",
+      0
+    ],
+    [
+      "Dagger Spray",
+      0
+    ],
+    [
+      "Dagger Throw",
+      1
+    ],
+    [
+      "Pain",
+      0
+    ]
+  ],
+  "player_powers": {
+    "frail": 1,
+    "weakened": 1,
+    "wraithform": 1,
+    "dexterity": -5,
+    "strength": 3
+  },
+  "original_denial": {
+    "count": 9,
+    "mode": "denied",
+    "input": "play 1 2",
+    "error": "Selected card cannot be played with the selected target."
+  },
+  "synthetic_hand_coordinate_round_trips": {
+    "play 1 0": 10,
+    "play 5 0": 14,
+    "play 1 1": 20,
+    "play 5 1": 24,
+    "play 1 4": 30,
+    "play 5 4": 34,
+    "play 1 8": 40,
+    "play 5 8": 44
+  },
+  "deliberate_negative_controls": {
+    "resurrection": true,
+    "escape": true,
+    "foreign_foe": true,
+    "swapped_storage": true,
+    "end_queued": true,
+    "turn_ended": true,
+    "card_queue": true,
+    "one_extra_live": true,
+    "pending_revive": true,
+    "wrong_boss_hp": true,
+    "same_face_different_max": true
+  },
+  "policy_forks": [
+    {
+      "a": 1,
+      "hp_before": [
+        8,
+        11,
+        11,
+        78
+      ],
+      "hp_after": [
+        8,
+        11,
+        11,
+        78
+      ],
+      "problems": []
+    },
+    {
+      "a": 3,
+      "hp_before": [
+        8,
+        11,
+        11,
+        78
+      ],
+      "hp_after": [
+        0,
+        1,
+        1,
+        68
+      ],
+      "problems": []
+    },
+    {
+      "a": 10,
+      "hp_before": [
+        8,
+        11,
+        11,
+        78
+      ],
+      "hp_after": [
+        0,
+        11,
+        11,
+        78
+      ],
+      "problems": []
+    },
+    {
+      "a": 14,
+      "hp_before": [
+        8,
+        11,
+        11,
+        78
+      ],
+      "hp_after": [
+        0,
+        11,
+        11,
+        78
+      ],
+      "problems": []
+    },
+    {
+      "a": 20,
+      "hp_before": [
+        8,
+        11,
+        11,
+        78
+      ],
+      "hp_after": [
+        8,
+        0,
+        11,
+        78
+      ],
+      "problems": []
+    },
+    {
+      "a": 24,
+      "hp_before": [
+        8,
+        11,
+        11,
+        78
+      ],
+      "hp_after": [
+        8,
+        0,
+        11,
+        78
+      ],
+      "problems": []
+    },
+    {
+      "a": 30,
+      "hp_before": [
+        8,
+        11,
+        11,
+        78
+      ],
+      "hp_after": [
+        8,
+        11,
+        0,
+        78
+      ],
+      "problems": []
+    },
+    {
+      "a": 34,
+      "hp_before": [
+        8,
+        11,
+        11,
+        78
+      ],
+      "hp_after": [
+        8,
+        11,
+        0,
+        78
+      ],
+      "problems": []
+    },
+    {
+      "a": 40,
+      "hp_before": [
+        8,
+        11,
+        11,
+        78
+      ],
+      "hp_after": [
+        8,
+        11,
+        11,
+        66
+      ],
+      "problems": []
+    },
+    {
+      "a": 44,
+      "hp_before": [
+        8,
+        11,
+        11,
+        78
+      ],
+      "hp_after": [
+        8,
+        11,
+        11,
+        67
+      ],
+      "problems": []
+    },
+    {
+      "a": 170,
+      "hp_before": [
+        8,
+        11,
+        11,
+        78
+      ],
+      "hp_after": [
+        8,
+        11,
+        11,
+        75
+      ],
+      "problems": []
+    }
+  ],
+  "recovered_actions": [
+    1,
+    3,
+    10,
+    14,
+    20,
+    24,
+    30,
+    34,
+    40,
+    44,
+    170
+  ],
+  "qualified_signature": "4b8e5c5477df9c9595733c447ec542a5236886d7f734e69f36a1b08b97d5c43b"
+}

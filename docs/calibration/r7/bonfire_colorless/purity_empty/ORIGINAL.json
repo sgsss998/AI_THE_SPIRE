@@ -1,0 +1,67 @@
+{
+  "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "args": [
+    "0: ALOAD_0",
+    "1: NEW com.megacrit.cardcrawl.actions.common.ExhaustAction",
+    "4: DUP",
+    "5: ALOAD_0",
+    "6: GETFIELD com.megacrit.cardcrawl.cards.colorless.Purity.magicNumber:I",
+    "9: ICONST_0",
+    "10: ICONST_1",
+    "11: ICONST_1",
+    "12: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ExhaustAction.<init>(IZZZ)V",
+    "15: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.colorless.Purity.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+    "18: RETURN"
+  ],
+  "source": "Original ExhaustAction.update up to actual UI open; draw/render suppressed afterwards.",
+  "cases": [
+    {
+      "cap": 3,
+      "hand": 0,
+      "finished": true,
+      "hand_visible": false,
+      "can_pick_zero": false,
+      "any_number": false
+    },
+    {
+      "cap": 3,
+      "hand": 1,
+      "finished": false,
+      "hand_visible": true,
+      "can_pick_zero": true,
+      "any_number": true
+    },
+    {
+      "cap": 3,
+      "hand": 4,
+      "finished": false,
+      "hand_visible": true,
+      "can_pick_zero": true,
+      "any_number": true
+    },
+    {
+      "cap": 5,
+      "hand": 0,
+      "finished": true,
+      "hand_visible": false,
+      "can_pick_zero": false,
+      "any_number": false
+    },
+    {
+      "cap": 5,
+      "hand": 1,
+      "finished": false,
+      "hand_visible": true,
+      "can_pick_zero": true,
+      "any_number": true
+    },
+    {
+      "cap": 5,
+      "hand": 4,
+      "finished": false,
+      "hand_visible": true,
+      "can_pick_zero": true,
+      "any_number": true
+    }
+  ]
+}

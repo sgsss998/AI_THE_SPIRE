@@ -1,0 +1,110 @@
+{
+  "index": 6545,
+  "seed": 8523879132043230938,
+  "start_floor": 13,
+  "prefix_verified": 159,
+  "actions": 213,
+  "floor": 16,
+  "reason": "unsupported",
+  "gaps": [
+    "death_boundary_unknown"
+  ],
+  "trace": "a7cd018307549536fee6ddbbffba742405dd9c9ebc3525942e4ea14542c0fa60",
+  "repeat": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "unsupported",
+    "repeat_trace_sha256": "a7cd018307549536fee6ddbbffba742405dd9c9ebc3525942e4ea14542c0fa60"
+  },
+  "incomplete": 0,
+  "first_partial": {
+    "step": 213,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/BOSS/BATTLE/DELEGATED",
+      "engine_steps": 179,
+      "hp": 42,
+      "max_hp": 72,
+      "gold": 16,
+      "floor": 16,
+      "act": 1,
+      "event": null,
+      "legal": [
+        0,
+        1,
+        2,
+        13,
+        33,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "fdffe6be13b07de98d15dcb6097e658724dad4d965691455b07f84e0dd757df8"
+    },
+    "after": {
+      "page": "DELEGATED",
+      "scene": "act1/BOSS/BATTLE/DELEGATED",
+      "engine_steps": 180,
+      "hp": 42,
+      "max_hp": 72,
+      "gold": 16,
+      "floor": 16,
+      "act": 1,
+      "event": null,
+      "legal": [],
+      "gaps": [
+        "death_boundary_unknown"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "abeb0dbae546bab5176b23219de0b2096ff0cdc7d911cf9121881055250079e1"
+    }
+  },
+  "first_semantic_issue": null,
+  "process": {
+    "game_seed": 8523879132043230938,
+    "source": "synthetic_process",
+    "process_initial_words": [
+      8996455040297335761,
+      16764020119541568616
+    ],
+    "audible_purchase": true,
+    "seed_only_exact_original": false,
+    "purchases": [],
+    "fixture_unknown": false
+  },
+  "scenes": {
+    "act1/INVALID/EVENT_SCREEN/NEOW_TALK": 1,
+    "act1/INVALID/EVENT_SCREEN/NEOW_OFFERS": 1,
+    "act1/INVALID/EVENT_SCREEN/NEOW_RESULT": 1,
+    "act1/INVALID/MAP_SCREEN/DELEGATED": 1,
+    "act1/MONSTER/BATTLE/DELEGATED": 91,
+    "act1/MONSTER/REWARDS/COMBAT_REWARD": 9,
+    "act1/MONSTER/NATIVE_CARD_REWARD_OVERLAY/CARD_REWARD": 3,
+    "act1/MONSTER/MAP_SCREEN/DELEGATED": 3,
+    "act1/EVENT/EVENT_SCREEN/FACE_INTRO": 1,
+    "act1/EVENT/EVENT_SCREEN/DELEGATED": 3,
+    "act1/EVENT/EVENT_SCREEN/FACE_LEAVE": 1,
+    "act1/EVENT/MAP_SCREEN/DELEGATED": 3,
+    "act1/SHOP/SHOP_ROOM/SHOP_ROOM": 12,
+    "act1/SHOP/SHOP_ROOM/SHOP_SCREEN": 17,
+    "act1/SHOP/MAP_SCREEN/DELEGATED": 3,
+    "act1/TREASURE/TREASURE_ROOM/DELEGATED": 2,
+    "act1/TREASURE/REWARDS/COMBAT_REWARD": 5,
+    "act1/TREASURE/MAP_SCREEN/DELEGATED": 2,
+    "act1/REST/REST_ROOM/DELEGATED": 4,
+    "act1/REST/REST_ROOM/REST_PROCEED": 3,
+    "act1/REST/MAP_SCREEN/DELEGATED": 4,
+    "act1/REST/CARD_SELECT/PERMANENT_CARD_GRID": 1,
+    "act1/REST/CARD_SELECT/PERMANENT_CARD_PREVIEW": 1,
+    "act1/REST/REST_ROOM/PERMANENT_CARD_LEAVE": 1,
+    "act1/EVENT/EVENT_SCREEN/MATCH_INTRO": 1,
+    "act1/EVENT/EVENT_SCREEN/MATCH_RULES": 1,
+    "act1/EVENT/EVENT_SCREEN/MATCH_BOARD": 10,
+    "act1/EVENT/EVENT_SCREEN/MATCH_COMPLETE": 1,
+    "act1/BOSS/BATTLE/DELEGATED": 28
+  }
+}

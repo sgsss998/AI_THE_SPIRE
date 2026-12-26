@@ -1,0 +1,281 @@
+{
+  "signature": "67b6ff45c271a0f2f54931151c86335d072e0bdb83aa6e00345a49030f2a735b",
+  "source": "c127b948ae4b02d9806a9b1ca52129e9940c04635a0f8b9829c2c2cd017b0aba",
+  "states": [
+    {
+      "page": "DELEGATED",
+      "stats": [
+        53.0,
+        66.0,
+        7.0
+      ],
+      "energy": 4,
+      "objects": [
+        {
+          "pos": 0,
+          "id": "GREEN_LOUSE",
+          "hp": 5,
+          "block": 0,
+          "powers": {
+            "POISON": 3
+          },
+          "internal_remaining": {}
+        },
+        {
+          "pos": 1,
+          "id": "RED_LOUSE",
+          "hp": 1,
+          "block": 0,
+          "powers": {
+            "POISON": 3,
+            "STRENGTH": 4
+          },
+          "internal_remaining": {}
+        }
+      ],
+      "piles": {
+        "hand": [
+          [
+            "Neutralize",
+            0
+          ],
+          [
+            "Defend_G",
+            0
+          ],
+          [
+            "Strike_G",
+            0
+          ],
+          [
+            "Strike_G",
+            0
+          ],
+          [
+            "Defend_G",
+            0
+          ]
+        ],
+        "discard": [
+          [
+            "Strike_G",
+            0
+          ],
+          [
+            "Strike_G",
+            0
+          ],
+          [
+            "AscendersBane",
+            0
+          ],
+          [
+            "Survivor",
+            0
+          ],
+          [
+            "Defend_G",
+            0
+          ],
+          [
+            "Strike_G",
+            0
+          ],
+          [
+            "Defend_G",
+            0
+          ],
+          [
+            "Defend_G",
+            0
+          ]
+        ],
+        "draw": [],
+        "exhaust": []
+      },
+      "public": [
+        1,
+        4,
+        10,
+        12,
+        13,
+        20,
+        22,
+        23,
+        170
+      ]
+    },
+    {
+      "page": "DELEGATED",
+      "stats": [
+        53.0,
+        66.0,
+        7.0
+      ],
+      "energy": 5,
+      "objects": [
+        {
+          "pos": 0,
+          "id": "GREEN_LOUSE",
+          "hp": 5,
+          "block": 0,
+          "powers": {
+            "POISON": 3
+          },
+          "internal_remaining": {}
+        },
+        {
+          "pos": 1,
+          "id": "RED_LOUSE",
+          "hp": 0,
+          "block": 0,
+          "powers": {},
+          "internal_remaining": {}
+        }
+      ],
+      "piles": {
+        "hand": [
+          [
+            "Defend_G",
+            0
+          ],
+          [
+            "Strike_G",
+            0
+          ],
+          [
+            "Strike_G",
+            0
+          ],
+          [
+            "Defend_G",
+            0
+          ],
+          [
+            "Strike_G",
+            0
+          ]
+        ],
+        "discard": [],
+        "draw": [
+          [
+            "AscendersBane",
+            0
+          ],
+          [
+            "Strike_G",
+            0
+          ],
+          [
+            "Defend_G",
+            0
+          ],
+          [
+            "Defend_G",
+            0
+          ],
+          [
+            "Strike_G",
+            0
+          ],
+          [
+            "Neutralize",
+            0
+          ],
+          [
+            "Survivor",
+            0
+          ],
+          [
+            "Defend_G",
+            0
+          ]
+        ],
+        "exhaust": []
+      },
+      "public": [
+        0,
+        3,
+        11,
+        12,
+        14,
+        170
+      ]
+    }
+  ],
+  "clones": [
+    {
+      "action": 0,
+      "next": "DELEGATED",
+      "gaps": [],
+      "hp": 53.0,
+      "bindings": [
+        2,
+        10,
+        11,
+        13,
+        170
+      ]
+    },
+    {
+      "action": 3,
+      "next": "DELEGATED",
+      "gaps": [],
+      "hp": 53.0,
+      "bindings": [
+        0,
+        11,
+        12,
+        13,
+        170
+      ]
+    },
+    {
+      "action": 11,
+      "next": "COMBAT_REWARD",
+      "gaps": [],
+      "hp": 53.0,
+      "bindings": [
+        110,
+        111,
+        171
+      ]
+    },
+    {
+      "action": 12,
+      "next": "COMBAT_REWARD",
+      "gaps": [],
+      "hp": 53.0,
+      "bindings": [
+        110,
+        111,
+        171
+      ]
+    },
+    {
+      "action": 14,
+      "next": "COMBAT_REWARD",
+      "gaps": [],
+      "hp": 53.0,
+      "bindings": [
+        110,
+        111,
+        171
+      ]
+    },
+    {
+      "action": 170,
+      "next": "DELEGATED",
+      "gaps": [],
+      "hp": 53.0,
+      "bindings": [
+        0,
+        1,
+        4,
+        12,
+        13,
+        170
+      ]
+    }
+  ]
+}

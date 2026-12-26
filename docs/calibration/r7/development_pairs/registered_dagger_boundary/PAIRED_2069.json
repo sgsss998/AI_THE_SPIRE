@@ -1,0 +1,128 @@
+{
+  "index": 2069,
+  "seed": 6967949284902067607,
+  "strategy": "boss_relic_and_poison",
+  "edition": "dbe57798c5c358c6f95a06113ec8d14beebd374203e047b24885dd73236cf809",
+  "action_number": 627,
+  "action": 170,
+  "scope": "controlled original room restored before the end-turn; simulator replay from reset",
+  "retail_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "before": {
+    "original_bodies": 7,
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "live_positions": [
+      1,
+      3,
+      5
+    ],
+    "hp": 3,
+    "energy": 2,
+    "block": 5,
+    "turn": 5,
+    "original_rights": [
+      "play",
+      "end",
+      "key",
+      "click",
+      "wait",
+      "state"
+    ],
+    "simulator_public_actions": [
+      2,
+      20,
+      21,
+      23,
+      40,
+      41,
+      43,
+      170,
+      193,
+      194,
+      196
+    ]
+  },
+  "after": {
+    "original_bodies": 9,
+    "order": [
+      0,
+      7,
+      1,
+      2,
+      3,
+      8,
+      4,
+      5,
+      6
+    ],
+    "live_positions": [
+      1,
+      4,
+      5
+    ],
+    "hp": 3,
+    "energy": 7,
+    "block": 0,
+    "turn": 6,
+    "original_rights": [
+      "play",
+      "end",
+      "key",
+      "click",
+      "wait",
+      "state"
+    ],
+    "simulator_public_actions": []
+  },
+  "physical_order": [
+    0,
+    1,
+    -1,
+    -1,
+    2,
+    3,
+    -1,
+    4,
+    -1
+  ],
+  "verified": [
+    "object identities and order",
+    "living slots and HP",
+    "player HP, maximum, gold, energy and block",
+    "ordered card IDs and upgrade counts in four piles",
+    "AI, card and shuffle RNG words and counters"
+  ],
+  "source_files": {
+    "CASE_2069.json": "5538e75ae435ab5840bc4fa01e53a9f601f07024850d966b1955632077db38d6",
+    "RETAIL_2069.json": "19220b19540895fbe25017ca3e43806cc9d5dd85be92771d585bb1fea33d2695",
+    "HISTORICAL.json": "19fbc028532a73ee714a2b684d78564f9782730c64943753cfd29745b3340673"
+  },
+  "same_width_repair": false,
+  "public_menu_missing": true,
+  "historical_controls": {
+    "experiments.sa_calibration_round7.deep_state.reptomancer_seven.verify": {
+      "record": "deep_state/reptomancer_seven/RESULT.json",
+      "sha256": "5f67bad0c5f858ec334e3ce2a744de6642c266f85db676713a22cdee09f9714d",
+      "matched": true
+    },
+    "experiments.sa_calibration_round7.deep_state.reptomancer_limit.probe": {
+      "record": "deep_state/reptomancer_limit/NINE.json",
+      "sha256": "85c798bda627604c8cb9a11d1fe8d5cf225d2fccebf301da4dd67ea0f7ec7b20",
+      "matched": true
+    }
+  },
+  "cause": "nine original objects exceed the seven physical rows in the signed observer; old observer publishes empty legal mask",
+  "separate_raw_difference": {
+    "storage_slot": 4,
+    "original_position": 7,
+    "original_powers": {},
+    "simulator_poison": 2
+  }
+}

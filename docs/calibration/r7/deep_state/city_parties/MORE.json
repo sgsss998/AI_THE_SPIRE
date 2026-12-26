@@ -1,0 +1,119 @@
+{
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "original_files": [
+    "Healer.die",
+    "Byrd.die",
+    "Centurion.getMove"
+  ],
+  "cases": [
+    {
+      "seed": 5014834162515420337,
+      "original_inputs": 247,
+      "old_legal": 0,
+      "new_legal": [
+        0,
+        170
+      ],
+      "physical": [
+        [
+          "byrd",
+          0,
+          29,
+          0
+        ],
+        [
+          "byrd",
+          16,
+          28,
+          0
+        ],
+        [
+          "byrd",
+          18,
+          28,
+          0
+        ]
+      ],
+      "targets": [],
+      "end": {
+        "page": "DELEGATED",
+        "scene": "act2/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 256,
+        "hp": 0,
+        "max_hp": 71,
+        "gold": 87,
+        "floor": 21,
+        "act": 2,
+        "event": null,
+        "legal": [],
+        "gaps": [],
+        "complete": true,
+        "done": true,
+        "sha256": "381dbacfc17cd473a995518e485ae9a99ac29da58b874db50f8571cbba6a0cde"
+      },
+      "peak": 21,
+      "steps": 276
+    },
+    {
+      "seed": 5257878323317610457,
+      "original_inputs": 290,
+      "old_legal": 0,
+      "new_legal": [
+        10,
+        170
+      ],
+      "physical": [
+        [
+          "centurion",
+          68,
+          80,
+          0
+        ],
+        [
+          "healer",
+          0,
+          57,
+          0
+        ]
+      ],
+      "targets": [
+        {
+          "a": 10,
+          "target": 0,
+          "remaining": [
+            [
+              "centurion",
+              64,
+              80,
+              0
+            ],
+            [
+              "healer",
+              0,
+              57,
+              0
+            ]
+          ]
+        }
+      ],
+      "end": {
+        "page": "DELEGATED",
+        "scene": "act2/ELITE/BATTLE/DELEGATED",
+        "engine_steps": 299,
+        "hp": 0,
+        "max_hp": 71,
+        "gold": 73,
+        "floor": 23,
+        "act": 2,
+        "event": null,
+        "legal": [],
+        "gaps": [],
+        "complete": true,
+        "done": true,
+        "sha256": "5ed1b70d32b9dcb9fe44984e90445f248fd5c892fd72efd9fe2811cb931f4932"
+      },
+      "peak": 23,
+      "steps": 325
+    }
+  ]
+}
