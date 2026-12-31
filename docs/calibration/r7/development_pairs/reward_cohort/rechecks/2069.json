@@ -1,0 +1,71 @@
+{
+  "job": {
+    "index": 2069,
+    "seed": 6967949284902067607,
+    "strategy": "boss_relic_and_poison",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        13167203945680474506,
+        16758206911489204299
+      ],
+      "shop_pitch": true
+    }
+  },
+  "result": {
+    "seed": 6967949284902067607,
+    "strategy": "boss_relic_and_poison",
+    "reason": "unsupported",
+    "floor": 22,
+    "page": "GRID_UNVERIFIED",
+    "actions": 328,
+    "first_partial": {
+      "step": 328,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+        "engine_steps": 294,
+        "hp": 33,
+        "max_hp": 33,
+        "gold": 28,
+        "floor": 22,
+        "act": 2,
+        "event": "OMINOUS_FORGE",
+        "legal": [
+          110,
+          111,
+          112
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "4d4b6bbdb3154945f17f9b6ae1eb3439d68ce1db9e8d247e093ebd2ed559d9fe"
+      },
+      "after": {
+        "page": "GRID_UNVERIFIED",
+        "scene": "act2/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+        "engine_steps": 295,
+        "hp": 33,
+        "max_hp": 33,
+        "gold": 28,
+        "floor": 22,
+        "act": 2,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "permanent_grid_task_origin_or_occurrence_binding_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "b814a6f391d68b82f0b43d8bd172eb69c725b7d21a3b54f5a4f3f545e6d84587"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "4bb1e1e96645f5703c584adf3310468a3353d992f50790b40169f4677c66d87d",
+    "repeat": true,
+    "cause": [
+      "permanent_grid_task_origin_or_occurrence_binding_unverified"
+    ]
+  }
+}

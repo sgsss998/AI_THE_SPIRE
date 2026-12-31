@@ -1,0 +1,182 @@
+{
+  "edition": "experiments.sa_calibration_round7.courier_process_sales",
+  "seed": 8130793661617264497,
+  "original_inputs": 395,
+  "checked_original_inputs": 395,
+  "field_group_checks": 7061,
+  "naturally_replayed": true,
+  "first_problem": null,
+  "passing_in_measured_scope": true,
+  "original_sleep_state": [],
+  "automatic_end_of_turn": [],
+  "reviewed_corpse_display": [
+    {
+      "index": 117,
+      "phase": "after",
+      "floor": 10,
+      "actors": [
+        {
+          "id": "SpikeSlime_S",
+          "hp": 0,
+          "dying": true,
+          "dead": false,
+          "native": {
+            "weakened": 2
+          },
+          "model": {}
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "phase": "before",
+      "floor": 10,
+      "actors": [
+        {
+          "id": "SpikeSlime_S",
+          "hp": 0,
+          "dying": true,
+          "dead": false,
+          "native": {
+            "weakened": 2
+          },
+          "model": {}
+        }
+      ]
+    },
+    {
+      "index": 147,
+      "phase": "after",
+      "floor": 10,
+      "actors": [
+        {
+          "id": "SpikeSlime_S",
+          "hp": 0,
+          "dying": true,
+          "dead": false,
+          "native": {
+            "weakened": 1
+          },
+          "model": {}
+        }
+      ]
+    },
+    {
+      "index": 148,
+      "phase": "before",
+      "floor": 10,
+      "actors": [
+        {
+          "id": "SpikeSlime_S",
+          "hp": 0,
+          "dying": true,
+          "dead": false,
+          "native": {
+            "weakened": 1
+          },
+          "model": {}
+        }
+      ]
+    },
+    {
+      "index": 351,
+      "phase": "after",
+      "floor": 18,
+      "actors": [
+        {
+          "id": "Looter",
+          "hp": 0,
+          "dying": true,
+          "dead": true,
+          "native": {},
+          "model": {
+            "poison": 2,
+            "thievery": 20
+          }
+        }
+      ]
+    },
+    {
+      "index": 352,
+      "phase": "before",
+      "floor": 18,
+      "actors": [
+        {
+          "id": "Looter",
+          "hp": 0,
+          "dying": true,
+          "dead": true,
+          "native": {},
+          "model": {
+            "poison": 2,
+            "thievery": 20
+          }
+        }
+      ]
+    }
+  ],
+  "acknowledged_only": [
+    {
+      "index": 71,
+      "original_command": "choose 0",
+      "potion_slots": [
+        {
+          "action": 105,
+          "slot": 0,
+          "before": 25,
+          "after": 0
+        }
+      ],
+      "next_decisions": [
+        105,
+        110
+      ]
+    },
+    {
+      "index": 193,
+      "original_command": "proceed",
+      "potion_slots": [],
+      "next_decisions": [
+        110
+      ]
+    },
+    {
+      "index": 245,
+      "original_command": "proceed",
+      "potion_slots": [
+        {
+          "action": 105,
+          "slot": 0,
+          "before": 28,
+          "after": 0
+        }
+      ],
+      "next_decisions": [
+        105,
+        110
+      ]
+    },
+    {
+      "index": 381,
+      "original_command": "choose 0",
+      "potion_slots": [
+        {
+          "action": 105,
+          "slot": 0,
+          "before": 23,
+          "after": 0
+        }
+      ],
+      "next_decisions": [
+        105,
+        110,
+        111
+      ]
+    }
+  ],
+  "raw_difference_types": {
+    "unbound": 4,
+    "unmatched_model_actions": 4,
+    "state": 6
+  }
+}

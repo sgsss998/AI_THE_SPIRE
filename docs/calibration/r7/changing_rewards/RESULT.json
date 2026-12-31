@@ -1,0 +1,131 @@
+{
+  "cases": [
+    {
+      "seed": 1053995961367044200,
+      "error_before": "Unsupported: Elite physical choice changed",
+      "choices": [
+        {
+          "choice": "leave",
+          "hp": 11.0,
+          "max_hp": 66.0,
+          "gold": 83.0,
+          "deck_size": 17.0
+        },
+        {
+          "choice": "back",
+          "hp": 11.0,
+          "max_hp": 66.0,
+          "gold": 83.0,
+          "deck_size": 17.0
+        },
+        {
+          "choice": "card0",
+          "hp": 11.0,
+          "max_hp": 66.0,
+          "gold": 83.0,
+          "deck_size": 18.0
+        },
+        {
+          "choice": "card1",
+          "hp": 11.0,
+          "max_hp": 66.0,
+          "gold": 83.0,
+          "deck_size": 18.0
+        },
+        {
+          "choice": "card2",
+          "hp": 11.0,
+          "max_hp": 66.0,
+          "gold": 83.0,
+          "deck_size": 18.0
+        },
+        {
+          "choice": "hp",
+          "hp": 13.0,
+          "max_hp": 68.0,
+          "gold": 83.0,
+          "deck_size": 17.0
+        },
+        {
+          "choice": "prior_card",
+          "hp": 11.0,
+          "max_hp": 66.0,
+          "gold": 83.0,
+          "deck_size": 18.0
+        }
+      ]
+    },
+    {
+      "seed": 6179986520354738407,
+      "error_before": "Unsupported: Wrong mushroom fight item or resulting inventory",
+      "choices": [
+        {
+          "choice": "leave",
+          "hp": 58.0,
+          "max_hp": 66.0,
+          "gold": 43.0,
+          "deck_size": 15.0
+        },
+        {
+          "choice": "back",
+          "hp": 58.0,
+          "max_hp": 66.0,
+          "gold": 43.0,
+          "deck_size": 15.0
+        },
+        {
+          "choice": "card0",
+          "hp": 58.0,
+          "max_hp": 66.0,
+          "gold": 43.0,
+          "deck_size": 16.0
+        },
+        {
+          "choice": "card1",
+          "hp": 58.0,
+          "max_hp": 66.0,
+          "gold": 43.0,
+          "deck_size": 16.0
+        },
+        {
+          "choice": "card2",
+          "hp": 58.0,
+          "max_hp": 66.0,
+          "gold": 43.0,
+          "deck_size": 16.0
+        },
+        {
+          "choice": "relic",
+          "hp": 58.0,
+          "max_hp": 66.0,
+          "gold": 43.0,
+          "deck_size": 15.0
+        }
+      ]
+    }
+  ],
+  "original": {
+    "original_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "methods": {
+      "screens.CardRewardScreen.reopen()V": [
+        "83: LDC Singing Bowl",
+        "124: INVOKEVIRTUAL com.megacrit.cardcrawl.ui.buttons.SingingBowlButton.show(Lcom/megacrit/cardcrawl/rewards/RewardItem;)V"
+      ],
+      "screens.CardRewardScreen.open(Ljava/util/ArrayList;Lcom/megacrit/cardcrawl/rewards/RewardItem;Ljava/lang/String;)V": [
+        "52: LDC Singing Bowl",
+        "73: INVOKEVIRTUAL com.megacrit.cardcrawl.ui.buttons.SingingBowlButton.show(Lcom/megacrit/cardcrawl/rewards/RewardItem;)V"
+      ],
+      "ui.buttons.SingingBowlButton.onClick()V": [
+        "30: ICONST_2",
+        "32: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+        "45: INVOKEVIRTUAL java.util.ArrayList.remove(Ljava/lang/Object;)Z"
+      ],
+      "characters.AbstractPlayer.gainGold(I)V": [
+        "1: LDC_W Ectoplasm",
+        "11: LDC_W Ectoplasm",
+        "20: RETURN",
+        "91: RETURN"
+      ]
+    }
+  }
+}

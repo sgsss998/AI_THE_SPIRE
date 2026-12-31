@@ -1,0 +1,210 @@
+{
+  "signature": "d93a8e25853cd6c1bb1999261c3d53f23e669fe75e809df864ab541a14d9a078",
+  "historical_parent": "cf8a2e85e894d7e79c4230864e65aaccdcf24556559ff8d561aa24c0b9c6f876",
+  "parent": "e59f8071f79a193599ea2b19ea2296cf2b18d529e64957f5e0519cf782c9cdde",
+  "groups": [
+    {
+      "index": 8100,
+      "signature": "d93a8e25853cd6c1bb1999261c3d53f23e669fe75e809df864ab541a14d9a078",
+      "original": "4b23dc0a7eb134e6e2d60fa378560409251db6ec4cc6902212d501a6a3966d0c",
+      "paired": "aea387ad7862f8cd8668f4e68cb6a5ccba87406ddab00131635a6aa8270ff3f2",
+      "original_inputs": 24,
+      "full_menu": [
+        1,
+        2,
+        4,
+        10,
+        13,
+        30,
+        33,
+        170
+      ],
+      "earlier_projected_power_differences": [
+        273,
+        274,
+        275
+      ],
+      "route": {
+        "index": 8100,
+        "old": 283,
+        "same_prefix": 283,
+        "actions": 285,
+        "floor": 16,
+        "reason": "unsupported",
+        "gaps": [
+          "death_boundary_unknown"
+        ],
+        "first_partial": {
+          "step": 285,
+          "before": {
+            "page": "DELEGATED",
+            "scene": "act1/BOSS/BATTLE/DELEGATED",
+            "engine_steps": 262,
+            "hp": 7,
+            "max_hp": 66,
+            "gold": 131,
+            "floor": 16,
+            "act": 1,
+            "event": null,
+            "legal": [
+              0,
+              1,
+              3,
+              12,
+              32,
+              170
+            ],
+            "gaps": [],
+            "complete": true,
+            "done": false,
+            "sha256": "c059c450e86d836c36b819c67dc8c302f96c0b667362a5577bf56514dc5cf3d8"
+          },
+          "after": {
+            "page": "DELEGATED",
+            "scene": "act1/BOSS/BATTLE/DELEGATED",
+            "engine_steps": 263,
+            "hp": 7,
+            "max_hp": 66,
+            "gold": 131,
+            "floor": 16,
+            "act": 1,
+            "event": null,
+            "legal": [],
+            "gaps": [
+              "death_boundary_unknown"
+            ],
+            "complete": false,
+            "done": false,
+            "sha256": "7f4da5cd057d3c837988cdd22c96f41d98a71b42dacb11de5358e398cc213fc2"
+          }
+        },
+        "semantic": null,
+        "route": "a5de56f9898c9cbbad729a7610fd8e08bfb248b3ac57013e2ef5599e431920a5"
+      }
+    },
+    {
+      "index": 6382,
+      "signature": "cf8a2e85e894d7e79c4230864e65aaccdcf24556559ff8d561aa24c0b9c6f876",
+      "original": "66bb8276e110f4a773244bad955f9aa9213a16aa354a8465a3bb97281e55a50f",
+      "paired": "ac5e4c8c4cf2b1ee6961e0e5cae13b115aa07ff3947dd258c57861d4e423eba0",
+      "original_inputs": 4,
+      "full_menu": [
+        1,
+        3,
+        4,
+        10,
+        12,
+        30,
+        32,
+        70,
+        105,
+        170
+      ],
+      "earlier_projected_power_differences": [
+        156
+      ],
+      "route": {
+        "index": 6382,
+        "old": 157,
+        "same_prefix": 103,
+        "actions": 454,
+        "floor": 37,
+        "reason": "unsupported",
+        "gaps": [
+          "reward_page_semantics_unverified"
+        ],
+        "first_partial": {
+          "step": 454,
+          "before": {
+            "page": "DELEGATED",
+            "scene": "act3/MONSTER/BATTLE/DELEGATED",
+            "engine_steps": 397,
+            "hp": 35,
+            "max_hp": 66,
+            "gold": 51,
+            "floor": 37,
+            "act": 3,
+            "event": null,
+            "legal": [
+              0,
+              1,
+              2,
+              3,
+              14,
+              15,
+              16,
+              17,
+              170
+            ],
+            "gaps": [],
+            "complete": true,
+            "done": false,
+            "sha256": "d7db3285a74edbe7d5efa7977a2eb2d6133c189359da89b523a001fe6018b57b"
+          },
+          "after": {
+            "page": "REWARD_UNVERIFIED",
+            "scene": "act3/MONSTER/REWARDS/REWARD_UNVERIFIED",
+            "engine_steps": 398,
+            "hp": 35,
+            "max_hp": 66,
+            "gold": 51,
+            "floor": 37,
+            "act": 3,
+            "event": null,
+            "legal": [],
+            "gaps": [
+              "reward_page_semantics_unverified"
+            ],
+            "complete": false,
+            "done": false,
+            "sha256": "487d9752937cb147fbe9aab9a18f8d31d0105e17989884f8d1347eb53d5c2bea"
+          }
+        },
+        "semantic": null,
+        "route": "6372096250ff512693d24a1b13ece111b7cf60fb9129957162499f3fec6d2fef"
+      }
+    }
+  ],
+  "negative": [
+    [
+      8100,
+      "slot"
+    ],
+    [
+      8100,
+      "id"
+    ],
+    [
+      8100,
+      "max"
+    ],
+    [
+      8100,
+      "hp"
+    ],
+    [
+      8100,
+      "move_name"
+    ],
+    [
+      6382,
+      "slot"
+    ],
+    [
+      6382,
+      "id"
+    ],
+    [
+      6382,
+      "max"
+    ],
+    [
+      6382,
+      "hp"
+    ],
+    [
+      6382,
+      "move_name"
+    ]
+  ]
+}

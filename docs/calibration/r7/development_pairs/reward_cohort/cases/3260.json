@@ -1,0 +1,567 @@
+{
+  "index": 3260,
+  "job": {
+    "index": 3260,
+    "seed": 7346725403137809641,
+    "strategy": "explore",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        5104093849763096883,
+        14202837715923809030
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "c8f81e15560d2755fc853012195cb64e05cae73132130c80d2460367bdff8315",
+  "source_trace": "8f5416c6b89a5d735f6902f588832bb61250b71177b7834e47b766c9fddac401",
+  "actions": [
+    110,
+    111,
+    110,
+    110,
+    0,
+    170,
+    1,
+    2,
+    110,
+    179,
+    112,
+    110,
+    172,
+    10,
+    170,
+    2,
+    22,
+    171,
+    110,
+    111,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    112,
+    110,
+    171,
+    110,
+    110,
+    114,
+    118,
+    105,
+    178,
+    171,
+    110,
+    112,
+    171,
+    110,
+    3,
+    111,
+    114,
+    110,
+    113,
+    112,
+    114,
+    111,
+    113,
+    113,
+    114,
+    179,
+    115,
+    110,
+    112,
+    111,
+    110,
+    172,
+    14,
+    113,
+    110,
+    110,
+    111,
+    177,
+    110,
+    105,
+    110,
+    110,
+    171,
+    110,
+    13,
+    4,
+    23,
+    111
+  ],
+  "source_status": "loss",
+  "previous_scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+  "original_problem": {
+    "step": 74,
+    "before": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+      "engine_steps": 77,
+      "hp": 66,
+      "max_hp": 66,
+      "gold": 63,
+      "floor": 8,
+      "act": 1,
+      "event": null,
+      "legal": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "8fe92c32ab5498d644a57cd8cd302507425c1c9fe898bc7fa7f8480c45b44cfb"
+    },
+    "after": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+      "engine_steps": 78,
+      "hp": 66,
+      "max_hp": 66,
+      "gold": 63,
+      "floor": 8,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111,
+        171
+      ],
+      "gaps": [
+        "native_reward_legal_oracle_partial",
+        "inventory_or_claim_actions_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "25ea89c043bd2606d2c84c74090842055380969c09bfd5a8ed00f45168861553"
+    }
+  },
+  "previous_page": "COMBAT_REWARD",
+  "page": "COMBAT_REWARD",
+  "before": {
+    "resources": [
+      66.0,
+      66.0,
+      63.0,
+      8.0,
+      1.0,
+      20.0
+    ],
+    "floor": 8.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      5.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        69,
+        0
+      ],
+      [
+        331,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "RING_OF_THE_SNAKE",
+        0
+      ],
+      [
+        "NEOWS_LAMENT",
+        0
+      ],
+      [
+        "SINGING_BOWL",
+        0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "keys": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rows": [
+      [
+        4.0,
+        18.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        116.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        249.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        60.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        3.0,
+        27.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        14.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 77,
+    "packet": "0ffb1b3686b23f619affd8715bff47e882d251966e76e0e988b5ca8f72dd1265"
+  },
+  "after": {
+    "resources": [
+      66.0,
+      66.0,
+      63.0,
+      8.0,
+      1.0,
+      20.0
+    ],
+    "floor": 8.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      5.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        69,
+        0
+      ],
+      [
+        331,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "RING_OF_THE_SNAKE",
+        0
+      ],
+      [
+        "NEOWS_LAMENT",
+        0
+      ],
+      [
+        "SINGING_BOWL",
+        0
+      ]
+    ],
+    "belt": [
+      "FRUIT_JUICE",
+      null
+    ],
+    "keys": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rows": [
+      [
+        4.0,
+        18.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        116.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        249.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        60.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        14.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 78,
+    "packet": "40e2af8ef184a9421cb026701c5f806c9f8d590ec71d99ba0e4e50c82f94ea17"
+  },
+  "owner": "experiments.sa_calibration_round7.special_loot.session.SpecialLoot",
+  "public_actions": [
+    105,
+    110,
+    111,
+    171
+  ],
+  "public_rewards": [
+    [
+      4.0,
+      18.0,
+      0.0,
+      0.0,
+      0.0,
+      1
+    ],
+    [
+      15,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "underlying": [
+    {
+      "slot": 0,
+      "kind": "GOLD",
+      "legal": true,
+      "attributes": [
+        18.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 1,
+      "kind": "CARD",
+      "legal": true,
+      "attributes": [
+        116.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 2,
+      "kind": "CARD",
+      "legal": true,
+      "attributes": [
+        249.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 3,
+      "kind": "CARD",
+      "legal": true,
+      "attributes": [
+        60.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 4,
+      "kind": "SKIP",
+      "legal": true,
+      "attributes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 5,
+      "kind": "SINGING_BOWL",
+      "legal": true,
+      "attributes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "original_rights": [
+    50,
+    75,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86
+  ]
+}

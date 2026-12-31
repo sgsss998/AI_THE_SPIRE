@@ -1,0 +1,130 @@
+{
+  "index": 92,
+  "before": {
+    "seed": 7585157208640538230,
+    "strategy": "act3_keys",
+    "reason": "unsupported",
+    "floor": 16,
+    "page": "DELEGATED",
+    "actions": 267,
+    "first_partial": {
+      "step": 49,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 40,
+        "hp": 52,
+        "max_hp": 66,
+        "gold": 128,
+        "floor": 3,
+        "act": 1,
+        "event": null,
+        "legal": [
+          0,
+          1,
+          12,
+          13,
+          70,
+          105,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "c878d093e8d3a16e3b8c2e8060ba6a36dfa5b766d5018684e049abe48b7bace3"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 41,
+        "hp": 52,
+        "max_hp": 66,
+        "gold": 128,
+        "floor": 3,
+        "act": 1,
+        "event": null,
+        "legal": [
+          105,
+          110,
+          111,
+          112
+        ],
+        "gaps": [
+          "hand_belt_effect_or_target_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "22fd994e8c912d3bca73f74629493f8e5a9446142d79b71416b66b4284258358"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "7de43556063fbd73322b027157ae74c12e5ccc4091fe529e768645d3b2147885",
+    "repeat": true,
+    "cause": [
+      "death_boundary_unknown"
+    ]
+  },
+  "after": {
+    "seed": 7585157208640538230,
+    "strategy": "act3_keys",
+    "reason": "unsupported",
+    "floor": 16,
+    "page": "DELEGATED",
+    "actions": 281,
+    "first_partial": {
+      "step": 281,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/BOSS/BATTLE/DELEGATED",
+        "engine_steps": 235,
+        "hp": 20,
+        "max_hp": 66,
+        "gold": 106,
+        "floor": 16,
+        "act": 1,
+        "event": null,
+        "legal": [
+          0,
+          1,
+          2,
+          13,
+          33,
+          53,
+          70,
+          105,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "97c484fecca6473c704358c6d00921ad4a159b4d896ef8bcaa1456c659caf122"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act1/BOSS/BATTLE/DELEGATED",
+        "engine_steps": 236,
+        "hp": 20,
+        "max_hp": 66,
+        "gold": 106,
+        "floor": 16,
+        "act": 1,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "death_boundary_unknown"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "f230510617a8c6ad52438809814aedb9821c7a9b75063480cfbb6a1f7a559331"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "d0f30dd5bfc66b5c57b7e67573bf062fd8155354ee6066d4b1123efa260aed71",
+    "repeat": true,
+    "cause": [
+      "death_boundary_unknown"
+    ]
+  }
+}

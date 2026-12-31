@@ -1,0 +1,325 @@
+{
+  "signature": "0cadac134ec64f552a51a4b945cb5d2fd49cb333b8a07f48817ead54bff5adda",
+  "parent": "4b2ae2e3795fd931cddb8ddb27e09c33773d2e1b32debdb20762609aaf4fe926",
+  "original_frames": 6,
+  "control_frames": 6,
+  "negative": [
+    [
+      1826,
+      "queue"
+    ],
+    [
+      1826,
+      "card_queue"
+    ],
+    [
+      1826,
+      "end_queued"
+    ],
+    [
+      1826,
+      "turn_ended"
+    ],
+    [
+      1826,
+      "half_dead"
+    ],
+    [
+      1826,
+      "escaping"
+    ],
+    [
+      1826,
+      "will_escape"
+    ],
+    [
+      1826,
+      "same_turn"
+    ],
+    [
+      4568,
+      "queue"
+    ],
+    [
+      4568,
+      "card_queue"
+    ],
+    [
+      4568,
+      "end_queued"
+    ],
+    [
+      4568,
+      "turn_ended"
+    ],
+    [
+      4568,
+      "half_dead"
+    ],
+    [
+      4568,
+      "escaping"
+    ],
+    [
+      4568,
+      "will_escape"
+    ],
+    [
+      4568,
+      "same_turn"
+    ],
+    [
+      6058,
+      "queue"
+    ],
+    [
+      6058,
+      "card_queue"
+    ],
+    [
+      6058,
+      "end_queued"
+    ],
+    [
+      6058,
+      "turn_ended"
+    ],
+    [
+      6058,
+      "half_dead"
+    ],
+    [
+      6058,
+      "escaping"
+    ],
+    [
+      6058,
+      "will_escape"
+    ],
+    [
+      6058,
+      "same_turn"
+    ]
+  ],
+  "cases": [
+    {
+      "index": 1826,
+      "slot": 0,
+      "original": "9ee22bd66c5d2ef0a559f870cc4abe50b50802749bb635783c49d01e06ed4488",
+      "control": "9f46f0954391a6d93e9a5f4bdeb2e283067d0de9ee5e78a74e61972f8c4031f5",
+      "comparison": "cca1dd0081607a7110302cf5ca23841aaebe435bf068ee25c4fc625b6cfa3e91",
+      "original_effect": {
+        "extra_card": "Well Laid Plans",
+        "energy": 3
+      },
+      "route": {
+        "index": 1826,
+        "old": 192,
+        "same_prefix": 192,
+        "actions": 193,
+        "floor": 12,
+        "reason": "unsupported",
+        "gaps": [
+          "death_boundary_unknown"
+        ],
+        "first_partial": {
+          "step": 193,
+          "before": {
+            "page": "DELEGATED",
+            "scene": "act1/MONSTER/BATTLE/DELEGATED",
+            "engine_steps": 179,
+            "hp": 5,
+            "max_hp": 66,
+            "gold": 49,
+            "floor": 12,
+            "act": 1,
+            "event": null,
+            "legal": [
+              2,
+              3,
+              4,
+              5,
+              20,
+              21,
+              170
+            ],
+            "gaps": [],
+            "complete": true,
+            "done": false,
+            "sha256": "4310d7240464cecbee58693d5a735c5c1182326356ef30b6fc04696637d6786e"
+          },
+          "after": {
+            "page": "DELEGATED",
+            "scene": "act1/MONSTER/BATTLE/DELEGATED",
+            "engine_steps": 180,
+            "hp": 5,
+            "max_hp": 66,
+            "gold": 49,
+            "floor": 12,
+            "act": 1,
+            "event": null,
+            "legal": [],
+            "gaps": [
+              "death_boundary_unknown"
+            ],
+            "complete": false,
+            "done": false,
+            "sha256": "35613205d99fc4f3cfe9a022e13c535faef700a97c58d1e80df3480f76bf9c88"
+          }
+        },
+        "semantic": null,
+        "route": "3dbe6779488c3b814defc3355703838c396b367f6be0e4f86733be9defdbf2a6"
+      }
+    },
+    {
+      "index": 4568,
+      "slot": 3,
+      "original": "9d309cef84fae8ca0df5283c6386e9ea9e720df531fdd56800307a86f6ce8bed",
+      "control": "c8f631a8f3a8971cf4dc2ca16d69f3b48b03c237441b04b15d5a1dbcbe6d190c",
+      "comparison": "22d998476657b8e3858caba97f526f45bc9ad7cb1ec0c7a09a62a5a02770cb75",
+      "original_effect": {
+        "extra_card": "AscendersBane",
+        "energy": 3
+      },
+      "route": {
+        "index": 4568,
+        "old": 156,
+        "same_prefix": 156,
+        "actions": 158,
+        "floor": 7,
+        "reason": "unsupported",
+        "gaps": [
+          "death_boundary_unknown"
+        ],
+        "first_partial": {
+          "step": 158,
+          "before": {
+            "page": "DELEGATED",
+            "scene": "act1/MONSTER/BATTLE/DELEGATED",
+            "engine_steps": 141,
+            "hp": 14,
+            "max_hp": 71,
+            "gold": 27,
+            "floor": 7,
+            "act": 1,
+            "event": null,
+            "legal": [
+              0,
+              2,
+              3,
+              21,
+              31,
+              170
+            ],
+            "gaps": [],
+            "complete": true,
+            "done": false,
+            "sha256": "f2e3e1ea6e352cbd899bee7b512dc5c77f2b96f92df92e6419f6178da76249af"
+          },
+          "after": {
+            "page": "DELEGATED",
+            "scene": "act1/MONSTER/BATTLE/DELEGATED",
+            "engine_steps": 142,
+            "hp": 14,
+            "max_hp": 71,
+            "gold": 27,
+            "floor": 7,
+            "act": 1,
+            "event": null,
+            "legal": [],
+            "gaps": [
+              "death_boundary_unknown"
+            ],
+            "complete": false,
+            "done": false,
+            "sha256": "ec17e9bc54cd4e0e1b1d290771b4ef7a6ff1d93b19257c05fccd2d93c8799213"
+          }
+        },
+        "semantic": null,
+        "route": "e375385de26eec2ee25819692f10434b2ead542b2c834dc4836e2a73ebc915c5"
+      }
+    },
+    {
+      "index": 6058,
+      "slot": 0,
+      "original": "ea836617a5c7e98b26d0893770e2f795213eb3fbbbc5700a219be01e451bb717",
+      "control": "8f56145c8b153a838ad001385ea4d7c636574a9e90f622b613d6b0c8b6762ffc",
+      "comparison": "e8abf44b16f48ee8a30f89c74d7846c2f5e7e64719406525589952b1de1053f0",
+      "original_effect": {
+        "poison": [
+          0,
+          3,
+          3,
+          5
+        ],
+        "without": [
+          0,
+          3,
+          3,
+          3
+        ],
+        "extra_random_calls": 1
+      },
+      "route": {
+        "index": 6058,
+        "old": 142,
+        "same_prefix": 142,
+        "actions": 143,
+        "floor": 8,
+        "reason": "unsupported",
+        "gaps": [
+          "death_boundary_unknown"
+        ],
+        "first_partial": {
+          "step": 143,
+          "before": {
+            "page": "DELEGATED",
+            "scene": "act1/MONSTER/BATTLE/DELEGATED",
+            "engine_steps": 131,
+            "hp": 51,
+            "max_hp": 60,
+            "gold": 87,
+            "floor": 8,
+            "act": 1,
+            "event": null,
+            "legal": [
+              2,
+              3,
+              21,
+              24,
+              31,
+              34,
+              41,
+              44,
+              170
+            ],
+            "gaps": [],
+            "complete": true,
+            "done": false,
+            "sha256": "13821a4ffcfc0deed2786e5dbd8f5b061459b1450e14c54dea6bb89bce10f73d"
+          },
+          "after": {
+            "page": "DELEGATED",
+            "scene": "act1/MONSTER/BATTLE/DELEGATED",
+            "engine_steps": 132,
+            "hp": 51,
+            "max_hp": 60,
+            "gold": 87,
+            "floor": 8,
+            "act": 1,
+            "event": null,
+            "legal": [],
+            "gaps": [
+              "death_boundary_unknown"
+            ],
+            "complete": false,
+            "done": false,
+            "sha256": "a257fbc8bf717ec20ad9b6e2d0b01f5948b2249ba300894c51f0f7400ab7b0ae"
+          }
+        },
+        "semantic": null,
+        "route": "b30c0044378b102686a8895327d7b6e8bcff953663e349a6fd13d82aa911b528"
+      }
+    }
+  ]
+}

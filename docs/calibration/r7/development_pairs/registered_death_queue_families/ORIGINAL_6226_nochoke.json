@@ -1,0 +1,901 @@
+{
+  "status": "settled",
+  "rows": [
+    {
+      "command": "play 2",
+      "rights": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "30b50c64-82bb-4dd7-a48b-3aa959ed96a0",
+            "Bouncing Flask",
+            0,
+            0,
+            false
+          ],
+          [
+            "e2055310-a949-4a63-8294-0967ccc6ea19",
+            "Phantasmal Killer",
+            0,
+            0,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ae58f51f-35a7-4f8a-93f1-e5ce77b0ddaa",
+            "Dash",
+            0,
+            2,
+            false
+          ],
+          [
+            "db4004a6-4bd3-4830-a6e9-72f57db03d1a",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "930deb8f-ea3a-4f75-a3d5-61504016de33",
+            "Prepared",
+            0,
+            0,
+            false
+          ],
+          [
+            "d7be1b69-571b-4220-8a34-59db612bc6fa",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "098ee401-1f1a-428b-aa55-f36b82aa4c41",
+            "Accuracy",
+            0,
+            1,
+            false
+          ],
+          [
+            "388b92ec-6442-4a73-aa7c-69f3544b3f5a",
+            "Envenom",
+            0,
+            2,
+            false
+          ],
+          [
+            "e9a45891-4e31-4f03-b036-52dd73f1cf47",
+            "Catalyst",
+            0,
+            1,
+            false
+          ],
+          [
+            "633b0a38-13ce-4fb7-b041-87bbae00e03b",
+            "Malaise",
+            0,
+            -1,
+            false
+          ],
+          [
+            "0e5df87d-a806-45df-876e-f8a19e8883f4",
+            "Neutralize",
+            0,
+            0,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "8106ecba-72b6-4654-b28c-ad62e971dbdd",
+            "Bullet Time",
+            0,
+            3,
+            false
+          ],
+          [
+            "62240e49-410f-4383-a6ba-37658aa3f054",
+            "Choke",
+            0,
+            0,
+            false
+          ],
+          [
+            "a18213ff-407d-49a1-b5cd-25858d5ed51e",
+            "Flying Knee",
+            0,
+            0,
+            false
+          ]
+        ],
+        "exhaust": [],
+        "selected": [],
+        "powers": {
+          "No Draw": -1,
+          "Energized": 1
+        },
+        "ui": "NONE",
+        "turn": 1,
+        "enemies": [
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 3,
+            "gone": false,
+            "powers": {}
+          },
+          {
+            "id": "FuzzyLouseNormal",
+            "hp": 4,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [],
+        "ai": [
+          "17294838372541454110",
+          "15659873427427520195",
+          2
+        ],
+        "card": [
+          "9770807100802076880",
+          "15185432022063687726",
+          0
+        ],
+        "shuffle": [
+          "15185432022063687726",
+          "17294838372541454110",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "last_move_id": 4,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 18,
+          "intent": "DEBUFF",
+          "move_id": 4,
+          "name": "Louse",
+          "current_hp": 3,
+          "block": 12,
+          "id": "FuzzyLouseDefensive",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 7,
+          "last_move_id": 4,
+          "half_dead": false,
+          "move_adjusted_damage": 7,
+          "max_hp": 12,
+          "intent": "ATTACK",
+          "move_id": 3,
+          "name": "Louse",
+          "current_hp": 4,
+          "block": 11,
+          "id": "FuzzyLouseNormal",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 59,
+        "block": 0,
+        "max_hp": 66,
+        "powers": [
+          {
+            "amount": -1,
+            "name": "No Draw",
+            "id": "No Draw"
+          },
+          {
+            "amount": 1,
+            "name": "Energized",
+            "id": "Energized"
+          }
+        ],
+        "energy": 0
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 59,
+      "maximum": 66,
+      "gold": 114,
+      "turn": 1,
+      "act": 1,
+      "floor": 2,
+      "held": [
+        [
+          "Pandora's Box",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "play",
+          "end",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "NONE",
+          "screen_state": {},
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 0,
+                "name": "Bouncing Flask",
+                "id": "Bouncing Flask",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "30b50c64-82bb-4dd7-a48b-3aa959ed96a0",
+                "upgrades": 0,
+                "rarity": "UNCOMMON",
+                "has_target": false
+              },
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 0,
+                "name": "Phantasmal Killer",
+                "id": "Phantasmal Killer",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "e2055310-a949-4a63-8294-0967ccc6ea19",
+                "upgrades": 0,
+                "rarity": "RARE",
+                "has_target": false
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": -1,
+                "last_move_id": 4,
+                "half_dead": false,
+                "move_adjusted_damage": -1,
+                "max_hp": 18,
+                "intent": "DEBUFF",
+                "move_id": 4,
+                "name": "Louse",
+                "current_hp": 3,
+                "block": 12,
+                "id": "FuzzyLouseDefensive",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 7,
+                "last_move_id": 4,
+                "half_dead": false,
+                "move_adjusted_damage": 7,
+                "max_hp": 12,
+                "intent": "ATTACK",
+                "move_id": 3,
+                "name": "Louse",
+                "current_hp": 4,
+                "block": 11,
+                "id": "FuzzyLouseNormal",
+                "powers": []
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "command": "stop",
+      "rights": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "30b50c64-82bb-4dd7-a48b-3aa959ed96a0",
+            "Bouncing Flask",
+            0,
+            0,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "ae58f51f-35a7-4f8a-93f1-e5ce77b0ddaa",
+            "Dash",
+            0,
+            2,
+            false
+          ],
+          [
+            "db4004a6-4bd3-4830-a6e9-72f57db03d1a",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "930deb8f-ea3a-4f75-a3d5-61504016de33",
+            "Prepared",
+            0,
+            0,
+            false
+          ],
+          [
+            "d7be1b69-571b-4220-8a34-59db612bc6fa",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "098ee401-1f1a-428b-aa55-f36b82aa4c41",
+            "Accuracy",
+            0,
+            1,
+            false
+          ],
+          [
+            "388b92ec-6442-4a73-aa7c-69f3544b3f5a",
+            "Envenom",
+            0,
+            2,
+            false
+          ],
+          [
+            "e9a45891-4e31-4f03-b036-52dd73f1cf47",
+            "Catalyst",
+            0,
+            1,
+            false
+          ],
+          [
+            "633b0a38-13ce-4fb7-b041-87bbae00e03b",
+            "Malaise",
+            0,
+            -1,
+            false
+          ],
+          [
+            "0e5df87d-a806-45df-876e-f8a19e8883f4",
+            "Neutralize",
+            0,
+            0,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "8106ecba-72b6-4654-b28c-ad62e971dbdd",
+            "Bullet Time",
+            0,
+            3,
+            false
+          ],
+          [
+            "62240e49-410f-4383-a6ba-37658aa3f054",
+            "Choke",
+            0,
+            0,
+            false
+          ],
+          [
+            "a18213ff-407d-49a1-b5cd-25858d5ed51e",
+            "Flying Knee",
+            0,
+            0,
+            false
+          ],
+          [
+            "e2055310-a949-4a63-8294-0967ccc6ea19",
+            "Phantasmal Killer",
+            0,
+            0,
+            false
+          ]
+        ],
+        "exhaust": [],
+        "selected": [],
+        "powers": {
+          "No Draw": -1,
+          "Energized": 1,
+          "Phantasmal": 1
+        },
+        "ui": "NONE",
+        "turn": 1,
+        "enemies": [
+          {
+            "id": "FuzzyLouseDefensive",
+            "hp": 3,
+            "gone": false,
+            "powers": {}
+          },
+          {
+            "id": "FuzzyLouseNormal",
+            "hp": 4,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [],
+        "ai": [
+          "17294838372541454110",
+          "15659873427427520195",
+          2
+        ],
+        "card": [
+          "9770807100802076880",
+          "15185432022063687726",
+          0
+        ],
+        "shuffle": [
+          "15185432022063687726",
+          "17294838372541454110",
+          1
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "last_move_id": 4,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 18,
+          "intent": "DEBUFF",
+          "move_id": 4,
+          "name": "Louse",
+          "current_hp": 3,
+          "block": 12,
+          "id": "FuzzyLouseDefensive",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 7,
+          "last_move_id": 4,
+          "half_dead": false,
+          "move_adjusted_damage": 7,
+          "max_hp": 12,
+          "intent": "ATTACK",
+          "move_id": 3,
+          "name": "Louse",
+          "current_hp": 4,
+          "block": 11,
+          "id": "FuzzyLouseNormal",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 59,
+        "block": 0,
+        "max_hp": 66,
+        "powers": [
+          {
+            "amount": -1,
+            "name": "No Draw",
+            "id": "No Draw"
+          },
+          {
+            "amount": 1,
+            "name": "Energized",
+            "id": "Energized"
+          },
+          {
+            "amount": 1,
+            "name": "Phantasmal",
+            "id": "Phantasmal"
+          }
+        ],
+        "energy": 0
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 59,
+      "maximum": 66,
+      "gold": 114,
+      "turn": 1,
+      "act": 1,
+      "floor": 2,
+      "held": [
+        [
+          "Pandora's Box",
+          -1
+        ]
+      ],
+      "wire": {
+        "available_commands": [
+          "play",
+          "end",
+          "key",
+          "click",
+          "wait",
+          "state"
+        ],
+        "game_state": {
+          "screen_type": "NONE",
+          "screen_state": {},
+          "potions": [
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            },
+            {
+              "requires_target": false,
+              "can_use": false,
+              "can_discard": false,
+              "name": "Potion Slot",
+              "id": "Potion Slot"
+            }
+          ],
+          "combat_state": {
+            "hand": [
+              {
+                "exhausts": false,
+                "is_playable": true,
+                "cost": 0,
+                "name": "Bouncing Flask",
+                "id": "Bouncing Flask",
+                "type": "SKILL",
+                "ethereal": false,
+                "uuid": "30b50c64-82bb-4dd7-a48b-3aa959ed96a0",
+                "upgrades": 0,
+                "rarity": "UNCOMMON",
+                "has_target": false
+              }
+            ],
+            "monsters": [
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": -1,
+                "last_move_id": 4,
+                "half_dead": false,
+                "move_adjusted_damage": -1,
+                "max_hp": 18,
+                "intent": "DEBUFF",
+                "move_id": 4,
+                "name": "Louse",
+                "current_hp": 3,
+                "block": 12,
+                "id": "FuzzyLouseDefensive",
+                "powers": []
+              },
+              {
+                "is_gone": false,
+                "move_hits": 1,
+                "move_base_damage": 7,
+                "last_move_id": 4,
+                "half_dead": false,
+                "move_adjusted_damage": 7,
+                "max_hp": 12,
+                "intent": "ATTACK",
+                "move_id": 3,
+                "name": "Louse",
+                "current_hp": 4,
+                "block": 11,
+                "id": "FuzzyLouseNormal",
+                "powers": []
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "barrier": [],
+  "horn": [],
+  "seed": 8434300078150834798,
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "fixture_sources": {
+    "CurlRoom.java": "7ec3b11dec66aca5a56ff3d5d6c300ec4436d8d9518d3869a80a983f4629e7a2",
+    "FixtureHand.java": "f43aa25ba964f48aa26b0549c1dbe9da8d4264bcc98cce9ae1f845c7ffbf81a1",
+    "PriorCasualty.java": "cbbc307c54e1accab198adbed1593e5eeddea433aa83526f3f8109b0f91ec4e7",
+    "Moves.java": "937e2f47210c690dfd4deefea6fbe245594424c1eee1188c2a77de3cea442c88",
+    "HornWatch.java": "3870b8da9a78777521ed264e3fda5c10e327520a121eed9a212ba3490ea64726",
+    "Barrier.java": "b9505fd3282aacbf1344ba1e2c2ce089cbd2d8b1037fa859a773a1843c432835"
+  },
+  "peer": "19def2d89f8fff539014584edce6769e700d936c3d4da49b55aa9524e8f00702",
+  "index": 6226,
+  "control": "nochoke",
+  "setup": {
+    "index": 6226,
+    "seed": 8434300078150834798,
+    "floor": 2,
+    "act": 1,
+    "actors": [
+      {
+        "id": "GREEN_LOUSE",
+        "hp": 3,
+        "max": 18,
+        "block": 12,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {},
+        "move": "GREEN_LOUSE_SPIT_WEB",
+        "move_field": "WEAKEN",
+        "misc": 8,
+        "intent": "DEBUFF",
+        "displayed_damage": 0,
+        "hits": 0
+      },
+      {
+        "id": "RED_LOUSE",
+        "hp": 4,
+        "max": 12,
+        "block": 11,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {},
+        "move": "RED_LOUSE_BITE",
+        "move_field": "BITE",
+        "misc": 7,
+        "intent": "ATTACK",
+        "displayed_damage": 7,
+        "hits": 1
+      }
+    ],
+    "stats": [
+      59.0,
+      66.0,
+      114.0
+    ],
+    "piles": [
+      [
+        [
+          "Bouncing Flask",
+          5,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "Phantasmal Killer",
+          7,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          "Bullet Time",
+          4,
+          0,
+          3,
+          3,
+          0,
+          0
+        ],
+        [
+          "Choke",
+          10,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "Flying Knee",
+          13,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          "Dash",
+          6,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          "Survivor",
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Prepared",
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "AscendersBane",
+          0,
+          0,
+          -3,
+          -3,
+          0,
+          0
+        ],
+        [
+          "Accuracy",
+          8,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Envenom",
+          9,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          "Catalyst",
+          3,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Malaise",
+          11,
+          0,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          "Neutralize",
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "exhaust": [],
+    "held": [
+      [
+        "Pandora's Box",
+        -1
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "energy": 0,
+    "block": 0,
+    "turn": 1,
+    "powers": {
+      "NO_DRAW": 1,
+      "ENERGIZED": 1
+    },
+    "commands": [
+      "play 2",
+      "stop"
+    ],
+    "screens": [
+      "NONE",
+      "NONE"
+    ],
+    "ai": [
+      17294838372541454110,
+      15659873427427520195,
+      2
+    ],
+    "shuffle": [
+      15185432022063687726,
+      17294838372541454110,
+      1
+    ],
+    "card": [
+      9770807100802076880,
+      15185432022063687726,
+      0
+    ],
+    "display": "2HCI0Y7GZYRZ8"
+  },
+  "case": "88af000f73fe24c589005a6f83fd3f6baaf548e8d35090cccc87e7c58d734df9"
+}

@@ -1,0 +1,54 @@
+{
+  "game": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "elite": [
+    "38: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.MonsterRoomElite.addRelicToRewards(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)V",
+    "61: INVOKESPECIAL com.megacrit.cardcrawl.rooms.MonsterRoomElite.addEmeraldKey()V"
+  ],
+  "key": [
+    "147: LDC Sozu",
+    "158: LDC Sozu",
+    "400: NEW com.megacrit.cardcrawl.vfx.ObtainKeyEffect",
+    "404: GETSTATIC com.megacrit.cardcrawl.vfx.ObtainKeyEffect$KeyColor.BLUE:Lcom/megacrit/cardcrawl/vfx/ObtainKeyEffect$KeyColor;",
+    "407: INVOKESPECIAL com.megacrit.cardcrawl.vfx.ObtainKeyEffect.<init>(Lcom/megacrit/cardcrawl/vfx/ObtainKeyEffect$KeyColor;)V",
+    "449: NEW com.megacrit.cardcrawl.vfx.ObtainKeyEffect",
+    "453: GETSTATIC com.megacrit.cardcrawl.vfx.ObtainKeyEffect$KeyColor.GREEN:Lcom/megacrit/cardcrawl/vfx/ObtainKeyEffect$KeyColor;",
+    "456: INVOKESPECIAL com.megacrit.cardcrawl.vfx.ObtainKeyEffect.<init>(Lcom/megacrit/cardcrawl/vfx/ObtainKeyEffect$KeyColor;)V"
+  ],
+  "pen_nib": [
+    "15: ICONST_0",
+    "16: PUTFIELD com.megacrit.cardcrawl.relics.PenNib.counter:I"
+  ],
+  "wheel": [
+    "114: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>()V",
+    "144: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>()V",
+    "179: LDC Prayer Wheel",
+    "209: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>()V"
+  ],
+  "fruit": [
+    "8: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V"
+  ],
+  "store": [
+    "63: BIPUSH 20",
+    "65: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.loseGold(I)V",
+    "105: INVOKESTATIC com.megacrit.cardcrawl.helpers.PotionHelper.getRandomPotion()Lcom/megacrit/cardcrawl/potions/AbstractPotion;",
+    "136: BIPUSH 30",
+    "138: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.loseGold(I)V",
+    "178: INVOKESTATIC com.megacrit.cardcrawl.helpers.PotionHelper.getRandomPotion()Lcom/megacrit/cardcrawl/potions/AbstractPotion;",
+    "198: INVOKESTATIC com.megacrit.cardcrawl.helpers.PotionHelper.getRandomPotion()Lcom/megacrit/cardcrawl/potions/AbstractPotion;",
+    "229: BIPUSH 40",
+    "231: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.loseGold(I)V",
+    "271: INVOKESTATIC com.megacrit.cardcrawl.helpers.PotionHelper.getRandomPotion()Lcom/megacrit/cardcrawl/potions/AbstractPotion;",
+    "291: INVOKESTATIC com.megacrit.cardcrawl.helpers.PotionHelper.getRandomPotion()Lcom/megacrit/cardcrawl/potions/AbstractPotion;",
+    "311: INVOKESTATIC com.megacrit.cardcrawl.helpers.PotionHelper.getRandomPotion()Lcom/megacrit/cardcrawl/potions/AbstractPotion;"
+  ],
+  "bottled_skill": [
+    "9: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getSkills()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+    "59: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.gridSelectScreen:Lcom/megacrit/cardcrawl/screens/select/GridCardSelectScreen;",
+    "71: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getSkills()Lcom/megacrit/cardcrawl/cards/CardGroup;"
+  ],
+  "bottled_power": [
+    "9: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPowers()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+    "59: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.gridSelectScreen:Lcom/megacrit/cardcrawl/screens/select/GridCardSelectScreen;",
+    "71: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPowers()Lcom/megacrit/cardcrawl/cards/CardGroup;"
+  ]
+}

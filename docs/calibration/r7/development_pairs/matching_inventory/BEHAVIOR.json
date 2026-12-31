@@ -1,0 +1,443 @@
+{
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "observed_relics": [
+    "AKABEKO",
+    "ART_OF_WAR",
+    "BAG_OF_MARBLES",
+    "BAG_OF_PREPARATION",
+    "BIRD_FACED_URN",
+    "BLOOD_VIAL",
+    "BRONZE_SCALES",
+    "BUSTED_CROWN",
+    "CALLING_BELL",
+    "CENTENNIAL_PUZZLE",
+    "COFFEE_DRIPPER",
+    "CURSED_KEY",
+    "EMPTY_CAGE",
+    "FROZEN_EGG",
+    "FUSION_HAMMER",
+    "GOLDEN_IDOL",
+    "GREMLIN_HORN",
+    "HORN_CLEAT",
+    "ICE_CREAM",
+    "JUZU_BRACELET",
+    "LANTERN",
+    "LEES_WAFFLE",
+    "MAW_BANK",
+    "MEAT_ON_THE_BONE",
+    "MOLTEN_EGG",
+    "ODDLY_SMOOTH_STONE",
+    "ODD_MUSHROOM",
+    "ORICHALCUM",
+    "PANDORAS_BOX",
+    "PANTOGRAPH",
+    "PEACE_PIPE",
+    "PHILOSOPHERS_STONE",
+    "POCKETWATCH",
+    "PRAYER_WHEEL",
+    "PRESERVED_INSECT",
+    "RING_OF_THE_SERPENT",
+    "RING_OF_THE_SNAKE",
+    "RUNIC_PYRAMID",
+    "SHURIKEN",
+    "SLAVERS_COLLAR",
+    "SSSERPENT_HEAD",
+    "STONE_CALENDAR",
+    "STRANGE_SPOON",
+    "STRAWBERRY",
+    "THREAD_AND_NEEDLE",
+    "TINY_HOUSE",
+    "TORII",
+    "TOUGH_BANDAGES",
+    "TUNGSTEN_ROD",
+    "UNCEASING_TOP",
+    "VAJRA",
+    "WARPED_TONGS",
+    "WAR_PAINT",
+    "WRIST_BLADE"
+  ],
+  "observed_belt": [
+    "ANCIENT_POTION",
+    "BLESSING_OF_THE_FORGE",
+    "BLOCK_POTION",
+    "DEXTERITY_POTION",
+    "DISTILLED_CHAOS",
+    "DUPLICATION_POTION",
+    "ENERGY_POTION",
+    "FAIRY_POTION",
+    "LIQUID_BRONZE",
+    "SPEED_POTION",
+    "WEAK_POTION"
+  ],
+  "inspected": {
+    "AKABEKO": {
+      "original_class": "com.megacrit.cardcrawl.relics.Akabeko",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "ART_OF_WAR": {
+      "original_class": "com.megacrit.cardcrawl.relics.ArtOfWar",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "BAG_OF_MARBLES": {
+      "original_class": "com.megacrit.cardcrawl.relics.BagOfMarbles",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "BAG_OF_PREPARATION": {
+      "original_class": "com.megacrit.cardcrawl.relics.BagOfPreparation",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "BIRD_FACED_URN": {
+      "original_class": "com.megacrit.cardcrawl.relics.BirdFacedUrn",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "BLOOD_VIAL": {
+      "original_class": "com.megacrit.cardcrawl.relics.BloodVial",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "BRONZE_SCALES": {
+      "original_class": "com.megacrit.cardcrawl.relics.BronzeScales",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "BUSTED_CROWN": {
+      "original_class": "com.megacrit.cardcrawl.relics.BustedCrown",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "CALLING_BELL": {
+      "original_class": "com.megacrit.cardcrawl.relics.CallingBell",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "CENTENNIAL_PUZZLE": {
+      "original_class": "com.megacrit.cardcrawl.relics.CentennialPuzzle",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "COFFEE_DRIPPER": {
+      "original_class": "com.megacrit.cardcrawl.relics.CoffeeDripper",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "CURSED_KEY": {
+      "original_class": "com.megacrit.cardcrawl.relics.CursedKey",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "EMPTY_CAGE": {
+      "original_class": "com.megacrit.cardcrawl.relics.EmptyCage",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "FROZEN_EGG": {
+      "original_class": "com.megacrit.cardcrawl.relics.FrozenEgg2",
+      "parent": "AbstractRelic",
+      "overrides": {
+        "onPreviewObtainCard": [
+          "0: ALOAD_0",
+          "1: ALOAD_1",
+          "2: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.FrozenEgg2.onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+          "5: RETURN"
+        ],
+        "onObtainCard": [
+          "0: ALOAD_1",
+          "1: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.type:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+          "4: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.POWER:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+          "7: IF_ACMPNE ->28",
+          "10: ALOAD_1",
+          "11: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+          "14: IFEQ ->28",
+          "17: ALOAD_1",
+          "18: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.upgraded:Z",
+          "21: IFNE ->28",
+          "24: ALOAD_1",
+          "25: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+          "28: RETURN"
+        ]
+      }
+    },
+    "FUSION_HAMMER": {
+      "original_class": "com.megacrit.cardcrawl.relics.FusionHammer",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "GOLDEN_IDOL": {
+      "original_class": "com.megacrit.cardcrawl.relics.GoldenIdol",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "GREMLIN_HORN": {
+      "original_class": "com.megacrit.cardcrawl.relics.GremlinHorn",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "HORN_CLEAT": {
+      "original_class": "com.megacrit.cardcrawl.relics.HornCleat",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "ICE_CREAM": {
+      "original_class": "com.megacrit.cardcrawl.relics.IceCream",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "JUZU_BRACELET": {
+      "original_class": "com.megacrit.cardcrawl.relics.JuzuBracelet",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "LANTERN": {
+      "original_class": "com.megacrit.cardcrawl.relics.Lantern",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "LEES_WAFFLE": {
+      "original_class": "com.megacrit.cardcrawl.relics.Waffle",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "MAW_BANK": {
+      "original_class": "com.megacrit.cardcrawl.relics.MawBank",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "MEAT_ON_THE_BONE": {
+      "original_class": "com.megacrit.cardcrawl.relics.MeatOnTheBone",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "MOLTEN_EGG": {
+      "original_class": "com.megacrit.cardcrawl.relics.MoltenEgg2",
+      "parent": "AbstractRelic",
+      "overrides": {
+        "onPreviewObtainCard": [
+          "0: ALOAD_0",
+          "1: ALOAD_1",
+          "2: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.MoltenEgg2.onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+          "5: RETURN"
+        ],
+        "onObtainCard": [
+          "0: ALOAD_1",
+          "1: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.type:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+          "4: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.ATTACK:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+          "7: IF_ACMPNE ->28",
+          "10: ALOAD_1",
+          "11: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+          "14: IFEQ ->28",
+          "17: ALOAD_1",
+          "18: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.upgraded:Z",
+          "21: IFNE ->28",
+          "24: ALOAD_1",
+          "25: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+          "28: RETURN"
+        ]
+      }
+    },
+    "ODDLY_SMOOTH_STONE": {
+      "original_class": "com.megacrit.cardcrawl.relics.OddlySmoothStone",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "ODD_MUSHROOM": {
+      "original_class": "com.megacrit.cardcrawl.relics.OddMushroom",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "ORICHALCUM": {
+      "original_class": "com.megacrit.cardcrawl.relics.Orichalcum",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "PANDORAS_BOX": {
+      "original_class": "com.megacrit.cardcrawl.relics.PandorasBox",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "PANTOGRAPH": {
+      "original_class": "com.megacrit.cardcrawl.relics.Pantograph",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "PEACE_PIPE": {
+      "original_class": "com.megacrit.cardcrawl.relics.PeacePipe",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "PHILOSOPHERS_STONE": {
+      "original_class": "com.megacrit.cardcrawl.relics.PhilosopherStone",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "POCKETWATCH": {
+      "original_class": "com.megacrit.cardcrawl.relics.Pocketwatch",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "PRAYER_WHEEL": {
+      "original_class": "com.megacrit.cardcrawl.relics.PrayerWheel",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "PRESERVED_INSECT": {
+      "original_class": "com.megacrit.cardcrawl.relics.PreservedInsect",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "RING_OF_THE_SERPENT": {
+      "original_class": "com.megacrit.cardcrawl.relics.RingOfTheSerpent",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "RING_OF_THE_SNAKE": {
+      "original_class": "com.megacrit.cardcrawl.relics.SnakeRing",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "RUNIC_PYRAMID": {
+      "original_class": "com.megacrit.cardcrawl.relics.RunicPyramid",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "SHURIKEN": {
+      "original_class": "com.megacrit.cardcrawl.relics.Shuriken",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "SLAVERS_COLLAR": {
+      "original_class": "com.megacrit.cardcrawl.relics.SlaversCollar",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "SSSERPENT_HEAD": {
+      "original_class": "com.megacrit.cardcrawl.relics.SsserpentHead",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "STONE_CALENDAR": {
+      "original_class": "com.megacrit.cardcrawl.relics.StoneCalendar",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "STRANGE_SPOON": {
+      "original_class": "com.megacrit.cardcrawl.relics.StrangeSpoon",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "STRAWBERRY": {
+      "original_class": "com.megacrit.cardcrawl.relics.Strawberry",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "THREAD_AND_NEEDLE": {
+      "original_class": "com.megacrit.cardcrawl.relics.ThreadAndNeedle",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "TINY_HOUSE": {
+      "original_class": "com.megacrit.cardcrawl.relics.TinyHouse",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "TORII": {
+      "original_class": "com.megacrit.cardcrawl.relics.Torii",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "TOUGH_BANDAGES": {
+      "original_class": "com.megacrit.cardcrawl.relics.ToughBandages",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "TUNGSTEN_ROD": {
+      "original_class": "com.megacrit.cardcrawl.relics.TungstenRod",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "UNCEASING_TOP": {
+      "original_class": "com.megacrit.cardcrawl.relics.UnceasingTop",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "VAJRA": {
+      "original_class": "com.megacrit.cardcrawl.relics.Vajra",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "WARPED_TONGS": {
+      "original_class": "com.megacrit.cardcrawl.relics.WarpedTongs",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "WAR_PAINT": {
+      "original_class": "com.megacrit.cardcrawl.relics.WarPaint",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "WRIST_BLADE": {
+      "original_class": "com.megacrit.cardcrawl.relics.WristBlade",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    },
+    "CERAMIC_FISH": {
+      "original_class": "com.megacrit.cardcrawl.relics.CeramicFish",
+      "parent": "AbstractRelic",
+      "overrides": {
+        "onObtainCard": [
+          "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+          "3: BIPUSH 9",
+          "5: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.gainGold(I)V",
+          "8: RETURN"
+        ]
+      }
+    },
+    "DARKSTONE_PERIAPT": {
+      "original_class": "com.megacrit.cardcrawl.relics.DarkstonePeriapt",
+      "parent": "AbstractRelic",
+      "overrides": {
+        "onObtainCard": [
+          "0: ALOAD_1",
+          "1: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.color:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardColor;",
+          "4: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardColor.CURSE:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardColor;",
+          "7: IF_ACMPNE ->45",
+          "10: LDC Hoarder",
+          "12: INVOKESTATIC com.megacrit.cardcrawl.helpers.ModHelper.isModEnabled(Ljava/lang/String;)Z",
+          "15: IFEQ ->36",
+          "18: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+          "21: BIPUSH 6",
+          "23: ICONST_1",
+          "24: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+          "27: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+          "30: BIPUSH 6",
+          "32: ICONST_1",
+          "33: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+          "36: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+          "39: BIPUSH 6",
+          "41: ICONST_1",
+          "42: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+          "45: RETURN"
+        ]
+      }
+    },
+    "OMAMORI": {
+      "original_class": "com.megacrit.cardcrawl.relics.Omamori",
+      "parent": "AbstractRelic",
+      "overrides": {}
+    }
+  },
+  "upgrade_kinds": {
+    "FROZEN_EGG": "POWER",
+    "MOLTEN_EGG": "ATTACK"
+  },
+  "excluded_effects": [
+    "CERAMIC_FISH",
+    "DARKSTONE_PERIAPT",
+    "OMAMORI"
+  ],
+  "case_count": 38
+}

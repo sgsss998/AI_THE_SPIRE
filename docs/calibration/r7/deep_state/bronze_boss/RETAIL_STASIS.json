@@ -1,0 +1,27 @@
+{
+  "sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "original_method": "StasisPower.onDeath",
+  "checks": "The queued action carries the captured object by reference and requests the same UUID.",
+  "cases": [
+    [
+      "0",
+      "Discovery",
+      "MakeTempCardInHandAction"
+    ],
+    [
+      "0",
+      "A Thousand Cuts",
+      "MakeTempCardInHandAction"
+    ],
+    [
+      "10",
+      "Discovery",
+      "MakeTempCardInDiscardAction"
+    ],
+    [
+      "10",
+      "A Thousand Cuts",
+      "MakeTempCardInDiscardAction"
+    ]
+  ]
+}

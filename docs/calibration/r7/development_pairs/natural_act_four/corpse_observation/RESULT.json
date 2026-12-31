@@ -1,0 +1,227 @@
+{
+  "original_game": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "method_sha256": "b338adc4d18b1005a7a70aeeb802d9a6db4deab2f69cb3176a1837d3970255bf",
+  "controlled_original_animation_exceptions": {
+    "shield-clock-retail.json.gz": {
+      "raw_sha256": "195ead94bc0b29ec63f4dbd9750145212d4b281c3c42e0fa60233bd8d1e02643",
+      "states": [
+        [
+          1,
+          [
+            "BackAttack",
+            "Artifact"
+          ]
+        ],
+        [
+          2,
+          []
+        ],
+        [
+          3,
+          []
+        ],
+        [
+          4,
+          []
+        ],
+        [
+          5,
+          []
+        ]
+      ]
+    },
+    "shield-right-pass-retail.json.gz": {
+      "raw_sha256": "9b4e8bf9bb6bb1c28f11f73a87980b706be2adbe1f2235496db8dc87fd459b63",
+      "states": [
+        [
+          1,
+          [
+            "Artifact"
+          ]
+        ],
+        [
+          2,
+          []
+        ],
+        [
+          3,
+          []
+        ],
+        [
+          4,
+          []
+        ],
+        [
+          5,
+          []
+        ],
+        [
+          6,
+          []
+        ]
+      ]
+    },
+    "fungus_immediate_then_settled": {
+      "immediate": [
+        0,
+        24,
+        0,
+        2
+      ],
+      "settled": [
+        0,
+        24,
+        0,
+        0
+      ]
+    },
+    "normal_Darkling_revive": [
+      [
+        52,
+        26
+      ],
+      [
+        55,
+        27
+      ],
+      [
+        56,
+        28
+      ]
+    ]
+  },
+  "parent": "3ce07230cab30a8d935b99bf9e01e09acefdccaed8fbea8b2668b13c4f33ff55",
+  "child": "df93954145d59d34514ca597049a58b8c6977a1c48ebc5182829037041136387",
+  "originals": [
+    "heart-full",
+    "original-complete"
+  ],
+  "physical_witnesses": "PHYSICAL.json",
+  "ordinary_actions": 837,
+  "all_compared_states": 838,
+  "checked_actions_each": 224,
+  "observed_changed": [
+    {
+      "step": 455,
+      "floor": 33,
+      "actors": [
+        {
+          "slot": 0,
+          "actor": "BronzeOrb",
+          "previous_values": {
+            "1011": 23.0,
+            "1016": 1.0,
+            "1039": 1.0,
+            "1044": 1.0
+          },
+          "same_in_both_originals": true
+        }
+      ]
+    },
+    {
+      "step": 462,
+      "floor": 33,
+      "actors": [
+        {
+          "slot": 2,
+          "actor": "BronzeOrb",
+          "previous_values": {
+            "1115": 13.0,
+            "1143": 1.0,
+            "1148": 1.0
+          },
+          "same_in_both_originals": true
+        }
+      ]
+    },
+    {
+      "step": 595,
+      "floor": 42,
+      "actors": [
+        {
+          "slot": 0,
+          "actor": "Spiker",
+          "previous_values": {
+            "1011": 30.0,
+            "1016": 3.0,
+            "1032": 11.0
+          },
+          "same_in_both_originals": true
+        },
+        {
+          "slot": 2,
+          "actor": "Exploder",
+          "previous_values": {
+            "1115": 6.0,
+            "1120": 3.0
+          },
+          "same_in_both_originals": true
+        }
+      ]
+    },
+    {
+      "step": 622,
+      "floor": 44,
+      "actors": [
+        {
+          "slot": 1,
+          "actor": "JawWorm",
+          "previous_values": {
+            "1063": 44.0,
+            "1066": 5.0
+          },
+          "same_in_both_originals": true
+        }
+      ]
+    },
+    {
+      "step": 717,
+      "floor": 50,
+      "actors": [
+        {
+          "slot": 0,
+          "actor": "Cultist",
+          "previous_values": {
+            "1006": 2.0,
+            "1011": 17.0,
+            "1014": 15.0,
+            "1028": 5.0
+          },
+          "same_in_both_originals": true
+        },
+        {
+          "slot": 1,
+          "actor": "Cultist",
+          "previous_values": {
+            "1058": 1.0,
+            "1063": 6.0,
+            "1066": 15.0,
+            "1080": 5.0
+          },
+          "same_in_both_originals": true
+        }
+      ]
+    }
+  ],
+  "negative_branch_guards": {
+    "living_escaped_Mugger_preserves_20_thievery": true,
+    "has_specimen": true,
+    "has_horn": true,
+    "end_queued": true,
+    "turn_ended": true,
+    "queue": true,
+    "card_queue": true,
+    "half_dead": true,
+    "escaping": true,
+    "targetable": true,
+    "will_escape": true,
+    "same_turn_direct_kill": true,
+    "DARKLING": true,
+    "AWAKENED_ONE": true,
+    "FUNGI_BEAST": true
+  },
+  "original_win": true,
+  "health": 31,
+  "max_health": 66,
+  "gold": 74
+}

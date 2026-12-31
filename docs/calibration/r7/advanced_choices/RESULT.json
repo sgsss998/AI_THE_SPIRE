@@ -1,0 +1,9754 @@
+{
+  "original": {
+    "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "old_coin": [
+      "0: GETSTATIC com.megacrit.cardcrawl.core.CardCrawlGame.sound:Lcom/megacrit/cardcrawl/audio/SoundMaster;",
+      "3: LDC GOLD_GAIN",
+      "5: INVOKEVIRTUAL com.megacrit.cardcrawl.audio.SoundMaster.play(Ljava/lang/String;)J",
+      "8: POP2",
+      "9: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+      "12: SIPUSH 300",
+      "15: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.gainGold(I)V",
+      "18: RETURN"
+    ],
+    "card_ui": "202c1e655bc431d6cfbe1b3f4e0bb828b989d5edb368ea24eac6231d4fdbeafb",
+    "original_potion_rng": "9a4c3e0b2854b8e06ca9d03789ffb7260fba1bacc891421b63da02ab22d8c7b8"
+  },
+  "source": "d0ab49e1580a09f6fc627e0e8dc06bb2abf9a35c2431c7ceb8cfcccc7d3ddcad",
+  "games": [
+    {
+      "seed": 4786791318742411217,
+      "step": 212,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            18.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 273.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            140,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            3.0,
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 255.0,
+          "belt": [
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            140,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 255.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            140,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 255.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            140,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 4786791318742411217,
+      "step": 213,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            3.0,
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 273.0,
+          "belt": [
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            140,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 273.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            140,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 273.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            140,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 4786791318742411217,
+      "step": 214,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        105,
+        110,
+        171
+      ],
+      "menu": [
+        105,
+        110,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 273.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            140,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 273.0,
+          "belt": [
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            140,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 273.0,
+          "belt": [
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            140,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 4786791318742411217,
+      "step": 215,
+      "page": "CARD_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        105,
+        110,
+        111,
+        112,
+        177
+      ],
+      "menu": [
+        105,
+        110,
+        111,
+        112,
+        177
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 273.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            140,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            1.0,
+            215.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 273.0,
+          "belt": [
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            215,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            1.0,
+            253.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 273.0,
+          "belt": [
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            253,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            1.0,
+            193.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 273.0,
+          "belt": [
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            193,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 177,
+          "source": null,
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 273.0,
+          "belt": [
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            140,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        }
+      ]
+    },
+    {
+      "seed": 4786791318742411217,
+      "step": 216,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        105,
+        171
+      ],
+      "menu": [
+        105,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 273.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            253,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            22.0,
+            60.0
+          ],
+          "gold": 273.0,
+          "belt": [
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            253,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 3326754625416354828,
+      "step": 149,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.treasure_reward_640.session.ChestRewards",
+      "old": [
+        111,
+        171
+      ],
+      "menu": [
+        106,
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 106,
+          "source": null,
+          "hp": [
+            8.0,
+            66.0
+          ],
+          "gold": 2.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              29,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            69,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            2,
+            155,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            8.0,
+            66.0
+          ],
+          "gold": 302.0,
+          "belt": [
+            0.0,
+            32.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              29,
+              0
+            ],
+            [
+              155,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            69,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            5,
+            2,
+            155,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            8.0,
+            66.0
+          ],
+          "gold": 2.0,
+          "belt": [
+            0.0,
+            32.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              29,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            69,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            8.0,
+            66.0
+          ],
+          "gold": 2.0,
+          "belt": [
+            0.0,
+            32.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              29,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            69,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 3326754625416354828,
+      "step": 150,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.treasure_reward_640.session.ChestRewards",
+      "old": [
+        171
+      ],
+      "menu": [
+        106,
+        171
+      ],
+      "branches": [
+        {
+          "action": 106,
+          "source": null,
+          "hp": [
+            8.0,
+            66.0
+          ],
+          "gold": 2.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              29,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            69,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            8.0,
+            66.0
+          ],
+          "gold": 2.0,
+          "belt": [
+            0.0,
+            32.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              29,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            69,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 445391171960805481,
+      "step": 28,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 109.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 13.0,
+          "last": [
+            230,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            3.0,
+            37.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 99.0,
+          "belt": [
+            37.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 13.0,
+          "last": [
+            230,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 99.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 13.0,
+          "last": [
+            230,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 99.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 13.0,
+          "last": [
+            230,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 445391171960805481,
+      "step": 29,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            3.0,
+            37.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 109.0,
+          "belt": [
+            37.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 13.0,
+          "last": [
+            230,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 109.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 13.0,
+          "last": [
+            230,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 109.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 13.0,
+          "last": [
+            230,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 445391171960805481,
+      "step": 30,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        105,
+        110,
+        171
+      ],
+      "menu": [
+        105,
+        110,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 109.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 13.0,
+          "last": [
+            230,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 109.0,
+          "belt": [
+            37.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 13.0,
+          "last": [
+            230,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 109.0,
+          "belt": [
+            37.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 13.0,
+          "last": [
+            230,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 445391171960805481,
+      "step": 31,
+      "page": "CARD_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        105,
+        110,
+        111,
+        112,
+        177
+      ],
+      "menu": [
+        105,
+        110,
+        111,
+        112,
+        177
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 109.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 13.0,
+          "last": [
+            230,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            1.0,
+            106.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 109.0,
+          "belt": [
+            37.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            106,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            1.0,
+            254.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 109.0,
+          "belt": [
+            37.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            254,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            1.0,
+            91.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 109.0,
+          "belt": [
+            37.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            91,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 177,
+          "source": null,
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 109.0,
+          "belt": [
+            37.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 13.0,
+          "last": [
+            230,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        }
+      ]
+    },
+    {
+      "seed": 445391171960805481,
+      "step": 32,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        105,
+        171
+      ],
+      "menu": [
+        105,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 109.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            254,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            56.0,
+            66.0
+          ],
+          "gold": 109.0,
+          "belt": [
+            37.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            254,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 445391171960805481,
+      "step": 82,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            17.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            44.0,
+            66.0
+          ],
+          "gold": 17.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 15.0,
+          "last": [
+            234,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            44.0,
+            66.0
+          ],
+          "gold": 0.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 15.0,
+          "last": [
+            234,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            44.0,
+            66.0
+          ],
+          "gold": 0.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 15.0,
+          "last": [
+            234,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 445391171960805481,
+      "step": 83,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        110,
+        171
+      ],
+      "menu": [
+        110,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            44.0,
+            66.0
+          ],
+          "gold": 17.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 15.0,
+          "last": [
+            234,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            44.0,
+            66.0
+          ],
+          "gold": 17.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 15.0,
+          "last": [
+            234,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 445391171960805481,
+      "step": 84,
+      "page": "CARD_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        110,
+        111,
+        112,
+        177
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        177
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            1.0,
+            277.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            44.0,
+            66.0
+          ],
+          "gold": 17.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            277,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            1.0,
+            238.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            44.0,
+            66.0
+          ],
+          "gold": 17.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            238,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            1.0,
+            324.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            44.0,
+            66.0
+          ],
+          "gold": 17.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            324,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 177,
+          "source": null,
+          "hp": [
+            44.0,
+            66.0
+          ],
+          "gold": 17.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 15.0,
+          "last": [
+            234,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        }
+      ]
+    },
+    {
+      "seed": 445391171960805481,
+      "step": 85,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        171
+      ],
+      "menu": [
+        171
+      ],
+      "branches": [
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            44.0,
+            66.0
+          ],
+          "gold": 17.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            277,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 445391171960805481,
+      "step": 103,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            12.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            38.0,
+            66.0
+          ],
+          "gold": 29.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            277,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            38.0,
+            66.0
+          ],
+          "gold": 17.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            277,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            38.0,
+            66.0
+          ],
+          "gold": 17.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            277,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 445391171960805481,
+      "step": 104,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        110,
+        171
+      ],
+      "menu": [
+        110,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            38.0,
+            66.0
+          ],
+          "gold": 29.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            277,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            38.0,
+            66.0
+          ],
+          "gold": 29.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            277,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 445391171960805481,
+      "step": 105,
+      "page": "CARD_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        110,
+        111,
+        112,
+        177
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        177
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            1.0,
+            310.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            38.0,
+            66.0
+          ],
+          "gold": 29.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 17.0,
+          "last": [
+            310,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            1.0,
+            140.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            38.0,
+            66.0
+          ],
+          "gold": 29.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 17.0,
+          "last": [
+            140,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            1.0,
+            249.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            38.0,
+            66.0
+          ],
+          "gold": 29.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 17.0,
+          "last": [
+            249,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 177,
+          "source": null,
+          "hp": [
+            38.0,
+            66.0
+          ],
+          "gold": 29.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            277,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        }
+      ]
+    },
+    {
+      "seed": 445391171960805481,
+      "step": 106,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round6.rewards.session.RewardDiscard",
+      "old": [
+        171
+      ],
+      "menu": [
+        171
+      ],
+      "branches": [
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            38.0,
+            66.0
+          ],
+          "gold": 29.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 17.0,
+          "last": [
+            310,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 1513902205820336833,
+      "step": 166,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            11.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            3.0,
+            21.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 54.0,
+          "belt": [
+            21.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 54.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 54.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 1513902205820336833,
+      "step": 167,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            3.0,
+            21.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            21.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 1513902205820336833,
+      "step": 168,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        105,
+        110,
+        171
+      ],
+      "menu": [
+        105,
+        110,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            21.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            21.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 1513902205820336833,
+      "step": 169,
+      "page": "CARD_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        105,
+        110,
+        111,
+        112,
+        113,
+        177
+      ],
+      "menu": [
+        105,
+        110,
+        111,
+        112,
+        113,
+        177
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            1.0,
+            249.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            21.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            249,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            1.0,
+            297.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            21.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            297,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            1.0,
+            69.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            21.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            69,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 113,
+          "source": [
+            1.0,
+            92.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            21.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 177,
+          "source": null,
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            21.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        }
+      ]
+    },
+    {
+      "seed": 1513902205820336833,
+      "step": 170,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        105,
+        171
+      ],
+      "menu": [
+        105,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            17.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            21.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 1513902205820336833,
+      "step": 211,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            18.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            3.0,
+            5.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 1513902205820336833,
+      "step": 212,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            3.0,
+            5.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 1513902205820336833,
+      "step": 213,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        105,
+        110,
+        171
+      ],
+      "menu": [
+        105,
+        110,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 1513902205820336833,
+      "step": 214,
+      "page": "CARD_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        105,
+        110,
+        111,
+        112,
+        113,
+        177
+      ],
+      "menu": [
+        105,
+        110,
+        111,
+        112,
+        113,
+        177
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            1.0,
+            92.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 21.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            1.0,
+            307.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 21.0,
+          "last": [
+            307,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            1.0,
+            23.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 21.0,
+          "last": [
+            23,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 113,
+          "source": [
+            1.0,
+            261.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 21.0,
+          "last": [
+            261,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 177,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        }
+      ]
+    },
+    {
+      "seed": 1513902205820336833,
+      "step": 215,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        105,
+        171
+      ],
+      "menu": [
+        105,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 21.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 83.0,
+          "belt": [
+            5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              163,
+              0
+            ]
+          ],
+          "deck_size": 21.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 2730160568601386960,
+      "step": 179,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            35.0,
+            1,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            26.0,
+            71.0
+          ],
+          "gold": 35.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              58,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            116,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            4.0,
+            10.0,
+            0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            26.0,
+            71.0
+          ],
+          "gold": 10.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              58,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            116,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            26.0,
+            71.0
+          ],
+          "gold": 0.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              58,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            116,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            26.0,
+            71.0
+          ],
+          "gold": 0.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              58,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            116,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 2730160568601386960,
+      "step": 180,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            35.0,
+            1,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            26.0,
+            71.0
+          ],
+          "gold": 45.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              58,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            116,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            26.0,
+            71.0
+          ],
+          "gold": 10.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              58,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            116,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            26.0,
+            71.0
+          ],
+          "gold": 10.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              58,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            116,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 2730160568601386960,
+      "step": 181,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        110,
+        171
+      ],
+      "menu": [
+        110,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            26.0,
+            71.0
+          ],
+          "gold": 45.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              58,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            116,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            26.0,
+            71.0
+          ],
+          "gold": 45.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              58,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            116,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 2730160568601386960,
+      "step": 182,
+      "page": "CARD_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        110,
+        111,
+        112,
+        177
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        177
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            1.0,
+            238.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            26.0,
+            71.0
+          ],
+          "gold": 45.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              58,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            238,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            1.0,
+            249.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            26.0,
+            71.0
+          ],
+          "gold": 45.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              58,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            249,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            1.0,
+            45.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            26.0,
+            71.0
+          ],
+          "gold": 45.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              58,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            45,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 177,
+          "source": null,
+          "hp": [
+            26.0,
+            71.0
+          ],
+          "gold": 45.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              58,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            116,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        }
+      ]
+    },
+    {
+      "seed": 2730160568601386960,
+      "step": 183,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        171
+      ],
+      "menu": [
+        171
+      ],
+      "branches": [
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            26.0,
+            71.0
+          ],
+          "gold": 45.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              58,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            45,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 8446421834402957320,
+      "step": 222,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        110,
+        111,
+        112,
+        113,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        113,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            49.0,
+            1,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 49.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            4.0,
+            16.0,
+            0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 16.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            3.0,
+            42.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 0.0,
+          "belt": [
+            42.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 113,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 0.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 0.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 8446421834402957320,
+      "step": 223,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            16.0,
+            0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            3.0,
+            42.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 49.0,
+          "belt": [
+            42.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 49.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 49.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 8446421834402957320,
+      "step": 224,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            3.0,
+            42.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            42.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 8446421834402957320,
+      "step": 225,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        105,
+        110,
+        171
+      ],
+      "menu": [
+        105,
+        110,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            42.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            42.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 8446421834402957320,
+      "step": 226,
+      "page": "CARD_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        105,
+        110,
+        111,
+        112,
+        177
+      ],
+      "menu": [
+        105,
+        110,
+        111,
+        112,
+        177
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            1.0,
+            19.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            42.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            1.0,
+            193.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            42.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            193,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            1.0,
+            247.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            42.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            247,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 177,
+          "source": null,
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            42.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        }
+      ]
+    },
+    {
+      "seed": 8446421834402957320,
+      "step": 227,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        105,
+        171
+      ],
+      "menu": [
+        105,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            193,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 65.0,
+          "belt": [
+            42.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              77,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            193,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 8323056033720579327,
+      "step": 247,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.linked_loot.chests.Chest",
+      "old": [
+        105,
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        105,
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            35.0,
+            66.0
+          ],
+          "gold": 31.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              54,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            2,
+            41,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            35.0,
+            66.0
+          ],
+          "gold": 31.0,
+          "belt": [
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              54,
+              0
+            ],
+            [
+              41,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            5,
+            2,
+            41,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            35.0,
+            66.0
+          ],
+          "gold": 31.0,
+          "belt": [
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              54,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            35.0,
+            66.0
+          ],
+          "gold": 31.0,
+          "belt": [
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              54,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 8323056033720579327,
+      "step": 248,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.linked_loot.chests.Chest",
+      "old": [
+        105,
+        171
+      ],
+      "menu": [
+        105,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            35.0,
+            66.0
+          ],
+          "gold": 31.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              54,
+              0
+            ],
+            [
+              41,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            35.0,
+            66.0
+          ],
+          "gold": 31.0,
+          "belt": [
+            35.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              54,
+              0
+            ],
+            [
+              41,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 7892615884178840940,
+      "step": 52,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.special_loot.session.SpecialLoot",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            49.0,
+            66.0
+          ],
+          "gold": 36.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              134,
+              0
+            ],
+            [
+              167,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            307,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            49.0,
+            66.0
+          ],
+          "gold": 26.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              134,
+              0
+            ],
+            [
+              167,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            307,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            49.0,
+            66.0
+          ],
+          "gold": 26.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              134,
+              0
+            ],
+            [
+              167,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            307,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 3193614457560873450,
+      "step": 231,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        110,
+        111,
+        112,
+        113,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        113,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            43.0,
+            1,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 43.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            4.0,
+            14.0,
+            0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 14.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            3.0,
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 0.0,
+          "belt": [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 113,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 0.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 0.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 3193614457560873450,
+      "step": 232,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            43.0,
+            1,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 57.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            3.0,
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 14.0,
+          "belt": [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 14.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 14.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 3193614457560873450,
+      "step": 233,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            3.0,
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 57.0,
+          "belt": [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 57.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 57.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 3193614457560873450,
+      "step": 234,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        105,
+        110,
+        171
+      ],
+      "menu": [
+        105,
+        110,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 57.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 57.0,
+          "belt": [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 57.0,
+          "belt": [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 3193614457560873450,
+      "step": 235,
+      "page": "CARD_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        105,
+        110,
+        111,
+        112,
+        177
+      ],
+      "menu": [
+        105,
+        110,
+        111,
+        112,
+        177
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 57.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            1.0,
+            216.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 57.0,
+          "belt": [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            216,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            1.0,
+            87.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 57.0,
+          "belt": [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            87,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            1.0,
+            115.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 57.0,
+          "belt": [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            115,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 177,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 57.0,
+          "belt": [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            19,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        }
+      ]
+    },
+    {
+      "seed": 3193614457560873450,
+      "step": 236,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        105,
+        171
+      ],
+      "menu": [
+        105,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 57.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            216,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            10.0,
+            66.0
+          ],
+          "gold": 57.0,
+          "belt": [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              128,
+              0
+            ],
+            [
+              67,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              76,
+              0
+            ]
+          ],
+          "deck_size": 20.0,
+          "last": [
+            216,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 2069709952299424344,
+      "step": 131,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.linked_loot.purse.LooterLoot",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            40.0,
+            1,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            48.0,
+            66.0
+          ],
+          "gold": 162.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              65,
+              0
+            ]
+          ],
+          "deck_size": 15.0,
+          "last": [
+            3,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            48.0,
+            66.0
+          ],
+          "gold": 122.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              65,
+              0
+            ]
+          ],
+          "deck_size": 15.0,
+          "last": [
+            3,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            48.0,
+            66.0
+          ],
+          "gold": 122.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              65,
+              0
+            ]
+          ],
+          "deck_size": 15.0,
+          "last": [
+            3,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 6225157274178509506,
+      "step": 98,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.treasure_reward_640.session.ChestRewards",
+      "old": [
+        110,
+        112,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4,
+            25,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            66.0,
+            66.0
+          ],
+          "gold": 42.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            2,
+            94,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            66.0,
+            66.0
+          ],
+          "gold": 17.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              94,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            5,
+            2,
+            94,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            66.0,
+            66.0
+          ],
+          "gold": 17.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            66.0,
+            66.0
+          ],
+          "gold": 17.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 6225157274178509506,
+      "step": 99,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.treasure_reward_640.session.ChestRewards",
+      "old": [
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            2,
+            94,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            66.0,
+            66.0
+          ],
+          "gold": 42.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              94,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            5,
+            2,
+            94,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            66.0,
+            66.0
+          ],
+          "gold": 42.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            66.0,
+            66.0
+          ],
+          "gold": 42.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            35,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 553508344873021236,
+      "step": 117,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.combat_rewards.potion_click.PotionRewardControls",
+      "old": [
+        105,
+        110,
+        171
+      ],
+      "menu": [
+        70,
+        105,
+        110,
+        171
+      ],
+      "branches": [
+        {
+          "action": 70,
+          "source": null,
+          "hp": [
+            34.0,
+            66.0
+          ],
+          "gold": 150.0,
+          "belt": [
+            17.0,
+            24.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              150,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            324,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            34.0,
+            66.0
+          ],
+          "gold": 150.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              150,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            324,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            34.0,
+            66.0
+          ],
+          "gold": 150.0,
+          "belt": [
+            18.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              150,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            324,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            34.0,
+            66.0
+          ],
+          "gold": 150.0,
+          "belt": [
+            18.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              126,
+              0
+            ],
+            [
+              150,
+              0
+            ]
+          ],
+          "deck_size": 14.0,
+          "last": [
+            324,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 9212526894613394180,
+      "step": 97,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.linked_loot.chests.Chest",
+      "old": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4,
+            78,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            43.0,
+            66.0
+          ],
+          "gold": 153.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              65,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            106,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            2,
+            171,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            43.0,
+            66.0
+          ],
+          "gold": 75.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              65,
+              0
+            ],
+            [
+              171,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            106,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            5,
+            2,
+            171,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            43.0,
+            66.0
+          ],
+          "gold": 75.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              65,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            106,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            43.0,
+            66.0
+          ],
+          "gold": 75.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              65,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            106,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 9212526894613394180,
+      "step": 98,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.linked_loot.chests.Chest",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            2,
+            171,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            43.0,
+            66.0
+          ],
+          "gold": 153.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              65,
+              0
+            ],
+            [
+              171,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            106,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            5,
+            2,
+            171,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            43.0,
+            66.0
+          ],
+          "gold": 153.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              65,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            106,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            43.0,
+            66.0
+          ],
+          "gold": 153.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              65,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            106,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 9212526894613394180,
+      "step": 99,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.linked_loot.chests.Chest",
+      "old": [
+        171
+      ],
+      "menu": [
+        171
+      ],
+      "branches": [
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            43.0,
+            66.0
+          ],
+          "gold": 153.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              65,
+              0
+            ],
+            [
+              171,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            106,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 8037862184269626666,
+      "step": 211,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+      "old": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            20.0,
+            1,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 21.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              157,
+              0
+            ],
+            [
+              121,
+              0
+            ],
+            [
+              98,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            152,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            4.0,
+            17.0,
+            0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 18.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              157,
+              0
+            ],
+            [
+              121,
+              0
+            ],
+            [
+              98,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            152,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 1.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              157,
+              0
+            ],
+            [
+              121,
+              0
+            ],
+            [
+              98,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            152,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            14.0,
+            66.0
+          ],
+          "gold": 1.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              157,
+              0
+            ],
+            [
+              121,
+              0
+            ],
+            [
+              98,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            152,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 263912614919812764,
+      "step": 84,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            13.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            67.0,
+            78.0
+          ],
+          "gold": 25.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            64,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            67.0,
+            78.0
+          ],
+          "gold": 12.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            64,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            67.0,
+            78.0
+          ],
+          "gold": 12.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            64,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 263912614919812764,
+      "step": 85,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        110,
+        171
+      ],
+      "menu": [
+        110,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            67.0,
+            78.0
+          ],
+          "gold": 25.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            64,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            67.0,
+            78.0
+          ],
+          "gold": 25.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            64,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 263912614919812764,
+      "step": 86,
+      "page": "CARD_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        110,
+        111,
+        112,
+        177
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        177
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            1.0,
+            131.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            67.0,
+            78.0
+          ],
+          "gold": 25.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 17.0,
+          "last": [
+            131,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            1.0,
+            140.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            67.0,
+            78.0
+          ],
+          "gold": 25.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 17.0,
+          "last": [
+            140,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            1.0,
+            92.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            67.0,
+            78.0
+          ],
+          "gold": 25.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 17.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 177,
+          "source": null,
+          "hp": [
+            67.0,
+            78.0
+          ],
+          "gold": 25.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 16.0,
+          "last": [
+            64,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        }
+      ]
+    },
+    {
+      "seed": 263912614919812764,
+      "step": 87,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        171
+      ],
+      "menu": [
+        171
+      ],
+      "branches": [
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            67.0,
+            78.0
+          ],
+          "gold": 25.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 17.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 263912614919812764,
+      "step": 117,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            16.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            38.0,
+            78.0
+          ],
+          "gold": 41.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 17.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            38.0,
+            78.0
+          ],
+          "gold": 25.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 17.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            38.0,
+            78.0
+          ],
+          "gold": 25.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 17.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 263912614919812764,
+      "step": 118,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        110,
+        171
+      ],
+      "menu": [
+        110,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            38.0,
+            78.0
+          ],
+          "gold": 41.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 17.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            38.0,
+            78.0
+          ],
+          "gold": 41.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 17.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 263912614919812764,
+      "step": 119,
+      "page": "CARD_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        110,
+        111,
+        112,
+        177
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        177
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            1.0,
+            160.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            38.0,
+            78.0
+          ],
+          "gold": 41.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            160,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            1.0,
+            238.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            38.0,
+            78.0
+          ],
+          "gold": 41.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            238,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            1.0,
+            307.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            38.0,
+            78.0
+          ],
+          "gold": 41.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            307,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 177,
+          "source": null,
+          "hp": [
+            38.0,
+            78.0
+          ],
+          "gold": 41.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 17.0,
+          "last": [
+            92,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        }
+      ]
+    },
+    {
+      "seed": 263912614919812764,
+      "step": 120,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        171
+      ],
+      "menu": [
+        171
+      ],
+      "branches": [
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            38.0,
+            78.0
+          ],
+          "gold": 41.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            160,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 263912614919812764,
+      "step": 162,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            4.0,
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 51.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            160,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            3.0,
+            17.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 41.0,
+          "belt": [
+            17.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            160,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 41.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            160,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 41.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            160,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 263912614919812764,
+      "step": 163,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        110,
+        111,
+        171
+      ],
+      "menu": [
+        110,
+        111,
+        171
+      ],
+      "branches": [
+        {
+          "action": 110,
+          "source": [
+            3.0,
+            17.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 51.0,
+          "belt": [
+            17.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            160,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 51.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            160,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 51.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            160,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 263912614919812764,
+      "step": 164,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        105,
+        110,
+        171
+      ],
+      "menu": [
+        105,
+        110,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 51.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            160,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            15,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 51.0,
+          "belt": [
+            17.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            160,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 51.0,
+          "belt": [
+            17.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            160,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    },
+    {
+      "seed": 263912614919812764,
+      "step": 165,
+      "page": "CARD_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        105,
+        110,
+        111,
+        112,
+        177
+      ],
+      "menu": [
+        105,
+        110,
+        111,
+        112,
+        177
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 51.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            160,
+            0
+          ],
+          "after": "CARD_REWARD"
+        },
+        {
+          "action": 110,
+          "source": [
+            1.0,
+            249.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 51.0,
+          "belt": [
+            17.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            249,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 111,
+          "source": [
+            1.0,
+            238.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 51.0,
+          "belt": [
+            17.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            238,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 112,
+          "source": [
+            1.0,
+            305.0,
+            0.0,
+            0.0,
+            0.0,
+            1
+          ],
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 51.0,
+          "belt": [
+            17.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            305,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 177,
+          "source": null,
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 51.0,
+          "belt": [
+            17.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 18.0,
+          "last": [
+            160,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        }
+      ]
+    },
+    {
+      "seed": 263912614919812764,
+      "step": 166,
+      "page": "COMBAT_REWARD",
+      "owner": "experiments.sa_calibration_round7.reward_family.card_bundles.CardBundle",
+      "old": [
+        105,
+        171
+      ],
+      "menu": [
+        105,
+        171
+      ],
+      "branches": [
+        {
+          "action": 105,
+          "source": null,
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 51.0,
+          "belt": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            305,
+            0
+          ],
+          "after": "COMBAT_REWARD"
+        },
+        {
+          "action": 171,
+          "source": null,
+          "hp": [
+            3.0,
+            78.0
+          ],
+          "gold": 51.0,
+          "belt": [
+            17.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relics": [
+            [
+              173,
+              0
+            ],
+            [
+              146,
+              0
+            ]
+          ],
+          "deck_size": 19.0,
+          "last": [
+            305,
+            0
+          ],
+          "after": "DELEGATED"
+        }
+      ]
+    }
+  ]
+}

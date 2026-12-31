@@ -1,0 +1,609 @@
+{
+  "signature": "cf0f60198fae5e161cca96d6efc4b2e55a44516098672b0e65ced06ec68c6472",
+  "game_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "retail_reference": "452942965c63f91fed88e0a7e315b825e9d900ce5b4bd39476cab19286f385ae",
+  "original_methods": {
+    "rooms.AbstractRoom": {
+      "addStolenGoldToRewards(I)V": [
+        "0: ALOAD_0",
+        "1: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.rewards:Ljava/util/ArrayList;",
+        "4: INVOKEVIRTUAL java.util.ArrayList.iterator()Ljava/util/Iterator;",
+        "7: ASTORE_2",
+        "8: ALOAD_2",
+        "9: INVOKEINTERFACE java.util.Iterator.hasNext()Z",
+        "14: IFEQ ->46",
+        "17: ALOAD_2",
+        "18: INVOKEINTERFACE java.util.Iterator.next()Ljava/lang/Object;",
+        "23: CHECKCAST com.megacrit.cardcrawl.rewards.RewardItem",
+        "26: ASTORE_3",
+        "27: ALOAD_3",
+        "28: GETFIELD com.megacrit.cardcrawl.rewards.RewardItem.type:Lcom/megacrit/cardcrawl/rewards/RewardItem$RewardType;",
+        "31: GETSTATIC com.megacrit.cardcrawl.rewards.RewardItem$RewardType.STOLEN_GOLD:Lcom/megacrit/cardcrawl/rewards/RewardItem$RewardType;",
+        "34: IF_ACMPNE ->43",
+        "37: ALOAD_3",
+        "38: ILOAD_1",
+        "39: INVOKEVIRTUAL com.megacrit.cardcrawl.rewards.RewardItem.incrementGold(I)V",
+        "42: RETURN",
+        "43: GOTO ->8",
+        "46: ALOAD_0",
+        "47: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.rewards:Ljava/util/ArrayList;",
+        "50: NEW com.megacrit.cardcrawl.rewards.RewardItem",
+        "53: DUP",
+        "54: ILOAD_1",
+        "55: ICONST_1",
+        "56: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>(IZ)V",
+        "59: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "62: POP",
+        "63: RETURN"
+      ]
+    },
+    "relics.FaceOfCleric": {
+      "onVictory()V": [
+        "0: ALOAD_0",
+        "1: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.FaceOfCleric.flash()V",
+        "4: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "7: ICONST_1",
+        "8: ICONST_1",
+        "9: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+        "12: RETURN"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "seed": 5278124960859666871,
+      "floor": 4,
+      "act": 1,
+      "old_actions": 114,
+      "sources": [
+        {
+          "slot": 1,
+          "monster": 31,
+          "purse": 60,
+          "hp": 4
+        }
+      ],
+      "ordinary": 17,
+      "returned": 60,
+      "order": [],
+      "old_gold": 84,
+      "final_gold": 84
+    },
+    {
+      "seed": 5278124960859666871,
+      "floor": 4,
+      "act": 1,
+      "old_actions": 114,
+      "sources": [
+        {
+          "slot": 1,
+          "monster": 31,
+          "purse": 60,
+          "hp": 4
+        }
+      ],
+      "ordinary": 17,
+      "returned": 60,
+      "order": [
+        0
+      ],
+      "old_gold": 84,
+      "final_gold": 101
+    },
+    {
+      "seed": 5278124960859666871,
+      "floor": 4,
+      "act": 1,
+      "old_actions": 114,
+      "sources": [
+        {
+          "slot": 1,
+          "monster": 31,
+          "purse": 60,
+          "hp": 4
+        }
+      ],
+      "ordinary": 17,
+      "returned": 60,
+      "order": [
+        1
+      ],
+      "old_gold": 84,
+      "final_gold": 144
+    },
+    {
+      "seed": 5278124960859666871,
+      "floor": 4,
+      "act": 1,
+      "old_actions": 114,
+      "sources": [
+        {
+          "slot": 1,
+          "monster": 31,
+          "purse": 60,
+          "hp": 4
+        }
+      ],
+      "ordinary": 17,
+      "returned": 60,
+      "order": [
+        1,
+        0
+      ],
+      "old_gold": 84,
+      "final_gold": 161
+    },
+    {
+      "seed": 5278124960859666871,
+      "floor": 4,
+      "act": 1,
+      "old_actions": 114,
+      "sources": [
+        {
+          "slot": 1,
+          "monster": 31,
+          "purse": 60,
+          "hp": 4
+        }
+      ],
+      "ordinary": 17,
+      "returned": 60,
+      "order": [
+        0,
+        1
+      ],
+      "old_gold": 84,
+      "final_gold": 161
+    },
+    {
+      "seed": 8392398811663009425,
+      "floor": 5,
+      "act": 1,
+      "old_actions": 108,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 60,
+          "hp": 2
+        }
+      ],
+      "ordinary": 13,
+      "returned": 60,
+      "order": [],
+      "old_gold": 85,
+      "final_gold": 85
+    },
+    {
+      "seed": 8392398811663009425,
+      "floor": 5,
+      "act": 1,
+      "old_actions": 108,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 60,
+          "hp": 2
+        }
+      ],
+      "ordinary": 13,
+      "returned": 60,
+      "order": [
+        0
+      ],
+      "old_gold": 85,
+      "final_gold": 98
+    },
+    {
+      "seed": 8392398811663009425,
+      "floor": 5,
+      "act": 1,
+      "old_actions": 108,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 60,
+          "hp": 2
+        }
+      ],
+      "ordinary": 13,
+      "returned": 60,
+      "order": [
+        1
+      ],
+      "old_gold": 85,
+      "final_gold": 145
+    },
+    {
+      "seed": 8392398811663009425,
+      "floor": 5,
+      "act": 1,
+      "old_actions": 108,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 60,
+          "hp": 2
+        }
+      ],
+      "ordinary": 13,
+      "returned": 60,
+      "order": [
+        1,
+        0
+      ],
+      "old_gold": 85,
+      "final_gold": 158
+    },
+    {
+      "seed": 8392398811663009425,
+      "floor": 5,
+      "act": 1,
+      "old_actions": 108,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 60,
+          "hp": 2
+        }
+      ],
+      "ordinary": 13,
+      "returned": 60,
+      "order": [
+        0,
+        1
+      ],
+      "old_gold": 85,
+      "final_gold": 158
+    },
+    {
+      "seed": 3000044,
+      "floor": 7,
+      "act": 1,
+      "old_actions": 116,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 10
+        }
+      ],
+      "ordinary": 17,
+      "returned": 40,
+      "order": [],
+      "old_gold": 72,
+      "final_gold": 72
+    },
+    {
+      "seed": 3000044,
+      "floor": 7,
+      "act": 1,
+      "old_actions": 116,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 10
+        }
+      ],
+      "ordinary": 17,
+      "returned": 40,
+      "order": [
+        0
+      ],
+      "old_gold": 72,
+      "final_gold": 89
+    },
+    {
+      "seed": 3000044,
+      "floor": 7,
+      "act": 1,
+      "old_actions": 116,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 10
+        }
+      ],
+      "ordinary": 17,
+      "returned": 40,
+      "order": [
+        1
+      ],
+      "old_gold": 72,
+      "final_gold": 112
+    },
+    {
+      "seed": 3000044,
+      "floor": 7,
+      "act": 1,
+      "old_actions": 116,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 10
+        }
+      ],
+      "ordinary": 17,
+      "returned": 40,
+      "order": [
+        1,
+        0
+      ],
+      "old_gold": 72,
+      "final_gold": 129
+    },
+    {
+      "seed": 3000044,
+      "floor": 7,
+      "act": 1,
+      "old_actions": 116,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 10
+        }
+      ],
+      "ordinary": 17,
+      "returned": 40,
+      "order": [
+        0,
+        1
+      ],
+      "old_gold": 72,
+      "final_gold": 129
+    },
+    {
+      "seed": 5000043,
+      "floor": 7,
+      "act": 1,
+      "old_actions": 114,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 1
+        }
+      ],
+      "ordinary": 12,
+      "returned": 40,
+      "order": [],
+      "old_gold": 78,
+      "final_gold": 78
+    },
+    {
+      "seed": 5000043,
+      "floor": 7,
+      "act": 1,
+      "old_actions": 114,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 1
+        }
+      ],
+      "ordinary": 12,
+      "returned": 40,
+      "order": [
+        0
+      ],
+      "old_gold": 78,
+      "final_gold": 90
+    },
+    {
+      "seed": 5000043,
+      "floor": 7,
+      "act": 1,
+      "old_actions": 114,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 1
+        }
+      ],
+      "ordinary": 12,
+      "returned": 40,
+      "order": [
+        1
+      ],
+      "old_gold": 78,
+      "final_gold": 118
+    },
+    {
+      "seed": 5000043,
+      "floor": 7,
+      "act": 1,
+      "old_actions": 114,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 1
+        }
+      ],
+      "ordinary": 12,
+      "returned": 40,
+      "order": [
+        1,
+        0
+      ],
+      "old_gold": 78,
+      "final_gold": 130
+    },
+    {
+      "seed": 5000043,
+      "floor": 7,
+      "act": 1,
+      "old_actions": 114,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 1
+        }
+      ],
+      "ordinary": 12,
+      "returned": 40,
+      "order": [
+        0,
+        1
+      ],
+      "old_gold": 78,
+      "final_gold": 130
+    },
+    {
+      "seed": 54072728,
+      "floor": 18,
+      "act": 2,
+      "old_actions": 393,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 38
+        },
+        {
+          "slot": 1,
+          "monster": 33,
+          "purse": 40,
+          "hp": 0
+        }
+      ],
+      "ordinary": 19,
+      "returned": 40,
+      "order": [],
+      "old_gold": 229,
+      "final_gold": 229
+    },
+    {
+      "seed": 54072728,
+      "floor": 18,
+      "act": 2,
+      "old_actions": 393,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 38
+        },
+        {
+          "slot": 1,
+          "monster": 33,
+          "purse": 40,
+          "hp": 0
+        }
+      ],
+      "ordinary": 19,
+      "returned": 40,
+      "order": [
+        0
+      ],
+      "old_gold": 229,
+      "final_gold": 248
+    },
+    {
+      "seed": 54072728,
+      "floor": 18,
+      "act": 2,
+      "old_actions": 393,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 38
+        },
+        {
+          "slot": 1,
+          "monster": 33,
+          "purse": 40,
+          "hp": 0
+        }
+      ],
+      "ordinary": 19,
+      "returned": 40,
+      "order": [
+        1
+      ],
+      "old_gold": 229,
+      "final_gold": 269
+    },
+    {
+      "seed": 54072728,
+      "floor": 18,
+      "act": 2,
+      "old_actions": 393,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 38
+        },
+        {
+          "slot": 1,
+          "monster": 33,
+          "purse": 40,
+          "hp": 0
+        }
+      ],
+      "ordinary": 19,
+      "returned": 40,
+      "order": [
+        1,
+        0
+      ],
+      "old_gold": 229,
+      "final_gold": 288
+    },
+    {
+      "seed": 54072728,
+      "floor": 18,
+      "act": 2,
+      "old_actions": 393,
+      "sources": [
+        {
+          "slot": 0,
+          "monster": 31,
+          "purse": 40,
+          "hp": 38
+        },
+        {
+          "slot": 1,
+          "monster": 33,
+          "purse": 40,
+          "hp": 0
+        }
+      ],
+      "ordinary": 19,
+      "returned": 40,
+      "order": [
+        0,
+        1
+      ],
+      "old_gold": 229,
+      "final_gold": 288
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "index": 4985,
+  "native_run": "native_4985",
+  "signature": "a998cd7799864ebb7ee65b3b66926235c18f8c61b1e0dd2e912d23caf596084e",
+  "plan_signature": "fcf933f1a1a6638e3f71faa74a518ef0f47ed03c48de0b49dc52005c1089870d",
+  "original": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "seed": 8216956446853847801,
+  "steps": 53,
+  "real_inputs": 54,
+  "extras": 1,
+  "status": "model_route_ended_without_native_terminal",
+  "floor": 7,
+  "hp": 24,
+  "queue_before": [
+    [
+      "UseCardAction",
+      1
+    ]
+  ],
+  "queue_after": [
+    [
+      "UseCardAction",
+      1
+    ],
+    [
+      "DiscoveryAction",
+      1
+    ]
+  ],
+  "native_pending_ticks": [
+    210,
+    211
+  ],
+  "logical_pending_frame_count": 2,
+  "initial_rng": [
+    9449672878582711356,
+    6609687157692663161,
+    0
+  ],
+  "selected_discard_uuid": "f49f3b68-830d-4bdb-bf63-949dcdd7621e",
+  "direct_decisions": [
+    {
+      "step": 47,
+      "native": 48,
+      "aid": 70,
+      "screen": "HAND_SELECT",
+      "legal": [
+        70,
+        105,
+        110,
+        111
+      ],
+      "selected": [],
+      "hand": [
+        "f49f3b68-830d-4bdb-bf63-949dcdd7621e",
+        "72ba7d74-a38f-4477-a61d-2d51f8a387f1"
+      ],
+      "rng": [
+        9449672878582711356,
+        6609687157692663161,
+        0
+      ],
+      "pending": []
+    },
+    {
+      "step": 48,
+      "native": 49,
+      "aid": 110,
+      "screen": "HAND_SELECT",
+      "legal": [
+        110,
+        111
+      ],
+      "selected": [],
+      "hand": [
+        "f49f3b68-830d-4bdb-bf63-949dcdd7621e",
+        "72ba7d74-a38f-4477-a61d-2d51f8a387f1"
+      ],
+      "rng": [
+        9449672878582711356,
+        6609687157692663161,
+        0
+      ],
+      "pending": [
+        222
+      ]
+    },
+    {
+      "step": 49,
+      "native": 50,
+      "aid": 172,
+      "screen": "HAND_SELECT",
+      "legal": [
+        110,
+        172,
+        179
+      ],
+      "selected": [
+        "f49f3b68-830d-4bdb-bf63-949dcdd7621e"
+      ],
+      "hand": [
+        "72ba7d74-a38f-4477-a61d-2d51f8a387f1"
+      ],
+      "rng": [
+        9449672878582711356,
+        6609687157692663161,
+        0
+      ],
+      "pending": [
+        222
+      ]
+    },
+    {
+      "step": 50,
+      "native": 51,
+      "aid": 112,
+      "screen": "CARD_REWARD",
+      "legal": [
+        110,
+        111,
+        112,
+        177
+      ],
+      "selected": [],
+      "hand": [
+        "72ba7d74-a38f-4477-a61d-2d51f8a387f1"
+      ],
+      "rng": [
+        10363069655039766075,
+        5196874158879162618,
+        3
+      ],
+      "pending": []
+    },
+    {
+      "step": 51,
+      "native": 52,
+      "aid": 170,
+      "screen": "NONE",
+      "legal": [
+        170
+      ],
+      "selected": [],
+      "hand": [
+        "72ba7d74-a38f-4477-a61d-2d51f8a387f1",
+        "b1ea3926-baa1-400a-91fd-eb9331c6d6a2"
+      ],
+      "rng": [
+        17805129719171613607,
+        1494073147294172960,
+        50
+      ],
+      "pending": []
+    }
+  ],
+  "raw_cost_differences": [
+    {
+      "step": 47,
+      "pile": "draw",
+      "slot": 7,
+      "card": "Regret",
+      "model": -3,
+      "original": -2
+    },
+    {
+      "step": 48,
+      "pile": "draw",
+      "slot": 7,
+      "card": "Regret",
+      "model": -3,
+      "original": -2
+    },
+    {
+      "step": 49,
+      "pile": "draw",
+      "slot": 7,
+      "card": "Regret",
+      "model": -3,
+      "original": -2
+    },
+    {
+      "step": 50,
+      "pile": "draw",
+      "slot": 7,
+      "card": "Regret",
+      "model": -3,
+      "original": -2
+    },
+    {
+      "step": 51,
+      "pile": "draw",
+      "slot": 7,
+      "card": "Regret",
+      "model": -3,
+      "original": -2
+    }
+  ],
+  "result": {
+    "cards": [
+      [
+        "Blade Dance",
+        0,
+        1
+      ],
+      [
+        "Dodge and Roll",
+        0,
+        1
+      ],
+      [
+        "Reflex",
+        0,
+        -2
+      ]
+    ],
+    "third": "b1ea3926-baa1-400a-91fd-eb9331c6d6a2",
+    "actual_cost": -2,
+    "turn_cost_model": -2,
+    "can_skip": true
+  }
+}

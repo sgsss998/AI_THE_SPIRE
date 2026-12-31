@@ -1,0 +1,83 @@
+{
+  "signature": "d4ddb8b44d36fd7323a121f23697a4adc97027c844170528ba3e024ddf35ce81",
+  "development_only": true,
+  "dispatched_by_this_test": 0,
+  "sources": [
+    {
+      "name": "discovery-courier-200-v76",
+      "count": 200,
+      "source_sha256": "c39f5bf97211698c727254181346f7a6879f42ee59cab91131ca0d40aefe0d06",
+      "first": {
+        "index": 0,
+        "seed": 4535687614594349386,
+        "strategy": "survival",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            18255856266246462138,
+            11472325992194949684
+          ],
+          "shop_pitch": true
+        }
+      },
+      "last": {
+        "index": 199,
+        "seed": 8587706814981782053,
+        "strategy": "fixed",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            6968717074997346211,
+            14756287836445363431
+          ],
+          "shop_pitch": true
+        }
+      },
+      "rejected": [
+        "strategy",
+        "seed",
+        "rng",
+        "pitch"
+      ],
+      "assignment": "c02a34c59a8568ecf971d2a808cd7d6133ad9065665ffe4c46ad879fc9167988"
+    },
+    {
+      "name": "discovery-mix-10000-process-v80",
+      "count": 10000,
+      "source_sha256": "f2b24ac2b06a6e5069f4c1cbd519588aa288bbcf19e555ca2426cacaba0b9533",
+      "first": {
+        "index": 0,
+        "seed": 4535687614594349386,
+        "strategy": "fixed",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            14880764934714225320,
+            7405785349259027012
+          ],
+          "shop_pitch": true
+        }
+      },
+      "last": {
+        "index": 9999,
+        "seed": 713258192971308129,
+        "strategy": "survival",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            4162307791289959248,
+            12306724545467178108
+          ],
+          "shop_pitch": true
+        }
+      },
+      "rejected": [
+        "strategy",
+        "seed",
+        "rng",
+        "pitch"
+      ],
+      "assignment": "r7-process-calibration|9f3c5d33e257aef880803a5505c06bf85eba3b5a62ffb382b8ee3e325a53b862"
+    }
+  ]
+}

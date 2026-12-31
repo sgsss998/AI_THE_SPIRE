@@ -1,0 +1,95 @@
+{
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "costs": [
+    0,
+    5,
+    10
+  ],
+  "bundles": [
+    1,
+    2,
+    3
+  ],
+  "colorless_creation": [
+    "0: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+    "3: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.rewards:Ljava/util/ArrayList;",
+    "6: INVOKEVIRTUAL java.util.ArrayList.clear()V",
+    "9: ICONST_0",
+    "10: ISTORE_2",
+    "11: ILOAD_2",
+    "12: ILOAD_1",
+    "13: IF_ICMPGE ->38",
+    "16: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+    "19: NEW com.megacrit.cardcrawl.rewards.RewardItem",
+    "22: DUP",
+    "23: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardColor.COLORLESS:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardColor;",
+    "26: INVOKESPECIAL com.megacrit.cardcrawl.rewards.RewardItem.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard$CardColor;)V",
+    "29: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addCardReward(Lcom/megacrit/cardcrawl/rewards/RewardItem;)V",
+    "32: IINC local=2 delta=1",
+    "35: GOTO ->11",
+    "38: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+    "41: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMPLETE:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+    "44: PUTFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+    "47: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.combatRewardScreen:Lcom/megacrit/cardcrawl/screens/CombatRewardScreen;",
+    "50: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.CombatRewardScreen.open()V",
+    "53: ALOAD_0",
+    "54: GETSTATIC com.megacrit.cardcrawl.events.beyond.SensoryStone$CurScreen.LEAVE:Lcom/megacrit/cardcrawl/events/beyond/SensoryStone$CurScreen;",
+    "57: PUTFIELD com.megacrit.cardcrawl.events.beyond.SensoryStone.screen:Lcom/megacrit/cardcrawl/events/beyond/SensoryStone$CurScreen;",
+    "60: RETURN"
+  ],
+  "width_hooks": [
+    "41: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.changeNumberOfCardsInReward(I)I"
+  ],
+  "broken_crown": [
+    "0: ILOAD_1",
+    "1: ICONST_2",
+    "2: ISUB",
+    "3: IRETURN"
+  ],
+  "question_card": [
+    "0: ILOAD_1",
+    "1: ICONST_1",
+    "2: IADD",
+    "3: IRETURN"
+  ],
+  "ink_counter": [
+    "16: PUTFIELD com.megacrit.cardcrawl.relics.InkBottle.counter:I"
+  ],
+  "cursed_key": [
+    "0: ILOAD_1",
+    "1: IFNE ->48",
+    "4: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.topLevelEffects:Ljava/util/ArrayList;",
+    "7: NEW com.megacrit.cardcrawl.vfx.cardManip.ShowCardAndObtainEffect",
+    "10: DUP",
+    "11: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.returnRandomCurse()Lcom/megacrit/cardcrawl/cards/AbstractCard;",
+    "14: GETSTATIC com.megacrit.cardcrawl.core.Settings.WIDTH:I",
+    "17: ICONST_2",
+    "18: IDIV",
+    "19: I2F",
+    "20: GETSTATIC com.megacrit.cardcrawl.core.Settings.HEIGHT:I",
+    "23: ICONST_2",
+    "24: IDIV",
+    "25: I2F",
+    "26: INVOKESPECIAL com.megacrit.cardcrawl.vfx.cardManip.ShowCardAndObtainEffect.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;FF)V",
+    "29: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+    "32: POP",
+    "33: ALOAD_0",
+    "34: NEW com.megacrit.cardcrawl.actions.common.RelicAboveCreatureAction",
+    "37: DUP",
+    "38: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+    "41: ALOAD_0",
+    "42: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.RelicAboveCreatureAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/relics/AbstractRelic;)V",
+    "45: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.CursedKey.addToTop(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+    "48: RETURN"
+  ],
+  "card_lookup": [
+    "0: INVOKESTATIC com.megacrit.cardcrawl.helpers.CardLibrary.getCurse()Lcom/megacrit/cardcrawl/cards/AbstractCard;",
+    "3: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.makeCopy()Lcom/megacrit/cardcrawl/cards/AbstractCard;",
+    "6: ASTORE_0",
+    "7: ALOAD_0",
+    "8: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.cardID:Ljava/lang/String;",
+    "11: INVOKESTATIC com.megacrit.cardcrawl.unlock.UnlockTracker.markCardAsSeen(Ljava/lang/String;)V",
+    "14: ALOAD_0",
+    "15: ARETURN"
+  ]
+}

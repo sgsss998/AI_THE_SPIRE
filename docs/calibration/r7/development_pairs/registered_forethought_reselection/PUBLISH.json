@@ -1,0 +1,358 @@
+{
+  "interface": "bb83daf119c8da33a536e9892f82d3b3dd8a6efa6d852d0333caa253cfefa463",
+  "sources": {
+    "controls.py": "956eae61d04d60ab760ab7466a5cadd7c39b3a7452f195e18c6fb10c508458be",
+    "integration.py": "029d82b78fda05ee585a4ec07865baadaf9389b44825e7ef038ee8dde2063ebf",
+    "source.py": "bf282d30e32ecc5c469465f29882bc92e16d00e9c93bfdca98e06b74976960f8",
+    "model.py": "cf556150c555937efea65a96506ce61073feea8ebe3800b664f8de7598e9b784",
+    "ForethoughtRoom.java": "b5397b2e55f3ed73f6f15026a6c3feaa3843f0bbc48dd2b091d85280b3aa5b08",
+    "peer.py": "8a74f857f4bf1fd41adea39ce65aba0ac28db1071f3f24c111ee6b8f67d90304",
+    "original.py": "0c71c34adb5042dedf3d37c00a669c6463fd634da5ed0ff4b58a38c57148d4cd",
+    "paired.py": "5d01fcb87031f0a4ab4f969db33f9498f8d1e59d03cbab223fb852957058d385",
+    "audit.py": "84dcf3369a928c6ac966f6a63a96fe7832aac1e8cb4994f0e830fd4237f2e65c",
+    "CASE.json": "ee620d847fb10bb1151fe920ce2ea907852097d44211ee383688e2e460010b52",
+    "PAIRED.json": "ddd5dbb5341961ca862e26c707c7bf1aa7684ba585c764efbcf732c1b33aac50",
+    "originals/22.json": "573f1a9c34a1521fb245365c67dbd4b16ad7762634ac7dcc27db3368e551fc8a",
+    "originals/22.json.gz": "21a0053f876c19eea72c6b6f822d0e8996e45da8da42849a4d8057cef65c722c",
+    "RETAIL_cycle.json.gz": "1e9c8404f66e1cb7c5f5423c39997a7ecc186e896dda748c6de6603cbebafbe9",
+    "RETAIL_early.json.gz": "c2638c07945d25f48172a3e478837e79086a6b0642dbc348f762c19d596e98c2",
+    "RETAIL_mouse.json.gz": "b782607e78f6534c40b7acdf92832695c94e8db25956b263ee8f4698571701f8",
+    "RETAIL_mouse_strike.json.gz": "ec616a3e699af718f2e983fed1c194d56308178d2fa6a5905863d612941ea0c1",
+    "RETAIL_past.json.gz": "32350d81aa75223c31c1ba81ad0780ca88acb203d76d7fb8f4f019144f560fd1",
+    "RETAIL_strike1.json.gz": "da225422e5dbf60b69ba82c200f1aa2f021d796784443f928715b6b5c9ca7594",
+    "RETAIL_strike2.json.gz": "58abbb9d785922a9fca047369c40489da6083877be9754a3d40fd5f3a0ba9017",
+    "RETAIL_undo.json.gz": "d9d46b8c5e09d801edbac52c765995318459c364133aa541215f9da736c5fb04"
+  },
+  "inputs": {
+    "unseeded_native_archive": "1fc45c1b800acbe407972e7db6efdaac0f98200585418c8fc7d15d7ac085bbe8",
+    "baseline_native_replay": "8bcadbe5366e68384bff35ab5d9a4e96beedf59a360a4c4d465b8c50944b33ad",
+    "independent_model_observations": "f7e7ca37d294df8c2c7457a2953f39db6b8c2993fb24d6f1cf0b2a29b322cc2d",
+    "input_constructor": "e5ff2472a3080f9e8e0421084a476fee3d8c148ca4e2f4de4c4c87ba1979468c",
+    "public_selection_runtime": "6fbee5738d4fad42e43531022520f584589bc4196a9889e510c2a691e7072fa4",
+    "public_selection_physical_reader": "20c31a30df2daf1b5b6c3ce408b6fe7caa083bb0a137486bb2b3884957bc0fc0",
+    "public_selection_reorder": "afa878c26bd000c0b1a289e5add2998165c8cedf5de5e19f5753ad8527bc518d",
+    "previous_original_comparator": "1b15395616d26e89e2f8cd6f42d32366f1e5bec076c66befb5ae4685feb6af57"
+  },
+  "original_game": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "original_seed": -4723252613510304490,
+  "gym_seed": 13723491460199247126,
+  "source_journal_sha256": "c3343086ff7699d35d7111290d977f7c6bd5a7c87baea2dc6940887d316214ed",
+  "original_archive": "1fc45c1b800acbe407972e7db6efdaac0f98200585418c8fc7d15d7ac085bbe8",
+  "scope": "Original keyboard and selected-card click in an empty-belt, unupgraded single-card Forethought on the registered game screen. Anchor all original UUIDs and model combat instance IDs when still unselected.",
+  "registered_commands": [
+    {
+      "action": 110,
+      "original_command": "key CARD_1",
+      "binding": "Forethought original object and current hand rank",
+      "side": "remaining",
+      "display_rank": 0,
+      "physical_slot": 1,
+      "card": "Dazed",
+      "uuid": "d4a64c84-68e7-4dff-9ac4-246a1d71e991",
+      "model_instance": 35
+    },
+    {
+      "action": 111,
+      "original_command": "key CARD_2",
+      "binding": "Forethought original object and current hand rank",
+      "side": "remaining",
+      "display_rank": 1,
+      "physical_slot": 2,
+      "card": "Strike_G",
+      "uuid": "5f2edd20-04fe-4c35-b7f2-33a5ca0f7dd3",
+      "model_instance": 3
+    },
+    {
+      "action": 112,
+      "original_command": "key CARD_3",
+      "binding": "Forethought original object and current hand rank",
+      "side": "remaining",
+      "display_rank": 2,
+      "physical_slot": 3,
+      "card": "Dazed",
+      "uuid": "87ffe769-080b-4391-855d-9a951b4f5370",
+      "model_instance": 30
+    },
+    {
+      "action": 113,
+      "original_command": "key CARD_4",
+      "binding": "Forethought original object and current hand rank",
+      "side": "remaining",
+      "display_rank": 3,
+      "physical_slot": 4,
+      "card": "Dazed",
+      "uuid": "d7f8be29-f840-474c-9319-60bcd9013ebe",
+      "model_instance": 28
+    },
+    {
+      "action": 114,
+      "original_command": "key CARD_5",
+      "binding": "Forethought original object and current hand rank",
+      "side": "remaining",
+      "display_rank": 4,
+      "physical_slot": 5,
+      "card": "Strike_G",
+      "uuid": "da966f01-8d61-42ae-bda1-9ce1b9dd6851",
+      "model_instance": 2
+    },
+    {
+      "action": 172,
+      "original_command": "key CONFIRM",
+      "binding": "Forethought original object and current hand rank",
+      "side": "confirm",
+      "display_rank": 0,
+      "physical_slot": 0,
+      "card": "Dazed",
+      "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+      "model_instance": 27
+    },
+    {
+      "action": 179,
+      "original_command": "click left 960 380 1",
+      "binding": "Forethought original object and current hand rank",
+      "side": "selected",
+      "display_rank": 0,
+      "physical_slot": 0,
+      "card": "Dazed",
+      "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+      "model_instance": 27
+    }
+  ],
+  "original_controls": {
+    "cycle": {
+      "sha256": "1e9c8404f66e1cb7c5f5423c39997a7ecc186e896dda748c6de6603cbebafbe9",
+      "states": 9,
+      "negatives": [
+        "different card in play",
+        "empty selection cannot confirm",
+        "incorrect native choices",
+        "different screen delegates",
+        "swapped same-face UUIDs",
+        "wrong resources",
+        "menu missing first UUID binding",
+        "hitbox belongs to other object"
+      ]
+    },
+    "undo": {
+      "sha256": "d9d46b8c5e09d801edbac52c765995318459c364133aa541215f9da736c5fb04",
+      "states": 4,
+      "negatives": [
+        "key CANCEL"
+      ]
+    },
+    "mouse": {
+      "sha256": "b782607e78f6534c40b7acdf92832695c94e8db25956b263ee8f4698571701f8",
+      "states": 6,
+      "negatives": []
+    },
+    "past": {
+      "sha256": "32350d81aa75223c31c1ba81ad0780ca88acb203d76d7fb8f4f019144f560fd1",
+      "states": 5,
+      "negatives": [
+        "key CARD_6"
+      ]
+    },
+    "strike1": {
+      "sha256": "da225422e5dbf60b69ba82c200f1aa2f021d796784443f928715b6b5c9ca7594",
+      "states": 5,
+      "negatives": []
+    },
+    "strike2": {
+      "sha256": "58abbb9d785922a9fca047369c40489da6083877be9754a3d40fd5f3a0ba9017",
+      "states": 5,
+      "negatives": []
+    },
+    "mouse_strike": {
+      "sha256": "ec616a3e699af718f2e983fed1c194d56308178d2fa6a5905863d612941ea0c1",
+      "states": 7,
+      "negatives": []
+    },
+    "early": {
+      "sha256": "c2638c07945d25f48172a3e478837e79086a6b0642dbc348f762c19d596e98c2",
+      "states": 5,
+      "negatives": [
+        "key CONFIRM"
+      ]
+    }
+  },
+  "controlled_snapshots": 46,
+  "natural_original_confirmation": {
+    "schema": "native-public-card-movement-v1",
+    "settled": false,
+    "phase": "after_native_insertion",
+    "source": "CardGroup.addToBottom",
+    "floor": 14,
+    "act": 1,
+    "turn": 11,
+    "screen": "NONE",
+    "previous_native_state_seq": 1508,
+    "scope": "native_setup_forethought_call",
+    "scope_id": 283,
+    "mechanism": "Forethought",
+    "selection_branch": "selected_cards",
+    "source_action_class": "com.megacrit.cardcrawl.actions.unique.ForethoughtAction",
+    "source_action_identity_diagnostic": "54647f18",
+    "card": {
+      "status": "native_argument",
+      "id": "Dazed",
+      "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+      "type": "STATUS",
+      "target_type": "NONE",
+      "upgrades": 0,
+      "is_in_autoplay": false,
+      "dont_trigger_on_use": false,
+      "effect_diagnostics": {
+        "free_to_play_once": false,
+        "is_in_autoplay": false,
+        "damage_type_for_turn": "NORMAL",
+        "modifiers_count": 0,
+        "alternate_provider_present": false
+      }
+    },
+    "hand_position_before": {
+      "index": null,
+      "index_base": 0,
+      "status": "object_not_in_array"
+    },
+    "selected_position_before": {
+      "index": 0,
+      "index_base": 0,
+      "status": "matched_by_object_identity"
+    },
+    "selected_count": 1,
+    "draw_count_before": 2,
+    "insertions_observed": 1,
+    "consumed": true,
+    "insertion_ordinal_within_scope": 1,
+    "destination": "player.drawPile",
+    "insertion_side": "bottom",
+    "draw_count_after": 3,
+    "inserted_position": {
+      "index": 0,
+      "index_base": 0,
+      "status": "matched_by_object_identity"
+    },
+    "from_top": 2,
+    "from_bottom": 0,
+    "card_after": {
+      "status": "native_argument",
+      "id": "Dazed",
+      "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+      "type": "STATUS",
+      "target_type": "NONE",
+      "upgrades": 0,
+      "is_in_autoplay": false,
+      "dont_trigger_on_use": false,
+      "effect_diagnostics": {
+        "free_to_play_once": false,
+        "is_in_autoplay": false,
+        "damage_type_for_turn": "NORMAL",
+        "modifiers_count": 0,
+        "alternate_provider_present": false
+      }
+    }
+  },
+  "completed_inputs": 255,
+  "field_group_checks": 4753,
+  "terminal": {
+    "native": {
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 29,
+      "floor": 14,
+      "act": 1,
+      "won": false
+    },
+    "model": {
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 29,
+      "floor": 14,
+      "act": 1,
+      "won": false
+    }
+  },
+  "native_and_public_endpoint_equal": true,
+  "unchanged_original_rows": 253,
+  "changed_rows": [
+    240,
+    241
+  ],
+  "old_missing": [
+    {
+      "index": 241,
+      "kind": "missing",
+      "evidence": [
+        {
+          "retail_action": 114,
+          "model_action": 115,
+          "evidence": {
+            "face": [
+              "Strike_G",
+              0
+            ],
+            "occurrence": 1,
+            "choices": [
+              [
+                0,
+                [
+                  "Dazed",
+                  0
+                ]
+              ],
+              [
+                1,
+                [
+                  "Dazed",
+                  0
+                ]
+              ],
+              [
+                2,
+                [
+                  "Strike_G",
+                  0
+                ]
+              ],
+              [
+                3,
+                [
+                  "Dazed",
+                  0
+                ]
+              ],
+              [
+                4,
+                [
+                  "Dazed",
+                  0
+                ]
+              ],
+              [
+                5,
+                [
+                  "Strike_G",
+                  0
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "diagnosis": "An original action has no executable public model option."
+    },
+    {
+      "index": 241,
+      "kind": "unmatched_model_actions",
+      "evidence": [
+        114,
+        179
+      ],
+      "diagnosis": "The model offers an action not yet bound to original evidence."
+    }
+  ],
+  "other_findings_preserved": 16,
+  "all_other_rows_equal": true,
+  "full_game_passing_in_measured_scope": false,
+  "public_gym_changed": false
+}

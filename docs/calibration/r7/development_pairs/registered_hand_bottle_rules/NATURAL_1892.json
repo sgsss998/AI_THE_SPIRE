@@ -1,0 +1,78 @@
+{
+  "index": 1892,
+  "task": "DISCARD",
+  "before_gaps": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "first_menu_after": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "original_route": "dc641606ed674757ae6974aaaac99c75b46449c08e63fb6b876edf4b33119cd0",
+  "old_decisions": 382,
+  "matching_prefix": 382,
+  "decisions": 382,
+  "stop": "loss",
+  "cause": [],
+  "floor": 16,
+  "first_partial": {
+    "step": 73,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 63,
+      "hp": 51,
+      "max_hp": 66,
+      "gold": 47,
+      "floor": 5,
+      "act": 1,
+      "event": null,
+      "legal": [
+        0,
+        70,
+        105,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "9ac193ce76facf3075f4dc27efb54207eea23cc8580271c644fb1fecacac1c05"
+    },
+    "after": {
+      "page": "DELEGATED",
+      "scene": "act1/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 64,
+      "hp": 51,
+      "max_hp": 66,
+      "gold": 47,
+      "floor": 5,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111,
+        112
+      ],
+      "gaps": [
+        "hand_belt_effect_or_target_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "a454578ca96bd055f9b7941fd6b83a287bcfa10a4c3af4139311f4afc7e988ef"
+    }
+  },
+  "first_semantic": null,
+  "counts": {},
+  "incomplete": 4,
+  "determinism": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "loss",
+    "repeat_trace_sha256": "270bc7c4a416ce73a864dd2e349f519a493d4b8f1be6a11da51b6c4e8dea3a3d"
+  },
+  "process_receipt": "6514bbc847478f31e5de519f66fcb31c39dfaaaba2ed88429d277cbb70b16d42",
+  "signature": "cbc88a4689451af24e9ba90d6097d3867fd10287a7b1d847ab05cb2b2ea3042d",
+  "output_route": "ebcd34e71163e182ae7fa0eeffc12078ccc9f6eb2e2b93e22ece339e103ef025"
+}

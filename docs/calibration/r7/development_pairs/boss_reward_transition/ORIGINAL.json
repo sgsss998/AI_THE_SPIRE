@@ -1,0 +1,309 @@
+{
+  "retail_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "source": "Actual player, room-entry relic callbacks, gainGold and heal methods on a completed boss room and actual boss-treasure room, plus bytecode for the original transition ordering.",
+  "methods": {
+    "dungeons.AbstractDungeon#nextRoomTransition(Lcom/megacrit/cardcrawl/saveAndContinue/SaveFile;)V": {
+      "sha256": "1c18897a7962735cc91df150e9a6c7b7590aa2cc345a28d0d216a2aaf3b9bb6f",
+      "required": [
+        "floorNum",
+        "onEnterRoom",
+        "onPlayerEntry",
+        "justEnteredRoom"
+      ]
+    },
+    "ui.buttons.ProceedButton#goToTreasureRoom()V": {
+      "sha256": "9ee7fb0e5a78b1907ca3e3578743dbf1e5f1c8a016d01dccbd6266e0c5030f8c",
+      "required": [
+        "TreasureRoomBoss",
+        "nextRoomTransitionStart"
+      ]
+    },
+    "rooms.TreasureRoomBoss#onPlayerEntry()V": {
+      "sha256": "54d863f36947bfdecd5a99f63f504a1e3eb70c2b59839afcb99071758ac30356",
+      "required": [
+        "BossChest",
+        "TreasureRoomBoss.chest"
+      ]
+    },
+    "relics.MawBank#onEnterRoom(Lcom/megacrit/cardcrawl/rooms/AbstractRoom;)V": {
+      "sha256": "55f8644169c186a72640697c931d5f26d6b772fd01b99ab296c691fa721e7e8b",
+      "required": [
+        "usedUp",
+        "BIPUSH 12",
+        "gainGold"
+      ]
+    },
+    "characters.AbstractPlayer#gainGold(I)V": {
+      "sha256": "d449e4164932df39a77c5f4b70d7acc61a1d4f8668639dd4fd9002e08b1aa2bb",
+      "required": [
+        "Ectoplasm",
+        "RETURN",
+        "goldGained",
+        "onGainGold"
+      ]
+    },
+    "relics.BloodyIdol#onGainGold()V": {
+      "sha256": "97b1f5334d67fd97e3c5b0e0c49e72eb9db9237bc2652c6d34d3acf0351f3bc5",
+      "required": [
+        "ICONST_5",
+        "heal"
+      ]
+    },
+    "core.AbstractCreature#heal(IZ)V": {
+      "sha256": "469a02bcd276c3139a88380d3161949c5da2eecf829fb4a452659142cd8a4a46",
+      "required": [
+        "onPlayerHeal",
+        "maxHealth"
+      ]
+    },
+    "relics.MagicFlower#onPlayerHeal(I)I": {
+      "sha256": "434767de83ab3a6b57e5594d79b9871268631f0393613fc733397acc1e00627e",
+      "required": [
+        "COMBAT",
+        "1.5"
+      ]
+    },
+    "relics.MarkOfTheBloom#onPlayerHeal(I)I": {
+      "sha256": "c64bccd543c389e678a130821cf73afb010a4bc8e43474aa00eabcb62bae0180",
+      "required": [
+        "ICONST_0"
+      ]
+    },
+    "relics.MealTicket#justEnteredRoom(Lcom/megacrit/cardcrawl/rooms/AbstractRoom;)V": {
+      "sha256": "4b596f6523d5fc75da990a17a73c935b75db059f60805801d9896ec9466f9aa9",
+      "required": [
+        "ShopRoom",
+        "heal"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "case": "neither",
+      "keys": 0,
+      "active": -1,
+      "held": [],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 139
+    },
+    {
+      "case": "blue_only_no_bank",
+      "keys": 4,
+      "active": -1,
+      "held": [],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 139
+    },
+    {
+      "case": "all_keys_no_bank",
+      "keys": 7,
+      "active": -1,
+      "held": [],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 139
+    },
+    {
+      "case": "active",
+      "keys": 0,
+      "active": 1,
+      "held": [],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 151
+    },
+    {
+      "case": "blue_active",
+      "keys": 4,
+      "active": 1,
+      "held": [],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 151
+    },
+    {
+      "case": "all_keys_active",
+      "keys": 7,
+      "active": 1,
+      "held": [],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 151
+    },
+    {
+      "case": "ruby_only_natural",
+      "keys": 1,
+      "active": 1,
+      "held": [],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 151
+    },
+    {
+      "case": "spent",
+      "keys": 7,
+      "active": 0,
+      "held": [],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 139
+    },
+    {
+      "case": "active_bloody",
+      "keys": 7,
+      "active": 1,
+      "held": [
+        "BLOODY_IDOL"
+      ],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 40,
+      "after_gold": 151
+    },
+    {
+      "case": "capped_bloody",
+      "keys": 4,
+      "active": 1,
+      "held": [
+        "BLOODY_IDOL"
+      ],
+      "before_hp": 69,
+      "before_gold": 139,
+      "after_hp": 71,
+      "after_gold": 151
+    },
+    {
+      "case": "full_bloody",
+      "keys": 7,
+      "active": 1,
+      "held": [
+        "BLOODY_IDOL"
+      ],
+      "before_hp": 71,
+      "before_gold": 139,
+      "after_hp": 71,
+      "after_gold": 151
+    },
+    {
+      "case": "spent_bloody",
+      "keys": 4,
+      "active": 0,
+      "held": [
+        "BLOODY_IDOL"
+      ],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 139
+    },
+    {
+      "case": "no_bank_bloody",
+      "keys": 0,
+      "active": -1,
+      "held": [
+        "BLOODY_IDOL"
+      ],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 139
+    },
+    {
+      "case": "ecto",
+      "keys": 7,
+      "active": 1,
+      "held": [
+        "ECTOPLASM"
+      ],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 139
+    },
+    {
+      "case": "ecto_bloody",
+      "keys": 7,
+      "active": 1,
+      "held": [
+        "ECTOPLASM",
+        "BLOODY_IDOL"
+      ],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 139
+    },
+    {
+      "case": "no_heal",
+      "keys": 4,
+      "active": 1,
+      "held": [
+        "BLOODY_IDOL",
+        "MARK_OF_THE_BLOOM"
+      ],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 151
+    },
+    {
+      "case": "meal",
+      "keys": 7,
+      "active": 1,
+      "held": [
+        "MEAL_TICKET"
+      ],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 151
+    },
+    {
+      "case": "flower",
+      "keys": 4,
+      "active": 1,
+      "held": [
+        "BLOODY_IDOL",
+        "MAGIC_FLOWER"
+      ],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 40,
+      "after_gold": 151
+    },
+    {
+      "case": "ordinary_gold_modifier",
+      "keys": 0,
+      "active": 1,
+      "held": [
+        "GOLDEN_IDOL"
+      ],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 151
+    },
+    {
+      "case": "fish",
+      "keys": 4,
+      "active": 1,
+      "held": [
+        "CERAMIC_FISH"
+      ],
+      "before_hp": 35,
+      "before_gold": 139,
+      "after_hp": 35,
+      "after_gold": 151
+    }
+  ]
+}

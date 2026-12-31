@@ -1,0 +1,152 @@
+{
+  "seed": "542380710360107854",
+  "original_inputs": 132,
+  "field_group_checks": 2425,
+  "original_archive": "e4a56fdf41bf696054f9a97003cc57c4566fb163f8116c23878d6687370925aa",
+  "raw_difference": {
+    "index": 132,
+    "phase": "after",
+    "kind": "state",
+    "fields": {
+      "incoming": {
+        "original": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "model": [
+          [
+            11,
+            1
+          ]
+        ]
+      }
+    },
+    "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+  },
+  "terminal": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 61,
+        "floor": 7,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 61,
+        "floor": 7,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "signature": "a9d53c4fa0935d01a6295afe9ce00a68276927f99a6d9fe35d8c8cf05c263447",
+  "measured_decision_differences": 0,
+  "wire_converter": {
+    "jar": "12b99249eccfd5245ddb0b6b7575e1a1dfba0ce0ed6fad5bd5bbd4a303897ef5",
+    "class_sha": "e657e40c64347eb19c242d22fc86335c3321e46500741fe37412dfbf82fa0fcc",
+    "method": "convertMonsterToJson(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)Ljava/util/HashMap;",
+    "offsets": [
+      91,
+      123,
+      134,
+      138,
+      168,
+      172,
+      187,
+      191
+    ]
+  },
+  "branches": [
+    {
+      "added_test_hp": 0,
+      "after_hp": 0,
+      "enemy_hp": 35,
+      "gold": 61,
+      "poison": 1,
+      "original_display": "ATTACK",
+      "original_last_displayed_damage": 11,
+      "original_queued_move": 2,
+      "wire_damage": -1,
+      "model_public_intent_and_damage": [
+        1.0,
+        11.0,
+        1.0
+      ],
+      "ai_words": [
+        13935156645388826628,
+        6774087765308431173,
+        3
+      ]
+    },
+    {
+      "added_test_hp": 1,
+      "after_hp": 1,
+      "enemy_hp": 32,
+      "gold": 61,
+      "poison": 3,
+      "original_display": "DEFEND",
+      "original_last_displayed_damage": 11,
+      "original_queued_move": 2,
+      "wire_damage": -1,
+      "model_public_intent_and_damage": [
+        9.0,
+        0.0,
+        0.0
+      ],
+      "ai_words": [
+        13935156645388826628,
+        6774087765308431173,
+        3
+      ]
+    }
+  ],
+  "rejected_corruptions": [
+    [
+      0,
+      "gold"
+    ],
+    [
+      0,
+      "enemy_hp"
+    ],
+    [
+      0,
+      "poison"
+    ],
+    [
+      0,
+      "ai"
+    ],
+    [
+      0,
+      "move"
+    ],
+    [
+      1,
+      "gold"
+    ],
+    [
+      1,
+      "enemy_hp"
+    ],
+    [
+      1,
+      "poison"
+    ],
+    [
+      1,
+      "ai"
+    ],
+    [
+      1,
+      "move"
+    ]
+  ],
+  "model": "1ed2cccb0972ef52f8f769dadb82ce4790aebdb299a1605ee9739bc358d276c0"
+}

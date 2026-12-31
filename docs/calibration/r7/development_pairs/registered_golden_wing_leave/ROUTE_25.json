@@ -1,0 +1,52 @@
+{
+  "journal": "f89c2d232c4113b7be966014d6c0f9ffc0b685c82264b1c941528e66b6f670a1",
+  "reference": "fb569a5df8e829eae4a99094687a63c0329bc50d56cc286b12590d59541e8b52",
+  "seed": 4262438552824864888,
+  "signature": "0d31ea0920dd951aaa4deb03a3c0f46f0d5d2cbe31c430caef16fd929c5d79e8",
+  "inputs": 329,
+  "resource_pairs": 658,
+  "controls": [
+    {
+      "action": 71,
+      "command": "potion use 1",
+      "slot": 1,
+      "potion": "EntropicBrew",
+      "use": "use"
+    },
+    {
+      "action": 105,
+      "command": "potion discard 0",
+      "slot": 0,
+      "potion": "FairyPotion",
+      "use": "discard"
+    },
+    {
+      "action": 106,
+      "command": "potion discard 1",
+      "slot": 1,
+      "potion": "EntropicBrew",
+      "use": "discard"
+    },
+    {
+      "action": 110,
+      "command": "choose 0",
+      "event": "Golden Wing",
+      "label": "Leave",
+      "option_index": 0
+    }
+  ],
+  "rejected": [
+    "wrong_event",
+    "wrong_slot",
+    "wrong_hp",
+    "disabled_button"
+  ],
+  "terminal": [
+    0.0,
+    76.0,
+    108.0,
+    16.0,
+    1.0
+  ],
+  "controls_source": "1dfa911da15d05614fe8fe2b11553300bd8fadf62b816dba403f304ad3e0ec4d"
+}

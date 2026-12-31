@@ -1,0 +1,21 @@
+--- GameContext.cpp
++++ GameContext.cpp
+@@ -2428,11 +2428,14 @@
+             regainControlAction(*this);
+             break;
+ 
+-        case Neow::Bonus::RANDOM_COLORLESS_2:
+-            regainControlAction(*this); // hack because curse is received first
++        case Neow::Bonus::RANDOM_COLORLESS_2: {
++            // Retail opens the reward using cardRng, then the queued curse update takes its cardRng draw.
++            auto cards = Neow::getColorlessCardReward(neowRng, cardRng, true);
++            regainControlAction(*this);
+             regainControlAction = returnToMapAction;
+-            openCombatRewardScreen(Neow::getColorlessCardReward(neowRng, cardRng, true), false);
+-            break;
++            openCombatRewardScreen(cards, false);
++            break;
++        }
+ 
+         case Neow::Bonus::REMOVE_TWO:
+             openCardSelectScreen(CardSelectScreenType::REMOVE, 2);

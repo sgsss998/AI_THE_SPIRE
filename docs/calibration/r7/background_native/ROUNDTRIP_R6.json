@@ -1,0 +1,71 @@
+{
+  "development_only": true,
+  "strictly_seeded_rehearsal": true,
+  "seed_set_in_original_autosave": true,
+  "seed": 6846117179527628677,
+  "floor": 6,
+  "hp": 0,
+  "maximum_hp": 66,
+  "gold": 164,
+  "source_digests": {
+    "journal": "ff597e72d703cea0ef886d9657409ef32d79559c27105128b626dc33e8e9c8d4",
+    "packets": "80dfbfbd1db9106c9a8269c0e74c59c5e37dfc4b4ca882ac8187f7e27e134fa8",
+    "wire": "8e0f5b69220066ac848a3b0f5338fbaf13ef02a3a4b7f1c998c65782631bb9b3",
+    "native_logs": {
+      "native_oracle/native_1795897926528_629107333136292/native_oracle.jsonl": "058a78862ee5dbb750c2df5a483cf59cebe9d723b35f08a5e2f9238098067c96"
+    }
+  },
+  "journal_inputs": 120,
+  "paired_inputs": 120,
+  "passing_in_measured_scope": true,
+  "implicated_fields": null,
+  "distinct_native_states": 121,
+  "field_group_checks": 2242,
+  "groups": {
+    "all_living_monster_powers": 89,
+    "all_player_powers": 89,
+    "corpse_powers": 89,
+    "deck": 121,
+    "discard_multiset": 89,
+    "draw_multiset": 89,
+    "enemies": 89,
+    "enemy_intents": 89,
+    "exhaust_multiset": 89,
+    "hand": 89,
+    "hand_cost_playable_target": 87,
+    "incoming": 89,
+    "keys": 121,
+    "map_xy": 6,
+    "next_x": 6,
+    "offered_cards": 4,
+    "page": 121,
+    "pile_counts": 89,
+    "potions": 121,
+    "relics": 121,
+    "resources": 121,
+    "rewards": 14,
+    "selected_hand": 89,
+    "terminal": 121,
+    "turn_energy_block": 89,
+    "won": 121
+  },
+  "mechanisms": {
+    "shuffle": 8,
+    "targeted_in_multi_enemy_fight": 4,
+    "simultaneous_multi_enemy_damage": 0,
+    "boss": 0,
+    "relic_counter": 0,
+    "random_event": 5,
+    "reward": 18,
+    "potion": 2
+  },
+  "actual_card_callbacks": 65,
+  "field_limitations": [
+    "The independent capture exposes a draw-pile multiset; the next hidden card is not directly measured here.",
+    "Hit rates describe these states, fields and actually encountered mechanics."
+  ],
+  "signature": "fe184dd0d0c1f7fb191c726c62493530e4625692f7dc5aaee7524c212e1ba1da",
+  "edition": "experiments.sa_calibration_round7.city_claims",
+  "full_comparison_sha256": "6bc0113aec5c00754a715ba44e7673fe890d16f845a768033a16d7a3da419177",
+  "unpacked_independent_replay_identical": true
+}

@@ -1,0 +1,348 @@
+{
+  "index": 8971,
+  "job": {
+    "index": 8971,
+    "seed": 2571767318649884467,
+    "strategy": "fixed",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        17111723451604644359,
+        2039607001300747455
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "c8f81e15560d2755fc853012195cb64e05cae73132130c80d2460367bdff8315",
+  "source_trace": "573f722b5c8aca9e1291e0fc83fbc490b1fa3f43f3b9fb26cec85dc9152ec213",
+  "actions": [
+    110,
+    110,
+    120,
+    172,
+    110,
+    111,
+    11,
+    15,
+    11,
+    170,
+    20,
+    3,
+    2,
+    21,
+    170,
+    24,
+    20,
+    1,
+    20,
+    170,
+    3,
+    0,
+    22,
+    170,
+    24,
+    112,
+    112,
+    171,
+    110,
+    112,
+    110,
+    110,
+    110,
+    110
+  ],
+  "source_status": "loss",
+  "previous_scene": "act1/EVENT/EVENT_SCREEN/DELEGATED",
+  "original_problem": {
+    "step": 34,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/EVENT/EVENT_SCREEN/DELEGATED",
+      "engine_steps": 28,
+      "hp": 54,
+      "max_hp": 66,
+      "gold": 99,
+      "floor": 3,
+      "act": 1,
+      "event": "WHEEL_OF_CHANGE",
+      "legal": [
+        110
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "4fd3c6cd587b004a2d5625fb3897aa55331d0ee90df0a174a01e5edcfc109231"
+    },
+    "after": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/EVENT/REWARDS/COMBAT_REWARD",
+      "engine_steps": 29,
+      "hp": 54,
+      "max_hp": 66,
+      "gold": 99,
+      "floor": 3,
+      "act": 1,
+      "event": null,
+      "legal": [
+        171
+      ],
+      "gaps": [
+        "native_reward_legal_oracle_partial",
+        "inventory_or_claim_actions_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "6b31618eb4d1bd2f29adaf2879df02f28583343df5622efd0fed8af5ce5b6b97"
+    }
+  },
+  "previous_page": "DELEGATED",
+  "page": "COMBAT_REWARD",
+  "before": {
+    "resources": [
+      54.0,
+      66.0,
+      99.0,
+      3.0,
+      1.0,
+      20.0
+    ],
+    "floor": 3.0,
+    "area": [
+      20.0,
+      1.0,
+      0.0,
+      3.0,
+      55.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        163,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "RING_OF_THE_SNAKE",
+        0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 28,
+    "packet": "dc8f10e586d62efcee665e42ecd3e427a56e4600a1c13081f38db463ccfd71a1"
+  },
+  "after": {
+    "resources": [
+      54.0,
+      66.0,
+      99.0,
+      3.0,
+      1.0,
+      20.0
+    ],
+    "floor": 3.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      3.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        163,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "RING_OF_THE_SNAKE",
+        0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        2.0,
+        32.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 29,
+    "packet": "6f14b9d95210498d95c60006b87cf0e48daf3074df8d391bf8a8631f673caed8"
+  },
+  "owner": "experiments.sa_calibration_round7.development_rewards.late_gaps.menus.EventBelt",
+  "public_actions": [
+    171
+  ],
+  "public_rewards": [
+    [
+      2,
+      32,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "underlying": [
+    {
+      "slot": 0,
+      "kind": "RELIC",
+      "legal": true,
+      "attributes": [
+        32.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 1,
+      "kind": "SKIP",
+      "legal": true,
+      "attributes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "original_rights": [
+    81,
+    82
+  ]
+}

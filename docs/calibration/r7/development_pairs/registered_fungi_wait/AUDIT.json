@@ -1,0 +1,102 @@
+{
+  "source_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "archive": "41fc2fbfabf9d8e8626ce84e3e80f1ca16539995a4f48fcbe6919561f0d0d962",
+  "journal": "d6ce0b6ce18ddc6269bca08a37005293a2319c7b9691026d6ee424697a8bb786",
+  "original_blank_seed": -3562691283675082254,
+  "executed": 100,
+  "floor": 7,
+  "windows": [
+    {
+      "after_command": 99,
+      "range": [
+        20,
+        321
+      ],
+      "sampled_updates": 302,
+      "source_packets": 40,
+      "available_commands": [
+        "potion",
+        "confirm",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_remaining_wire_packet_equal": true,
+      "current_action": "com.megacrit.cardcrawl.actions.common.DiscardAction",
+      "queued": [
+        "com.megacrit.cardcrawl.actions.utility.UseCardAction"
+      ],
+      "same_card_uuids": true,
+      "unchanged_random_streams": [
+        "ai",
+        "card",
+        "shuffle",
+        "misc",
+        "hp_rng"
+      ],
+      "player_powers": {
+        "Vulnerable": 2,
+        "Draw Card": 2
+      },
+      "corpse_states": [
+        {
+          "frame": 20,
+          "death_timer": 0.68333364,
+          "is_dead": false,
+          "powers": {
+            "Spore Cloud": 2,
+            "Strength": 5,
+            "Weakened": 2
+          }
+        },
+        {
+          "frame": 62,
+          "death_timer": -0.016666388,
+          "is_dead": true,
+          "powers": {}
+        }
+      ]
+    },
+    {
+      "after_command": 100,
+      "range": [
+        346,
+        665
+      ],
+      "sampled_updates": 320,
+      "source_packets": 55,
+      "available_commands": [
+        "end",
+        "potion",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_remaining_wire_packet_equal": true,
+      "current_action": "",
+      "queued": [],
+      "same_card_uuids": true,
+      "unchanged_random_streams": [
+        "ai",
+        "card",
+        "shuffle",
+        "misc",
+        "hp_rng"
+      ],
+      "player_powers": {
+        "Vulnerable": 2,
+        "Draw Card": 2
+      },
+      "corpse_states": [
+        {
+          "frame": 346,
+          "death_timer": -4.7500067,
+          "is_dead": true,
+          "powers": {}
+        }
+      ]
+    }
+  ]
+}

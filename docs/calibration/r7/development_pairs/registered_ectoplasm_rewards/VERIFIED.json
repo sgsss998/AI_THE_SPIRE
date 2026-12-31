@@ -1,0 +1,115 @@
+{
+  "signature": "8bc5f826a82f784100a1f991c14ae187edb270fd5ceef5ffd31d642435396bb4",
+  "parent": "86922fdcd5ae2b9b74573b8228e965022ac8845bd1d5911918db6e3b565d56c1",
+  "original_game": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "branches": [
+    {
+      "name": "bowl",
+      "states": 11,
+      "attempted_drinks": 2,
+      "final_hp": 18,
+      "final_max": 68,
+      "final_gold": 8,
+      "original": "6d7b7c43e711884329ea950314b494e56febae142e8045d92c036045b7887a3b"
+    },
+    {
+      "name": "deadly",
+      "states": 6,
+      "attempted_drinks": 0,
+      "final_hp": 16,
+      "final_max": 66,
+      "final_gold": 8,
+      "original": "bd73259a468a6dfe2981ab1be5807481103569ab8b0729680357395c988c5753"
+    },
+    {
+      "name": "finisher",
+      "states": 7,
+      "attempted_drinks": 0,
+      "final_hp": 16,
+      "final_max": 66,
+      "final_gold": 8,
+      "original": "cb07569985eb248e37cd9c312ffbf34ed61d67c1ca75d0e641d76d54a7f022ee"
+    },
+    {
+      "name": "slash",
+      "states": 5,
+      "attempted_drinks": 0,
+      "final_hp": 16,
+      "final_max": 66,
+      "final_gold": 8,
+      "original": "419a88b42ce7a49b9dd442d25d2b1194ca330d7ee3bdb4939526ca3b4eb41f8e"
+    },
+    {
+      "name": "skip",
+      "states": 2,
+      "attempted_drinks": 0,
+      "final_hp": 16,
+      "final_max": 66,
+      "final_gold": 8,
+      "original": "e0c02eaafca83ea18914af91a1cfc0817886a34f51b2ca36ceccf2d1f04d4043"
+    },
+    {
+      "name": "without_ectoplasm",
+      "states": 3,
+      "attempted_drinks": 0,
+      "final_hp": 16,
+      "final_max": 66,
+      "final_gold": 26,
+      "original": "c4ff84882aaa1dfa4890a1c89493d88b955bf71b36feca06e13f51f1b9f0ca80"
+    }
+  ],
+  "rules": {
+    "characters.AbstractPlayer": {
+      "method": "gainGold(I)V",
+      "matching": [
+        "1: LDC_W Ectoplasm",
+        "11: LDC_W Ectoplasm"
+      ],
+      "sha256": "d449e4164932df39a77c5f4b70d7acc61a1d4f8668639dd4fd9002e08b1aa2bb"
+    },
+    "rewards.RewardItem": {
+      "method": "claimReward()Z",
+      "matching": [
+        "75: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.gainGold(I)V",
+        "93: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.gainGold(I)V",
+        "121: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.gainGold(I)V",
+        "139: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.gainGold(I)V"
+      ],
+      "sha256": "9a2f7ef718f3cb705d18e3de1c1a492a5e55f5fa9d9856b22ffa1b9d5e5f71b3"
+    },
+    "potions.EnergyPotion": {
+      "method": "use(Lcom/megacrit/cardcrawl/core/AbstractCreature;)V",
+      "matching": [
+        "1: NEW com.megacrit.cardcrawl.actions.common.GainEnergyAction",
+        "9: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.GainEnergyAction.<init>(I)V"
+      ],
+      "sha256": "d07a5665c881ec36fa963171320ebb8d23288b79d9007a9a78d1cf7751c5c948"
+    }
+  },
+  "negative": [
+    "wrong act",
+    "wrong ascension",
+    "bad number of relics",
+    "unrelated waist potion",
+    "unexpected belt size",
+    "two unverified bottles",
+    "missing Ectoplasm",
+    "stale victory",
+    "unrelated action gap",
+    "stale menu binding",
+    "invented out-of-combat drink",
+    "replayed wallet token"
+  ],
+  "natural": {
+    "signature": "8bc5f826a82f784100a1f991c14ae187edb270fd5ceef5ffd31d642435396bb4",
+    "archive": "5abddcca2ce042a1623ecf969bfbc2587ece77e8c1c04fd33bd558cfa7257003",
+    "input": "067bf237d2ff15fe4c5104ec11dbd0c57d41bbfc051678828a5ad27f47121362",
+    "steps": 444,
+    "floor": 20,
+    "reason": "loss",
+    "page": "DELEGATED",
+    "gaps": 0,
+    "first_partial": null,
+    "cause": []
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "signature": "e0daa4b0eb4d6b20988c19d2ff64c912e9fd8994c1d3465ae1667205b6fd1fc1",
+  "parent": "15621bc09bb1247ab4f924165e9c4585185a751d5440f6e2931ce0a88f2be15e",
+  "original_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "original_branches": [
+    {
+      "branch": "bowl",
+      "source": "99ef4a7f5afe2653cfdc13389e22d7ece7b0aac846027cfe525c6f590e00e346",
+      "states": 10,
+      "stolen": 40,
+      "ordinary": 19,
+      "final_gold": 212
+    },
+    {
+      "branch": "card",
+      "source": "facd9644b8127772479f07c18493f44a8138da7cd57168f8fcea8b72e1d1cc84",
+      "states": 7,
+      "stolen": 40,
+      "ordinary": 19,
+      "final_gold": 212
+    },
+    {
+      "branch": "pass",
+      "source": "85464aa805fb951b4c6bcf20148c16caa5f21a853bda17b59a80bbae70d24375",
+      "states": 2,
+      "stolen": 40,
+      "ordinary": 19,
+      "final_gold": 153
+    },
+    {
+      "branch": "asymmetric_mugger",
+      "source": "8efc470fda8ac9eb9bb59155ccf5ad36948ab39d07d54f7567e0c726f76f009a",
+      "states": 4,
+      "stolen": 20,
+      "ordinary": 19,
+      "final_gold": 192
+    },
+    {
+      "branch": "asymmetric_looter",
+      "source": "7f3ba9b0d149665b22c8fcc713a45a2e708b4aed3d10dd49baf6c44fd26e1c71",
+      "states": 4,
+      "stolen": 60,
+      "ordinary": 19,
+      "final_gold": 232
+    },
+    {
+      "branch": "poisoned",
+      "source": "26b9b414ecb724f026d213fe7d25a67d86f24489c1db6300c6aa9a55453272fe",
+      "states": 4,
+      "stolen": 40,
+      "ordinary": 19,
+      "final_gold": 212
+    }
+  ],
+  "paired": [
+    [
+      "bowl",
+      10
+    ],
+    [
+      "card",
+      7
+    ],
+    [
+      "pass",
+      2
+    ],
+    [
+      "poisoned",
+      4
+    ],
+    [
+      "asymmetric_mugger",
+      4
+    ]
+  ],
+  "negative": [
+    "both escaped",
+    "escaped monster also dead",
+    "revivable target",
+    "queue pending",
+    "actor order flipped",
+    "stale end",
+    "stale balance snapshot",
+    "escaping 60 excluded",
+    "sum of both purses",
+    "wrong victim amount",
+    "ordinary purse used as stolen",
+    "wrong act",
+    "non A20",
+    "other drink",
+    "extra relic",
+    "unrelated incomplete menu"
+  ],
+  "original_rules": {
+    "monsters.exordium.Looter": {
+      "death": [
+        "88: GETFIELD com.megacrit.cardcrawl.monsters.exordium.Looter.stolenGold:I",
+        "98: GETFIELD com.megacrit.cardcrawl.monsters.exordium.Looter.stolenGold:I",
+        "101: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addStolenGoldToRewards(I)V"
+      ],
+      "escape": [
+        "472: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.EscapeAction.<init>(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V"
+      ],
+      "death_sha256": "f617d0d0d1799f579e86c08c713c3a8536926223b211e089456ba20a319abbdc"
+    },
+    "monsters.city.Mugger": {
+      "death": [
+        "20: GETFIELD com.megacrit.cardcrawl.monsters.city.Mugger.stolenGold:I",
+        "30: GETFIELD com.megacrit.cardcrawl.monsters.city.Mugger.stolenGold:I",
+        "33: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addStolenGoldToRewards(I)V"
+      ],
+      "escape": [
+        "478: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.EscapeAction.<init>(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V"
+      ],
+      "death_sha256": "7e82007e9b520ce735f9e9dce33a7e378e215ec4bfe131d59b383eb77e4ac220"
+    }
+  },
+  "registered": {
+    "signature": "e0daa4b0eb4d6b20988c19d2ff64c912e9fd8994c1d3465ae1667205b6fd1fc1",
+    "archive": "636ccd76525df5b2a10cfb58d64529889c6f88da5bc07b10415783393d360208",
+    "actions": 506,
+    "floor": 28,
+    "outcome": "loss",
+    "page": "DELEGATED",
+    "first_partial": null,
+    "causes": [],
+    "gaps": 0
+  }
+}

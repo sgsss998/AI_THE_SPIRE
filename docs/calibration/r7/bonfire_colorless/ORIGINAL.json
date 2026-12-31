@@ -1,0 +1,957 @@
+{
+  "game_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "scope": "controlled retail Java event methods and real card classes, input deck recreated from development trace",
+  "original_calls": [
+    "Bonfire.buttonEffect",
+    "GridCardSelectScreen.cancelUpgrade",
+    "Bonfire.setReward",
+    "CardGroup.removeCard"
+  ],
+  "stubs": [
+    "render grid.open captures arguments",
+    "player heal/maxHP callbacks record arguments and update HP",
+    "dialogue rendering"
+  ],
+  "cases": [
+    {
+      "case": "natural-1",
+      "offered_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Strike_G",
+      "tier": "basic",
+      "after_hp": [
+        9,
+        66
+      ],
+      "heal_argument": 0,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "natural-2",
+      "offered_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "confirmed_position": 2,
+      "confirmed_card": "Strike_G",
+      "tier": "basic",
+      "after_hp": [
+        9,
+        66
+      ],
+      "heal_argument": 0,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "natural-3",
+      "offered_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "confirmed_position": 3,
+      "confirmed_card": "Strike_G",
+      "tier": "basic",
+      "after_hp": [
+        9,
+        66
+      ],
+      "heal_argument": 0,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "natural-4",
+      "offered_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "confirmed_position": 4,
+      "confirmed_card": "Strike_G",
+      "tier": "basic",
+      "after_hp": [
+        9,
+        66
+      ],
+      "heal_argument": 0,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "natural-5",
+      "offered_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "confirmed_position": 5,
+      "confirmed_card": "Strike_G",
+      "tier": "basic",
+      "after_hp": [
+        9,
+        66
+      ],
+      "heal_argument": 0,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "natural-6",
+      "offered_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "confirmed_position": 6,
+      "confirmed_card": "Defend_G",
+      "tier": "basic",
+      "after_hp": [
+        9,
+        66
+      ],
+      "heal_argument": 0,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "natural-7",
+      "offered_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "confirmed_position": 7,
+      "confirmed_card": "Defend_G",
+      "tier": "basic",
+      "after_hp": [
+        9,
+        66
+      ],
+      "heal_argument": 0,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "natural-8",
+      "offered_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "confirmed_position": 8,
+      "confirmed_card": "Defend_G",
+      "tier": "basic",
+      "after_hp": [
+        9,
+        66
+      ],
+      "heal_argument": 0,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "natural-9",
+      "offered_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "confirmed_position": 9,
+      "confirmed_card": "Defend_G",
+      "tier": "basic",
+      "after_hp": [
+        9,
+        66
+      ],
+      "heal_argument": 0,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "natural-10",
+      "offered_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "confirmed_position": 10,
+      "confirmed_card": "Survivor",
+      "tier": "basic",
+      "after_hp": [
+        9,
+        66
+      ],
+      "heal_argument": 0,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "natural-11",
+      "offered_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "confirmed_position": 11,
+      "confirmed_card": "Neutralize",
+      "tier": "basic",
+      "after_hp": [
+        9,
+        66
+      ],
+      "heal_argument": 0,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "natural-12",
+      "offered_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "confirmed_position": 12,
+      "confirmed_card": "Slice",
+      "tier": "common",
+      "after_hp": [
+        14,
+        66
+      ],
+      "heal_argument": 5,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "natural-13",
+      "offered_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "confirmed_position": 13,
+      "confirmed_card": "Blind",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Apotheosis",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Apotheosis",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Bandage Up",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Bandage Up",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Blind",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Blind",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Chrysalis",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Chrysalis",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Dark Shackles",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Dark Shackles",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Deep Breath",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Deep Breath",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Discovery",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Discovery",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Dramatic Entrance",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Dramatic Entrance",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Enlightenment",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Enlightenment",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Finesse",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Finesse",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Flash of Steel",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Flash of Steel",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Forethought",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Forethought",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Good Instincts",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Good Instincts",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-HandOfGreed",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "HandOfGreed",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Impatience",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Impatience",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Jack Of All Trades",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Jack Of All Trades",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Madness",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Madness",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Magnetism",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Magnetism",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Master of Strategy",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Master of Strategy",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Mayhem",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Mayhem",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Metamorphosis",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Metamorphosis",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Mind Blast",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Mind Blast",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Panacea",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Panacea",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Panache",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Panache",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-PanicButton",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "PanicButton",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Purity",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Purity",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Sadistic Nature",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Sadistic Nature",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Secret Technique",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Secret Technique",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Secret Weapon",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Secret Weapon",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Swift Strike",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Swift Strike",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-The Bomb",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "The Bomb",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Thinking Ahead",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Thinking Ahead",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Transmutation",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Transmutation",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Trip",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Trip",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "colorless-Violence",
+      "offered_positions": [
+        1
+      ],
+      "confirmed_position": 1,
+      "confirmed_card": "Violence",
+      "tier": "rare",
+      "after_hp": [
+        76,
+        76
+      ],
+      "heal_argument": 76,
+      "max_hp_argument": 10,
+      "cancel_preserved_exact_objects": true
+    },
+    {
+      "case": "excluded-cards",
+      "offered_positions": [
+        3
+      ],
+      "confirmed_position": 3,
+      "confirmed_card": "Blind",
+      "tier": "uncommon",
+      "after_hp": [
+        66,
+        66
+      ],
+      "heal_argument": 66,
+      "max_hp_argument": 0,
+      "cancel_preserved_exact_objects": true
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "job": {
+    "index": 98,
+    "seed": 8011059893217155464,
+    "strategy": "attacks",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        1449689485026288761,
+        9561402643106452708
+      ],
+      "shop_pitch": true
+    }
+  },
+  "before": {
+    "seed": 8011059893217155464,
+    "strategy": "attacks",
+    "reason": "loss",
+    "floor": 31,
+    "page": "DELEGATED",
+    "actions": 487,
+    "first_partial": {
+      "step": 365,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act2/TREASURE/TREASURE_ROOM/DELEGATED",
+        "engine_steps": 306,
+        "hp": 49,
+        "max_hp": 71,
+        "gold": 14,
+        "floor": 26,
+        "act": 2,
+        "event": null,
+        "legal": [
+          110,
+          171
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "937c17090464e6221ed27154c3882d53eb3d8d73322d9dce9579d3d797760059"
+      },
+      "after": {
+        "page": "COMBAT_REWARD",
+        "scene": "act2/TREASURE/REWARDS/COMBAT_REWARD",
+        "engine_steps": 307,
+        "hp": 49,
+        "max_hp": 71,
+        "gold": 14,
+        "floor": 26,
+        "act": 2,
+        "event": null,
+        "legal": [
+          110,
+          112,
+          171
+        ],
+        "gaps": [
+          "native_reward_legal_oracle_partial",
+          "inventory_or_claim_actions_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "0b373e1e3e7d0ef7633716196e4817abbed874242353a0f15e64973db068fc71"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "8377e4a68065313041b24b73154611bd9c7db04b8ae151f8a6b157c0fdf8024e",
+    "repeat": true,
+    "cause": []
+  },
+  "after": {
+    "seed": 8011059893217155464,
+    "strategy": "attacks",
+    "reason": "loss",
+    "floor": 31,
+    "page": "DELEGATED",
+    "actions": 488,
+    "first_partial": null,
+    "first_semantic": null,
+    "flagged": false,
+    "trace": "8c2e0c42cacb9b7e04a5e46b0c3c62ab78247d77ec67f5930155fce605981bf7",
+    "repeat": true,
+    "cause": []
+  }
+}

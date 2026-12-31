@@ -1,0 +1,288 @@
+{
+  "status": "settled",
+  "index": 20,
+  "prefix": [
+    {
+      "index": 0,
+      "command": "choose 0",
+      "floor": 0
+    },
+    {
+      "index": 1,
+      "command": "choose 0",
+      "floor": 0
+    },
+    {
+      "index": 2,
+      "command": "skip",
+      "floor": 0
+    },
+    {
+      "index": 3,
+      "command": "choose 0",
+      "floor": 0
+    },
+    {
+      "index": 4,
+      "command": "choose 1",
+      "floor": 0
+    },
+    {
+      "index": 5,
+      "command": "play 6",
+      "floor": 1
+    },
+    {
+      "index": 6,
+      "command": "play 3 1",
+      "floor": 1
+    },
+    {
+      "index": 7,
+      "command": "play 2",
+      "floor": 1
+    },
+    {
+      "index": 8,
+      "command": "key CARD_4",
+      "floor": 1
+    },
+    {
+      "index": 9,
+      "command": "key CONFIRM",
+      "floor": 1
+    },
+    {
+      "index": 10,
+      "command": "play 3 0",
+      "floor": 1
+    },
+    {
+      "index": 11,
+      "command": "end",
+      "floor": 1
+    },
+    {
+      "index": 12,
+      "command": "play 1 1",
+      "floor": 1
+    },
+    {
+      "index": 13,
+      "command": "play 1 1",
+      "floor": 1
+    },
+    {
+      "index": 14,
+      "command": "play 1 0",
+      "floor": 1
+    },
+    {
+      "index": 15,
+      "command": "end",
+      "floor": 1
+    },
+    {
+      "index": 16,
+      "command": "play 5",
+      "floor": 1
+    },
+    {
+      "index": 17,
+      "command": "play 4 0",
+      "floor": 1
+    }
+  ],
+  "witnesses": [
+    {
+      "screen": "COMBAT_REWARD",
+      "floor": 1,
+      "hp": 53,
+      "max": 66,
+      "gold": 99,
+      "options": [
+        "gold",
+        "card"
+      ],
+      "rows": [
+        {
+          "gold": 16,
+          "reward_type": "GOLD"
+        },
+        {
+          "reward_type": "CARD"
+        }
+      ],
+      "cards": [],
+      "belt": [
+        [
+          "EntropicBrew",
+          true,
+          true
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "commands": [
+        "choose",
+        "potion",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "sent": "potion use 0"
+    },
+    {
+      "screen": "COMBAT_REWARD",
+      "floor": 1,
+      "hp": 53,
+      "max": 66,
+      "gold": 99,
+      "options": [
+        "gold",
+        "card"
+      ],
+      "rows": [
+        {
+          "gold": 16,
+          "reward_type": "GOLD"
+        },
+        {
+          "reward_type": "CARD"
+        }
+      ],
+      "cards": [],
+      "belt": [
+        [
+          "Regen Potion",
+          false,
+          true
+        ],
+        [
+          "EssenceOfSteel",
+          false,
+          true
+        ]
+      ],
+      "commands": [
+        "choose",
+        "potion",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "sent": "potion discard 0"
+    },
+    {
+      "screen": "COMBAT_REWARD",
+      "floor": 1,
+      "hp": 53,
+      "max": 66,
+      "gold": 99,
+      "options": [
+        "gold",
+        "card"
+      ],
+      "rows": [
+        {
+          "gold": 16,
+          "reward_type": "GOLD"
+        },
+        {
+          "reward_type": "CARD"
+        }
+      ],
+      "cards": [],
+      "belt": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "EssenceOfSteel",
+          false,
+          true
+        ]
+      ],
+      "commands": [
+        "choose",
+        "potion",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ]
+    }
+  ],
+  "last": {
+    "screen": "COMBAT_REWARD",
+    "floor": 1,
+    "hp": 53,
+    "max": 66,
+    "gold": 99,
+    "options": [
+      "gold",
+      "card"
+    ],
+    "rows": [
+      {
+        "gold": 16,
+        "reward_type": "GOLD"
+      },
+      {
+        "reward_type": "CARD"
+      }
+    ],
+    "cards": [],
+    "belt": [
+      [
+        "Potion Slot",
+        false,
+        false
+      ],
+      [
+        "EssenceOfSteel",
+        false,
+        true
+      ]
+    ],
+    "commands": [
+      "choose",
+      "potion",
+      "proceed",
+      "key",
+      "click",
+      "wait",
+      "state"
+    ]
+  },
+  "development": true,
+  "seed": 15,
+  "condition_seed": 2000029,
+  "fixture": "replace belt at floor 1 and set potion RNG to recorded target",
+  "mode": "brew-reward",
+  "fixture_source": "8bd0a96d8e8d59a03b4132227791b62c38871c00603a5f34be1e0ea80abd43a3",
+  "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "opening_journal": "a6605908dfcbea738fc422d7c42abdaed2c9bd12b1fad35a5e0b1c23eef8db9b",
+  "initial_rng": [
+    5248144528369176996,
+    13327004897174263814,
+    14
+  ],
+  "captured_rng": [
+    "COMBAT_REWARD\t5248144528369176996\t13327004897174263814\t14\tEntropicBrew\tPotion Slot",
+    "COMBAT_REWARD\t7810737140336629066\t10737665355169806658\t18\tPotion Slot\tPotion Slot",
+    "COMBAT_REWARD\t7810737140336629066\t10737665355169806658\t18\tRegen Potion\tEssenceOfSteel",
+    "COMBAT_REWARD\t7810737140336629066\t10737665355169806658\t18\tPotion Slot\tEssenceOfSteel"
+  ],
+  "game_log_sha256": "ed87e68aeed7f09832f42ab1bec9a054ac44fd870de6335a77e2e5ea1d7843e6"
+}

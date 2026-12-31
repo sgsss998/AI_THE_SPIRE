@@ -1,0 +1,53 @@
+{
+  "status": "development",
+  "tag": "+snecko-oil-cost-and-queued-draw-v1",
+  "bases": {
+    "experiments.sa_calibration_round7.physical_cards_and_bronze": {
+      "state_sha256": "cc50351ab8578376031ddb5300a7afb83fc7712a558e712b176180cc6fcaed0d",
+      "parent_sha256": "b2ee5bea29f815a672f1dc2050b5de04ea2e36517298302db7780e0c8fd75706",
+      "observation_dimension": 3430,
+      "actions": 224
+    },
+    "experiments.sa_calibration_round7.process_boss_and_rewards": {
+      "state_sha256": "2b97f6379c2d25da88271b401709660c812a91949c25bdb085df716e7cd6a98f",
+      "parent_sha256": "554c8f0b4c200e8e2a7341b10f5cbf1aae674b9469e0260e5a89047fb41c3dae",
+      "observation_dimension": 3439,
+      "actions": 224
+    }
+  },
+  "runtime_sources": {
+    "ordinary_pairs/snecko/candidate.py": "c7e58b7b5361dec8e34f8c620f29db7ea9ddb453f838b62cf784ba20cb4493a3",
+    "ordinary_pairs/snecko/session.py": "c5c96a4a766b9e8141243a8624767023d092127ca328bb4bbb157af99aa5eb0a",
+    "ordinary_pairs/snecko/oil.cpp": "40f740f65762234ca9ecf3b5ed3a9e4df9e2ad1b24d756ed2dd63f8b815562a9",
+    "ordinary_pairs/brew/session.py": "b4cd8d76b766de326090e0cd49facbc4bfa333dc185e8c15a7489eeed6bc070b",
+    "selection_inventory/belt.py": "8c6c21f1023a50274a48e595d2aa999f65812ba7584a0f474f2509ecd1f88072",
+    "shop_range/audit.py": "ef0ff523a59ec5870cf83098deccc2846522cd9ca5f21ab758313a7c1329f855",
+    "death_family/thief_rewards/observation/build.py": "0ff6e3adcf2fab1f5b2208161e69f45c9b019d61277949bd09b3e5a584a0db53"
+  },
+  "evidence": {
+    "BRANCHES.json": "8571bbf992fac801b4f81e9f21720a204b3d842db81ee96b8fc07ee32b1e2b8d",
+    "FixtureOil.java": "07ac7d51017ef154db7c0aa5656a41dd528fab994dee5dfceb99308b31382cc6",
+    "ORIGINAL.json": "bd0e5cfce010e1ab7ca632d15d043bba9f7c64704ef3f8996aed28156a65e1ca",
+    "ORIGINAL_EVENTS.jsonl.gz": "0c53498778be65abeb317bdc2c69d3f38ad5bd69b67d36cbd003e6af142ed3a9",
+    "ORIGINAL_EVENTS_ORDINARY.jsonl.gz": "b33ffe1eea7588a91199eaf07ddcc3b9c14978e1fc93ad2788616f1379b0a15c",
+    "ORIGINAL_METHODS.json": "f21a875b572c5b03c8a0b458401bb365ea5d7b4c94195641061d627b082ff891",
+    "ORIGINAL_ORDINARY.json": "dc1e7a1f4a87b86566c95b579b44dc6e19fbbded1f64be60c84280ab3cb8290e",
+    "OilObserver.java": "0efc5f596f255c453d5e70e2553f59bf50874a029326f31fa027a1cbd9ec5f0d",
+    "OrdinaryFixture.java": "bff0e75e2cec8ff74b060c68a9100f5954bf0af0422ad6ffd12c29a25e50ad87",
+    "PAIRED.json": "c9503ed98321301f89a1303095209f0421c0c83ad843208bb177615087a6d831",
+    "REPORT.md": "8acb5c9ac9b398306f4e9a94fce52b4341b577fabedaa6b9ef0be12b5566781c",
+    "candidate.py": "c7e58b7b5361dec8e34f8c620f29db7ea9ddb453f838b62cf784ba20cb4493a3",
+    "fixture.cpp": "5a73b08b7d0373f02493141842e7d7f16448e74caf2f564d7f79659538b601b3",
+    "native_peer.py": "3a4538c0a3ed0ea0320b49dc6c675b4c1d70237157274fce2ff68c752bc107a6",
+    "native_probe.py": "4bd2bb49312f85229264970cf0130ae70233ea3e092a74e8b26ec90be7964b7c",
+    "oil.cpp": "40f740f65762234ca9ecf3b5ed3a9e4df9e2ad1b24d756ed2dd63f8b815562a9",
+    "paired.py": "9fa63d419b71df501caa3ad56c43c2b80a5dded99c08c31435ab0f637d3e3b48",
+    "session.py": "c5c96a4a766b9e8141243a8624767023d092127ca328bb4bbb157af99aa5eb0a",
+    "test_oil.py": "b4eb49511968157143837383aeba8c5b9ccf802df61a8e785a883813845474ab",
+    "verify.py": "a133221816c0fbb33f4eac4bf5edbe60972d9d998a92826cfd8cc1cfddd7bc32"
+  },
+  "retail_event_streams": {
+    "held": "66fc6be04f4b9d4ef0a529174f9902f0eaa584ebef35528f2470124d0f980ecd",
+    "_ORDINARY": "88c81a15a901003159735fb84c700aa622b44f8bda3ee39a9011bfa77bf9e471"
+  }
+}

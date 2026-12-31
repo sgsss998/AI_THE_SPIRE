@@ -1,0 +1,90 @@
+{
+  "job": {
+    "index": 73,
+    "seed": 4803115612943998049,
+    "strategy": "survival",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        14459755115959558474,
+        10412154183685023219
+      ],
+      "shop_pitch": true
+    }
+  },
+  "before": {
+    "seed": 4803115612943998049,
+    "strategy": "survival",
+    "reason": "loss",
+    "floor": 7,
+    "page": "DELEGATED",
+    "actions": 132,
+    "first_partial": {
+      "step": 37,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 34,
+        "hp": 33,
+        "max_hp": 66,
+        "gold": 110,
+        "floor": 2,
+        "act": 1,
+        "event": null,
+        "legal": [
+          1,
+          75,
+          80,
+          105,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "1b222c3d1ea77385b824fe15eed54be3a71590cd63cc06db4db98606db8df134"
+      },
+      "after": {
+        "page": "R7_SECRET_WEAPON_GRID",
+        "scene": "act1/MONSTER/BATTLE/R7_SECRET_WEAPON_GRID",
+        "engine_steps": 35,
+        "hp": 33,
+        "max_hp": 66,
+        "gold": 110,
+        "floor": 2,
+        "act": 1,
+        "event": null,
+        "legal": [
+          110,
+          111,
+          112,
+          113
+        ],
+        "gaps": [
+          "combat_selection_inventory_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "a59a97eb4dcb41c7b9729840e24bc3f0f3bc66fe618a96c23b3e8175efe29426"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "64917e1bd702b4069fc4c734238c9069549c429e472dd584b1b529c895067263",
+    "repeat": true,
+    "cause": []
+  },
+  "after": {
+    "seed": 4803115612943998049,
+    "strategy": "survival",
+    "reason": "loss",
+    "floor": 7,
+    "page": "DELEGATED",
+    "actions": 132,
+    "first_partial": null,
+    "first_semantic": null,
+    "flagged": false,
+    "trace": "79881654784d4278e4b40d013f6822684b98afcbf442823e7ca0020418b8bc91",
+    "repeat": true,
+    "cause": []
+  }
+}

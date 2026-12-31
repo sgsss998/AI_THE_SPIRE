@@ -1,0 +1,176 @@
+{
+  "index": 5562,
+  "native_run": "native_5562",
+  "signature": "a998cd7799864ebb7ee65b3b66926235c18f8c61b1e0dd2e912d23caf596084e",
+  "plan_signature": "fcf933f1a1a6638e3f71faa74a518ef0f47ed03c48de0b49dc52005c1089870d",
+  "original": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "seed": 609500920663812998,
+  "steps": 172,
+  "real_inputs": 172,
+  "extras": 0,
+  "status": "natural_terminal",
+  "floor": 5,
+  "hp": 0,
+  "queue_before": [
+    [
+      "UseCardAction",
+      1
+    ]
+  ],
+  "queue_after": [
+    [
+      "UseCardAction",
+      1
+    ],
+    [
+      "DrawCardAction",
+      3
+    ]
+  ],
+  "native_pending_ticks": [
+    222,
+    223
+  ],
+  "logical_pending_frame_count": 2,
+  "initial_rng": [
+    12659420294533116567,
+    7445997921897709091,
+    0
+  ],
+  "selected_discard_uuid": "11687fd1-5c37-4767-881a-e59f82c5d7cb",
+  "direct_decisions": [
+    {
+      "step": 169,
+      "native": 169,
+      "aid": 70,
+      "screen": "HAND_SELECT",
+      "legal": [
+        70,
+        105,
+        110,
+        172,
+        179
+      ],
+      "selected": [
+        "e2cc12fc-e14f-4e1c-9243-1d9c0cb36973"
+      ],
+      "hand": [
+        "11687fd1-5c37-4767-881a-e59f82c5d7cb"
+      ],
+      "rng": [
+        12659420294533116567,
+        7445997921897709091,
+        0
+      ],
+      "pending": []
+    },
+    {
+      "step": 170,
+      "native": 170,
+      "aid": 110,
+      "screen": "HAND_SELECT",
+      "legal": [
+        110,
+        172,
+        179
+      ],
+      "selected": [
+        "e2cc12fc-e14f-4e1c-9243-1d9c0cb36973"
+      ],
+      "hand": [
+        "11687fd1-5c37-4767-881a-e59f82c5d7cb"
+      ],
+      "rng": [
+        12659420294533116567,
+        7445997921897709091,
+        0
+      ],
+      "pending": [
+        258
+      ]
+    },
+    {
+      "step": 171,
+      "native": 171,
+      "aid": 172,
+      "screen": "HAND_SELECT",
+      "legal": [
+        110,
+        172,
+        179
+      ],
+      "selected": [
+        "11687fd1-5c37-4767-881a-e59f82c5d7cb"
+      ],
+      "hand": [
+        "e2cc12fc-e14f-4e1c-9243-1d9c0cb36973"
+      ],
+      "rng": [
+        12659420294533116567,
+        7445997921897709091,
+        0
+      ],
+      "pending": [
+        258
+      ]
+    },
+    {
+      "step": 172,
+      "native": 172,
+      "aid": 170,
+      "screen": "NONE",
+      "legal": [
+        170
+      ],
+      "selected": [],
+      "hand": [
+        "e2cc12fc-e14f-4e1c-9243-1d9c0cb36973",
+        "322d2471-5c79-465c-8f16-ba6eeb5167c4",
+        "acbfbe4d-b784-4734-a131-b2d3ad59c999",
+        "22f9b9ed-3643-46fe-8796-5769f1f6c7ab"
+      ],
+      "rng": [
+        12659420294533116567,
+        7445997921897709091,
+        0
+      ],
+      "pending": []
+    }
+  ],
+  "raw_cost_differences": [],
+  "result": {
+    "cards": [
+      [
+        "Defend_G",
+        0,
+        1
+      ],
+      [
+        "Strike_G",
+        0,
+        1
+      ],
+      [
+        "Defend_G",
+        0,
+        1
+      ]
+    ],
+    "drawn_uuids": [
+      "322d2471-5c79-465c-8f16-ba6eeb5167c4",
+      "acbfbe4d-b784-4734-a131-b2d3ad59c999",
+      "22f9b9ed-3643-46fe-8796-5769f1f6c7ab"
+    ],
+    "top_three_uuids": [
+      "322d2471-5c79-465c-8f16-ba6eeb5167c4",
+      "acbfbe4d-b784-4734-a131-b2d3ad59c999",
+      "22f9b9ed-3643-46fe-8796-5769f1f6c7ab"
+    ],
+    "selected_before": [
+      "e2cc12fc-e14f-4e1c-9243-1d9c0cb36973"
+    ],
+    "discarded": [
+      "11687fd1-5c37-4767-881a-e59f82c5d7cb"
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "original_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "directed_callbacks": [
+    [
+      "BLAST",
+      "37",
+      "1",
+      "37"
+    ],
+    [
+      "BLAST",
+      "37",
+      "2",
+      "74"
+    ],
+    [
+      "BLAST",
+      "49",
+      "1",
+      "49"
+    ],
+    [
+      "BLAST",
+      "49",
+      "2",
+      "98"
+    ],
+    [
+      "ANGER",
+      "NORMAL",
+      "1"
+    ],
+    [
+      "ANGER",
+      "THORNS",
+      "0"
+    ],
+    [
+      "ANGER",
+      "HP_LOSS",
+      "0"
+    ],
+    [
+      "POISON",
+      "10",
+      "9"
+    ],
+    [
+      "FUMES",
+      "2",
+      "3",
+      "3"
+    ],
+    [
+      "SPRAY",
+      "2",
+      "4",
+      "6"
+    ]
+  ],
+  "retail_methods": {
+    "cards.green.SneakyStrike#use": {
+      "bytecode_sha256": "d9a54fe65c4c4b0756e6d32aae4988df695812084517d83a77d16eccdcd67b92",
+      "checks": [
+        "DamageAction",
+        "GainEnergyIfDiscardAction"
+      ]
+    },
+    "actions.unique.GainEnergyIfDiscardAction#update": {
+      "bytecode_sha256": "6c0fe3cbd38ba8769c2ad761e297326118af7ba675b9c56ccbdb43fe91a74120",
+      "checks": [
+        "totalDiscardedThisTurn",
+        "gainEnergy"
+      ]
+    },
+    "cards.green.DaggerSpray#use": {
+      "bytecode_sha256": "be495c5838396be767eee2b9dee1636aeec7c7d04fe872d5e2c380f9a116d944",
+      "checks": [
+        "DamageAllEnemiesAction"
+      ]
+    },
+    "powers.CorpseExplosionPower#onDeath": {
+      "bytecode_sha256": "bbf04d3336e945dc77f1c5992717421f52cfd18f33cd6c454037b6d54c9715f0",
+      "checks": [
+        "maxHealth",
+        "THORNS",
+        "createDamageMatrix"
+      ]
+    },
+    "powers.AngryPower#onAttacked": {
+      "bytecode_sha256": "f71a35a1d0d8c23af19d49389e2ddeff5abab527bc5219d551ee320b5e56ffeb",
+      "checks": [
+        "HP_LOSS",
+        "THORNS",
+        "StrengthPower",
+        "addToTop"
+      ]
+    },
+    "actions.common.ApplyPowerAction#update": {
+      "bytecode_sha256": "368cffd245e82c7625eb3a1ebd642264b31e9ddffca37259e134178104975598",
+      "checks": [
+        "isDeadOrEscaped",
+        "isDone"
+      ]
+    },
+    "core.AbstractCreature#isDeadOrEscaped": {
+      "bytecode_sha256": "cdf3de6bb012db03dce0209b7e6867fce069cccd8c36d66d0b0a982c90d0380c",
+      "checks": [
+        "isDying"
+      ]
+    },
+    "powers.PoisonPower#atStartOfTurn": {
+      "bytecode_sha256": "62a1d5e878551a7752fa40f262c0f0eda93f4827b75fd7df0a9600e816265f7f",
+      "checks": [
+        "PoisonLoseHpAction"
+      ]
+    },
+    "actions.unique.PoisonLoseHpAction#update": {
+      "bytecode_sha256": "fd930e5816bf10f7409164da1b7c773635b997bb5589ed5e9e56620ec6f7c462",
+      "checks": [
+        "HP_LOSS",
+        "damage",
+        "amount"
+      ]
+    },
+    "powers.NoxiousFumesPower#atStartOfTurnPostDraw": {
+      "bytecode_sha256": "d43ba21d89dab282a0fc7fc256104f3858b9bda2d6af4f74b3085cce3fcd51f8",
+      "checks": [
+        "isDying",
+        "PoisonPower"
+      ]
+    },
+    "monsters.AbstractMonster#updateDeathAnimation": {
+      "bytecode_sha256": "b338adc4d18b1005a7a70aeeb802d9a6db4deab2f69cb3176a1837d3970255bf",
+      "checks": [
+        "isDead",
+        "powers",
+        "clear"
+      ]
+    },
+    "monsters.exordium.Looter#die": {
+      "bytecode_sha256": "f617d0d0d1799f579e86c08c713c3a8536926223b211e089456ba20a319abbdc",
+      "checks": [
+        "stolenGold",
+        "addStolenGoldToRewards"
+      ]
+    }
+  },
+  "source": "Original retail combat methods, headless with graphics and setup replaced",
+  "game_patch": false
+}

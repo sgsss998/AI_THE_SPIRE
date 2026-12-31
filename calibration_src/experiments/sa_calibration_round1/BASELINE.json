@@ -1,0 +1,31 @@
+{
+  "id": "silent-a20-r1-input-20261120",
+  "interface": {
+    "state_version": "silent-compact-neow-black-star-v7+settled-neow-curse-and-all-gold-purge-v1+neow-potion-reward-v1+settled-ordinary-acid-slime-v1+ordinary-zero-power-death-v1+ordinary-death-settlement-and-discard-v1+spore-public-history-and-terminal-v1+ordinary-death-targets-v1+settled-poisoned-ordinary-target-v1+neow-direct-results-v1+neow-transform-two-grid-v1+neow-free-maxhp-leave-v1+neow-common-relic-leave-v1+permanent-removals-v1+opening-map-visible-choice-count-v1+first-fight-public-turn-counters-v1+ordinary-reward-source-v1+shining-light-ordinary-survivable-v1+public-paid-event-receipts-v1+public-hand-cost-icons-v1+neow-checked-direct-rules-v1+ordinary-reward-inventory-v1+ordinary-map-route-count-v1+ordinary-shop-affordable-rows-v1+visible-map-exits-v1+targeted-gold-row-v1+ending-map-visible-route-v1+neow-paid-250-gold-v1+public-permanent-upgrade-v1+neow-paid-rare-cards-v1+visible-match-board-v1+resource-events-shining-and-passive-boss-swap-v1+boss-combat-loot-and-wrist-discard-v1+linked-treasure-rewards-v1+public-hand-cost-icons-v1",
+    "state_sha256": "07c68a34e6fa80c8fab34b9e070fbca69d4b68a889420806e5d6af64a59c870e",
+    "card_registry_sha256": "cc7dd2446135675ad273bbdc09914909f8ab1c0aca854a8c00dd3d8b6f91a26a",
+    "action_version": "silent-canonical-row-a193-v1",
+    "action_adapter_version": "canonical-row-choice64-v1+frontier-settled+compact-decisions-v2+public-transitions-v1+ordinary-events-rewards-v1+shop-reward-discard-gold-and-death-settlement-v1+ending-route-paid-neow-permanent-upgrade-cancel-and-complete-card-masks-v2+ordinary-targets-and-victory-loot-v1+match-poison-and-idol-v1+resource-events-shining-and-passive-boss-swap-v1+boss-combat-loot-and-wrist-discard-v1+settled-neow-and-linked-chest-rewards-v1",
+    "action_contract_sha256": "0ae8ba53dfdde48ad0f4a4ae03cfd045fc2677ac50df3cae9a6ed7558962b78e",
+    "action_coordinates": "observation_monster_row",
+    "action_source_sha256": "b2a76b002a40348e3a57cf7189323f4bc0ea1f9056f0cd3144d8e3c826fc9ada",
+    "state_decoder_sha256": "0a54bbb31ad69956c96503bf92dc35b8b80e7c4a6206bc3389699efb7588a756",
+    "backend_build_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+    "backend_commit": "482b3ef29c93746ada7d6fd0fd16885d7cc30b1f",
+    "backend_observation_version": 4,
+    "backend_observation_dimension": 1761,
+    "backend_actions": 146,
+    "observation_dimension": 3118,
+    "actions": 193
+  },
+  "inputs": {
+    "contracts/silent_a20_interface.json": "a45e1bec40fb36c73ad8af7ce6351f655b9a7498e67c85fd749de28b7f50c700",
+    "contracts/state_schema.json": "d7913ccff6e4ff92d382e4d552a30a134bfcf873d6866ef4b73c661b46af1fe9",
+    "contracts/policy_actions_193.json": "0ae8ba53dfdde48ad0f4a4ae03cfd045fc2677ac50df3cae9a6ed7558962b78e",
+    "src/silent_env/silent_a20.py": "f41869d14f306a334d205e6987950a921ca060248d580dbd5c3f22e3f15df9a5",
+    "contracts/cards.json": "cc7dd2446135675ad273bbdc09914909f8ab1c0aca854a8c00dd3d8b6f91a26a",
+    "experiments/compact_silent_a20/neow_treasure/SUMMARY.json": "58c43a78eed33963ecc041050a40df2a6e623ca308bceffce860878b175093bc"
+  },
+  "hidden_information_policy": "No exclusion gate in this calibration. Record source, timing and availability in each environment.",
+  "training": false
+}

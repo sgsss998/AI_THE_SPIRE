@@ -1,0 +1,94 @@
+{
+  "version": "340914212e2d30e30391760ff85478ac317b4df3a716114ee82649805c7b17f4",
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "controlled_processes": 12,
+  "physical_branches": [
+    {
+      "variant": "759-native",
+      "post_poison": 75,
+      "split": true,
+      "evidence": [
+        "6f21ed658ba7a1b13213da589b6724e9b7ae4636185a4d89a4365dff1a4b7c26",
+        "65970f027016f403429e32353685fbb2c8db119d101d5217e0db8985105b07f4"
+      ]
+    },
+    {
+      "variant": "759-above",
+      "post_poison": 76,
+      "split": false,
+      "evidence": [
+        "0f54ccaabb7e2568abd1b20c07f853dbe155579718c21665257ec9ec912cb7a3",
+        "690f657a0bc784afc7ebaf14cb7e6f4f39eda0cb5e6cc3249f9cf124693779be"
+      ]
+    },
+    {
+      "variant": "759-below",
+      "post_poison": 74,
+      "split": true,
+      "evidence": [
+        "23e41b26304dc45e3cfa5081a01c6d96be214f0580abde6fd371fbad1d77ae74",
+        "3132996a74ee801acb91ba8a3521f13e5e97ffda1ad4b10a71fc3f40877caa1f"
+      ]
+    },
+    {
+      "variant": "1034-native",
+      "post_poison": 61,
+      "split": true,
+      "evidence": [
+        "57f86ed5974f76e6bd847864daf956852ba15caa61d2ba6d30d34a9d5f28796c",
+        "aa70aa9a3ff701135d4dfeadf5f2ae012c905343f014aaddfdebceb806ae8e57"
+      ]
+    },
+    {
+      "variant": "1034-without-specimen",
+      "post_poison": 61,
+      "split": true,
+      "evidence": [
+        "3dd4f007a407f4e72c2c43060e54e9e61de670795b31d1b72af24757876f9ca1",
+        "7c50eb0950de1b752af904af76f79ab13288967ab4f6962f3d19e49e79053b84"
+      ]
+    },
+    {
+      "variant": "1034-poison",
+      "post_poison": 59,
+      "split": true,
+      "evidence": [
+        "22b00b5ae6cb40bcbf5c8b222e90acc0255028ae286a4f69131cc3f72da59dfe",
+        "798511990b5230ed774ff2a3fb5ecc513bfa6261406b3b7948e406a7bcf48144"
+      ]
+    }
+  ],
+  "negative_checks": 30,
+  "historical_cases": [
+    {
+      "index": 759,
+      "seed": 4228429271455015554,
+      "before": 309,
+      "after": 345,
+      "maximum_floor": 16,
+      "new_outcome": "loss",
+      "new_page": "DELEGATED",
+      "next_cause": [],
+      "remaining_partial": 0,
+      "trace": "ce6cf76b73b14a4335883e1221b7fdb091a4c00ff5e11e8ecee62fc024638082",
+      "archive": "5b13deb4b37c157b94d40c20b6cf56f1138d7ede264853f364a0ad6ae5582199",
+      "version": "340914212e2d30e30391760ff85478ac317b4df3a716114ee82649805c7b17f4"
+    },
+    {
+      "index": 1034,
+      "seed": 8479489585276018545,
+      "before": 175,
+      "after": 180,
+      "maximum_floor": 16,
+      "new_outcome": "unsupported",
+      "new_page": "DELEGATED",
+      "next_cause": [
+        "death_boundary_unknown"
+      ],
+      "remaining_partial": 0,
+      "trace": "137838186f4320feadb00760e8607f0d098b8b4f9c4a8e646271a6d93d1120b0",
+      "archive": "22266e142aadae5bed313e7c32423f6a469eb9f54302947deacfd7af086bcd01",
+      "version": "340914212e2d30e30391760ff85478ac317b4df3a716114ee82649805c7b17f4"
+    }
+  ]
+}

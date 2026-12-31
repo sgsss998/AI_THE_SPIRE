@@ -1,0 +1,81 @@
+{
+  "index": 6806,
+  "job": {
+    "index": 6806,
+    "seed": 8420021769257877075,
+    "strategy": "fixed",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        11313425633804530848,
+        3900372461364874461
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "30f8a4439edaa99d422fd4a407ffa249a61ad0de5f53eb91a13319109bc9c72f",
+  "original": "9f51673723d0ca5d0176ebf88fd4df7347b65ceb16a2e5f6b999f257688ae22e",
+  "route": "fe0c7f3885e882c1e0f7933ab2247bbfcda50ff4e20bf3a27a8bdcc3b390cca2",
+  "process_receipt": "d2d8158be92a6be1e0485d2cbeb1eeb456ee45e95b0566eb92401284e80182b8",
+  "first": [
+    70,
+    105,
+    110,
+    111,
+    112
+  ],
+  "first_gaps": [],
+  "same_old_prefix": true,
+  "steps": 225,
+  "reason": "loss",
+  "cause": [],
+  "counts": {},
+  "first_partial": {
+    "step": 162,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 115,
+      "hp": 25,
+      "max_hp": 66,
+      "gold": 130,
+      "floor": 5,
+      "act": 1,
+      "event": null,
+      "legal": [
+        2,
+        75,
+        80,
+        105,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "df2be4d5c30293b5e923a28939d18a09e284d4f5d8f700907cbf7cfe01675d19"
+    },
+    "after": {
+      "page": "R7_COMBAT_SINGLE_HAND",
+      "scene": "act1/MONSTER/BATTLE/R7_COMBAT_SINGLE_HAND",
+      "engine_steps": 116,
+      "hp": 25,
+      "max_hp": 66,
+      "gold": 130,
+      "floor": 5,
+      "act": 1,
+      "event": null,
+      "legal": [
+        110,
+        111
+      ],
+      "gaps": [
+        "combat_selection_inventory_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "1099e742e199e163ee881b46bf5b15f592fec9da007009a68b1399124b04a62c"
+    }
+  },
+  "first_semantic": null,
+  "incomplete": 18
+}

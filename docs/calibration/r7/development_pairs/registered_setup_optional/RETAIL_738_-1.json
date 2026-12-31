@@ -1,0 +1,2657 @@
+{
+  "status": "settled",
+  "rows": [
+    {
+      "command": "play 2",
+      "rights": [
+        "play",
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "Crippling Poison",
+            0,
+            2,
+            false
+          ],
+          [
+            "aa945a5a-2e44-4da4-875f-4939d0746ac9",
+            "Setup",
+            0,
+            1,
+            false
+          ],
+          [
+            "42493b13-556b-4c6f-858f-4becf83983b2",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "334b9461-1ddf-49e2-96db-365a1676b477",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "20e13104-00bc-4178-937e-a3b29300de1a",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "f7b5e03d-a89c-4af9-8508-41e16b2cd0b1",
+            "Predator",
+            0,
+            2,
+            false
+          ],
+          [
+            "58635f44-dc24-4497-844d-5aa3453d3fd7",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "09000d3c-60b7-49b0-9bdb-bcc780272466",
+            "Noxious Fumes",
+            0,
+            1,
+            false
+          ],
+          [
+            "b72c38b6-3c3f-445e-b7de-2e6331bd6d85",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "893d86b4-dcf7-4f03-b18a-a2f5912b50a9",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "b2abb1f9-61bf-4028-a79b-6740d56cbdb8",
+            "Infinite Blades",
+            0,
+            1,
+            false
+          ],
+          [
+            "a37ed806-2bc5-4f01-9190-41be9ff13a6f",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "9478734b-e1f7-4c39-8d10-1749ca9a2c32",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "79018ed6-bd8d-497d-9b6a-8f4911506c90",
+            "Slimed",
+            0,
+            1,
+            false
+          ],
+          [
+            "8a098d08-533c-4ccc-87c6-5e08c18eb4a3",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "fff753dc-db96-430a-9135-2657bade76bb",
+            "Calculated Gamble",
+            0,
+            0,
+            false
+          ],
+          [
+            "e423d36c-c94d-45ae-b386-ccf5b5e442a3",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "2328be0a-d5a7-4ea1-959a-dede235c8a9c",
+            "Sucker Punch",
+            0,
+            1,
+            false
+          ],
+          [
+            "4765946b-9a04-4bd2-9ffb-7cd0d0c71614",
+            "Prepared",
+            0,
+            0,
+            false
+          ]
+        ],
+        "exhaust": [],
+        "selected": [],
+        "powers": {
+          "Vulnerable": 2
+        },
+        "ui": "NONE",
+        "turn": 2,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_M",
+            "hp": 23,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": []
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 24,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 10,
+          "half_dead": false,
+          "move_adjusted_damage": 10,
+          "max_hp": 31,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 1,
+          "name": "Spike Slime (M)",
+          "current_hp": 23,
+          "block": 0,
+          "id": "SpikeSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 27,
+        "block": 8,
+        "max_hp": 73,
+        "powers": [
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 2
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 27,
+      "gold": 252
+    },
+    {
+      "command": "choose 0",
+      "rights": [
+        "choose",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [],
+        "hand": [
+          {
+            "exhausts": true,
+            "is_playable": false,
+            "cost": 2,
+            "name": "Crippling Cloud",
+            "id": "Crippling Poison",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": -2,
+            "name": "Ascender's Bane",
+            "id": "AscendersBane",
+            "type": "CURSE",
+            "ethereal": true,
+            "uuid": "42493b13-556b-4c6f-858f-4becf83983b2",
+            "upgrades": 0,
+            "rarity": "SPECIAL",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "Crippling Poison",
+            0,
+            2,
+            false
+          ],
+          [
+            "42493b13-556b-4c6f-858f-4becf83983b2",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "334b9461-1ddf-49e2-96db-365a1676b477",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "20e13104-00bc-4178-937e-a3b29300de1a",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "f7b5e03d-a89c-4af9-8508-41e16b2cd0b1",
+            "Predator",
+            0,
+            2,
+            false
+          ],
+          [
+            "58635f44-dc24-4497-844d-5aa3453d3fd7",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "09000d3c-60b7-49b0-9bdb-bcc780272466",
+            "Noxious Fumes",
+            0,
+            1,
+            false
+          ],
+          [
+            "b72c38b6-3c3f-445e-b7de-2e6331bd6d85",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "893d86b4-dcf7-4f03-b18a-a2f5912b50a9",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "b2abb1f9-61bf-4028-a79b-6740d56cbdb8",
+            "Infinite Blades",
+            0,
+            1,
+            false
+          ],
+          [
+            "a37ed806-2bc5-4f01-9190-41be9ff13a6f",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "9478734b-e1f7-4c39-8d10-1749ca9a2c32",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "79018ed6-bd8d-497d-9b6a-8f4911506c90",
+            "Slimed",
+            0,
+            1,
+            false
+          ],
+          [
+            "8a098d08-533c-4ccc-87c6-5e08c18eb4a3",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "fff753dc-db96-430a-9135-2657bade76bb",
+            "Calculated Gamble",
+            0,
+            0,
+            false
+          ],
+          [
+            "e423d36c-c94d-45ae-b386-ccf5b5e442a3",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "2328be0a-d5a7-4ea1-959a-dede235c8a9c",
+            "Sucker Punch",
+            0,
+            1,
+            false
+          ],
+          [
+            "4765946b-9a04-4bd2-9ffb-7cd0d0c71614",
+            "Prepared",
+            0,
+            0,
+            false
+          ]
+        ],
+        "exhaust": [],
+        "selected": [],
+        "powers": {
+          "Vulnerable": 2
+        },
+        "ui": "HAND_SELECT",
+        "turn": 2,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_M",
+            "hp": 23,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 24,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 10,
+          "half_dead": false,
+          "move_adjusted_damage": 10,
+          "max_hp": 31,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 1,
+          "name": "Spike Slime (M)",
+          "current_hp": 23,
+          "block": 0,
+          "id": "SpikeSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 27,
+        "block": 8,
+        "max_hp": 73,
+        "powers": [
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 1
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 27,
+      "gold": 252
+    },
+    {
+      "command": "undo",
+      "rights": [
+        "confirm",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [
+          {
+            "exhausts": true,
+            "is_playable": false,
+            "cost": 2,
+            "name": "Crippling Cloud",
+            "id": "Crippling Poison",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": false
+          }
+        ],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": -2,
+            "name": "Ascender's Bane",
+            "id": "AscendersBane",
+            "type": "CURSE",
+            "ethereal": true,
+            "uuid": "42493b13-556b-4c6f-858f-4becf83983b2",
+            "upgrades": 0,
+            "rarity": "SPECIAL",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "42493b13-556b-4c6f-858f-4becf83983b2",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "334b9461-1ddf-49e2-96db-365a1676b477",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "20e13104-00bc-4178-937e-a3b29300de1a",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "f7b5e03d-a89c-4af9-8508-41e16b2cd0b1",
+            "Predator",
+            0,
+            2,
+            false
+          ],
+          [
+            "58635f44-dc24-4497-844d-5aa3453d3fd7",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "09000d3c-60b7-49b0-9bdb-bcc780272466",
+            "Noxious Fumes",
+            0,
+            1,
+            false
+          ],
+          [
+            "b72c38b6-3c3f-445e-b7de-2e6331bd6d85",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "893d86b4-dcf7-4f03-b18a-a2f5912b50a9",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "b2abb1f9-61bf-4028-a79b-6740d56cbdb8",
+            "Infinite Blades",
+            0,
+            1,
+            false
+          ],
+          [
+            "a37ed806-2bc5-4f01-9190-41be9ff13a6f",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "9478734b-e1f7-4c39-8d10-1749ca9a2c32",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "79018ed6-bd8d-497d-9b6a-8f4911506c90",
+            "Slimed",
+            0,
+            1,
+            false
+          ],
+          [
+            "8a098d08-533c-4ccc-87c6-5e08c18eb4a3",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "fff753dc-db96-430a-9135-2657bade76bb",
+            "Calculated Gamble",
+            0,
+            0,
+            false
+          ],
+          [
+            "e423d36c-c94d-45ae-b386-ccf5b5e442a3",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "2328be0a-d5a7-4ea1-959a-dede235c8a9c",
+            "Sucker Punch",
+            0,
+            1,
+            false
+          ],
+          [
+            "4765946b-9a04-4bd2-9ffb-7cd0d0c71614",
+            "Prepared",
+            0,
+            0,
+            false
+          ]
+        ],
+        "exhaust": [],
+        "selected": [
+          [
+            "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "Crippling Poison",
+            0,
+            2,
+            false
+          ]
+        ],
+        "powers": {
+          "Vulnerable": 2
+        },
+        "ui": "HAND_SELECT",
+        "turn": 2,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_M",
+            "hp": 23,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 24,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 10,
+          "half_dead": false,
+          "move_adjusted_damage": 10,
+          "max_hp": 31,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 1,
+          "name": "Spike Slime (M)",
+          "current_hp": 23,
+          "block": 0,
+          "id": "SpikeSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 27,
+        "block": 8,
+        "max_hp": 73,
+        "powers": [
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 1
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 27,
+      "gold": 252
+    },
+    {
+      "command": "choose 0",
+      "rights": [
+        "choose",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": -2,
+            "name": "Ascender's Bane",
+            "id": "AscendersBane",
+            "type": "CURSE",
+            "ethereal": true,
+            "uuid": "42493b13-556b-4c6f-858f-4becf83983b2",
+            "upgrades": 0,
+            "rarity": "SPECIAL",
+            "has_target": false
+          },
+          {
+            "exhausts": true,
+            "is_playable": false,
+            "cost": 2,
+            "name": "Crippling Cloud",
+            "id": "Crippling Poison",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "42493b13-556b-4c6f-858f-4becf83983b2",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ],
+          [
+            "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "Crippling Poison",
+            0,
+            2,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "334b9461-1ddf-49e2-96db-365a1676b477",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "20e13104-00bc-4178-937e-a3b29300de1a",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "f7b5e03d-a89c-4af9-8508-41e16b2cd0b1",
+            "Predator",
+            0,
+            2,
+            false
+          ],
+          [
+            "58635f44-dc24-4497-844d-5aa3453d3fd7",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "09000d3c-60b7-49b0-9bdb-bcc780272466",
+            "Noxious Fumes",
+            0,
+            1,
+            false
+          ],
+          [
+            "b72c38b6-3c3f-445e-b7de-2e6331bd6d85",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "893d86b4-dcf7-4f03-b18a-a2f5912b50a9",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "b2abb1f9-61bf-4028-a79b-6740d56cbdb8",
+            "Infinite Blades",
+            0,
+            1,
+            false
+          ],
+          [
+            "a37ed806-2bc5-4f01-9190-41be9ff13a6f",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "9478734b-e1f7-4c39-8d10-1749ca9a2c32",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "79018ed6-bd8d-497d-9b6a-8f4911506c90",
+            "Slimed",
+            0,
+            1,
+            false
+          ],
+          [
+            "8a098d08-533c-4ccc-87c6-5e08c18eb4a3",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "fff753dc-db96-430a-9135-2657bade76bb",
+            "Calculated Gamble",
+            0,
+            0,
+            false
+          ],
+          [
+            "e423d36c-c94d-45ae-b386-ccf5b5e442a3",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "2328be0a-d5a7-4ea1-959a-dede235c8a9c",
+            "Sucker Punch",
+            0,
+            1,
+            false
+          ],
+          [
+            "4765946b-9a04-4bd2-9ffb-7cd0d0c71614",
+            "Prepared",
+            0,
+            0,
+            false
+          ]
+        ],
+        "exhaust": [],
+        "selected": [],
+        "powers": {
+          "Vulnerable": 2
+        },
+        "ui": "HAND_SELECT",
+        "turn": 2,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_M",
+            "hp": 23,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 24,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 10,
+          "half_dead": false,
+          "move_adjusted_damage": 10,
+          "max_hp": 31,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 1,
+          "name": "Spike Slime (M)",
+          "current_hp": 23,
+          "block": 0,
+          "id": "SpikeSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 27,
+        "block": 8,
+        "max_hp": 73,
+        "powers": [
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 1
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 27,
+      "gold": 252
+    },
+    {
+      "command": "undo",
+      "rights": [
+        "confirm",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": -2,
+            "name": "Ascender's Bane",
+            "id": "AscendersBane",
+            "type": "CURSE",
+            "ethereal": true,
+            "uuid": "42493b13-556b-4c6f-858f-4becf83983b2",
+            "upgrades": 0,
+            "rarity": "SPECIAL",
+            "has_target": false
+          }
+        ],
+        "hand": [
+          {
+            "exhausts": true,
+            "is_playable": false,
+            "cost": 2,
+            "name": "Crippling Cloud",
+            "id": "Crippling Poison",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "Crippling Poison",
+            0,
+            2,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "334b9461-1ddf-49e2-96db-365a1676b477",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "20e13104-00bc-4178-937e-a3b29300de1a",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "f7b5e03d-a89c-4af9-8508-41e16b2cd0b1",
+            "Predator",
+            0,
+            2,
+            false
+          ],
+          [
+            "58635f44-dc24-4497-844d-5aa3453d3fd7",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "09000d3c-60b7-49b0-9bdb-bcc780272466",
+            "Noxious Fumes",
+            0,
+            1,
+            false
+          ],
+          [
+            "b72c38b6-3c3f-445e-b7de-2e6331bd6d85",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "893d86b4-dcf7-4f03-b18a-a2f5912b50a9",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "b2abb1f9-61bf-4028-a79b-6740d56cbdb8",
+            "Infinite Blades",
+            0,
+            1,
+            false
+          ],
+          [
+            "a37ed806-2bc5-4f01-9190-41be9ff13a6f",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "9478734b-e1f7-4c39-8d10-1749ca9a2c32",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "79018ed6-bd8d-497d-9b6a-8f4911506c90",
+            "Slimed",
+            0,
+            1,
+            false
+          ],
+          [
+            "8a098d08-533c-4ccc-87c6-5e08c18eb4a3",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "fff753dc-db96-430a-9135-2657bade76bb",
+            "Calculated Gamble",
+            0,
+            0,
+            false
+          ],
+          [
+            "e423d36c-c94d-45ae-b386-ccf5b5e442a3",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "2328be0a-d5a7-4ea1-959a-dede235c8a9c",
+            "Sucker Punch",
+            0,
+            1,
+            false
+          ],
+          [
+            "4765946b-9a04-4bd2-9ffb-7cd0d0c71614",
+            "Prepared",
+            0,
+            0,
+            false
+          ]
+        ],
+        "exhaust": [],
+        "selected": [
+          [
+            "42493b13-556b-4c6f-858f-4becf83983b2",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ]
+        ],
+        "powers": {
+          "Vulnerable": 2
+        },
+        "ui": "HAND_SELECT",
+        "turn": 2,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_M",
+            "hp": 23,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 24,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 10,
+          "half_dead": false,
+          "move_adjusted_damage": 10,
+          "max_hp": 31,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 1,
+          "name": "Spike Slime (M)",
+          "current_hp": 23,
+          "block": 0,
+          "id": "SpikeSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 27,
+        "block": 8,
+        "max_hp": 73,
+        "powers": [
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 1
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 27,
+      "gold": 252
+    },
+    {
+      "command": "choose 0",
+      "rights": [
+        "choose",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [],
+        "hand": [
+          {
+            "exhausts": true,
+            "is_playable": false,
+            "cost": 2,
+            "name": "Crippling Cloud",
+            "id": "Crippling Poison",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": false
+          },
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": -2,
+            "name": "Ascender's Bane",
+            "id": "AscendersBane",
+            "type": "CURSE",
+            "ethereal": true,
+            "uuid": "42493b13-556b-4c6f-858f-4becf83983b2",
+            "upgrades": 0,
+            "rarity": "SPECIAL",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "Crippling Poison",
+            0,
+            2,
+            false
+          ],
+          [
+            "42493b13-556b-4c6f-858f-4becf83983b2",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "334b9461-1ddf-49e2-96db-365a1676b477",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "20e13104-00bc-4178-937e-a3b29300de1a",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "f7b5e03d-a89c-4af9-8508-41e16b2cd0b1",
+            "Predator",
+            0,
+            2,
+            false
+          ],
+          [
+            "58635f44-dc24-4497-844d-5aa3453d3fd7",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "09000d3c-60b7-49b0-9bdb-bcc780272466",
+            "Noxious Fumes",
+            0,
+            1,
+            false
+          ],
+          [
+            "b72c38b6-3c3f-445e-b7de-2e6331bd6d85",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "893d86b4-dcf7-4f03-b18a-a2f5912b50a9",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "b2abb1f9-61bf-4028-a79b-6740d56cbdb8",
+            "Infinite Blades",
+            0,
+            1,
+            false
+          ],
+          [
+            "a37ed806-2bc5-4f01-9190-41be9ff13a6f",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "9478734b-e1f7-4c39-8d10-1749ca9a2c32",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "79018ed6-bd8d-497d-9b6a-8f4911506c90",
+            "Slimed",
+            0,
+            1,
+            false
+          ],
+          [
+            "8a098d08-533c-4ccc-87c6-5e08c18eb4a3",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "fff753dc-db96-430a-9135-2657bade76bb",
+            "Calculated Gamble",
+            0,
+            0,
+            false
+          ],
+          [
+            "e423d36c-c94d-45ae-b386-ccf5b5e442a3",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "2328be0a-d5a7-4ea1-959a-dede235c8a9c",
+            "Sucker Punch",
+            0,
+            1,
+            false
+          ],
+          [
+            "4765946b-9a04-4bd2-9ffb-7cd0d0c71614",
+            "Prepared",
+            0,
+            0,
+            false
+          ]
+        ],
+        "exhaust": [],
+        "selected": [],
+        "powers": {
+          "Vulnerable": 2
+        },
+        "ui": "HAND_SELECT",
+        "turn": 2,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_M",
+            "hp": 23,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 24,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 10,
+          "half_dead": false,
+          "move_adjusted_damage": 10,
+          "max_hp": 31,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 1,
+          "name": "Spike Slime (M)",
+          "current_hp": 23,
+          "block": 0,
+          "id": "SpikeSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 27,
+        "block": 8,
+        "max_hp": 73,
+        "powers": [
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 1
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 27,
+      "gold": 252
+    },
+    {
+      "command": "replace 0",
+      "rights": [
+        "confirm",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [
+          {
+            "exhausts": true,
+            "is_playable": false,
+            "cost": 2,
+            "name": "Crippling Cloud",
+            "id": "Crippling Poison",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": false
+          }
+        ],
+        "hand": [
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": -2,
+            "name": "Ascender's Bane",
+            "id": "AscendersBane",
+            "type": "CURSE",
+            "ethereal": true,
+            "uuid": "42493b13-556b-4c6f-858f-4becf83983b2",
+            "upgrades": 0,
+            "rarity": "SPECIAL",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "42493b13-556b-4c6f-858f-4becf83983b2",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "334b9461-1ddf-49e2-96db-365a1676b477",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "20e13104-00bc-4178-937e-a3b29300de1a",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "f7b5e03d-a89c-4af9-8508-41e16b2cd0b1",
+            "Predator",
+            0,
+            2,
+            false
+          ],
+          [
+            "58635f44-dc24-4497-844d-5aa3453d3fd7",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "09000d3c-60b7-49b0-9bdb-bcc780272466",
+            "Noxious Fumes",
+            0,
+            1,
+            false
+          ],
+          [
+            "b72c38b6-3c3f-445e-b7de-2e6331bd6d85",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "893d86b4-dcf7-4f03-b18a-a2f5912b50a9",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "b2abb1f9-61bf-4028-a79b-6740d56cbdb8",
+            "Infinite Blades",
+            0,
+            1,
+            false
+          ],
+          [
+            "a37ed806-2bc5-4f01-9190-41be9ff13a6f",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "9478734b-e1f7-4c39-8d10-1749ca9a2c32",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "79018ed6-bd8d-497d-9b6a-8f4911506c90",
+            "Slimed",
+            0,
+            1,
+            false
+          ],
+          [
+            "8a098d08-533c-4ccc-87c6-5e08c18eb4a3",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "fff753dc-db96-430a-9135-2657bade76bb",
+            "Calculated Gamble",
+            0,
+            0,
+            false
+          ],
+          [
+            "e423d36c-c94d-45ae-b386-ccf5b5e442a3",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "2328be0a-d5a7-4ea1-959a-dede235c8a9c",
+            "Sucker Punch",
+            0,
+            1,
+            false
+          ],
+          [
+            "4765946b-9a04-4bd2-9ffb-7cd0d0c71614",
+            "Prepared",
+            0,
+            0,
+            false
+          ]
+        ],
+        "exhaust": [],
+        "selected": [
+          [
+            "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "Crippling Poison",
+            0,
+            2,
+            false
+          ]
+        ],
+        "powers": {
+          "Vulnerable": 2
+        },
+        "ui": "HAND_SELECT",
+        "turn": 2,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_M",
+            "hp": 23,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 24,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 10,
+          "half_dead": false,
+          "move_adjusted_damage": 10,
+          "max_hp": 31,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 1,
+          "name": "Spike Slime (M)",
+          "current_hp": 23,
+          "block": 0,
+          "id": "SpikeSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 27,
+        "block": 8,
+        "max_hp": 73,
+        "powers": [
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 1
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 27,
+      "gold": 252
+    },
+    {
+      "command": "confirm",
+      "rights": [
+        "confirm",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "HAND_SELECT",
+      "menu": {
+        "max_cards": 1,
+        "can_pick_zero": false,
+        "selected": [
+          {
+            "exhausts": false,
+            "is_playable": false,
+            "cost": -2,
+            "name": "Ascender's Bane",
+            "id": "AscendersBane",
+            "type": "CURSE",
+            "ethereal": true,
+            "uuid": "42493b13-556b-4c6f-858f-4becf83983b2",
+            "upgrades": 0,
+            "rarity": "SPECIAL",
+            "has_target": false
+          }
+        ],
+        "hand": [
+          {
+            "exhausts": true,
+            "is_playable": false,
+            "cost": 2,
+            "name": "Crippling Cloud",
+            "id": "Crippling Poison",
+            "type": "SKILL",
+            "ethereal": false,
+            "uuid": "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "upgrades": 0,
+            "rarity": "UNCOMMON",
+            "has_target": false
+          }
+        ]
+      },
+      "witness": {
+        "hand": [
+          [
+            "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "Crippling Poison",
+            0,
+            2,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "334b9461-1ddf-49e2-96db-365a1676b477",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "20e13104-00bc-4178-937e-a3b29300de1a",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "f7b5e03d-a89c-4af9-8508-41e16b2cd0b1",
+            "Predator",
+            0,
+            2,
+            false
+          ],
+          [
+            "58635f44-dc24-4497-844d-5aa3453d3fd7",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "09000d3c-60b7-49b0-9bdb-bcc780272466",
+            "Noxious Fumes",
+            0,
+            1,
+            false
+          ],
+          [
+            "b72c38b6-3c3f-445e-b7de-2e6331bd6d85",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "893d86b4-dcf7-4f03-b18a-a2f5912b50a9",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "b2abb1f9-61bf-4028-a79b-6740d56cbdb8",
+            "Infinite Blades",
+            0,
+            1,
+            false
+          ],
+          [
+            "a37ed806-2bc5-4f01-9190-41be9ff13a6f",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "9478734b-e1f7-4c39-8d10-1749ca9a2c32",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "79018ed6-bd8d-497d-9b6a-8f4911506c90",
+            "Slimed",
+            0,
+            1,
+            false
+          ],
+          [
+            "8a098d08-533c-4ccc-87c6-5e08c18eb4a3",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "fff753dc-db96-430a-9135-2657bade76bb",
+            "Calculated Gamble",
+            0,
+            0,
+            false
+          ],
+          [
+            "e423d36c-c94d-45ae-b386-ccf5b5e442a3",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "2328be0a-d5a7-4ea1-959a-dede235c8a9c",
+            "Sucker Punch",
+            0,
+            1,
+            false
+          ],
+          [
+            "4765946b-9a04-4bd2-9ffb-7cd0d0c71614",
+            "Prepared",
+            0,
+            0,
+            false
+          ]
+        ],
+        "exhaust": [],
+        "selected": [
+          [
+            "42493b13-556b-4c6f-858f-4becf83983b2",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ]
+        ],
+        "powers": {
+          "Vulnerable": 2
+        },
+        "ui": "HAND_SELECT",
+        "turn": 2,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_M",
+            "hp": 23,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": [
+          [
+            "UseCardAction",
+            1,
+            -1
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 24,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 10,
+          "half_dead": false,
+          "move_adjusted_damage": 10,
+          "max_hp": 31,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 1,
+          "name": "Spike Slime (M)",
+          "current_hp": 23,
+          "block": 0,
+          "id": "SpikeSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 27,
+        "block": 8,
+        "max_hp": 73,
+        "powers": [
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 1
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 27,
+      "gold": 252
+    },
+    {
+      "command": "stop",
+      "rights": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "screen": "NONE",
+      "menu": {},
+      "witness": {
+        "hand": [
+          [
+            "275f7edc-3203-4190-b559-f72cfe6159ba",
+            "Crippling Poison",
+            0,
+            2,
+            false
+          ]
+        ],
+        "draw": [
+          [
+            "334b9461-1ddf-49e2-96db-365a1676b477",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "20e13104-00bc-4178-937e-a3b29300de1a",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "42493b13-556b-4c6f-858f-4becf83983b2",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ]
+        ],
+        "discard": [
+          [
+            "f7b5e03d-a89c-4af9-8508-41e16b2cd0b1",
+            "Predator",
+            0,
+            2,
+            false
+          ],
+          [
+            "58635f44-dc24-4497-844d-5aa3453d3fd7",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "09000d3c-60b7-49b0-9bdb-bcc780272466",
+            "Noxious Fumes",
+            0,
+            1,
+            false
+          ],
+          [
+            "b72c38b6-3c3f-445e-b7de-2e6331bd6d85",
+            "Dagger Throw",
+            0,
+            1,
+            false
+          ],
+          [
+            "893d86b4-dcf7-4f03-b18a-a2f5912b50a9",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "b2abb1f9-61bf-4028-a79b-6740d56cbdb8",
+            "Infinite Blades",
+            0,
+            1,
+            false
+          ],
+          [
+            "a37ed806-2bc5-4f01-9190-41be9ff13a6f",
+            "Dagger Spray",
+            0,
+            1,
+            false
+          ],
+          [
+            "9478734b-e1f7-4c39-8d10-1749ca9a2c32",
+            "Acrobatics",
+            0,
+            1,
+            false
+          ],
+          [
+            "79018ed6-bd8d-497d-9b6a-8f4911506c90",
+            "Slimed",
+            0,
+            1,
+            false
+          ],
+          [
+            "8a098d08-533c-4ccc-87c6-5e08c18eb4a3",
+            "Neutralize",
+            0,
+            0,
+            false
+          ],
+          [
+            "fff753dc-db96-430a-9135-2657bade76bb",
+            "Calculated Gamble",
+            0,
+            0,
+            false
+          ],
+          [
+            "e423d36c-c94d-45ae-b386-ccf5b5e442a3",
+            "Survivor",
+            0,
+            1,
+            false
+          ],
+          [
+            "2328be0a-d5a7-4ea1-959a-dede235c8a9c",
+            "Sucker Punch",
+            0,
+            1,
+            false
+          ],
+          [
+            "4765946b-9a04-4bd2-9ffb-7cd0d0c71614",
+            "Prepared",
+            0,
+            0,
+            false
+          ],
+          [
+            "aa945a5a-2e44-4da4-875f-4939d0746ac9",
+            "Setup",
+            0,
+            1,
+            false
+          ]
+        ],
+        "exhaust": [],
+        "selected": [
+          [
+            "42493b13-556b-4c6f-858f-4becf83983b2",
+            "AscendersBane",
+            0,
+            -2,
+            false
+          ]
+        ],
+        "powers": {
+          "Vulnerable": 2
+        },
+        "ui": "NONE",
+        "turn": 2,
+        "enemies": [
+          {
+            "id": "FungiBeast",
+            "hp": 0,
+            "gone": true,
+            "powers": {}
+          },
+          {
+            "id": "SpikeSlime_M",
+            "hp": 23,
+            "gone": false,
+            "powers": {}
+          }
+        ],
+        "belt": [
+          "Potion Slot",
+          "Potion Slot"
+        ],
+        "queue": []
+      },
+      "actors": [
+        {
+          "is_gone": true,
+          "move_hits": 1,
+          "move_base_damage": -1,
+          "half_dead": false,
+          "move_adjusted_damage": -1,
+          "max_hp": 24,
+          "intent": "BUFF",
+          "move_id": 2,
+          "name": "Fungi Beast",
+          "current_hp": 0,
+          "block": 0,
+          "id": "FungiBeast",
+          "powers": []
+        },
+        {
+          "is_gone": false,
+          "move_hits": 1,
+          "move_base_damage": 10,
+          "half_dead": false,
+          "move_adjusted_damage": 10,
+          "max_hp": 31,
+          "intent": "ATTACK_DEBUFF",
+          "move_id": 1,
+          "name": "Spike Slime (M)",
+          "current_hp": 23,
+          "block": 0,
+          "id": "SpikeSlime_M",
+          "powers": []
+        }
+      ],
+      "player": {
+        "orbs": [],
+        "current_hp": 27,
+        "block": 8,
+        "max_hp": 73,
+        "powers": [
+          {
+            "amount": 2,
+            "just_applied": false,
+            "name": "Vulnerable",
+            "id": "Vulnerable"
+          }
+        ],
+        "energy": 1
+      },
+      "inventory": [
+        [
+          "Potion Slot",
+          false,
+          false
+        ],
+        [
+          "Potion Slot",
+          false,
+          false
+        ]
+      ],
+      "hp": 27,
+      "gold": 252
+    }
+  ],
+  "seed": 7246793647518116,
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "fixture_sources": {
+    "CurlRoom.java": "5052f75efaeb59fe112f93be9fc8c18532e5377473ef8082eeeb0a53494cceae",
+    "FixtureHand.java": "7d266b7af841020cf94e604af841736626dfaa571f87cc9068c64d1a42b4534e",
+    "PriorCasualty.java": "cbbc307c54e1accab198adbed1593e5eeddea433aa83526f3f8109b0f91ec4e7",
+    "PickerClick.java": "7aa340244e7893b1d700a159d04ff54c9437f8446a80025ba69df77e5a238e4c"
+  },
+  "cfg": {
+    "index": 738,
+    "seed": 7246793647518116,
+    "floor": 11,
+    "actors": [
+      {
+        "id": "FUNGI_BEAST",
+        "hp": 0,
+        "max": 24,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": false,
+        "powers": {
+          "SPORE_CLOUD": 2,
+          "STRENGTH": 5
+        }
+      },
+      {
+        "id": "SPIKE_SLIME_M",
+        "hp": 23,
+        "max": 31,
+        "block": 0,
+        "half_dead": false,
+        "escaping": false,
+        "will_escape": false,
+        "targetable": true,
+        "powers": {}
+      }
+    ],
+    "stats": [
+      27.0,
+      73.0,
+      252.0
+    ],
+    "held": [
+      [
+        "Pandora's Box",
+        -1.0
+      ],
+      [
+        "Strawberry",
+        -1.0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "piles": [
+      [
+        [
+          "Crippling Poison",
+          12,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          "Setup",
+          11,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "AscendersBane",
+          0,
+          0,
+          -3,
+          -3,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          "Predator",
+          13,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          "Dagger Spray",
+          10,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Noxious Fumes",
+          15,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Dagger Throw",
+          14,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Acrobatics",
+          17,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Infinite Blades",
+          3,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Dagger Spray",
+          8,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Acrobatics",
+          4,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Slimed",
+          18,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Neutralize",
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "Calculated Gamble",
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "Survivor",
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Sucker Punch",
+          6,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Prepared",
+          9,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          "Dagger Throw",
+          16,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "Dagger Throw",
+          5,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ]
+    ],
+    "exhaust": [],
+    "energy": 2,
+    "block": 8,
+    "turn": 2,
+    "powers": {
+      "VULNERABLE": 2
+    },
+    "commands": [
+      "play 2",
+      "choose 0",
+      "undo",
+      "choose 0",
+      "undo",
+      "choose 0",
+      "replace 0",
+      "confirm",
+      "stop"
+    ]
+  },
+  "peer": "898697b6a80cd530a4aa6d8839f41c4a6d80ae61be0c2c2aadb605b361923b1a",
+  "case": "72ca9d54d9563feac2670c27cc1127ae1d59ebaace0295fb2451cda8e5513182"
+}

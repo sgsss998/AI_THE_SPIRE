@@ -1,0 +1,35 @@
+{
+  "physical_actions": 13,
+  "initial_boss_hp": 800,
+  "final_player_hp": 1,
+  "original_at_last_action": "COMPLETE",
+  "final_original_screen": "GAME_OVER",
+  "original_victory": {
+    "score": 1020,
+    "victory": true
+  },
+  "original_acknowledgements": 1,
+  "model": {
+    "floor": 56,
+    "hp": 1,
+    "outcome": 2,
+    "done": true,
+    "screen": 9
+  },
+  "model_outcome": "PLAYER_VICTORY",
+  "model_acknowledgements": 0,
+  "checks": 185,
+  "final_frame_difference": [
+    {
+      "at": 13,
+      "field": "ended",
+      "original": false,
+      "model": true
+    }
+  ],
+  "sources": [
+    "victory-35-retail.json.gz",
+    "VICTORY_PAIR.json",
+    "victory-complete-retail.json.gz"
+  ]
+}

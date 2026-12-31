@@ -1,0 +1,172 @@
+{
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "seed_as_run_parameter": "839034428576072931",
+  "role": "Original-code targeted experiment. Reset the game seed, seeded card and merchant RNGs, rarity modifier, shop room and card pool identically before each draw. Vary only the process-wide libGDX RNG before the exact colored Courier replacement selection call. Full GUI runs were not used.",
+  "rows": [
+    {
+      "global_seed": 1,
+      "rarity": "UNCOMMON",
+      "restock": "All Out Attack",
+      "card_calls": 1,
+      "card_state": [
+        "153430376862813951",
+        "17173645451182464906"
+      ],
+      "merchant_calls": 0
+    },
+    {
+      "global_seed": 2,
+      "rarity": "UNCOMMON",
+      "restock": "All Out Attack",
+      "card_calls": 1,
+      "card_state": [
+        "153430376862813951",
+        "17173645451182464906"
+      ],
+      "merchant_calls": 0
+    },
+    {
+      "global_seed": 3,
+      "rarity": "UNCOMMON",
+      "restock": "Endless Agony",
+      "card_calls": 1,
+      "card_state": [
+        "153430376862813951",
+        "17173645451182464906"
+      ],
+      "merchant_calls": 0
+    },
+    {
+      "global_seed": 4,
+      "rarity": "UNCOMMON",
+      "restock": "Choke",
+      "card_calls": 1,
+      "card_state": [
+        "153430376862813951",
+        "17173645451182464906"
+      ],
+      "merchant_calls": 0
+    },
+    {
+      "global_seed": 5,
+      "rarity": "UNCOMMON",
+      "restock": "Choke",
+      "card_calls": 1,
+      "card_state": [
+        "153430376862813951",
+        "17173645451182464906"
+      ],
+      "merchant_calls": 0
+    },
+    {
+      "global_seed": 6,
+      "rarity": "UNCOMMON",
+      "restock": "Masterful Stab",
+      "card_calls": 1,
+      "card_state": [
+        "153430376862813951",
+        "17173645451182464906"
+      ],
+      "merchant_calls": 0
+    },
+    {
+      "global_seed": 7,
+      "rarity": "UNCOMMON",
+      "restock": "Riddle With Holes",
+      "card_calls": 1,
+      "card_state": [
+        "153430376862813951",
+        "17173645451182464906"
+      ],
+      "merchant_calls": 0
+    },
+    {
+      "global_seed": 8,
+      "rarity": "UNCOMMON",
+      "restock": "Backstab",
+      "card_calls": 1,
+      "card_state": [
+        "153430376862813951",
+        "17173645451182464906"
+      ],
+      "merchant_calls": 0
+    }
+  ],
+  "purchase_calls": [
+    [
+      "220: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.type:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+      "223: ICONST_0",
+      "224: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCardFromPool(Lcom/megacrit/cardcrawl/cards/AbstractCard$CardRarity;Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;Z)Lcom/megacrit/cardcrawl/cards/AbstractCard;"
+    ],
+    [
+      "245: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.type:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+      "248: ICONST_0",
+      "249: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCardFromPool(Lcom/megacrit/cardcrawl/cards/AbstractCard$CardRarity;Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;Z)Lcom/megacrit/cardcrawl/cards/AbstractCard;"
+    ]
+  ],
+  "card_group": [
+    "0: NEW java.util.ArrayList",
+    "3: DUP",
+    "4: INVOKESPECIAL java.util.ArrayList.<init>()V",
+    "7: ASTORE_3",
+    "8: ALOAD_0",
+    "9: GETFIELD com.megacrit.cardcrawl.cards.CardGroup.group:Ljava/util/ArrayList;",
+    "12: INVOKEVIRTUAL java.util.ArrayList.iterator()Ljava/util/Iterator;",
+    "15: ASTORE",
+    "17: ALOAD",
+    "19: INVOKEINTERFACE java.util.Iterator.hasNext()Z",
+    "24: IFEQ ->58",
+    "27: ALOAD",
+    "29: INVOKEINTERFACE java.util.Iterator.next()Ljava/lang/Object;",
+    "34: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+    "37: ASTORE",
+    "39: ALOAD",
+    "41: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.type:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+    "44: ALOAD_1",
+    "45: IF_ACMPNE ->55",
+    "48: ALOAD_3",
+    "49: ALOAD",
+    "51: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+    "54: POP",
+    "55: GOTO ->17",
+    "58: ALOAD_3",
+    "59: INVOKEVIRTUAL java.util.ArrayList.isEmpty()Z",
+    "62: IFEQ ->97",
+    "65: GETSTATIC com.megacrit.cardcrawl.cards.CardGroup.logger:Lorg/apache/logging/log4j/Logger;",
+    "68: NEW java.lang.StringBuilder",
+    "71: DUP",
+    "72: INVOKESPECIAL java.lang.StringBuilder.<init>()V",
+    "75: LDC ERROR: No cards left for type: ",
+    "77: INVOKEVIRTUAL java.lang.StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+    "80: ALOAD_1",
+    "81: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard$CardType.name()Ljava/lang/String;",
+    "84: INVOKEVIRTUAL java.lang.StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+    "87: INVOKEVIRTUAL java.lang.StringBuilder.toString()Ljava/lang/String;",
+    "90: INVOKEINTERFACE org.apache.logging.log4j.Logger.info(Ljava/lang/String;)V",
+    "95: ACONST_NULL",
+    "96: ARETURN",
+    "97: ALOAD_3",
+    "98: INVOKESTATIC java.util.Collections.sort(Ljava/util/List;)V",
+    "101: ILOAD_2",
+    "102: IFEQ ->125",
+    "105: ALOAD_3",
+    "106: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRng:Lcom/megacrit/cardcrawl/random/Random;",
+    "109: ALOAD_3",
+    "110: INVOKEVIRTUAL java.util.ArrayList.size()I",
+    "113: ICONST_1",
+    "114: ISUB",
+    "115: INVOKEVIRTUAL com.megacrit.cardcrawl.random.Random.random(I)I",
+    "118: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+    "121: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+    "124: ARETURN",
+    "125: ALOAD_3",
+    "126: ALOAD_3",
+    "127: INVOKEVIRTUAL java.util.ArrayList.size()I",
+    "130: ICONST_1",
+    "131: ISUB",
+    "132: INVOKESTATIC com.badlogic.gdx.math.MathUtils.random(I)I",
+    "135: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+    "138: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+    "141: ARETURN"
+  ]
+}

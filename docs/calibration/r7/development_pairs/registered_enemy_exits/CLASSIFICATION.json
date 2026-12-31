@@ -1,0 +1,636 @@
+{
+  "parent": "fb82d618cc9038099f1e0f056208594a27880f7e72028f525303be921b984cff",
+  "registered": 170,
+  "source": "d701520ae85cdea1923b87cde86313c2017826285d6f751cce5220bdfbcab637",
+  "targeted": 30,
+  "groups": {
+    "fungi": [
+      939,
+      1826,
+      3555
+    ],
+    "small_slime_group": [
+      1047,
+      1194,
+      3962
+    ],
+    "louse_death": [
+      1114,
+      2076,
+      2261,
+      2484,
+      2601,
+      2687,
+      3086,
+      3311,
+      3736,
+      4066,
+      4741,
+      4759
+    ],
+    "slime_splits": [
+      1165,
+      2267,
+      2651,
+      2949,
+      4704
+    ],
+    "byrds": [
+      1187
+    ],
+    "gremlin_gang": [
+      1301,
+      1581,
+      4568
+    ],
+    "nob_and_taskmaster": [
+      3401
+    ],
+    "collector_torchheads": [
+      4010
+    ],
+    "masked_bandits": [
+      4210
+    ]
+  },
+  "louse": {
+    "curl_after_direct_attack": [
+      1114,
+      2261,
+      2687,
+      3086,
+      4066,
+      4759
+    ],
+    "gremlin_horn_draw_or_energy": [
+      2076,
+      4741
+    ],
+    "choke_after_block": [
+      2484,
+      2601,
+      3311
+    ],
+    "curl_after_potion": [
+      3736
+    ]
+  },
+  "rows": [
+    {
+      "index": 939,
+      "seed": 8497418039295604093,
+      "floor": 13,
+      "action": 172,
+      "before_packet": "f9b632c9ae37d3cb4f41b13eeb8a748dc124e5a11efc400a03bd9e7d27ee2292",
+      "after_packet": "476045902d3977510c70d9c7211453e87085e579b1a035674968d97d44909d77",
+      "source": "60bbf8390a9c395c44fbd1b5310b876708651c1d51109b4fddac1e48185b8493",
+      "case": "b2b32567395d9f10d996cf25dda615496fa6f31cf7e95ae309907883615bdbd8",
+      "physical_roster": [
+        "FUNGI_BEAST",
+        "FUNGI_BEAST",
+        "FUNGI_BEAST"
+      ],
+      "newly_dead": [
+        1
+      ],
+      "group": "fungi"
+    },
+    {
+      "index": 1047,
+      "seed": 3365909842821791963,
+      "floor": 10,
+      "action": 44,
+      "before_packet": "ba9cb07ac11cbcc75609520fa7f852c13323778f51e5085acad4e254198672bc",
+      "after_packet": "7dd36545340f3c9799fb49341e9942e7ef97ba4523a6f458a26b6ad4c83cf19b",
+      "source": "0f6a55c59d577202d762a4b5eddeace15eb13c0ac4a39885b365fab969f2b11f",
+      "case": "1197d955c83fedab49a6d4dad21120fda6ca73f66ff0642da92bfd83bd8a4ec6",
+      "physical_roster": [
+        "ACID_SLIME_S",
+        "SPIKE_SLIME_S",
+        "SPIKE_SLIME_S",
+        "SPIKE_SLIME_S",
+        "ACID_SLIME_S"
+      ],
+      "newly_dead": [
+        3
+      ],
+      "group": "small_slime_group"
+    },
+    {
+      "index": 1114,
+      "seed": 2685775660972788600,
+      "floor": 14,
+      "action": 1,
+      "before_packet": "b4eef656f62d9e91e6401be0338203b9e2e60185385aca42f3d8a55fdd9acc92",
+      "after_packet": "2344127af2bd805d6f9e27fb73f62e31d20c96974e14a01a3109ff359f11aa27",
+      "source": "c73db9504a10542b76330366ff45da6430ac96e0cf53d75a0d1b500ab9e952d1",
+      "case": "043f8a453bdee574e04d3435cd3d4cef5f93f2a867e505a23834f547d56a2330",
+      "physical_roster": [
+        "RED_LOUSE",
+        "RED_LOUSE",
+        "GREEN_LOUSE"
+      ],
+      "newly_dead": [
+        0,
+        1
+      ],
+      "group": "louse_death"
+    },
+    {
+      "index": 1165,
+      "seed": 6901942350754172297,
+      "floor": 16,
+      "action": 170,
+      "before_packet": "e911d92b55af30cd4e0d11e7cde62586842922ce02dad366dd2d5cacf164707a",
+      "after_packet": "8ab6c5125ea2bedb4cb95fcb6d74e7c49b4bbf5e23dd8bf64211433127028d97",
+      "source": "d95a508f003ab5a26ea352d515b33a80df10d4a2933ee1628ebbe0775ca3132d",
+      "case": "e7990e3c2b0f4356f409305286ad73b345c2fc158e22991c908b99b02115ce00",
+      "physical_roster": [
+        "SPIKE_SLIME_L",
+        "INVALID = 0",
+        "ACID_SLIME_L"
+      ],
+      "newly_dead": [],
+      "group": "slime_splits"
+    },
+    {
+      "index": 1187,
+      "seed": 8275659572167687486,
+      "floor": 20,
+      "action": 32,
+      "before_packet": "7338edba7282b785099101d8e5f6c2fbeb39b5858b3a0f4c4343fe206a2e5f5e",
+      "after_packet": "e32acd9f9a7d17135df22aba8c93fefe2dc1b33931fabb67561b06b1da29056f",
+      "source": "784a3ab1ed40c59a363ebf009b19a21dbc3f078dd73cb71de9873479144daacd",
+      "case": "f40bd85a47d30a11cd4cea685731658e3578a87c499af098772af1daaa37c318",
+      "physical_roster": [
+        "BYRD",
+        "BYRD",
+        "BYRD"
+      ],
+      "newly_dead": [
+        2
+      ],
+      "group": "byrds"
+    },
+    {
+      "index": 1194,
+      "seed": 1890756881924764558,
+      "floor": 7,
+      "action": 110,
+      "before_packet": "cbe0c24a947dfe9f252d6e5cfc42aa700ab39fc9f359413032e954499004b353",
+      "after_packet": "cc59890abe1402b4fb442f7a46bc2fe5fd359ec2d4ad81f0e6fc792b333c4c76",
+      "source": "f91d6d13b0883dfbcea92d17f12224689c90258cd5d87a71bd8eae0eaf7ebac6",
+      "case": "4c2d5d2d2d60978ffd3be3243a22e50646b5d6d31e4638b167d2879e60c5a285",
+      "physical_roster": [
+        "SPIKE_SLIME_S",
+        "SPIKE_SLIME_S",
+        "ACID_SLIME_S",
+        "SPIKE_SLIME_S",
+        "ACID_SLIME_S"
+      ],
+      "newly_dead": [],
+      "group": "small_slime_group"
+    },
+    {
+      "index": 1301,
+      "seed": 3033753075104092040,
+      "floor": 4,
+      "action": 110,
+      "before_packet": "680cf1044ca7ef028a921ac8e07f8e1fc2f67b37de3ff672939ee7bef78d8120",
+      "after_packet": "11fb8acf7e379110b325d41261ebbfad79f753c0dc17351935ace45d297141bd",
+      "source": "e867c50971feb7080a81e941e953b0944fab6e3f948a9dea21ac9527848b15b3",
+      "case": "a949dcf09d0f23e70c9bd257c88ced6b3f02a58a91e24071ad44854aacc5245f",
+      "physical_roster": [
+        "FAT_GREMLIN",
+        "GREMLIN_WIZARD",
+        "MAD_GREMLIN",
+        "SNEAKY_GREMLIN"
+      ],
+      "newly_dead": [],
+      "group": "gremlin_gang"
+    },
+    {
+      "index": 1581,
+      "seed": 414036093787126108,
+      "floor": 4,
+      "action": 113,
+      "before_packet": "873cd670fa22c629aa8185cb6e980ae766513291be3f0656f845f5d289f01224",
+      "after_packet": "cdfd4e46111a42092a3d3cb3f850bb9c433bb0fabf93145a2c65b4fc493a85e1",
+      "source": "ca908a976c29cf8e465d9ba3764d683b8dc712661c3fce64edbdf15601230526",
+      "case": "014ed562f5ef4cb7fefd3aeb70a24ccc685c3289eb97023ec8b0b6db4150eb08",
+      "physical_roster": [
+        "SNEAKY_GREMLIN",
+        "MAD_GREMLIN",
+        "GREMLIN_WIZARD",
+        "FAT_GREMLIN"
+      ],
+      "newly_dead": [],
+      "group": "gremlin_gang"
+    },
+    {
+      "index": 1826,
+      "seed": 266423933296449288,
+      "floor": 12,
+      "action": 170,
+      "before_packet": "8c0b107e8227a0ebefb4189b08ef66f6376b3d20196b8784a2ad9c5bf72131d3",
+      "after_packet": "619c201f68f7ada8a67e3a3350451b11cfbd72804aba1202a157b2639bcf6789",
+      "source": "ba4c883493b0fdd7ddafd61f9147a25b4a9905231046b4c3a1eddf5fda322211",
+      "case": "603cbc87f6f334dafc95d550376314b3c2ce108945737511e4a5eb320974d447",
+      "physical_roster": [
+        "FUNGI_BEAST",
+        "SPIKE_SLIME_M"
+      ],
+      "newly_dead": [
+        0
+      ],
+      "group": "fungi"
+    },
+    {
+      "index": 2076,
+      "seed": 7383714815262777803,
+      "floor": 11,
+      "action": 21,
+      "before_packet": "91d66cf458a4085ab32ac36ebb2624cf2f04b9878a1aae01bf70d6d69230171a",
+      "after_packet": "07fbb1fb7e50d9a9365647f59dd752f08a320d797e4c74a2dbea7814e1e96d19",
+      "source": "003201b857952f69f63a79a7bc0a2deb7af0fc975d120b5b5e218095899e6eae",
+      "case": "8ebd197c42030a54d96b97745ab820bc18482253fb8006754b1317a812e60be7",
+      "physical_roster": [
+        "RED_LOUSE",
+        "GREEN_LOUSE",
+        "GREEN_LOUSE"
+      ],
+      "newly_dead": [
+        1
+      ],
+      "group": "louse_death"
+    },
+    {
+      "index": 2261,
+      "seed": 763681032646005877,
+      "floor": 10,
+      "action": 0,
+      "before_packet": "45305987b35728d5aa909329020fd806e14f64fa2e14cd4e5c7b0f12f8e61771",
+      "after_packet": "3a9f48ab3aaf68c4713d49b1751535811dff1eb83a8f91a507bd5073b3c38637",
+      "source": "9330b9ade9916ef8f05d897108a173a7da579d8a15049a3ea8ae756ac8f1bb61",
+      "case": "0d7fbb4e64318216509827fbeaf654c95ca10e418ddab86aaf9d4ac4c7b790d0",
+      "physical_roster": [
+        "FUNGI_BEAST",
+        "RED_LOUSE"
+      ],
+      "newly_dead": [
+        1
+      ],
+      "group": "louse_death"
+    },
+    {
+      "index": 2267,
+      "seed": 9065037977330602255,
+      "floor": 16,
+      "action": 170,
+      "before_packet": "77e72a61360814d45ccf88ba040c9e2c39eec5c284f9cf81a3ea2e0cb2a83ae4",
+      "after_packet": "eea43c66ae5dbf719fa9c842422fc5c161a0a61adfed914414e15a12eab9c12e",
+      "source": "024e2fdb22a565a35a65906bea528ac6da265f69bf4e8965d0e3bd01a744b1e1",
+      "case": "58a8ff9d96503a279c69f4a2b4cb8265c7cce9fabf05d43144024d65a666de1f",
+      "physical_roster": [
+        "SPIKE_SLIME_M",
+        "SPIKE_SLIME_M",
+        "ACID_SLIME_L",
+        "INVALID = 0"
+      ],
+      "newly_dead": [],
+      "group": "slime_splits"
+    },
+    {
+      "index": 2484,
+      "seed": 6243711430032288532,
+      "floor": 2,
+      "action": 20,
+      "before_packet": "a81b3b5e266053efd5218e539eb6720062d2877a41d41971bc1d4900c345adbd",
+      "after_packet": "1ab9882ea063d3bb7e729d39ed06db669c6e25e9551e29ed4e6a5c142408987f",
+      "source": "8671fdf994fafbcd66492bc91922d8a94dd50ae97b6b7fef0ef3614be86ad053",
+      "case": "d43bbdf812292f8416fd563a2b5e8da8e3cf6ad0ad2a921d4a33ac107437752e",
+      "physical_roster": [
+        "GREEN_LOUSE",
+        "GREEN_LOUSE"
+      ],
+      "newly_dead": [
+        0
+      ],
+      "group": "louse_death"
+    },
+    {
+      "index": 2601,
+      "seed": 4603562729240653810,
+      "floor": 1,
+      "action": 3,
+      "before_packet": "982000010fd7aa8af8be2ed090bc576f80fd7fbf9c47df67820540a1a0858d35",
+      "after_packet": "da1e2ef99cd15c8043ae069883a045246a7c14861ebfeb721d39d298d069cfc1",
+      "source": "4eefd1cd0c9d1fb6b0fdfd37869d0062b898801b66819fa81ca5455451e03411",
+      "case": "4bc3a978641fc5f17168f6fe74cc7d2f1c85cf1894d76255c0c8e734a66f9fb3",
+      "physical_roster": [
+        "GREEN_LOUSE",
+        "GREEN_LOUSE"
+      ],
+      "newly_dead": [
+        1
+      ],
+      "group": "louse_death"
+    },
+    {
+      "index": 2651,
+      "seed": 4466766772620698198,
+      "floor": 10,
+      "action": 10,
+      "before_packet": "2b59aeaf417a09709551e43b464b14503b44676478bee6d4bd4fab52c4817fc7",
+      "after_packet": "d9e82f06a3d4b92e4ae52182bcdff16f4e98212005e725fceba6501983d6a66a",
+      "source": "a2ad11b5115fa56e455382204d3916d69eec66ac82021396fa77eaeb60d3543b",
+      "case": "3705a6c7cd63d61cfad5a73f183bca2796a2b5b1739f1d676dd30738e7718fa9",
+      "physical_roster": [
+        "ACID_SLIME_M",
+        "ACID_SLIME_M"
+      ],
+      "newly_dead": [
+        0
+      ],
+      "group": "slime_splits"
+    },
+    {
+      "index": 2687,
+      "seed": 7047098417900686325,
+      "floor": 10,
+      "action": 1,
+      "before_packet": "f95cf3757c2a2b581e277c641062b0f3c430a2f9007ea58d2ab9e00c562b9888",
+      "after_packet": "109cda60fc3b5665a767997a39865940834bc22c8d00f99ff0dc4845ba49545e",
+      "source": "000008d421b774fabbbacdac6791715bbeb0d4b6f76da66ba2e7fcfd4198481f",
+      "case": "936a9ebead0ef4e0c05b5edf124b434e947ef7f7f0f11214aa6a2e45599c42ad",
+      "physical_roster": [
+        "RED_LOUSE",
+        "LOOTER"
+      ],
+      "newly_dead": [
+        0
+      ],
+      "group": "louse_death"
+    },
+    {
+      "index": 2949,
+      "seed": 7039902506553710290,
+      "floor": 16,
+      "action": 205,
+      "before_packet": "8b727f53647e2bd1539e880a2e1807632895da06b87d2575df9ecc4ea0ca2a1f",
+      "after_packet": "d2c7c224a49153aba588a65aecbdb6401d5f346dfa4e0f0fdfce2e9ccfcf67de",
+      "source": "933c2cafa5bc9377fd25df294f853590b1af162ada7384a593564887b70a8355",
+      "case": "6dea4df26012cfbb2e3a2f4dcb61f0faf274d463315e5d290afd341fea3809e0",
+      "physical_roster": [
+        "SPIKE_SLIME_M",
+        "SPIKE_SLIME_M",
+        "ACID_SLIME_M",
+        "ACID_SLIME_M"
+      ],
+      "newly_dead": [
+        3
+      ],
+      "group": "slime_splits"
+    },
+    {
+      "index": 3086,
+      "seed": 8211126703154185618,
+      "floor": 8,
+      "action": 4,
+      "before_packet": "654705dd28b5dce7b1379ef0e8ab9e83a66e1ae3a29130c7177e09bf7d3553a5",
+      "after_packet": "3dcbd394757eebc5c45ed91036e1c95783becb664245cc76dbac61c9c60951ab",
+      "source": "f3a11530e08307041e75bb4d1598b35fd63443699e5fdde6779ad75f74ce8296",
+      "case": "deeb977492f1bcd1ad03558be18fea33c30a51cee1a18506599da03aa937b3b9",
+      "physical_roster": [
+        "RED_LOUSE",
+        "GREEN_LOUSE",
+        "RED_LOUSE"
+      ],
+      "newly_dead": [
+        2
+      ],
+      "group": "louse_death"
+    },
+    {
+      "index": 3311,
+      "seed": 6456410265774585680,
+      "floor": 3,
+      "action": 24,
+      "before_packet": "793074f512c06d9879344ac5e1765e89187b0085ca6622c7db8bb9da487e5b1a",
+      "after_packet": "44e8b17538f848e33585a739033e8f4b6ab13153d491069288eb06cd9111ab3b",
+      "source": "3a7f644423760b7f2e49fe5d71424ab2285db24c2dbd797431da96dc46db1511",
+      "case": "19f3146c6d81e77ae30d2189ce000720888acc3bd9983644eac4adfae5284dca",
+      "physical_roster": [
+        "RED_LOUSE",
+        "RED_LOUSE"
+      ],
+      "newly_dead": [
+        1
+      ],
+      "group": "louse_death"
+    },
+    {
+      "index": 3401,
+      "seed": 6906304614486194826,
+      "floor": 27,
+      "action": 21,
+      "before_packet": "2abc737b0ef56b1fff8670c52faa71b3d6069ba8071c1988b5aa4ab573966ff7",
+      "after_packet": "c8212e3c8764a51b13f907a8a5fef95dfab87afa0933cdbb91d4870b235ece32",
+      "source": "77095bdfd846c7f501facff1a6821f01bc29b8ff2d83cdffff35d39d9488f1f8",
+      "case": "47deedbecab4228b42104dfbc889b39e3b59a49573584d0597531b8e3da18d93",
+      "physical_roster": [
+        "TASKMASTER",
+        "GREMLIN_NOB"
+      ],
+      "newly_dead": [
+        1
+      ],
+      "group": "nob_and_taskmaster"
+    },
+    {
+      "index": 3555,
+      "seed": 3101984433416175413,
+      "floor": 10,
+      "action": 12,
+      "before_packet": "987ae84d198fa714e52551d11571f37d0c2dfc3f110e019147e5c0e07f907256",
+      "after_packet": "f52fdd0a996bf3e0acc8d363b25a8e0b30f1782f04433fbada298b5d657081f1",
+      "source": "48e765a1a85843606566251e0fb80b08ae7c104b7a6670c39a1f3459a3fa3183",
+      "case": "bdffa1d6838d1d8e3d0ae72140bdcf8ad900cc79c840f9efef3ba4b3a66e59b0",
+      "physical_roster": [
+        "FUNGI_BEAST",
+        "SPIKE_SLIME_M"
+      ],
+      "newly_dead": [
+        0
+      ],
+      "group": "fungi"
+    },
+    {
+      "index": 3736,
+      "seed": 2299269248835030963,
+      "floor": 13,
+      "action": 70,
+      "before_packet": "ed4e063e1e75fe52b912ae28c91bd4314a616feabd74b08b39a70b4e754cb047",
+      "after_packet": "94913381017feacd983483ac7303c9fb0eaeec0bb6c67be6860373722eb67715",
+      "source": "51bb6041792fc8a26d6e360eae3aaec74f519291598010b3437cc38256302080",
+      "case": "5a148d8f401a0235bcdf707f1d478a93059685cd756f1a5bf98246f7156ab870",
+      "physical_roster": [
+        "RED_LOUSE",
+        "GREEN_LOUSE",
+        "RED_LOUSE"
+      ],
+      "newly_dead": [
+        0
+      ],
+      "group": "louse_death"
+    },
+    {
+      "index": 3962,
+      "seed": 9026997533843966284,
+      "floor": 5,
+      "action": 110,
+      "before_packet": "91ba9fcb02159ac49e65a4cd1da9cebc419162df270f85beb703f3abe385b3b1",
+      "after_packet": "9985185fd3d5937bedce87511c733572aef4f69a46fdcd6642b2e9f6114bf162",
+      "source": "424935a173a98b59d491b6f997b4d498bf38755220a0b461a6d703dd65c4c3d9",
+      "case": "590ef8344e2ef3b6724ae9e606d74d85a617295b01b4a6b79919a77a1f69401b",
+      "physical_roster": [
+        "SPIKE_SLIME_S",
+        "ACID_SLIME_S",
+        "ACID_SLIME_S",
+        "SPIKE_SLIME_S",
+        "SPIKE_SLIME_S"
+      ],
+      "newly_dead": [],
+      "group": "small_slime_group"
+    },
+    {
+      "index": 4010,
+      "seed": 8791130483782361143,
+      "floor": 33,
+      "action": 170,
+      "before_packet": "92d207f7d4430258a182dc4bb9efec6b27c059a9705f4739523e1f317014d8d8",
+      "after_packet": "458b97211f96d1c14528942c7f20892545f8ca57e3e2ae81f3d7e42c7537475e",
+      "source": "99d86a353606322ba0254a47e6ccb6ce3b85de2e3662fda3e372d898e160321e",
+      "case": "37be1b08c4cb24e761e9ffc3168d1f4ff5813528fd64f26f6bca0f4186ec1aa8",
+      "physical_roster": [
+        "TORCH_HEAD",
+        "TORCH_HEAD",
+        "THE_COLLECTOR"
+      ],
+      "newly_dead": [
+        1
+      ],
+      "group": "collector_torchheads"
+    },
+    {
+      "index": 4066,
+      "seed": 3775493508245427065,
+      "floor": 5,
+      "action": 21,
+      "before_packet": "4518b49d9cd502bfd8c2e04aa3bb0ae3807e0e1964ae1be683daee881d4a1009",
+      "after_packet": "b0cc1b1017c8b492c172a964ff9c055a21c7e75aa072fd70f8159c45ecc895fa",
+      "source": "bdc805932cc1ea00e4e663e5aba237c5c813c98b64b9a959e9624a8eb678af9f",
+      "case": "c077d940232689823f53453c3b7ab9866f75413887f41dbfdd49faf826cf306d",
+      "physical_roster": [
+        "GREEN_LOUSE",
+        "GREEN_LOUSE",
+        "GREEN_LOUSE"
+      ],
+      "newly_dead": [
+        1
+      ],
+      "group": "louse_death"
+    },
+    {
+      "index": 4210,
+      "seed": 5447568700697724604,
+      "floor": 29,
+      "action": 2,
+      "before_packet": "07235f429b9a537a61668a738e04aa8bf36fbe6bd10455775b6d54e629a37443",
+      "after_packet": "2aeedb537f64d357c034e04043e30fbc91e4a76a620df4ce235cd5defb1ab2af",
+      "source": "52373c4e92e30aedbf93eefc81dc80950111b7941c7299aad6b3b6862396daa5",
+      "case": "e3f881e8badd83cec1f1e157042b22b96d4c78fd87281bea99f557bf47979df4",
+      "physical_roster": [
+        "POINTY",
+        "ROMEO",
+        "BEAR"
+      ],
+      "newly_dead": [],
+      "group": "masked_bandits"
+    },
+    {
+      "index": 4568,
+      "seed": 3786614108612646964,
+      "floor": 7,
+      "action": 170,
+      "before_packet": "cddd29bb13272994750bc15affd7dcc925cbd4fcab03654fa87144cbe6d7d4a3",
+      "after_packet": "6d66c671a5e0a95dee1c776897eefcc06be14bb307890b72f3e43760f6a91329",
+      "source": "cac4ef9a7efc7be55130d49157a67993092a971e4f57c0e61acc85e24caac24d",
+      "case": "f7ecac478f9c79498dcc7149b7152adad13689e1d959c81ace8b095f6ea77557",
+      "physical_roster": [
+        "SNEAKY_GREMLIN",
+        "FAT_GREMLIN",
+        "SHIELD_GREMLIN",
+        "SNEAKY_GREMLIN"
+      ],
+      "newly_dead": [
+        3
+      ],
+      "group": "gremlin_gang"
+    },
+    {
+      "index": 4704,
+      "seed": 6323643679435689842,
+      "floor": 16,
+      "action": 1,
+      "before_packet": "b3d1f91fff46a54d5babbbb5463583cb7d61640916160ac9270de88deb5ae305",
+      "after_packet": "cf133f14cc9ffba7049163379fd38179b08c0a4c84792b4d9c0e1ea16e621c03",
+      "source": "3740834cdc21e3a0492d3bc9378e7af91347202881a7a7492240485d080316e1",
+      "case": "b6a0af635ae4c34698591a68fc75517da6156a6717b716c5869ee004fd0c5e66",
+      "physical_roster": [
+        "SPIKE_SLIME_M",
+        "SPIKE_SLIME_M",
+        "ACID_SLIME_M",
+        "ACID_SLIME_M"
+      ],
+      "newly_dead": [],
+      "group": "slime_splits"
+    },
+    {
+      "index": 4741,
+      "seed": 1521171273488200186,
+      "floor": 4,
+      "action": 20,
+      "before_packet": "9dd00cadd8304f385aff4df053547348560e25808b5ec5201b79cb79fde15d2c",
+      "after_packet": "f736983d63eb2b8728438ac1a695e6333569de3f1a6bd838900d87291e93922f",
+      "source": "a2e8eae0ae7bf0b7c120a517c870ade7b2499cdb58e035dbabcc3c9f6ee3b29e",
+      "case": "41c3b9f30d7efb8bec1d6102e6bc5f4ba4df551848d7af60331ab9cd7baa9873",
+      "physical_roster": [
+        "GREEN_LOUSE",
+        "RED_LOUSE"
+      ],
+      "newly_dead": [
+        1
+      ],
+      "group": "louse_death"
+    },
+    {
+      "index": 4759,
+      "seed": 602971048453939708,
+      "floor": 11,
+      "action": 1,
+      "before_packet": "d5ec58c3a081058442f626c89a2d25673ba75cdfa71fb954a901f778e0bf8e72",
+      "after_packet": "dbea0ee4a159e466aeee6b7c4091d1795789d07be97d56ed551245ea88f73652",
+      "source": "e74956a408c2ea88a45384f90c33efa0c667fa8258c2c2a78696abac5d278587",
+      "case": "a2de57735ad87b9e9bc06ff90460e649c553ce424c9ababc8a2d13c6f4133daf",
+      "physical_roster": [
+        "RED_LOUSE",
+        "BLUE_SLAVER"
+      ],
+      "newly_dead": [
+        0
+      ],
+      "group": "louse_death"
+    }
+  ]
+}

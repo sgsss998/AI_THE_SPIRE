@@ -1,0 +1,227 @@
+{
+  "uuid_to_instance": {
+    "6e47e880-ec6b-451f-9262-a35c352fcbc2": 13,
+    "d25e1d86-3619-4f84-95e3-1a7f81884388": 14,
+    "3f6357f3-bcf6-4cec-a1ca-c376a6bb32b2": 11,
+    "6ff09210-d7eb-42d1-a1aa-817efd408f07": 24,
+    "f339e996-d05f-47b0-b619-b22301f041c8": 25,
+    "eeddec2c-86c2-4607-8997-da1f933cd326": 26,
+    "94a86535-ead1-4d56-ac58-d038eaa316e3": 18,
+    "29632c8a-8729-45ee-843a-d9fcbac21262": 15,
+    "daf81a2b-fe23-4c16-a124-04b44cffeea3": 3,
+    "a43f7a2e-7679-43d3-a5a6-0d66fb83ed27": 2,
+    "49afcd6c-e093-47d2-a7e9-f2f96b360269": 10,
+    "b52940a3-a664-4700-978c-33569bcbf058": 17,
+    "11a60890-8866-4185-82f3-95284b831eb1": 8,
+    "952c1785-91e9-4845-93cd-12d14aa4d862": 6,
+    "8feb592a-94d8-4c49-a1c5-c03845f63937": 7,
+    "a3f9f719-7bfd-46b5-adfb-cff78d1b4f47": 9,
+    "3124091a-0b03-463c-b0a5-8c2698767827": 5,
+    "c6162745-f7c9-4695-aa63-56c82650abbb": 4,
+    "9ab399a9-6984-4107-818c-b91e6b66a053": 12,
+    "88bc320a-93b5-4ab2-9dff-bdcb9ce1ec20": 16,
+    "d6f7e886-33e6-403f-a5a6-1f7d6dfa8bfb": 1,
+    "32731eeb-8a1e-4e6f-a1ba-98da606241b4": 19,
+    "6f0e83fd-f9dc-47ce-9fd6-6b3d6a257783": 23,
+    "60a07bab-97ef-45c3-9d06-c01e25acdbf8": 22,
+    "f0066c60-6ac3-40db-855b-32c9a4300004": 21,
+    "f3f9034c-adad-4ef9-be1c-54d6c94a221d": 20,
+    "937b5857-a327-4142-b923-e9f89d1ceb14": 0
+  },
+  "checks": [
+    {
+      "command": "play 3",
+      "action": 2,
+      "rights": [
+        2,
+        10,
+        11,
+        13,
+        14,
+        15,
+        105,
+        170
+      ],
+      "hand": [
+        13,
+        14,
+        11,
+        24,
+        25,
+        26
+      ],
+      "picked": [],
+      "belt": [
+        "SmokeBomb",
+        "Potion Slot"
+      ],
+      "hp": 35,
+      "energy": 2,
+      "block": 0
+    },
+    {
+      "command": "choose 0",
+      "action": 110,
+      "rights": [
+        105,
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "hand": [
+        13,
+        14,
+        24,
+        25,
+        26
+      ],
+      "picked": [],
+      "belt": [
+        "SmokeBomb",
+        "Potion Slot"
+      ],
+      "hp": 35,
+      "energy": 1,
+      "block": 8
+    },
+    {
+      "command": "potion discard 0",
+      "action": 105,
+      "rights": [
+        105,
+        110,
+        111,
+        112,
+        113,
+        172,
+        179
+      ],
+      "hand": [
+        14,
+        24,
+        25,
+        26
+      ],
+      "picked": [
+        13
+      ],
+      "belt": [
+        "SmokeBomb",
+        "Potion Slot"
+      ],
+      "hp": 35,
+      "energy": 1,
+      "block": 8
+    },
+    {
+      "command": "undo",
+      "action": 179,
+      "rights": [
+        110,
+        111,
+        112,
+        113,
+        172,
+        179
+      ],
+      "hand": [
+        14,
+        24,
+        25,
+        26
+      ],
+      "picked": [
+        13
+      ],
+      "belt": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "hp": 35,
+      "energy": 1,
+      "block": 8
+    },
+    {
+      "command": "choose 0",
+      "action": 110,
+      "rights": [
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "hand": [
+        14,
+        24,
+        25,
+        26,
+        13
+      ],
+      "picked": [],
+      "belt": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "hp": 35,
+      "energy": 1,
+      "block": 8
+    },
+    {
+      "command": "confirm",
+      "action": 172,
+      "rights": [
+        110,
+        111,
+        112,
+        113,
+        172,
+        179
+      ],
+      "hand": [
+        24,
+        25,
+        26,
+        13
+      ],
+      "picked": [
+        14
+      ],
+      "belt": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "hp": 35,
+      "energy": 1,
+      "block": 8
+    },
+    {
+      "command": "stop",
+      "action": null,
+      "rights": [
+        10,
+        11,
+        12,
+        170
+      ],
+      "hand": [
+        24,
+        25,
+        26,
+        13
+      ],
+      "picked": [],
+      "belt": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "hp": 35,
+      "energy": 1,
+      "block": 8
+    }
+  ],
+  "retail": "c0436c76275c430002f1be1129a1b79737eda6812b5b7caeb93ce72c90357f6c",
+  "signature": "cbc88a4689451af24e9ba90d6097d3867fd10287a7b1d847ab05cb2b2ea3042d"
+}

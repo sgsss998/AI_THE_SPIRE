@@ -1,0 +1,96 @@
+{
+  "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "seed": 4040746387462698126,
+  "start": [
+    17108406567960137598,
+    2274752825254645692,
+    21,
+    3
+  ],
+  "simulator": [
+    [
+      "Endless Agony:0",
+      "Expertise:0",
+      "Outmaneuver:0"
+    ],
+    [
+      "Poisoned Stab:0",
+      "PiercingWail:0",
+      "Bane:0"
+    ],
+    [
+      "Flying Knee:0",
+      "Eviscerate:0",
+      "Calculated Gamble:0"
+    ],
+    [
+      "Tactician:0",
+      "Prepared:0",
+      "Acrobatics:0"
+    ],
+    [
+      "Calculated Gamble:0",
+      "Burst:0",
+      "Flying Knee:0"
+    ]
+  ],
+  "original": [
+    [
+      "Endless Agony:0",
+      "Expertise:0",
+      "Outmaneuver:0"
+    ],
+    [
+      "Poisoned Stab:0",
+      "PiercingWail:0",
+      "Bane:0"
+    ],
+    [
+      "Flying Knee:0",
+      "Eviscerate:0",
+      "Calculated Gamble:0"
+    ],
+    [
+      "Tactician:0",
+      "Prepared:0",
+      "Acrobatics:0"
+    ],
+    [
+      "Calculated Gamble:0",
+      "Burst:0",
+      "Flying Knee:0"
+    ]
+  ],
+  "simulator_rng": [
+    6540884920359564685,
+    14396207823952184303,
+    66,
+    4
+  ],
+  "original_rng": [
+    6540884920359564685,
+    14396207823952184303,
+    45
+  ],
+  "return_receipt": "RETURN\tNONE\tfalse\ttrue",
+  "matches": true,
+  "matching_rng": true,
+  "handle": "aba4a6d6aa8b5ca72263ea45b8e56e5eef4d426f4669276704842058429fbc14",
+  "original_rules": {
+    "equip": [
+      "3: ICONST_4",
+      "10: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addCardToRewards()V",
+      "28: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.CombatRewardScreen.open(Ljava/lang/String;)V"
+    ],
+    "reward_screen": [
+      "83: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.CombatRewardScreen.setupItemReward()V",
+      "92: INVOKEVIRTUAL com.megacrit.cardcrawl.ui.buttons.ProceedButton.hide()V",
+      "107: INVOKEVIRTUAL com.megacrit.cardcrawl.ui.buttons.CancelButton.show(Ljava/lang/String;)V"
+    ],
+    "merchant_survives": [
+      "5: GETFIELD com.megacrit.cardcrawl.rooms.ShopRoom.merchant:Lcom/megacrit/cardcrawl/shop/Merchant;",
+      "12: GETFIELD com.megacrit.cardcrawl.rooms.ShopRoom.merchant:Lcom/megacrit/cardcrawl/shop/Merchant;",
+      "15: INVOKEVIRTUAL com.megacrit.cardcrawl.shop.Merchant.update()V"
+    ]
+  }
+}

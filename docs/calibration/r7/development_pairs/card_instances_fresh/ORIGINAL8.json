@@ -1,0 +1,104 @@
+{
+  "purpose": "development",
+  "blank_seed": -5403644388310423999,
+  "replayed_seed_argument": "3V38QF5XEEHR7",
+  "original_program": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "initial_capture": {
+    "package_sha256": "32aaa9703f0fb11c665f8e6591c5096286178fb47a1e98c0aa8a94bd4e066c27",
+    "reason": "unconfirmed_native_input",
+    "actions": 83
+  },
+  "retry_package_sha256": "e804008d677999e4ccd0cc9947ebf8b6d56eeb197a5fbb92c64c983a42b98b4d",
+  "matching_prefix": {
+    "original_actions": 83,
+    "replay_actions": 213,
+    "matching_actions": 83,
+    "all_original_commands_and_states_matched": true,
+    "card_identity_pairs": 36,
+    "first_difference": null
+  },
+  "serpent": [
+    {
+      "index": 82,
+      "command": "choose 0",
+      "floor": 10,
+      "screen": "EVENT",
+      "options": [
+        "agree",
+        "disagree"
+      ],
+      "gold": 41,
+      "hp": 56,
+      "deck": 18,
+      "doubt": 0,
+      "charges": 2
+    },
+    {
+      "index": 83,
+      "command": "choose 0",
+      "floor": 10,
+      "screen": "EVENT",
+      "options": [
+        "continue"
+      ],
+      "gold": 41,
+      "hp": 56,
+      "deck": 18,
+      "doubt": 0,
+      "charges": 2
+    },
+    {
+      "index": 84,
+      "command": "choose 0",
+      "floor": 10,
+      "screen": "EVENT",
+      "options": [
+        "leave"
+      ],
+      "gold": 191,
+      "hp": 56,
+      "deck": 18,
+      "doubt": 0,
+      "charges": 1
+    },
+    {
+      "index": 85,
+      "command": "choose 0",
+      "floor": 10,
+      "screen": "MAP",
+      "options": [
+        "x=2"
+      ],
+      "gold": 191,
+      "hp": 56,
+      "deck": 18,
+      "doubt": 0,
+      "charges": 1
+    }
+  ],
+  "floor": 16,
+  "hp": 0,
+  "gold": 226,
+  "end": {
+    "score": 176,
+    "victory": false
+  },
+  "original_inputs": 213,
+  "paired": 213,
+  "field_checks": 3774,
+  "matched": false,
+  "first_problem": {
+    "index": 134,
+    "kind": "unbound",
+    "evidence": [
+      {
+        "retail_action": 113,
+        "evidence": {
+          "reason": "IndexError('list index out of range')"
+        }
+      }
+    ],
+    "diagnosis": "Native-to-model object binding lacks evidence."
+  },
+  "comparison_sha256": "464458ddad3042d7b7df47cd9ef8f0c92dc90825d499194801825cea933b618d"
+}

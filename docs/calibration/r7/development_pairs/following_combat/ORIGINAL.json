@@ -1,0 +1,84 @@
+{
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "checks": [
+    [
+      "SPLIT",
+      "49",
+      "0",
+      "0"
+    ],
+    [
+      "SPLIT",
+      "59",
+      "0",
+      "0"
+    ],
+    [
+      "DRAW",
+      "0",
+      "1",
+      "2"
+    ],
+    [
+      "DRAW",
+      "1",
+      "1",
+      "2"
+    ],
+    [
+      "DRAW",
+      "2",
+      "1",
+      "2"
+    ],
+    [
+      "DISCARD",
+      "0",
+      "6",
+      "1"
+    ],
+    [
+      "DISCARD",
+      "1",
+      "6",
+      "1"
+    ],
+    [
+      "DISCARD",
+      "2",
+      "6",
+      "1"
+    ],
+    [
+      "HORN",
+      "1",
+      "1"
+    ],
+    [
+      "HORN_REJECT",
+      "living",
+      "last"
+    ],
+    [
+      "PREDATOR",
+      "15",
+      "2"
+    ]
+  ],
+  "method_sources": {
+    "cards.colorless.SecretWeapon#use": "e42ff72aefd10708d75da6b615214f39dc63eddb9a27aa67849d80ee3d226dce",
+    "actions.unique.AttackFromDeckToHandAction#update": "eee2f65aa6ff429f6251b82a292cea6f4f52dad51b5f9b0449231c2648af8512",
+    "monsters.exordium.SlimeBoss#takeTurn": "422d66e0f24a499ae0779503f029ac1892d70fb19995a6a67b4d2699c2ae8665",
+    "actions.common.SuicideAction#update": "be81e6a8593573dfab0ccae24dae81d573e6925fcccea9db587ebba557ea44b1",
+    "monsters.AbstractMonster#die": "d719c046a8cf856210971f9159ae3d2fb96fd210a4b673c6147aa6ad21680eff",
+    "relics.GremlinHorn#onMonsterDeath": "7e901a4430d5e2683a401c646574d9987e75024cc547929a0a80b54c5ed94e04",
+    "actions.unique.PoisonLoseHpAction#update": "fd930e5816bf10f7409164da1b7c773635b997bb5589ed5e9e56620ec6f7c462",
+    "cards.curses.AscendersBane#<init>": "23886299df09ec82698c652943660179577f1748200ad3a141e8ef4f3cc030c4",
+    "cards.green.Survivor#use": "c1d74cbd2bd860d91fb9b185551de5d7b3d4a8ed9fd5b226dcdf92cdd48a46ab",
+    "actions.common.DiscardAction#update": "c11d70dacfb1538181ae8cd6ca8b0042244230c96b46b3a726e412d8d6422866",
+    "cards.CardGroup#moveToDiscardPile": "1e3160f0eb885698690b49cbaa9d311661339074155a6f645e3d367d50152c5a",
+    "cards.green.Predator#use": "595ba994af0b00c016c835314292efd0affdc0c287a1880fe7e157e7343850a2"
+  },
+  "separate_original_spawn_positions_sha256": "82f316bb634192bf5e1e76e1f5e1fddfba9577e0335543be4d722f45f5c906b5",
+  "scope": "Headless directed methods; statistics and visual layout suppressed"
+}

@@ -1,0 +1,120 @@
+{
+  "original_inputs": 131,
+  "checked_original_inputs": 131,
+  "field_group_checks": 2491,
+  "source_signature": "407a0fcb9eb56039ce846d4f36ed33b883bb4f5868c6e2d606644d8b0ccf2dc5",
+  "raw": [
+    {
+      "index": 24,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "all_player_powers": {
+          "original": {
+            "nodraw": -1
+          },
+          "model": {
+            "nodraw": 1
+          }
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 25,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "all_player_powers": {
+          "original": {
+            "nodraw": -1
+          },
+          "model": {
+            "nodraw": 1
+          }
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 25,
+      "phase": "after",
+      "kind": "state",
+      "fields": {
+        "all_player_powers": {
+          "original": {
+            "nodraw": -1
+          },
+          "model": {
+            "nodraw": 1
+          }
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    },
+    {
+      "index": 26,
+      "phase": "before",
+      "kind": "state",
+      "fields": {
+        "all_player_powers": {
+          "original": {
+            "nodraw": -1
+          },
+          "model": {
+            "nodraw": 1
+          }
+        }
+      },
+      "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+    }
+  ],
+  "verified": [
+    {
+      "index": 24,
+      "phase": "after",
+      "capture": "native_1796242565494_864002361473542:capture:28",
+      "rule": "non-stacking NoDrawPower",
+      "original": -1,
+      "model": 1,
+      "original_class": "com.megacrit.cardcrawl.powers.NoDrawPower",
+      "turn": 5,
+      "floor": 1
+    },
+    {
+      "index": 25,
+      "phase": "before",
+      "capture": "native_1796242565494_864002361473542:capture:28",
+      "rule": "non-stacking NoDrawPower",
+      "original": -1,
+      "model": 1,
+      "original_class": "com.megacrit.cardcrawl.powers.NoDrawPower",
+      "turn": 5,
+      "floor": 1
+    },
+    {
+      "index": 25,
+      "phase": "after",
+      "capture": "native_1796242565494_864002361473542:capture:29",
+      "rule": "non-stacking NoDrawPower",
+      "original": -1,
+      "model": 1,
+      "original_class": "com.megacrit.cardcrawl.powers.NoDrawPower",
+      "turn": 5,
+      "floor": 1
+    },
+    {
+      "index": 26,
+      "phase": "before",
+      "capture": "native_1796242565494_864002361473542:capture:29",
+      "rule": "non-stacking NoDrawPower",
+      "original": -1,
+      "model": 1,
+      "original_class": "com.megacrit.cardcrawl.powers.NoDrawPower",
+      "turn": 5,
+      "floor": 1
+    }
+  ],
+  "remaining": [],
+  "passing_in_measured_scope": true
+}

@@ -1,0 +1,126 @@
+{
+  "game_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "ordered_source": {
+    "monsters.exordium.Hexaghost.takeTurn": {
+      "bytecode_listing_sha256": "71f42a5694be6513a99bfdc0e0d2380cf0cf2660910fdb24614a638d92484111",
+      "deferred_sear_operations": [
+        "492: NEW com.megacrit.cardcrawl.actions.common.DamageAction",
+        "541: NEW com.megacrit.cardcrawl.actions.common.MakeTempCardInDiscardAction",
+        "559: NEW com.megacrit.cardcrawl.actions.common.ChangeStateAction",
+        "564: LDC Activate Orb",
+        "575: NEW com.megacrit.cardcrawl.actions.common.RollMoveAction"
+      ]
+    },
+    "monsters.exordium.Hexaghost.getMove": {
+      "bytecode_listing_sha256": "b24f7035b9c3af9cb128ac0a7d60ae5d14b639e39534a97f6c56c95436df9c89"
+    },
+    "actions.common.RollMoveAction.update": {
+      "bytecode_listing_sha256": "fd6d22020a1ecf34c2dd11d665a7afeda47a2d40b52d432b963be9c0811e4a63"
+    },
+    "monsters.AbstractMonster.rollMove": {
+      "bytecode_listing_sha256": "df23b688004a6a6f9311eac948a53c27030a17025eb90d87a9289e601745de7b"
+    }
+  },
+  "cases": {
+    "3": {
+      "states": [
+        {
+          "hp": 3,
+          "block": 10,
+          "turn": 15,
+          "move": 4,
+          "damage": 12,
+          "hits": 1,
+          "screen": "NONE",
+          "physical": [
+            3,
+            10,
+            15,
+            4,
+            5,
+            1,
+            [
+              3,
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "hp": 0,
+          "block": 0,
+          "turn": 15,
+          "move": 4,
+          "damage": 12,
+          "hits": 1,
+          "screen": "GAME_OVER",
+          "physical": [
+            0,
+            0,
+            15,
+            4,
+            5,
+            1,
+            [
+              3,
+              2,
+              4
+            ]
+          ]
+        }
+      ],
+      "record_sha256": "d45e44ef372568a1200c2fb5221e76796115fb505e9ec5026ea6f1a2ff7c283e"
+    },
+    "7": {
+      "states": [
+        {
+          "hp": 7,
+          "block": 10,
+          "turn": 15,
+          "move": 4,
+          "damage": 12,
+          "hits": 1,
+          "screen": "NONE",
+          "physical": [
+            7,
+            10,
+            15,
+            4,
+            5,
+            1,
+            [
+              3,
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "hp": 1,
+          "block": 0,
+          "turn": 16,
+          "move": 6,
+          "damage": 9,
+          "hits": 6,
+          "screen": "NONE",
+          "physical": [
+            1,
+            0,
+            16,
+            6,
+            6,
+            2,
+            [
+              3,
+              2,
+              4,
+              6,
+              6
+            ]
+          ]
+        }
+      ],
+      "record_sha256": "2450fa4a49f496635f38377199184e3033aa284379d736aff625934377b7990a"
+    }
+  }
+}

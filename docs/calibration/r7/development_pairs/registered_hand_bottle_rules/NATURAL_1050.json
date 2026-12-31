@@ -1,0 +1,80 @@
+{
+  "index": 1050,
+  "task": "GAMBLE",
+  "before_gaps": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "first_menu_after": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "original_route": "c5d27a22968c44d1c335e3b56203a04244e56a2c6c9730a1a4d84572b85e7d69",
+  "old_decisions": 108,
+  "matching_prefix": 108,
+  "decisions": 108,
+  "stop": "loss",
+  "cause": [],
+  "floor": 4,
+  "first_partial": {
+    "step": 11,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 9,
+      "hp": 59,
+      "max_hp": 66,
+      "gold": 99,
+      "floor": 1,
+      "act": 1,
+      "event": null,
+      "legal": [
+        70,
+        71,
+        105,
+        106,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "1f4e1aa16549cb61c81d99eb6f805c672d66f8e438428a80124a29c8f8bb12d9"
+    },
+    "after": {
+      "page": "DELEGATED",
+      "scene": "act1/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 10,
+      "hp": 59,
+      "max_hp": 66,
+      "gold": 99,
+      "floor": 1,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111,
+        112,
+        172
+      ],
+      "gaps": [
+        "hand_belt_effect_or_target_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "575a8b186beef59fcf8ddf6c1abb22df9a408b7109c39f1d1d794bb0e308945b"
+    }
+  },
+  "first_semantic": null,
+  "counts": {},
+  "incomplete": 4,
+  "determinism": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "loss",
+    "repeat_trace_sha256": "8a340d0c31573f04ceeb4c42ee4741cd5f38326c14e6e16e81e8ad3458aa3ffb"
+  },
+  "process_receipt": "4ae1e9aa6b2572d0db2cb1c390cd210ae672ae5aec6bf62d6a4efcf43f48aa8a",
+  "signature": "cbc88a4689451af24e9ba90d6097d3867fd10287a7b1d847ab05cb2b2ea3042d",
+  "output_route": "48b82cf9d3f024c1c8b15a5ebef22085b71d568587d5101d0b91bf3c844f9f23"
+}

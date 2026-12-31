@@ -1,0 +1,469 @@
+{
+  "index": 1166,
+  "job": {
+    "index": 1166,
+    "seed": 3729943700932310884,
+    "strategy": "boss_relic_and_poison",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        14167579945669025623,
+        11894884731367480088
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "c8f81e15560d2755fc853012195cb64e05cae73132130c80d2460367bdff8315",
+  "source_trace": "e217d0a99d9042469d0fa0e506a68da33ce8b732c3f4a79f2ad0c17526b85cf6",
+  "actions": [
+    110,
+    113,
+    110,
+    111,
+    10,
+    0,
+    0,
+    10,
+    170,
+    3,
+    10,
+    2,
+    10,
+    170,
+    0,
+    10,
+    11,
+    11,
+    170,
+    0,
+    11,
+    12,
+    1,
+    170,
+    11,
+    110,
+    110,
+    110,
+    171,
+    110,
+    13,
+    0,
+    0,
+    1,
+    170,
+    1,
+    13,
+    13,
+    13,
+    12,
+    170,
+    14,
+    3,
+    110,
+    172,
+    10,
+    10,
+    170,
+    10,
+    11,
+    110,
+    111,
+    111,
+    110,
+    171,
+    110,
+    70,
+    15,
+    15,
+    15,
+    12,
+    0,
+    22,
+    0,
+    170,
+    23,
+    110,
+    110,
+    112,
+    171,
+    110,
+    3,
+    30,
+    30,
+    30,
+    170,
+    1,
+    1,
+    110,
+    172,
+    22,
+    110,
+    172,
+    42,
+    21,
+    170,
+    44,
+    0,
+    21,
+    110,
+    172,
+    0,
+    0,
+    170,
+    4,
+    5,
+    41,
+    110,
+    172,
+    2,
+    110,
+    172,
+    170,
+    40,
+    40,
+    1,
+    1,
+    170,
+    1,
+    12,
+    1,
+    10,
+    110,
+    172,
+    170,
+    12,
+    110,
+    110,
+    111,
+    171,
+    110,
+    110,
+    110
+  ],
+  "source_status": "loss",
+  "previous_scene": "act1/EVENT/EVENT_SCREEN/DELEGATED",
+  "original_problem": {
+    "step": 123,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/EVENT/EVENT_SCREEN/DELEGATED",
+      "engine_steps": 116,
+      "hp": 52,
+      "max_hp": 66,
+      "gold": 167,
+      "floor": 5,
+      "act": 1,
+      "event": "WHEEL_OF_CHANGE",
+      "legal": [
+        110
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "fa63f5ae33382d818d98612564cc8a7b962c8fd623c69736f418912fdb9e7f1c"
+    },
+    "after": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/EVENT/REWARDS/COMBAT_REWARD",
+      "engine_steps": 117,
+      "hp": 52,
+      "max_hp": 66,
+      "gold": 167,
+      "floor": 5,
+      "act": 1,
+      "event": null,
+      "legal": [
+        171
+      ],
+      "gaps": [
+        "native_reward_legal_oracle_partial",
+        "inventory_or_claim_actions_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "49390d82f5018283545ec5478fd2eb3b46cddb5fafb9657a424f4364c450ef5a"
+    }
+  },
+  "previous_page": "DELEGATED",
+  "page": "COMBAT_REWARD",
+  "before": {
+    "resources": [
+      52.0,
+      66.0,
+      167.0,
+      5.0,
+      1.0,
+      20.0
+    ],
+    "floor": 5.0,
+    "area": [
+      20.0,
+      1.0,
+      0.0,
+      3.0,
+      55.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        19,
+        0
+      ],
+      [
+        92,
+        0
+      ],
+      [
+        92,
+        0
+      ],
+      [
+        163,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "RUNIC_DOME",
+        0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 116,
+    "packet": "5740abfb97250c15b72c1136c41a67e791b015d87ecbd9025e0cc0532fe23e0e"
+  },
+  "after": {
+    "resources": [
+      52.0,
+      66.0,
+      167.0,
+      5.0,
+      1.0,
+      20.0
+    ],
+    "floor": 5.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      3.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        19,
+        0
+      ],
+      [
+        92,
+        0
+      ],
+      [
+        92,
+        0
+      ],
+      [
+        163,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "RUNIC_DOME",
+        0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        2.0,
+        171.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 117,
+    "packet": "f66f594af52bd534f5c7356f0403699302e03fe87d8fe792fc85176a7420456c"
+  },
+  "owner": "experiments.sa_calibration_round7.development_rewards.late_gaps.menus.EventBelt",
+  "public_actions": [
+    171
+  ],
+  "public_rewards": [
+    [
+      2,
+      171,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "underlying": [
+    {
+      "slot": 0,
+      "kind": "RELIC",
+      "legal": true,
+      "attributes": [
+        171.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 1,
+      "kind": "SKIP",
+      "legal": true,
+      "attributes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "original_rights": [
+    81,
+    82
+  ]
+}

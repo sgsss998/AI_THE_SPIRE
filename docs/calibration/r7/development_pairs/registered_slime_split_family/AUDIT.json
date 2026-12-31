@@ -1,0 +1,191 @@
+{
+  "signature": "5ead52161a6af8522ac4112ee2a14b6d03ca3ba48a2cce8d852127f86e352343",
+  "source_cohort_signature": "83dec2cdcb55d68e34d3288c300047f5c44524cab39f528f5c1703472cc6aa10",
+  "death_cases": 59,
+  "groups": {
+    "new_death_FUNGI_BEAST": [
+      939,
+      1826,
+      5524,
+      6362,
+      9111
+    ],
+    "new_death_SPIKE_SLIME_S": [
+      1047
+    ],
+    "slime_boss_first_split": [
+      1165,
+      5442,
+      5577,
+      5608,
+      5691,
+      5889,
+      6115,
+      8105,
+      8810,
+      9059,
+      9962
+    ],
+    "new_death_BYRD": [
+      1187
+    ],
+    "existing_casualty_or_picker": [
+      1194,
+      1301,
+      1581,
+      2687,
+      2949,
+      3962,
+      4210,
+      4704,
+      5798,
+      5945,
+      6545,
+      7156,
+      8696,
+      9091,
+      9152,
+      9266,
+      9420,
+      9822
+    ],
+    "new_death_SENTRY": [
+      2076,
+      5103
+    ],
+    "slime_family_roster_change": [
+      2261,
+      2267,
+      6361,
+      6382
+    ],
+    "new_death_ACID_SLIME_M": [
+      2651
+    ],
+    "new_death_GREMLIN_NOB": [
+      3401
+    ],
+    "new_death_RED_LOUSE": [
+      3736,
+      8853,
+      9103
+    ],
+    "new_death_SNEAKY_GREMLIN": [
+      4568,
+      5886
+    ],
+    "new_death_CULTIST": [
+      5809
+    ],
+    "new_death_FAT_GREMLIN": [
+      6058
+    ],
+    "new_death_GREEN_LOUSE": [
+      6226,
+      8846,
+      9937
+    ],
+    "new_death_SPIKE_SLIME_M": [
+      6743
+    ],
+    "new_death_RED_LOUSE+RED_LOUSE": [
+      7723
+    ],
+    "new_death_CHOSEN": [
+      7749
+    ],
+    "new_death_SPIKER": [
+      8112
+    ],
+    "new_death_SHIELD_GREMLIN": [
+      9485
+    ]
+  },
+  "split_cases": 11,
+  "native_boundaries": 24,
+  "passed_old_boundary": [
+    1165,
+    5442,
+    5577,
+    5608,
+    5691,
+    5889,
+    6115,
+    8105,
+    8810,
+    9059,
+    9962
+  ],
+  "clean_natural": [
+    5442,
+    5577,
+    5889,
+    8105,
+    8810,
+    9059,
+    9962
+  ],
+  "remaining": [
+    {
+      "index": 1165,
+      "decisions": 261,
+      "floor": 16,
+      "cause": [
+        "death_boundary_unknown"
+      ],
+      "first_partial": 261,
+      "first_semantic": null
+    },
+    {
+      "index": 5608,
+      "decisions": 319,
+      "floor": 16,
+      "cause": [
+        "reward_page_semantics_unverified"
+      ],
+      "first_partial": 319,
+      "first_semantic": null
+    },
+    {
+      "index": 5691,
+      "decisions": 332,
+      "floor": 16,
+      "cause": [
+        "death_boundary_unknown"
+      ],
+      "first_partial": 332,
+      "first_semantic": null
+    },
+    {
+      "index": 6115,
+      "decisions": 193,
+      "floor": 16,
+      "cause": [
+        "death_boundary_unknown"
+      ],
+      "first_partial": 193,
+      "first_semantic": null
+    }
+  ],
+  "negative": {
+    "signature": "5ead52161a6af8522ac4112ee2a14b6d03ca3ba48a2cce8d852127f86e352343",
+    "index": 5442,
+    "poison": 5,
+    "matched_control": {
+      "before_hp": 81,
+      "after_hp": 76,
+      "split": false
+    },
+    "matched_case": {
+      "before_hp": 78,
+      "child_hp": 73,
+      "split": true
+    },
+    "wrong_action_rejected": true,
+    "wrong_threshold_rejected": true,
+    "input_archives": [
+      "5d2aeef2def4526e21a0375f010d14b085de57b24d147e91f80749e881896ff3",
+      "6131fda13aa985aa5e6c0715ce3dfe5f27ebbc418df8b15d1e607541c47f78a9"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "physical_cases": 8,
+  "public_actions": 53,
+  "public_states": 61,
+  "alternative_public_actions": 261,
+  "primitive_native_steps": 269,
+  "directly_executed_search_choices": 241,
+  "compact_SA": [
+    3652,
+    224
+  ],
+  "native_SA": [
+    1761,
+    146
+  ],
+  "compact_signatures": {
+    "serial": "a6046f8a646b35b27c86fb31e006b8bc3c69de1f53db40d44777d8e8845775e3",
+    "openmp": "abc497127a30e513f0e62e537068c97b0da1c3e2bfd114e43789be04dada54d6"
+  },
+  "compiled_profiles": [
+    {
+      "signature": "9e226c36e903ece9c99903aaf22b3c27054e71329572db46a20d6d59d721fbf4",
+      "openmp": false,
+      "profile": "historical",
+      "module": "_r7_vector_historical_fourth",
+      "extension": "_r7_vector_historical_fourth.cpython-312-darwin.so",
+      "static_library": "libsts_fourth.a",
+      "archive_sha256": "99a4bb813305d6461ca783ee75c6381e5791d933062ac47f65e9955b0ad7a9d0",
+      "extension_sha256": "38088bb459e8c2dbd9806a7e9dfffec7e56779f6898353543fa034dc40b5daca",
+      "basis_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "native_S": 1761,
+      "native_A": 146
+    },
+    {
+      "signature": "067c9a514929a19bba233534b40f2d59b642eca556cf9c0e1b558bb2f04d8f85",
+      "openmp": false,
+      "profile": "installed_fourth",
+      "module": "_r7_vector_retail_fourth",
+      "extension": "_r7_vector_retail_fourth.cpython-312-darwin.so",
+      "static_library": "libsts_fourth.a",
+      "archive_sha256": "d4bf86eb4a9ea1afa5b436f4f9498f1add7c74c7b22d4a0dd2b94116c768c847",
+      "extension_sha256": "70113f4772d69d89b75e9a2f2b0a5f036b9ede8f7fa58a7c50f34052350ece6c",
+      "basis_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "native_S": 1761,
+      "native_A": 146
+    },
+    {
+      "signature": "c8afd1f64b0b6375a07eabb06c3b5a182c8adc5ba0b8eaeece401be4a436a411",
+      "openmp": true,
+      "profile": "installed_fourth",
+      "module": "_r7_vector_retail_fourth",
+      "extension": "_r7_vector_retail_fourth.cpython-312-darwin.so",
+      "static_library": "libsts_fourth.a",
+      "archive_sha256": "53e1dfe0953da5b504e7d8253a310e7c1db30632ed0b812e30ecfcec13c33dcd",
+      "extension_sha256": "54364498d93a64ef4b022e1b3bcfcc76ef1f079104a8c8e3ceeae457c85a9624",
+      "basis_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+      "native_S": 1761,
+      "native_A": 146
+    }
+  ],
+  "ordinary_boss": {
+    "ordinary_seed": 7311000000000000021,
+    "public_opening_steps": 772,
+    "natural_terminal_step": 815,
+    "physical_boss_decisions": 43,
+    "all_counterfactual_raw_actions": 283,
+    "terminal_counterfactuals": 8,
+    "unchanged": true
+  },
+  "trained": false,
+  "files": {
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/elite_death.inc": "e4cba8822ab8a185ad76c097c394bb65e36f78fa0c9831cb1fde0dfe37244713",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/fatal_before.inc": "c141f289a2664fc38dbcc2df9778aca127e3541ff4061ccebff786d678c81ddb",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/fatal_after.inc": "d17109bcfca6f2dd846d47b1b5fac13c95b441ce8113d45b0fbef30a7ee1daa5",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/binding.cpp.inc": "f2ea9c832bb5a84bebbe8665d95c9d5d22192c27850e2fc0f0f0c66106563dd9",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/external.cpp": "ba5fd31bb0502dba9506b472c586870a043c5573110ab4a74fbb37b59187fccd",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/build.py": "ce3a7265a605e8ef2134d116497e12c608d7c0a7cb3e171c703e2c94dabccbd6",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/compact.py": "87ecbb933d1f7ef159643dfb7d02ba8007c6f01396bd91b40fbc6803211e9b4e",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/audit.py": "b560e1d3dc4667b181a426bdc56b9a3086973dd39b89d5de1fd981c747670b6b",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/linked.py": "17a16001502cd2d5ee7ea34546f2e19dc8bcea2b77bbb63fa4794781714465f5",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/lanes.py": "42f2d1a2d5e3a139630b0b80005c3ba12818a1a47f695cb2296ab08277524486",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/negative.py": "8d3406a03a482f6299eca9cecbc674afdbe87296597b035a8e31eb7cbab8f403",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/ordinary.py": "bb7719cc6ced75c69a5dce13536aa07b6bb6609e3942f5bd7ce0b4f27c3739db",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/outside.py": "6b9a35d5871ac84dc28c97aeb4ceb4370fed28ea3357b6b1009d19c4d77b1c89",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/test_native.py": "fa06900f26efd356e88e74b966968816c3b1c2de0db7033b5647ffd4fb5119cd",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/publish.py": "1c715711f7e2c64307d2ae135820132f61b3823bbed786eca4af6c2e4d9bdf99",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/REPORT.md": "59eb7e243782f9c741523fb18c60ce7fb6010c539750c40cdfd92f9bd7108346",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/RESULTS.json": "d015e85d6af6e0c0c0ad4f78d630bf8cab65079eda3514c3115a278ee19f870c",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/LINKED.json": "6332de398d322998e013b9e915e061c1401a75fe4cefc1e48f24e994c07cd1e8",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/LINKED_OPENMP.json": "8106eafd62491d94311f1d472ff1c010327244a2e4a762a287ec5576288767d2",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/SERIAL.json": "2944b4d909bc75844b1feaf6ff31306cba0d51a8002b2381c2d9ab75e3e6df53",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/OPENMP.json": "d8f1b28475a079e140d70fbade620a2d8b6a9ba0566e60d0fa80aa24b0362d9a",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/BEFORE_SEARCH_MENU.json": "ff543ed1bb78e7e0237533b18e651d5d083658376efed3038b10a213f4bdd22c",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/HISTORICAL_MENU.json": "92d29f586de92b1912030536bdfffa4b99c96b683e8af3caa457b56647e01c1c",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/ORDINARY.json": "a3f411d8ced08d8dee78257fb90145a10ebaf00edfd496dfe1be9e011119deda",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/OUTSIDE_BOSS.json": "69484ee41ca14c4c8d6ab53fec5bec5fafa83647c0aa620ace8a50a210738bdc",
+    "experiments/sa_calibration_round7/development_pairs/act_four_edits/training_check/BUILDS.json": "0101418313c6fd588155192b92fd185d24fb4b46dbc4930c430635630274c79f"
+  }
+}

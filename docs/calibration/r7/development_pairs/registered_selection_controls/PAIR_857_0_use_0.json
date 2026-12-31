@@ -1,0 +1,128 @@
+{
+  "signature": "09c9d94f89a24d8f2795553e9e0ab63b4d61bbe2e59d076e8bbcd0d399d45d1f",
+  "original": "5e5126e6442969e89d9b390571cfd1ad30438f6d668f3760b58872b9a7a0d025",
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "rows": [
+    {
+      "command": "play 5",
+      "menu": [
+        0,
+        3,
+        4,
+        11,
+        12,
+        70,
+        105,
+        170
+      ],
+      "screen": "NONE",
+      "selected": [],
+      "visible_belt": [
+        "Explosive Potion",
+        "Potion Slot"
+      ],
+      "original_queue": [],
+      "model_queue": []
+    },
+    {
+      "command": "potion use 0 0",
+      "menu": [
+        70,
+        75,
+        105,
+        110,
+        111,
+        112
+      ],
+      "screen": "GRID",
+      "selected": [],
+      "visible_belt": [
+        "Explosive Potion",
+        "Potion Slot"
+      ],
+      "original_queue": [
+        [
+          "UseCardAction",
+          1,
+          -1
+        ]
+      ],
+      "model_queue": []
+    },
+    {
+      "command": "grid 0",
+      "menu": [
+        110,
+        111,
+        112
+      ],
+      "screen": "GRID",
+      "selected": [],
+      "visible_belt": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "original_queue": [
+        [
+          "UseCardAction",
+          1,
+          -1
+        ],
+        [
+          "VFXAction",
+          0,
+          -1
+        ],
+        [
+          "WaitAction",
+          0,
+          -1
+        ],
+        [
+          "DamageAllEnemiesAction",
+          0,
+          -1
+        ]
+      ],
+      "model_queue": [
+        126
+      ]
+    },
+    {
+      "command": "stop_after",
+      "menu": [
+        0,
+        3,
+        11,
+        12,
+        14,
+        170
+      ],
+      "screen": "NONE",
+      "selected": [],
+      "visible_belt": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "original_queue": [],
+      "model_queue": []
+    }
+  ],
+  "instances": {
+    "61d52a9f-4429-4573-b26f-523ec40b25a3": 11,
+    "4fab8ab4-b00b-4640-b6f0-d1a8eceb0a24": 3,
+    "dcffc127-1f76-4438-8c83-6091da38ff16": 5,
+    "ec927472-8d21-44ea-8d88-4ac0547ae987": 9,
+    "057c7f22-82c4-40ba-b7f0-7e664b18133c": 13,
+    "b1951d4e-4424-492a-9ce9-8409280ee62a": 1,
+    "8558673d-133b-4591-ae3d-8ddcb27c6f72": 8,
+    "9c7986fe-ccdb-4cd8-8305-3a23bc07df7a": 4,
+    "5ebf1572-fe1a-4359-820f-50f8b59d2f09": 0,
+    "a904b3f1-9399-44ab-a9e6-fa8c8342cc54": 12,
+    "646a731c-1bee-4f9f-b247-c33ae35a7421": 10,
+    "5d8fa703-e9b1-4b12-a6b8-be7b51fe4c5e": 14,
+    "747ca15f-bb92-4421-a95e-2ffb4ea2f0a4": 7,
+    "fe6673cc-7444-40b0-a06c-04cc837355f5": 6,
+    "c66cabc9-5c21-4bea-9268-e99ad6b9b1f6": 2
+  }
+}

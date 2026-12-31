@@ -1,0 +1,31 @@
+{
+  "edition": "experiments.sa_calibration_round7.card_screen_inventory",
+  "seed": 1867425719538396197,
+  "generated_by_original": true,
+  "original_seed_set": false,
+  "floor": 8,
+  "hp": 0,
+  "gold": 87,
+  "native_steps": 187,
+  "paired": 187,
+  "field_checks": 3650,
+  "first_difference": {
+    "index": 43,
+    "kind": "unbound",
+    "evidence": [
+      {
+        "retail_action": 110,
+        "evidence": {
+          "reason": "different page",
+          "native": "EVENT",
+          "model": 5
+        }
+      }
+    ],
+    "diagnosis": "Native-to-model object binding lacks evidence."
+  },
+  "passed": false,
+  "comparison_sha256": "b0887b302413fc22f3c07035e609a451a0f542208ba465aa2bd495e6570e775b",
+  "trace_sha256": "f8507aa99c0bf5bf06e8e48cb5d2692051f565ac193beff32c4bd72dd0bcd4de",
+  "official_holdout": false
+}

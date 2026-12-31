@@ -1,0 +1,183 @@
+{
+  "seed": 8130793661617264497,
+  "edition": "f7a655a6c83e4c5db9b09f2fa52e63459433011905fd0ba8a71e10a74bf5f429",
+  "original_game": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "method_hashes": {
+    "<init>()V": "a4aa255f80b14b0340ca569572a14168144567e519c3e1055f92cf37e6fd32ca",
+    "<clinit>()V": "215c7f8cf4c48317677749c8126311463ff11624fbb0c319ed5408922fd39ee5",
+    "onEnterRoom()V": "765ab31d73a01a91314b61fe18c87a2d4e8e3dca1b0d507ce24c966e6564e70e",
+    "buttonEffect(I)V": "59b47606af1e339c4dcded940c248d94672300d7ed69e7aee378e0a2f4f80f02",
+    "obtainReward(I)V": "eaa83501376aae3ea4f20277a836180639c98b6a082dc62ca6a8ef893f71601d",
+    "setLeave()V": "d0aaae5f1e361977306e48180b5269162782ceeede5dc82151873a9196d0f2d4"
+  },
+  "journal_sha256": "5ee8ce1026e187b9c6dcd955f5d3f8671b1a55212895a735efc3e9acad7e815e",
+  "original_positions": [
+    392,
+    393,
+    394,
+    395
+  ],
+  "original_hp": [
+    15,
+    9,
+    2,
+    0
+  ],
+  "comparisons_before": 394,
+  "comparisons_after": 395,
+  "observed_original_prices": [
+    [
+      {
+        "choice_index": 0,
+        "disabled": false,
+        "text": "[A Pick Me Up?] Get a Potion. Lose 6 HP.",
+        "label": "A Pick Me Up?"
+      },
+      {
+        "choice_index": 1,
+        "disabled": false,
+        "text": "[Riches?] Gain 90 Gold. Lose 6 HP.",
+        "label": "Riches?"
+      },
+      {
+        "choice_index": 2,
+        "disabled": false,
+        "text": "[Success?] Get a Colorless Card. Lose 6 HP.",
+        "label": "Success?"
+      },
+      {
+        "choice_index": 3,
+        "disabled": false,
+        "text": "[How do I leave?] Lose 6 HP.",
+        "label": "How do I leave?"
+      }
+    ],
+    [
+      {
+        "choice_index": 0,
+        "disabled": false,
+        "text": "[A Pick Me Up?] Get a Potion. Lose 7 HP.",
+        "label": "A Pick Me Up?"
+      },
+      {
+        "choice_index": 1,
+        "disabled": false,
+        "text": "[Riches?] Gain 90 Gold. Lose 6 HP.",
+        "label": "Riches?"
+      },
+      {
+        "choice_index": 2,
+        "disabled": false,
+        "text": "[Success?] Get a Colorless Card. Lose 6 HP.",
+        "label": "Success?"
+      },
+      {
+        "choice_index": 3,
+        "disabled": false,
+        "text": "[How do I leave?] Lose 6 HP.",
+        "label": "How do I leave?"
+      }
+    ],
+    [
+      {
+        "choice_index": 0,
+        "disabled": false,
+        "text": "[A Pick Me Up?] Get a Potion. Lose 8 HP.",
+        "label": "A Pick Me Up?"
+      },
+      {
+        "choice_index": 1,
+        "disabled": false,
+        "text": "[Riches?] Gain 90 Gold. Lose 6 HP.",
+        "label": "Riches?"
+      },
+      {
+        "choice_index": 2,
+        "disabled": false,
+        "text": "[Success?] Get a Colorless Card. Lose 6 HP.",
+        "label": "Success?"
+      },
+      {
+        "choice_index": 3,
+        "disabled": false,
+        "text": "[How do I leave?] Lose 6 HP.",
+        "label": "How do I leave?"
+      }
+    ]
+  ],
+  "branches": [
+    {
+      "action": 105,
+      "resources": [
+        15.0,
+        71.0,
+        9.0
+      ],
+      "menu": [
+        110,
+        111,
+        112,
+        113
+      ]
+    },
+    {
+      "action": 110,
+      "resources": [
+        9.0,
+        71.0,
+        9.0
+      ],
+      "following_page": "KNOWING_SKULL_ASK",
+      "deck_size": 24,
+      "following_prices": [
+        7,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "action": 111,
+      "resources": [
+        9.0,
+        71.0,
+        99.0
+      ],
+      "following_page": "KNOWING_SKULL_ASK",
+      "deck_size": 24,
+      "following_prices": [
+        6,
+        7,
+        6,
+        6
+      ]
+    },
+    {
+      "action": 112,
+      "resources": [
+        9.0,
+        71.0,
+        9.0
+      ],
+      "following_page": "KNOWING_SKULL_ASK",
+      "deck_size": 25,
+      "following_prices": [
+        6,
+        6,
+        7,
+        6
+      ]
+    },
+    {
+      "action": 113,
+      "resources": [
+        9.0,
+        71.0,
+        9.0
+      ],
+      "following_page": "DELEGATED",
+      "deck_size": 24,
+      "following_prices": null
+    }
+  ]
+}

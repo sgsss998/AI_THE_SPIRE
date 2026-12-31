@@ -1,0 +1,78 @@
+{
+  "game": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "classes": {
+    "events.city.Beggar": {
+      "buttonEffect(I)V": {
+        "sha256": "06cc0bafa2ccd578ea3298182b85b688ed6d8c7e2ef61f893b31c698b8d6e976",
+        "instruction_count": 96,
+        "references": [
+          "64: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.loseGold(I)V",
+          "87: GETSTATIC com.megacrit.cardcrawl.events.city.Beggar$CurScreen.GAVE_MONEY:Lcom/megacrit/cardcrawl/events/city/Beggar$CurScreen;",
+          "149: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+          "152: INVOKESTATIC com.megacrit.cardcrawl.cards.CardGroup.getGroupWithoutBottledCards(Lcom/megacrit/cardcrawl/cards/CardGroup;)Lcom/megacrit/cardcrawl/cards/CardGroup;",
+          "166: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.open(Lcom/megacrit/cardcrawl/cards/CardGroup;ILjava/lang/String;ZZZZ)V",
+          "229: INVOKEVIRTUAL com.megacrit.cardcrawl.events.city.Beggar.openMap()V"
+        ]
+      },
+      "update()V": {
+        "sha256": "0d55e248ca993d2624c098184063d0d8dda64d2b468f76a012ced6f04f468f0c",
+        "instruction_count": 54,
+        "references": [
+          "111: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.removeCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+          "124: INVOKEVIRTUAL com.megacrit.cardcrawl.events.city.Beggar.openMap()V"
+        ]
+      }
+    },
+    "events.exordium.Cleric": {
+      "buttonEffect(I)V": {
+        "sha256": "3c5f7133810f66c197a098ff889d44dceb2acf4595b6f86d11748248a530e204",
+        "instruction_count": 60,
+        "references": [
+          "57: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.loseGold(I)V",
+          "99: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+          "102: INVOKESTATIC com.megacrit.cardcrawl.cards.CardGroup.getGroupWithoutBottledCards(Lcom/megacrit/cardcrawl/cards/CardGroup;)Lcom/megacrit/cardcrawl/cards/CardGroup;",
+          "118: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.loseGold(I)V",
+          "130: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+          "133: INVOKESTATIC com.megacrit.cardcrawl.cards.CardGroup.getGroupWithoutBottledCards(Lcom/megacrit/cardcrawl/cards/CardGroup;)Lcom/megacrit/cardcrawl/cards/CardGroup;",
+          "147: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.open(Lcom/megacrit/cardcrawl/cards/CardGroup;ILjava/lang/String;ZZZZ)V",
+          "178: INVOKEVIRTUAL com.megacrit.cardcrawl.events.exordium.Cleric.openMap()V"
+        ]
+      },
+      "update()V": {
+        "sha256": "25081aa3a463bbb8e029d553a8a5e0fd7af8be79c340eab38a829da4446bb10f",
+        "instruction_count": 43,
+        "references": [
+          "76: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.removeCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V"
+        ]
+      }
+    },
+    "cards.CardGroup": {
+      "getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;": {
+        "sha256": "8c4f9ebf6bbf774cd565e85a452c5608a05f380597c296c6932877376ad806be",
+        "instruction_count": 39,
+        "references": []
+      },
+      "getGroupWithoutBottledCards(Lcom/megacrit/cardcrawl/cards/CardGroup;)Lcom/megacrit/cardcrawl/cards/CardGroup;": {
+        "sha256": "bb3c3b331699ef159c008e69014a82f34ac038f4dde939b3e4a5d3c2c27a214b",
+        "instruction_count": 31,
+        "references": []
+      }
+    },
+    "relics.DuVuDoll": {
+      "onMasterDeckChange()V": {
+        "sha256": "5a4ecd9a552297b5928cb5feca9034b4c9691bd0c140bbcd90f812533218081e",
+        "instruction_count": 101,
+        "references": []
+      }
+    },
+    "cards.curses.Parasite": {
+      "onRemoveFromMasterDeck()V": {
+        "sha256": "f076338aec216abcaac7d319064961384695bb13f029379b6527ec451c402296",
+        "instruction_count": 8,
+        "references": [
+          "4: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.decreaseMaxHealth(I)V"
+        ]
+      }
+    }
+  }
+}

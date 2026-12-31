@@ -1,0 +1,121 @@
+{
+  "seed": 6678010090934033194,
+  "origin": "retail event.buttonEffect (cleanse and leave) and CardGroup.removeCard on a reconstructed deck; identity UUIDs are assigned by the control",
+  "retail_jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "sources": {
+    "events.shrines.FountainOfCurseRemoval#buttonEffect(I)V": {
+      "sha256": "52c9399d0fbd88ce43663ab4417aaea3e00be58e672b7e23728b226b523bb59b",
+      "operations": [
+        "135: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.inBottleFlame:Z",
+        "157: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.inBottleLightning:Z",
+        "182: LDC AscendersBane",
+        "206: LDC CurseOfTheBell",
+        "230: LDC Necronomicurse",
+        "313: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.removeCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V"
+      ]
+    },
+    "cards.CardGroup#removeCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": {
+      "sha256": "3ec4f071fec1174a578dceb03c6cb17a034eae24fe42924e73866570b5660aec",
+      "operations": [
+        "5: INVOKEVIRTUAL java.util.ArrayList.remove(Ljava/lang/Object;)Z",
+        "53: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.onMasterDeckChange()V"
+      ]
+    },
+    "cards.CardGroup#getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;": {
+      "sha256": "8c4f9ebf6bbf774cd565e85a452c5608a05f380597c296c6932877376ad806be",
+      "operations": [
+        "42: LDC Necronomicurse",
+        "54: LDC CurseOfTheBell"
+      ]
+    },
+    "cards.CardGroup#getGroupWithoutBottledCards(Lcom/megacrit/cardcrawl/cards/CardGroup;)Lcom/megacrit/cardcrawl/cards/CardGroup;": {
+      "sha256": "bb3c3b331699ef159c008e69014a82f34ac038f4dde939b3e4a5d3c2c27a214b",
+      "operations": [
+        "39: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.inBottleFlame:Z",
+        "46: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.inBottleLightning:Z",
+        "53: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.inBottleTornado:Z"
+      ]
+    },
+    "shop.ShopScreen#purgeCard()V": {
+      "sha256": "ec28a30f9a043be3c1c16a2a502e76a3eed9d375fcb544f3e651f8ba028618ff",
+      "operations": []
+    },
+    "shop.ShopScreen#purchasePurge()V": {
+      "sha256": "2b75562d3c7a4d0026323ae9bb0b30a5d6f82687a396af49d3df38f11eebb216",
+      "operations": [
+        "35: INVOKESTATIC com.megacrit.cardcrawl.cards.CardGroup.getGroupWithoutBottledCards(Lcom/megacrit/cardcrawl/cards/CardGroup;)Lcom/megacrit/cardcrawl/cards/CardGroup;"
+      ]
+    },
+    "events.shrines.Bonfire#update()V": {
+      "sha256": "84629033d451216eddb414a8a5c4f6fd216491772e9027875d6872fa0ede5990",
+      "operations": [
+        "31: INVOKEVIRTUAL java.util.ArrayList.remove(I)Ljava/lang/Object;",
+        "265: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.removeCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V"
+      ]
+    },
+    "events.shrines.Bonfire#buttonEffect(I)V": {
+      "sha256": "cab0bd5da6a8bc76879dd1eca1f3ade48e787e9805ac3e684d8724f96d9fd9b6",
+      "operations": [
+        "78: INVOKESTATIC com.megacrit.cardcrawl.cards.CardGroup.getGroupWithoutBottledCards(Lcom/megacrit/cardcrawl/cards/CardGroup;)Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "99: INVOKESTATIC com.megacrit.cardcrawl.cards.CardGroup.getGroupWithoutBottledCards(Lcom/megacrit/cardcrawl/cards/CardGroup;)Lcom/megacrit/cardcrawl/cards/CardGroup;"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "case": "fountain-curse",
+      "before_index": 15,
+      "after_index": 14,
+      "card": "Blade Dance",
+      "uuid": "00000000-0000-0001-0000-00000000000f",
+      "removed_index": 14,
+      "removed": "Doubt",
+      "removed_uuid": "00000000-0000-0001-0000-00000000000e",
+      "after_size": 18
+    },
+    {
+      "case": "second-same-id",
+      "before_index": 16,
+      "after_index": 15,
+      "card": "Blade Dance",
+      "uuid": "00000000-0000-0001-0000-00000000000f",
+      "removed_index": 1,
+      "removed": "Blade Dance",
+      "removed_uuid": "00000000-0000-0001-0000-000000000013",
+      "after_size": 19
+    },
+    {
+      "case": "after-bottle",
+      "before_index": 15,
+      "after_index": 15,
+      "card": "Blade Dance",
+      "uuid": "00000000-0000-0001-0000-00000000000f",
+      "removed_index": 16,
+      "removed": "Dagger Throw",
+      "removed_uuid": "00000000-0000-0001-0000-000000000010",
+      "after_size": 18
+    },
+    {
+      "case": "before-bottle",
+      "before_index": 15,
+      "after_index": 14,
+      "card": "Blade Dance",
+      "uuid": "00000000-0000-0001-0000-00000000000f",
+      "removed_index": 4,
+      "removed": "Strike_G",
+      "removed_uuid": "00000000-0000-0001-0000-000000000004",
+      "after_size": 18
+    },
+    {
+      "case": "unchanged",
+      "before_index": 15,
+      "after_index": 15,
+      "card": "Blade Dance",
+      "uuid": "00000000-0000-0001-0000-00000000000f",
+      "removed_index": -1,
+      "removed": "-",
+      "removed_uuid": "-",
+      "after_size": 19
+    }
+  ]
+}

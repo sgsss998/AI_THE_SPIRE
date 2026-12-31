@@ -1,0 +1,270 @@
+{
+  "jar": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "original_elite_order": [
+    "614: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "650: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "658: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "913: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "930: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "998: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "1015: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+    "1061: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.dropReward()V",
+    "1065: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addPotionToRewards()V"
+  ],
+  "real_egg_preview_and_receipt": {
+    "FrozenEgg2": [
+      "0,0,1",
+      "0,0,1"
+    ],
+    "ToxicEgg2": [
+      "0,1,0",
+      "0,1,0"
+    ],
+    "MoltenEgg2": [
+      "1,0,0",
+      "1,0,0"
+    ]
+  },
+  "bottle_type_and_physical_instance": {
+    "<init>()V": [
+      "15: ICONST_1"
+    ],
+    "onEquip()V": [
+      "6: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+      "9: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getSkills()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+      "19: ICONST_0",
+      "68: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+      "71: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getSkills()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+      "74: ICONST_1",
+      "86: ICONST_1",
+      "107: ICONST_0",
+      "108: ICONST_0",
+      "109: ICONST_0",
+      "110: ICONST_0",
+      "111: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.open(Lcom/megacrit/cardcrawl/cards/CardGroup;ILjava/lang/String;ZZZZ)V"
+    ],
+    "update()V": [
+      "24: ICONST_1",
+      "35: ICONST_0",
+      "49: ICONST_1",
+      "50: PUTFIELD com.megacrit.cardcrawl.cards.AbstractCard.inBottleLightning:Z",
+      "83: ICONST_2",
+      "107: ICONST_3"
+    ]
+  },
+  "methods": {
+    "relics.Courier": {
+      "<init>()V": []
+    },
+    "relics.DarkstonePeriapt": {
+      "<init>()V": [],
+      "onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": [
+        "21: BIPUSH 6",
+        "23: ICONST_1",
+        "24: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+        "30: BIPUSH 6",
+        "32: ICONST_1",
+        "33: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+        "39: BIPUSH 6",
+        "41: ICONST_1",
+        "42: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V"
+      ]
+    },
+    "relics.FrozenEgg2": {
+      "<init>()V": [],
+      "onEquip()V": [
+        "67: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.FrozenEgg2.onPreviewObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V"
+      ],
+      "onPreviewObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": [],
+      "onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": [
+        "4: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.POWER:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "11: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+        "25: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V"
+      ]
+    },
+    "relics.MoltenEgg2": {
+      "<init>()V": [],
+      "onEquip()V": [
+        "67: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.MoltenEgg2.onPreviewObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V"
+      ],
+      "onPreviewObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": [],
+      "onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": [
+        "4: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.ATTACK:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "11: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+        "25: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V"
+      ]
+    },
+    "relics.ToxicEgg2": {
+      "<init>()V": [],
+      "onEquip()V": [
+        "67: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.ToxicEgg2.onPreviewObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V"
+      ],
+      "onPreviewObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": [],
+      "onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": [
+        "4: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.SKILL:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "11: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+        "25: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V"
+      ]
+    },
+    "relics.HappyFlower": {
+      "<init>()V": [],
+      "onEquip()V": [
+        "1: ICONST_0",
+        "2: PUTFIELD com.megacrit.cardcrawl.relics.HappyFlower.counter:I"
+      ]
+    },
+    "relics.JuzuBracelet": {
+      "<init>()V": []
+    },
+    "relics.DuVuDoll": {
+      "<init>()V": [],
+      "onMasterDeckChange()V": [
+        "1: ICONST_0",
+        "2: PUTFIELD com.megacrit.cardcrawl.relics.DuVuDoll.counter:I",
+        "41: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.CURSE:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "49: GETFIELD com.megacrit.cardcrawl.relics.DuVuDoll.counter:I",
+        "52: ICONST_1",
+        "54: PUTFIELD com.megacrit.cardcrawl.relics.DuVuDoll.counter:I",
+        "61: GETFIELD com.megacrit.cardcrawl.relics.DuVuDoll.counter:I",
+        "79: ICONST_0",
+        "84: ICONST_1",
+        "92: ICONST_1",
+        "101: ICONST_2",
+        "127: ICONST_0",
+        "132: ICONST_1",
+        "140: ICONST_1",
+        "149: ICONST_3",
+        "155: GETFIELD com.megacrit.cardcrawl.relics.DuVuDoll.counter:I",
+        "165: ICONST_4"
+      ],
+      "onEquip()V": [
+        "1: ICONST_0",
+        "2: PUTFIELD com.megacrit.cardcrawl.relics.DuVuDoll.counter:I",
+        "41: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.CURSE:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "49: GETFIELD com.megacrit.cardcrawl.relics.DuVuDoll.counter:I",
+        "52: ICONST_1",
+        "54: PUTFIELD com.megacrit.cardcrawl.relics.DuVuDoll.counter:I",
+        "61: GETFIELD com.megacrit.cardcrawl.relics.DuVuDoll.counter:I",
+        "79: ICONST_0",
+        "84: ICONST_1",
+        "92: ICONST_1",
+        "101: ICONST_2",
+        "127: ICONST_0",
+        "132: ICONST_1",
+        "140: ICONST_1",
+        "149: ICONST_3",
+        "155: GETFIELD com.megacrit.cardcrawl.relics.DuVuDoll.counter:I",
+        "165: ICONST_4"
+      ]
+    },
+    "relics.Pear": {
+      "<init>()V": [],
+      "onEquip()V": [
+        "3: BIPUSH 10",
+        "5: ICONST_1",
+        "6: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V"
+      ]
+    },
+    "relics.Strawberry": {
+      "<init>()V": [],
+      "onEquip()V": [
+        "3: BIPUSH 7",
+        "5: ICONST_1",
+        "6: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V"
+      ]
+    },
+    "relics.WarPaint": {
+      "<init>()V": [],
+      "onEquip()V": [
+        "41: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+        "51: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.SKILL:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "71: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.miscRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "80: INVOKESTATIC java.util.Collections.shuffle(Ljava/util/List;Ljava/util/Random;)V",
+        "97: ICONST_1",
+        "102: ICONST_0",
+        "109: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+        "116: ICONST_0",
+        "134: ICONST_0",
+        "181: ICONST_0",
+        "188: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+        "192: ICONST_1",
+        "199: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+        "206: ICONST_0",
+        "220: ICONST_1",
+        "238: ICONST_0",
+        "288: ICONST_1"
+      ]
+    },
+    "relics.CeramicFish": {
+      "<init>()V": [],
+      "onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": [
+        "3: BIPUSH 9",
+        "5: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.gainGold(I)V"
+      ]
+    },
+    "relics.Matryoshka": {
+      "<init>()V": [
+        "15: ICONST_2",
+        "16: PUTFIELD com.megacrit.cardcrawl.relics.Matryoshka.counter:I"
+      ]
+    },
+    "relics.Omamori": {
+      "<init>()V": [
+        "15: ICONST_2",
+        "16: PUTFIELD com.megacrit.cardcrawl.relics.Omamori.counter:I"
+      ]
+    },
+    "relics.PotionBelt": {
+      "<init>()V": [],
+      "onEquip()V": [
+        "4: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potionSlots:I",
+        "7: ICONST_2",
+        "9: PUTFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potionSlots:I",
+        "25: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potionSlots:I",
+        "28: ICONST_2",
+        "50: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potionSlots:I",
+        "53: ICONST_1"
+      ]
+    },
+    "relics.BottledLightning": {
+      "<init>()V": [
+        "15: ICONST_1"
+      ],
+      "onEquip()V": [
+        "6: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "9: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getSkills()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "19: ICONST_0",
+        "68: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "71: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getSkills()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "74: ICONST_1",
+        "86: ICONST_1",
+        "107: ICONST_0",
+        "108: ICONST_0",
+        "109: ICONST_0",
+        "110: ICONST_0",
+        "111: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.open(Lcom/megacrit/cardcrawl/cards/CardGroup;ILjava/lang/String;ZZZZ)V"
+      ],
+      "update()V": [
+        "24: ICONST_1",
+        "35: ICONST_0",
+        "49: ICONST_1",
+        "50: PUTFIELD com.megacrit.cardcrawl.cards.AbstractCard.inBottleLightning:Z",
+        "83: ICONST_2",
+        "107: ICONST_3"
+      ]
+    },
+    "relics.InkBottle": {
+      "<init>()V": [
+        "15: ICONST_0",
+        "16: PUTFIELD com.megacrit.cardcrawl.relics.InkBottle.counter:I"
+      ]
+    },
+    "relics.Sundial": {
+      "<init>()V": [],
+      "onEquip()V": [
+        "1: ICONST_0",
+        "2: PUTFIELD com.megacrit.cardcrawl.relics.Sundial.counter:I"
+      ]
+    }
+  }
+}

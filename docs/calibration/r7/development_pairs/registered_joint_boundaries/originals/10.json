@@ -1,0 +1,155 @@
+{
+  "seed": 3031831059401513777,
+  "original_inputs": 117,
+  "checked_original_inputs": 117,
+  "field_group_checks": 2214,
+  "first_problem": {
+    "index": 117,
+    "phase": "after",
+    "kind": "state",
+    "fields": {
+      "enemy_intents": {
+        "model": [
+          [
+            "sentry",
+            6
+          ]
+        ],
+        "original": [
+          [
+            "sentry",
+            1
+          ]
+        ]
+      },
+      "incoming": {
+        "original": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "model": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "corpse_powers": {
+        "original": [
+          {},
+          {}
+        ],
+        "model": [
+          {
+            "poison": 4
+          },
+          {}
+        ]
+      }
+    },
+    "diagnosis": "State or transition differs. Rule vs RNG cause requires an independent counterexample."
+  },
+  "passing_in_measured_scope": false,
+  "timer_mismatches": 0,
+  "terminal_pairs": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 85,
+        "floor": 6,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 85,
+        "floor": 6,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "last_decision_pair": {
+    "before": {
+      "done": false,
+      "legal_actions": [
+        170
+      ],
+      "hp": 10,
+      "max_hp": 66,
+      "gold": 85,
+      "floor": 6,
+      "act": 1,
+      "original_screen": "NONE",
+      "original_commands": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    },
+    "after": {
+      "done": true,
+      "legal_actions": [],
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 85,
+      "floor": 6,
+      "act": 1,
+      "original_screen": "GAME_OVER",
+      "original_commands": [
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {
+        "enemy_intents": {
+          "model": [
+            [
+              "sentry",
+              6
+            ]
+          ],
+          "original": [
+            [
+              "sentry",
+              1
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "version": "ad82f850fe82f06f397f942c1b686004f8506c53fd31d31909a2414858951bbd",
+  "seed_set": false,
+  "terminal": {
+    "score": 68,
+    "victory": false
+  },
+  "source_sha256": "1da5ffcc31bf09bbc608b85658b55931566ff1bad811f081440322db167a28ba",
+  "full_sha256": "655c9e8cf5742eb2c2048a462cbf213088f75ab4ef468f59989af9de0884d27b"
+}

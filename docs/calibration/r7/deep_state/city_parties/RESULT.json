@@ -1,0 +1,209 @@
+{
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "original_death": {
+    "monsters.city.Byrd": [
+      "0: ALOAD_0",
+      "1: INVOKESPECIAL com.megacrit.cardcrawl.monsters.AbstractMonster.die()V",
+      "4: GETSTATIC com.megacrit.cardcrawl.core.CardCrawlGame.sound:Lcom/megacrit/cardcrawl/audio/SoundMaster;",
+      "7: LDC BYRD_DEATH",
+      "9: INVOKEVIRTUAL com.megacrit.cardcrawl.audio.SoundMaster.play(Ljava/lang/String;)J",
+      "12: POP2",
+      "13: RETURN"
+    ],
+    "monsters.city.Taskmaster": [
+      "0: ALOAD_0",
+      "1: INVOKESPECIAL com.megacrit.cardcrawl.monsters.AbstractMonster.die()V",
+      "4: ALOAD_0",
+      "5: INVOKESPECIAL com.megacrit.cardcrawl.monsters.city.Taskmaster.playDeathSfx()V",
+      "8: RETURN"
+    ],
+    "monsters.exordium.SlaverBlue": [
+      "0: ALOAD_0",
+      "1: INVOKESPECIAL com.megacrit.cardcrawl.monsters.AbstractMonster.die()V",
+      "4: ALOAD_0",
+      "5: INVOKESPECIAL com.megacrit.cardcrawl.monsters.exordium.SlaverBlue.playDeathSfx()V",
+      "8: RETURN"
+    ],
+    "monsters.exordium.SlaverRed": [
+      "0: ALOAD_0",
+      "1: INVOKESPECIAL com.megacrit.cardcrawl.monsters.AbstractMonster.die()V",
+      "4: ALOAD_0",
+      "5: INVOKESPECIAL com.megacrit.cardcrawl.monsters.exordium.SlaverRed.playDeathSfx()V",
+      "8: RETURN"
+    ]
+  },
+  "cases": [
+    {
+      "tag": "skip-elite-120",
+      "old_legal": 0,
+      "now_legal": [
+        170
+      ],
+      "enemies": [
+        [
+          "slaverblue",
+          37,
+          49,
+          0
+        ],
+        [
+          "slaverboss",
+          55,
+          58,
+          0
+        ],
+        [
+          "slaverred",
+          0,
+          49,
+          0
+        ]
+      ],
+      "targets": [],
+      "peak": 28,
+      "end": {
+        "page": "REWARD_UNVERIFIED",
+        "scene": "act2/ELITE/REWARDS/REWARD_UNVERIFIED",
+        "engine_steps": 511,
+        "hp": 24,
+        "max_hp": 66,
+        "gold": 437,
+        "floor": 28,
+        "act": 2,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "reward_page_semantics_unverified"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "2ab2fc4b9bdd83e94e74851a134967ca5e57fb111d67744572850ee1600f151a"
+      },
+      "steps": 531
+    },
+    {
+      "tag": "old-76",
+      "old_legal": 0,
+      "now_legal": [
+        3,
+        20,
+        22,
+        24,
+        170
+      ],
+      "enemies": [
+        [
+          "byrd",
+          0,
+          31,
+          0
+        ],
+        [
+          "chosen",
+          54,
+          100,
+          0
+        ]
+      ],
+      "targets": [
+        {
+          "action": 20,
+          "index": 1,
+          "after": [
+            [
+              "byrd",
+              0,
+              31,
+              0
+            ],
+            [
+              "chosen",
+              47,
+              100,
+              0
+            ]
+          ]
+        }
+      ],
+      "peak": 30,
+      "end": {
+        "page": "DELEGATED",
+        "scene": "act2/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 540,
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 454,
+        "floor": 30,
+        "act": 2,
+        "event": null,
+        "legal": [],
+        "gaps": [],
+        "complete": true,
+        "done": true,
+        "sha256": "a549940fd4a124f2707786964a7b7df66e554921cef9c7f4b7e4e60b7e034e13"
+      },
+      "steps": 559
+    },
+    {
+      "tag": "skip-fight-76",
+      "old_legal": 0,
+      "now_legal": [
+        0,
+        21,
+        170
+      ],
+      "enemies": [
+        [
+          "byrd",
+          0,
+          33,
+          0
+        ],
+        [
+          "chosen",
+          19,
+          101,
+          0
+        ]
+      ],
+      "targets": [
+        {
+          "action": 21,
+          "index": 1,
+          "after": [
+            [
+              "byrd",
+              0,
+              33,
+              0
+            ],
+            [
+              "chosen",
+              10,
+              101,
+              0
+            ]
+          ]
+        }
+      ],
+      "peak": 31,
+      "end": {
+        "page": "DELEGATED",
+        "scene": "act2/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 547,
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 474,
+        "floor": 31,
+        "act": 2,
+        "event": null,
+        "legal": [],
+        "gaps": [],
+        "complete": true,
+        "done": true,
+        "sha256": "f89de4334660435c94963fec46b086ec47d87c21d9bbb48605590e90266fde46"
+      },
+      "steps": 566
+    }
+  ]
+}

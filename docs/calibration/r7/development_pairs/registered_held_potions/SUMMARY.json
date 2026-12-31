@@ -1,0 +1,95 @@
+{
+  "signature": "a998cd7799864ebb7ee65b3b66926235c18f8c61b1e0dd2e912d23caf596084e",
+  "parent": "fcf933f1a1a6638e3f71faa74a518ef0f47ed03c48de0b49dc52005c1089870d",
+  "registered": [
+    {
+      "index": 4985,
+      "steps": 96,
+      "floor": 8,
+      "gaps": 0,
+      "previous": [
+        {
+          "kind": "held_card_potion_queue",
+          "expected": [
+            222
+          ],
+          "actual": []
+        }
+      ],
+      "negative": 12
+    },
+    {
+      "index": 5562,
+      "steps": 172,
+      "floor": 5,
+      "gaps": 0,
+      "previous": [
+        {
+          "kind": "held_potion_effect_binding",
+          "expected": [
+            258
+          ],
+          "actual": []
+        }
+      ],
+      "negative": 12
+    }
+  ],
+  "originals": [
+    {
+      "folder": "native_4985",
+      "inputs": 54,
+      "model": 53,
+      "terminal": false,
+      "floor": 7,
+      "raw_groups": 895,
+      "raw_difference_frames": 30,
+      "physical_hand_menus": 8,
+      "bridges": 1,
+      "direct_potion_decisions": 5,
+      "raw_classes": {
+        "raw hand order; encoded physical rows and selected UUIDs verified": 3,
+        "exhausted Neow counter": 27
+      },
+      "unclassified": 0
+    },
+    {
+      "folder": "native_5562",
+      "inputs": 172,
+      "model": 172,
+      "terminal": true,
+      "floor": 5,
+      "raw_groups": 3478,
+      "raw_difference_frames": 15,
+      "physical_hand_menus": 39,
+      "bridges": 0,
+      "direct_potion_decisions": 4,
+      "raw_classes": {
+        "power remnants on an original dead non-resurrecting entity": 4,
+        "raw hand order; encoded physical rows and selected UUIDs verified": 11,
+        "fungus power remnants at zero HP": 3
+      },
+      "unclassified": 0
+    },
+    {
+      "folder": "full_4985",
+      "inputs": 97,
+      "model": 96,
+      "terminal": true,
+      "floor": 8,
+      "raw_groups": 1803,
+      "raw_difference_frames": 73,
+      "physical_hand_menus": 16,
+      "bridges": 1,
+      "direct_potion_decisions": 5,
+      "raw_classes": {
+        "raw hand order; encoded physical rows and selected UUIDs verified": 7,
+        "exhausted Neow counter": 70,
+        "sleep phase verified from real Lagavulin move 5 and encoded S": 8
+      },
+      "unclassified": 0
+    }
+  ],
+  "tests": 6,
+  "negative_steps": 24
+}

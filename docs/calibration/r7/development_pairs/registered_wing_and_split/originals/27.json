@@ -1,0 +1,98 @@
+{
+  "seed": 12256274697689092926,
+  "original_inputs": 236,
+  "checked_original_inputs": 236,
+  "field_group_checks": 4333,
+  "first_problem": {
+    "index": 13,
+    "phase": "after",
+    "kind": "uncertain_corpse_powers",
+    "evidence": {
+      "index": 13,
+      "phase": "after",
+      "floor": 1,
+      "actors": [
+        {
+          "id": "FuzzyLouseDefensive",
+          "hp": 0,
+          "dying": true,
+          "dead": false,
+          "native": {
+            "weakened": 1
+          },
+          "model": {}
+        }
+      ]
+    }
+  },
+  "passing_in_measured_scope": false,
+  "timer_mismatches": 0,
+  "terminal_pairs": [
+    {
+      "native": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 43,
+        "floor": 14,
+        "act": 1,
+        "won": false
+      },
+      "model": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 43,
+        "floor": 14,
+        "act": 1,
+        "won": false
+      }
+    }
+  ],
+  "last_decision_pair": {
+    "before": {
+      "done": false,
+      "legal_actions": [
+        170
+      ],
+      "hp": 6,
+      "max_hp": 66,
+      "gold": 43,
+      "floor": 14,
+      "act": 1,
+      "original_screen": "NONE",
+      "original_commands": [
+        "end",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    },
+    "after": {
+      "done": true,
+      "legal_actions": [],
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 43,
+      "floor": 14,
+      "act": 1,
+      "original_screen": "GAME_OVER",
+      "original_commands": [
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "whole_comparator_differences": {}
+    }
+  },
+  "version": "93793fab03357da2978babe0df14a8dfe19d66996cb15543bff8ae47b201f606",
+  "seed_set": false,
+  "terminal": {
+    "score": 164,
+    "victory": false
+  },
+  "source_sha256": "3b9b9a973fcb24d5fe1b1da28da53e55bd344b7abafa8a4bfc559af554614d7f",
+  "full_sha256": "4f319961904ce7075487c010346623035a17eea8ac6e702656841902e38c39b2"
+}

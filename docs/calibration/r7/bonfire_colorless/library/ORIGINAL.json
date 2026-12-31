@@ -1,0 +1,128 @@
+{
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "cases": [
+    {
+      "seed": 3665937048039557694,
+      "game_cards": [
+        "Predator",
+        "PiercingWail",
+        "Dagger Throw",
+        "Crippling Poison",
+        "Distraction",
+        "Caltrops",
+        "Finisher",
+        "Dash",
+        "Tactician",
+        "Backflip",
+        "Outmaneuver",
+        "Prepared",
+        "Deflect",
+        "Cloak And Dagger",
+        "Sucker Punch",
+        "Eviscerate",
+        "Dodge and Roll",
+        "Quick Slash",
+        "Blur",
+        "Deadly Poison"
+      ],
+      "game_end": [
+        508880911609967612,
+        8472125908722065114,
+        315,
+        4
+      ],
+      "matches": true,
+      "random_matches": true
+    },
+    {
+      "seed": 6003363635352479919,
+      "game_cards": [
+        "Dash",
+        "Skewer",
+        "Flying Knee",
+        "Predator",
+        "Finisher",
+        "Slice",
+        "Poisoned Stab",
+        "Setup",
+        "Well Laid Plans",
+        "Deadly Poison",
+        "Bouncing Flask",
+        "Bane",
+        "Deflect",
+        "Riddle With Holes",
+        "All Out Attack",
+        "Dagger Throw",
+        "Heel Hook",
+        "Eviscerate",
+        "Cloak And Dagger",
+        "Masterful Stab"
+      ],
+      "game_end": [
+        10907496953329899693,
+        13246840725532521507,
+        313,
+        5
+      ],
+      "matches": true,
+      "random_matches": true
+    },
+    {
+      "seed": 3545376942919811319,
+      "game_cards": [
+        "Choke",
+        "Terror",
+        "Dodge and Roll",
+        "Cloak And Dagger",
+        "All Out Attack",
+        "Dagger Spray",
+        "Slice",
+        "PiercingWail",
+        "Heel Hook",
+        "Sucker Punch",
+        "Deflect",
+        "Prepared",
+        "Deadly Poison",
+        "Leg Sweep",
+        "Blade Dance",
+        "Quick Slash",
+        "Outmaneuver",
+        "Dash",
+        "Infinite Blades",
+        "Backflip"
+      ],
+      "game_end": [
+        8651805014616473198,
+        4973267259531704799,
+        311,
+        5
+      ],
+      "matches": true,
+      "random_matches": true
+    }
+  ],
+  "passive_relics_verified": [
+    "SnakeRing",
+    "WingBoots",
+    "Lantern",
+    "BustedCrown",
+    "CoffeeDripper",
+    "MealTicket",
+    "PandorasBox",
+    "MercuryHourglass",
+    "ToyOrnithopter"
+  ],
+  "checked_hooks": [
+    "onPreviewObtainCard",
+    "onObtainCard",
+    "onMasterDeckChange",
+    "changeRareCardRewardChance",
+    "changeUncommonCardRewardChance"
+  ],
+  "opening_grid": "retail gridSelectScreen.open called on an event with hidden overlay cancel; 20 rows, proceed/cancel/confirm hidden",
+  "scope": "original event read/roll/dedup/order and random-generator endpoint from three naturally reached pre-choice RNG positions; no desktop game runs",
+  "receipt": [
+    "42: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.makeCopy()Lcom/megacrit/cardcrawl/cards/AbstractCard;",
+    "74: INVOKESPECIAL com.megacrit.cardcrawl.vfx.cardManip.ShowCardAndObtainEffect.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;FF)V"
+  ]
+}

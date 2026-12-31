@@ -1,0 +1,85 @@
+{
+  "index": 5308,
+  "task": "SETUP",
+  "before_gaps": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "first_menu_after": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "original_route": "a2f7d4e86cbd0d9052f89a350e216f62b40442ee58f6a5795b4356f39354ae7b",
+  "old_decisions": 324,
+  "matching_prefix": 324,
+  "decisions": 324,
+  "stop": "loss",
+  "cause": [],
+  "floor": 21,
+  "first_partial": {
+    "step": 312,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act2/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 272,
+      "hp": 14,
+      "max_hp": 66,
+      "gold": 193,
+      "floor": 21,
+      "act": 2,
+      "event": null,
+      "legal": [
+        0,
+        2,
+        3,
+        11,
+        14,
+        21,
+        24,
+        71,
+        106,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "ca764645c8839779937a4977a48592e11df9409e1bd49e10780a55752aa5acb4"
+    },
+    "after": {
+      "page": "SETUP_HAND",
+      "scene": "act2/MONSTER/BATTLE/SETUP_HAND",
+      "engine_steps": 273,
+      "hp": 14,
+      "max_hp": 66,
+      "gold": 193,
+      "floor": 21,
+      "act": 2,
+      "event": null,
+      "legal": [
+        106,
+        110,
+        111,
+        112,
+        113
+      ],
+      "gaps": [
+        "hand_belt_effect_or_target_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "bbeb30feaf24ea850944fd2a1bc9605de23861038c73333257a3847e436f74d6"
+    }
+  },
+  "first_semantic": null,
+  "counts": {},
+  "incomplete": 2,
+  "determinism": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "loss",
+    "repeat_trace_sha256": "d5ba4f1e8676e0b266b5cfb82e69fd2db366c476ff0cc3eee34e3b26b9db8ad0"
+  },
+  "process_receipt": "aedaa98c7387887f2453dca0650783c79d620ee69401220d22f8f442937439a5",
+  "signature": "cbc88a4689451af24e9ba90d6097d3867fd10287a7b1d847ab05cb2b2ea3042d",
+  "output_route": "44668bf69d1f0dff36897ba94c0b18eb640cad9ae62d663317df2abcefef5973"
+}

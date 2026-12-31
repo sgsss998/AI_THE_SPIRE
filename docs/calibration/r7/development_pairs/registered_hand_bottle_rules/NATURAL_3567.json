@@ -1,0 +1,83 @@
+{
+  "index": 3567,
+  "task": "DISCARD",
+  "before_gaps": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "first_menu_after": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "original_route": "1fb9ddf6fc4431c5e106e4f02ee7993d1f6b3b914365b15e41ba123770e7fdf8",
+  "old_decisions": 164,
+  "matching_prefix": 164,
+  "decisions": 164,
+  "stop": "loss",
+  "cause": [],
+  "floor": 6,
+  "first_partial": {
+    "step": 123,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/ELITE/BATTLE/DELEGATED",
+      "engine_steps": 120,
+      "hp": 26,
+      "max_hp": 66,
+      "gold": 115,
+      "floor": 6,
+      "act": 1,
+      "event": null,
+      "legal": [
+        0,
+        1,
+        2,
+        4,
+        13,
+        70,
+        105,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "539bb2d3580deaaaaa3f250cf8b57a08b6f05aee726d66fad7b6c245a8ca6b63"
+    },
+    "after": {
+      "page": "DELEGATED",
+      "scene": "act1/ELITE/BATTLE/DELEGATED",
+      "engine_steps": 121,
+      "hp": 26,
+      "max_hp": 66,
+      "gold": 115,
+      "floor": 6,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111,
+        112,
+        113
+      ],
+      "gaps": [
+        "hand_belt_effect_or_target_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "fb443d96e1200a535c8390128c9ca13097367ca8e3221ac910c53364a88e05ea"
+    }
+  },
+  "first_semantic": null,
+  "counts": {},
+  "incomplete": 28,
+  "determinism": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "loss",
+    "repeat_trace_sha256": "d753a8fb864aa3f7fef3357d68cd541b3a79d34dd67841929321c343ce4220fe"
+  },
+  "process_receipt": "c85ee0224ec27b80fccf7a79466bbfbc53262c21ce1087943824b601547dd365",
+  "signature": "cbc88a4689451af24e9ba90d6097d3867fd10287a7b1d847ab05cb2b2ea3042d",
+  "output_route": "396d2a56a63954ece47ac66dd90dd9c83efa130b624fb368e69deda54069ca0f"
+}

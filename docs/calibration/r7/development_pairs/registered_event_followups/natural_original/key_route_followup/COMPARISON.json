@@ -1,0 +1,201 @@
+{
+  "original_archive": "2e81369bf697437420e1f5492098a1633d7405632dc5e92c8ea55539b5502dba",
+  "fast_archive": "c6219c6afad2d5ff3177f4680dcf2b818ba95fc6f7759bda4df4a46cc357769e",
+  "signed_inputs": "cfcf671bb9f4cde0ed845c98d61ad130e51bf9c40f7d211b8ba1fd67bcf7ba61",
+  "settled_claim": {
+    "session": "d5aba094-4138-4d0d-8e62-bf43a6797921",
+    "seed": 6916325714768974035,
+    "claim_capture": "59f4e252877d6a01bfe5c33f754c25d6a67014796583cb20c7b95b6d8e1f00aa",
+    "linked_relic": "Blue Candle"
+  },
+  "negative_claims": {
+    "choose_relic": true,
+    "missing_link": true,
+    "offer_still_open": true,
+    "stale_capture": true,
+    "other_session": true
+  },
+  "original_inputs": 188,
+  "registered_inputs": 186,
+  "natural_floor": 10,
+  "terminal_hp": 0,
+  "terminal_gold": 130,
+  "terminal_key": true,
+  "all_commands_same_targets": true,
+  "checks_by_original_state_field": {
+    "act_boss": 189,
+    "potions": 189,
+    "ascension_level": 189,
+    "choice_list": 57,
+    "relics": 189,
+    "room_phase": 189,
+    "act": 189,
+    "current_hp": 189,
+    "class": 189,
+    "floor": 189,
+    "max_hp": 189,
+    "seed": 189,
+    "is_screen_up": 189,
+    "screen_state": 189,
+    "action_phase": 189,
+    "screen_type": 189,
+    "gold": 189,
+    "room_type": 189,
+    "deck": 189,
+    "map": 189,
+    "screen_name": 189,
+    "combat_state": 142,
+    "current_action": 71
+  },
+  "window": [
+    {
+      "native_input": 162,
+      "command": "choose 0",
+      "at_ms": 1795976757450.1482,
+      "before_capture": 704,
+      "after_capture": 706,
+      "previous_native_state_at_send": 703,
+      "sapphire_at_send": false,
+      "before_key": false,
+      "after_key": false,
+      "before_screen": "CHEST",
+      "after_screen": "COMBAT_REWARD",
+      "before_node": null,
+      "offered_nodes": null,
+      "before_floor": 9,
+      "after_floor": 9
+    },
+    {
+      "native_input": 163,
+      "command": "choose 1",
+      "at_ms": 1795976757797.101,
+      "before_capture": 706,
+      "after_capture": 709,
+      "previous_native_state_at_send": 705,
+      "sapphire_at_send": false,
+      "before_key": false,
+      "after_key": false,
+      "before_screen": "COMBAT_REWARD",
+      "after_screen": "COMBAT_REWARD",
+      "before_node": null,
+      "offered_nodes": null,
+      "before_floor": 9,
+      "after_floor": 9,
+      "key_semantics_after": {
+        "raw_held": false,
+        "pending": true,
+        "settled_entitlement": true
+      }
+    },
+    {
+      "native_input": 164,
+      "command": "proceed",
+      "at_ms": 1795976758381.336,
+      "before_capture": 709,
+      "after_capture": 712,
+      "previous_native_state_at_send": 708,
+      "sapphire_at_send": false,
+      "before_key": false,
+      "after_key": false,
+      "before_screen": "COMBAT_REWARD",
+      "after_screen": "MAP",
+      "before_node": null,
+      "offered_nodes": null,
+      "before_floor": 9,
+      "after_floor": 9,
+      "key_semantics_after": {
+        "raw_held": false,
+        "pending": true,
+        "settled_entitlement": true
+      }
+    },
+    {
+      "native_input": 165,
+      "command": "choose 0",
+      "at_ms": 1795976758411.774,
+      "before_capture": 712,
+      "after_capture": 728,
+      "previous_native_state_at_send": 711,
+      "sapphire_at_send": false,
+      "before_key": false,
+      "after_key": true,
+      "before_screen": "MAP",
+      "after_screen": "NONE",
+      "before_node": {
+        "symbol": "T",
+        "x": 3,
+        "y": 8
+      },
+      "offered_nodes": [
+        {
+          "symbol": "E",
+          "x": 3,
+          "y": 9
+        }
+      ],
+      "before_floor": 9,
+      "after_floor": 10,
+      "key_semantics_after": {
+        "raw_held": true,
+        "pending": false,
+        "settled_entitlement": true
+      }
+    }
+  ],
+  "original_movement": [
+    {
+      "record": 714,
+      "time_ms": 1795976758577,
+      "floor": 9,
+      "screen": "MAP",
+      "boundary": "TRANSITION",
+      "sapphire": true
+    },
+    {
+      "record": 715,
+      "time_ms": 1795976760088,
+      "floor": 10,
+      "screen": "NONE",
+      "boundary": "TRANSITION",
+      "sapphire": true
+    }
+  ],
+  "automatic_key": {
+    "record": 713,
+    "floor": 9,
+    "screen": "MAP",
+    "time_ms": 1795976758555
+  },
+  "first_raw_original_difference": null,
+  "original_differences": [],
+  "uuid_occurrences": 5693,
+  "physical_ids": 65,
+  "identity_exceptions": [],
+  "model_differences": [
+    {
+      "native_after": 163,
+      "fields": [
+        "keys"
+      ]
+    },
+    {
+      "native_after": 164,
+      "fields": [
+        "keys"
+      ]
+    },
+    {
+      "native_after": 170,
+      "fields": [
+        "all_player_powers"
+      ]
+    },
+    {
+      "native_after": 188,
+      "fields": [
+        "enemy_intents",
+        "incoming"
+      ]
+    }
+  ]
+}

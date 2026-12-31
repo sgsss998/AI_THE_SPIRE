@@ -1,0 +1,34 @@
+{
+  "archive": "r4",
+  "index": 10,
+  "verified_before": 9,
+  "command": "key CONFIRM",
+  "states": {
+    "expected": {
+      "energy": 0,
+      "monster_hp": [
+        8,
+        12
+      ],
+      "hand": [
+        "Strike_G",
+        "Strike_G",
+        "Strike_G"
+      ]
+    },
+    "observed": {
+      "energy": 1,
+      "monster_hp": [
+        14,
+        12
+      ],
+      "hand": [
+        "Strike_G",
+        "Strike_G",
+        "Strike_G",
+        "Strike_G"
+      ]
+    }
+  },
+  "cause": "Historical physical confirm also invoked Strike_G on enemy 0. CommunicationMod private confirm performed only the requested confirmation. Original AbstractPlayer.useCard logs contain two incidental physical casts, at rows 10 and 66."
+}

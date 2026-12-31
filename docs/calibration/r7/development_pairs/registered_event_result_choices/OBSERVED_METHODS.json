@@ -1,0 +1,171 @@
+{
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "methods": {
+    "events.exordium.BigFish#buttonEffect(I)V": {
+      "sha256": "7aef8692ad085109a5bae2f99cd0b8aa14e047b0a601482ec371d59b1567878f",
+      "operations": [
+        "63: ICONST_1",
+        "95: ICONST_1",
+        "153: INVOKESPECIAL com.megacrit.cardcrawl.cards.curses.Regret.<init>()V",
+        "157: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.returnRandomRelicTier()Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;",
+        "160: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.returnRandomScreenlessRelic(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)Lcom/megacrit/cardcrawl/relics/AbstractRelic;",
+        "199: INVOKESPECIAL com.megacrit.cardcrawl.vfx.cardManip.ShowCardAndObtainEffect.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;FF)V",
+        "222: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.spawnRelicAndObtain(FFLcom/megacrit/cardcrawl/relics/AbstractRelic;)V"
+      ]
+    },
+    "events.exordium.GoopPuddle#buttonEffect(I)V": {
+      "sha256": "0f04790878907b3aead010b2d1a8c2adffd384df9d2b3fe6a46aa9c7f3cfa8f4",
+      "operations": [
+        "76: NEW com.megacrit.cardcrawl.cards.DamageInfo",
+        "84: GETFIELD com.megacrit.cardcrawl.events.exordium.GoopPuddle.damage:I",
+        "87: INVOKESPECIAL com.megacrit.cardcrawl.cards.DamageInfo.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "90: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.damage(Lcom/megacrit/cardcrawl/cards/DamageInfo;)V",
+        "153: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.gainGold(I)V",
+        "184: GETFIELD com.megacrit.cardcrawl.events.exordium.GoopPuddle.damage:I"
+      ]
+    },
+    "dungeons.AbstractDungeon#returnRandomScreenlessRelic(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)Lcom/megacrit/cardcrawl/relics/AbstractRelic;": {
+      "sha256": "1c67ec85868fa7158ba1d69831dba65286b8fe5be84f7618cd2fe67493c08885",
+      "operations": [
+        "38: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.returnRandomRelicKey(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)Ljava/lang/String;",
+        "101: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.returnRandomRelicKey(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)Ljava/lang/String;"
+      ]
+    },
+    "dungeons.AbstractDungeon#returnRandomRelicKey(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)Ljava/lang/String;": {
+      "sha256": "21e5f59043cd51e2e49371eeb1913714ae24da951ff9e13411e49cd206b2a25c",
+      "operations": [
+        "44: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.commonRelicPool:Ljava/util/ArrayList;",
+        "56: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.returnRandomRelicKey(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)Ljava/lang/String;",
+        "63: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.commonRelicPool:Ljava/util/ArrayList;",
+        "67: INVOKEVIRTUAL java.util.ArrayList.remove(I)Ljava/lang/Object;",
+        "77: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.uncommonRelicPool:Ljava/util/ArrayList;",
+        "89: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.returnRandomRelicKey(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)Ljava/lang/String;",
+        "96: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.uncommonRelicPool:Ljava/util/ArrayList;",
+        "100: INVOKEVIRTUAL java.util.ArrayList.remove(I)Ljava/lang/Object;",
+        "110: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.rareRelicPool:Ljava/util/ArrayList;",
+        "126: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.rareRelicPool:Ljava/util/ArrayList;",
+        "130: INVOKEVIRTUAL java.util.ArrayList.remove(I)Ljava/lang/Object;",
+        "140: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.shopRelicPool:Ljava/util/ArrayList;",
+        "152: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.returnRandomRelicKey(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)Ljava/lang/String;",
+        "159: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.shopRelicPool:Ljava/util/ArrayList;",
+        "163: INVOKEVIRTUAL java.util.ArrayList.remove(I)Ljava/lang/Object;",
+        "173: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.bossRelicPool:Ljava/util/ArrayList;",
+        "189: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.bossRelicPool:Ljava/util/ArrayList;",
+        "193: INVOKEVIRTUAL java.util.ArrayList.remove(I)Ljava/lang/Object;",
+        "226: LDC_W  was called in returnRandomRelicKey()"
+      ]
+    },
+    "dungeons.AbstractDungeon#returnRandomRelicTier()Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;": {
+      "sha256": "1dc745be51d26cd22043fcffb68b21f038ffc1dfd969081b6adf7d3eb948f1ff",
+      "operations": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.relicRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "4: BIPUSH 99",
+        "6: INVOKEVIRTUAL com.megacrit.cardcrawl.random.Random.random(II)I"
+      ]
+    },
+    "relics.CeramicFish#onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": {
+      "sha256": "638456bdd1e2b5565f71ef60b64f39b0700a7753ac088fb06cda39165411abe5",
+      "operations": [
+        "3: BIPUSH 9",
+        "5: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.gainGold(I)V"
+      ]
+    },
+    "relics.Matryoshka#<init>()V": {
+      "sha256": "01b25d17cb52556eefff884d632b8acb248cc22a627a8e06a5ac1deee4cc639f",
+      "operations": [
+        "16: PUTFIELD com.megacrit.cardcrawl.relics.Matryoshka.counter:I"
+      ]
+    },
+    "relics.Sundial#onEquip()V": {
+      "sha256": "11847479245f1795364ad600f3945852506da86ece2e3be1ff4b820049ec78bb",
+      "operations": [
+        "2: PUTFIELD com.megacrit.cardcrawl.relics.Sundial.counter:I"
+      ]
+    },
+    "relics.WarPaint#onEquip()V": {
+      "sha256": "bfd7af1e6925f37b50c9ceee7d4b8b4bce5d102bb8c2d37dd8ed246f42b6008d",
+      "operations": [
+        "11: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.masterDeck:Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "41: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+        "51: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.SKILL:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "71: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.miscRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "74: INVOKEVIRTUAL com.megacrit.cardcrawl.random.Random.randomLong()J",
+        "80: INVOKESTATIC java.util.Collections.shuffle(Ljava/util/List;Ljava/util/Random;)V",
+        "97: ICONST_1",
+        "109: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+        "188: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+        "192: ICONST_1",
+        "199: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+        "220: ICONST_1",
+        "288: ICONST_1"
+      ]
+    },
+    "relics.MoltenEgg2#onObtainCard(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V": {
+      "sha256": "b7631ec3ca6e2b7d043ae744a2e80e70b43f8c24791de1f20e0f281b3f9799c9",
+      "operations": [
+        "4: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.ATTACK:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "11: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+        "18: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.upgraded:Z",
+        "25: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V"
+      ]
+    },
+    "relics.TungstenRod#onLoseHpLast(I)I": {
+      "sha256": "b00affa5cfda77873b20a1bef33b7c62c9b047713e82d75b19837749e9524753",
+      "operations": [
+        "9: ICONST_1",
+        "10: ISUB"
+      ]
+    },
+    "characters.AbstractPlayer#gainGold(I)V": {
+      "sha256": "d449e4164932df39a77c5f4b70d7acc61a1d4f8668639dd4fd9002e08b1aa2bb",
+      "operations": [
+        "1: LDC_W Ectoplasm",
+        "11: LDC_W Ectoplasm"
+      ]
+    },
+    "characters.AbstractPlayer#damage(Lcom/megacrit/cardcrawl/cards/DamageInfo;)V": {
+      "sha256": "327949f5082b6826f831e46012dc2bd316830409118bfacdaf612775b2d0ce36",
+      "operations": [
+        "1: GETFIELD com.megacrit.cardcrawl.cards.DamageInfo.output:I",
+        "5: ICONST_1",
+        "23: ICONST_1",
+        "37: ICONST_1",
+        "42: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.decrementBlock(Lcom/megacrit/cardcrawl/cards/DamageInfo;I)I",
+        "47: GETFIELD com.megacrit.cardcrawl.cards.DamageInfo.owner:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+        "89: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.onAttackToChangeDamage(Lcom/megacrit/cardcrawl/cards/DamageInfo;I)I",
+        "97: GETFIELD com.megacrit.cardcrawl.cards.DamageInfo.owner:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+        "104: GETFIELD com.megacrit.cardcrawl.cards.DamageInfo.owner:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+        "141: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.AbstractPower.onAttackToChangeDamage(Lcom/megacrit/cardcrawl/cards/DamageInfo;I)I",
+        "183: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.onAttackedToChangeDamage(Lcom/megacrit/cardcrawl/cards/DamageInfo;I)I",
+        "225: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.AbstractPower.onAttackedToChangeDamage(Lcom/megacrit/cardcrawl/cards/DamageInfo;I)I",
+        "233: GETFIELD com.megacrit.cardcrawl.cards.DamageInfo.owner:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+        "276: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.onAttack(Lcom/megacrit/cardcrawl/cards/DamageInfo;ILcom/megacrit/cardcrawl/core/AbstractCreature;)V",
+        "283: GETFIELD com.megacrit.cardcrawl.cards.DamageInfo.owner:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+        "290: GETFIELD com.megacrit.cardcrawl.cards.DamageInfo.owner:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+        "328: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.AbstractPower.onAttack(Lcom/megacrit/cardcrawl/cards/DamageInfo;ILcom/megacrit/cardcrawl/core/AbstractCreature;)V",
+        "369: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.AbstractPower.onAttacked(Lcom/megacrit/cardcrawl/cards/DamageInfo;I)I",
+        "411: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.onAttacked(Lcom/megacrit/cardcrawl/cards/DamageInfo;I)I",
+        "466: INVOKEVIRTUAL com.megacrit.cardcrawl.relics.AbstractRelic.onLoseHpLast(I)I",
+        "605: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.AbstractPower.wasHPLost(Lcom/megacrit/cardcrawl/cards/DamageInfo;I)V",
+        "652: GETFIELD com.megacrit.cardcrawl.cards.DamageInfo.owner:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+        "659: GETFIELD com.megacrit.cardcrawl.cards.DamageInfo.owner:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+        "697: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.AbstractPower.onInflictDamage(Lcom/megacrit/cardcrawl/cards/DamageInfo;ILcom/megacrit/cardcrawl/core/AbstractCreature;)V",
+        "704: GETFIELD com.megacrit.cardcrawl.cards.DamageInfo.owner:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+        "716: GETFIELD com.megacrit.cardcrawl.cards.DamageInfo.type:Lcom/megacrit/cardcrawl/cards/DamageInfo$DamageType;",
+        "719: GETSTATIC com.megacrit.cardcrawl.cards.DamageInfo$DamageType.HP_LOSS:Lcom/megacrit/cardcrawl/cards/DamageInfo$DamageType;",
+        "733: GETSTATIC com.megacrit.cardcrawl.actions.GameActionManager.damageReceivedThisTurn:I",
+        "738: PUTSTATIC com.megacrit.cardcrawl.actions.GameActionManager.damageReceivedThisTurn:I",
+        "741: GETSTATIC com.megacrit.cardcrawl.actions.GameActionManager.damageReceivedThisCombat:I",
+        "746: PUTSTATIC com.megacrit.cardcrawl.actions.GameActionManager.damageReceivedThisCombat:I",
+        "755: ISUB",
+        "781: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.damagedThisCombat:I",
+        "784: ICONST_1",
+        "786: PUTFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.damagedThisCombat:I",
+        "904: ICONST_1",
+        "956: ICONST_1",
+        "1079: GETFIELD com.megacrit.cardcrawl.relics.LizardTail.counter:I",
+        "1103: ICONST_1"
+      ]
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "index": 1050,
+  "signature": "3e45b0cee34b42c8a4b940f5356c958b2b96842e0ecaecf6d0b6bbb7088c1595",
+  "case": "c5d27a22968c44d1c335e3b56203a04244e56a2c6c9730a1a4d84572b85e7d69",
+  "retail": "5c6cf71bc696db1ea25a2a6d5a91f1c6dbe5aab625c8978d129eeb4e4c21be6c",
+  "object_ids": {
+    "1e89777e-8eba-45f5-9189-e37f65008d53": 4,
+    "0820dfda-e628-49bc-bc23-c0508339dcc9": 6,
+    "1dd1d5a3-5c66-45e4-bab9-231f698e207b": 9,
+    "43d50e56-a041-4df8-a840-64bf26d23a8a": 7,
+    "d75f7674-ee11-4c5b-bcaa-25830d295293": 10,
+    "4553d20d-adb4-4fa3-b2b9-3db8062e0d1f": 8,
+    "0285cbf4-dd8b-4eaa-bfa1-2ea02b2967f0": 0,
+    "d070f368-2b33-4ab2-ad83-7c5d7d7983f1": 11,
+    "1c302864-7c51-404d-b0de-188f652dd5ba": 3,
+    "3a0bbd8d-64ff-44f2-983f-3288418120db": 5,
+    "f10ea59d-8081-441b-bb94-72c09731bcd1": 12,
+    "6380d1e9-0316-4b27-b385-3a34e346d12b": 1,
+    "8b9825d5-4270-4733-983f-d6298f15d5b4": 2
+  },
+  "rows": [
+    {
+      "command": "potion use 1",
+      "action": 71,
+      "screen": "NONE",
+      "hp": 59,
+      "powers": {},
+      "selected": [],
+      "original_queue": [],
+      "model_queue": [],
+      "rights": [
+        70,
+        71,
+        105,
+        106,
+        170
+      ]
+    },
+    {
+      "command": "choose 0",
+      "action": 110,
+      "screen": "HAND_SELECT",
+      "hp": 59,
+      "powers": {},
+      "selected": [],
+      "original_queue": [
+        [
+          "WaitAction",
+          0,
+          -1
+        ]
+      ],
+      "model_queue": [],
+      "rights": [
+        70,
+        105,
+        110,
+        111,
+        112,
+        172
+      ]
+    },
+    {
+      "command": "potion discard 0",
+      "action": 105,
+      "screen": "HAND_SELECT",
+      "hp": 59,
+      "powers": {},
+      "selected": [
+        4
+      ],
+      "original_queue": [
+        [
+          "WaitAction",
+          0,
+          -1
+        ]
+      ],
+      "model_queue": [],
+      "rights": [
+        70,
+        105,
+        110,
+        111,
+        172,
+        179
+      ]
+    },
+    {
+      "command": "confirm",
+      "action": 172,
+      "screen": "HAND_SELECT",
+      "hp": 59,
+      "powers": {},
+      "selected": [
+        4
+      ],
+      "original_queue": [
+        [
+          "WaitAction",
+          0,
+          -1
+        ]
+      ],
+      "model_queue": [],
+      "rights": [
+        110,
+        111,
+        172,
+        179
+      ]
+    },
+    {
+      "command": "stop_after",
+      "action": null,
+      "screen": "NONE",
+      "hp": 59,
+      "powers": {},
+      "selected": [],
+      "original_queue": [],
+      "model_queue": [],
+      "rights": [
+        170
+      ]
+    }
+  ]
+}

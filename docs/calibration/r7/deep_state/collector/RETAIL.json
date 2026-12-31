@@ -1,0 +1,55 @@
+{
+  "jar_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "encounter": [
+    "2548: DUP",
+    "2549: NEW com.megacrit.cardcrawl.monsters.city.TheCollector",
+    "2552: DUP",
+    "2553: INVOKESPECIAL com.megacrit.cardcrawl.monsters.city.TheCollector.<init>()V",
+    "2556: INVOKESPECIAL com.megacrit.cardcrawl.monsters.MonsterGroup.<init>(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V",
+    "2559: ARETURN"
+  ],
+  "starting_x": [
+    60
+  ],
+  "summons_x": [
+    -100,
+    -285
+  ],
+  "order": [
+    "far_torch",
+    "near_torch",
+    "collector"
+  ],
+  "object_identity_tests": 4,
+  "spawn_interval": [
+    "51: ALOAD_0",
+    "52: GETFIELD com.megacrit.cardcrawl.monsters.city.TheCollector.spawnX:F",
+    "55: LDC -185.0",
+    "57: ILOAD_1",
+    "58: I2F",
+    "59: FMUL",
+    "60: FADD",
+    "61: LDC -5.0",
+    "63: LDC 25.0",
+    "65: INVOKESTATIC com.badlogic.gdx.math.MathUtils.random(FF)F",
+    "68: INVOKESPECIAL com.megacrit.cardcrawl.monsters.city.TorchHead.<init>(FF)V",
+    "71: ASTORE_2",
+    "72: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.actionManager:Lcom/megacrit/cardcrawl/actions/GameActionManager;",
+    "75: NEW com.megacrit.cardcrawl.actions.utility.SFXAction",
+    "78: DUP",
+    "79: LDC MONSTER_COLLECTOR_SUMMON",
+    "81: INVOKESPECIAL com.megacrit.cardcrawl.actions.utility.SFXAction.<init>(Ljava/lang/String;)V",
+    "84: INVOKEVIRTUAL com.megacrit.cardcrawl.actions.GameActionManager.addToBottom(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+    "87: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.actionManager:Lcom/megacrit/cardcrawl/actions/GameActionManager;",
+    "90: NEW com.megacrit.cardcrawl.actions.common.SpawnMonsterAction",
+    "93: DUP",
+    "94: ALOAD_2",
+    "95: ICONST_1",
+    "96: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.SpawnMonsterAction.<init>(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;Z)V"
+  ],
+  "game_methods": [
+    "SpawnMonsterAction.update",
+    "MonsterGroup.addMonster",
+    "Strike_Green.use"
+  ]
+}

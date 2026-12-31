@@ -1,0 +1,922 @@
+{
+  "signature": "c83d5bd6986e01b097307bafad352eec97a3fc33c08aed0db1c89d50395cf74f",
+  "registered": 29,
+  "original_frames": 258,
+  "original_commands": 229,
+  "shown_positions": 463,
+  "potion_types": [
+    "Ancient Potion",
+    "BlessingOfTheForge",
+    "Block Potion",
+    "ColorlessPotion",
+    "CultistPotion",
+    "CunningPotion",
+    "EssenceOfSteel",
+    "Explosive Potion",
+    "Fire Potion",
+    "Poison Potion",
+    "Regen Potion",
+    "SkillPotion",
+    "SmokeBomb",
+    "SneckoOil",
+    "SteroidPotion",
+    "Weak Potion"
+  ],
+  "endpoints": {
+    "loss": 21,
+    "unsupported": 8
+  },
+  "natural_clean": 20,
+  "cases": [
+    {
+      "index": 886,
+      "frames": 9,
+      "commands": 8,
+      "positions": 21,
+      "available_potions": [
+        "Fire Potion",
+        "Fire Potion"
+      ],
+      "upgraded": 3,
+      "old_prefix": 258,
+      "identical_prefix": 258,
+      "end": "loss",
+      "floor": 27,
+      "clean": false,
+      "first_issue": {
+        "step": 436,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/REST/REST_ROOM/DELEGATED",
+          "engine_steps": 366,
+          "hp": 50,
+          "max_hp": 66,
+          "gold": 13,
+          "floor": 23,
+          "act": 2,
+          "event": null,
+          "legal": [
+            105,
+            110
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "f4e40746340b7f68a88b96b6da97a90906b433b03173ca2683eee439722c8536"
+        },
+        "after": {
+          "page": "PERMANENT_CARD_GRID",
+          "scene": "act2/REST/CARD_SELECT/PERMANENT_CARD_GRID",
+          "engine_steps": 367,
+          "hp": 50,
+          "max_hp": 66,
+          "gold": 13,
+          "floor": 23,
+          "act": 2,
+          "event": null,
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            173
+          ],
+          "gaps": [
+            "occupied_smith_inventory_controls_not_exhaustively_checked"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "5090dca6ea497d121c8dab5169e32f7d24dc3504d806699b3552058610132a23"
+        }
+      }
+    },
+    {
+      "index": 1008,
+      "frames": 9,
+      "commands": 8,
+      "positions": 18,
+      "available_potions": [
+        "Regen Potion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 344,
+      "identical_prefix": 344,
+      "end": "unsupported",
+      "floor": 33,
+      "clean": false,
+      "first_issue": {
+        "step": 445,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/BOSS/BATTLE/DELEGATED",
+          "engine_steps": 383,
+          "hp": 12,
+          "max_hp": 66,
+          "gold": 54,
+          "floor": 33,
+          "act": 2,
+          "event": null,
+          "legal": [
+            2,
+            3,
+            10,
+            11,
+            70,
+            105,
+            170
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "54b96b3c8035026a4821d870e5ab1de9ecdb35178061ad5970070d5b532a3eb1"
+        },
+        "after": {
+          "page": "DELEGATED",
+          "scene": "act2/BOSS/BATTLE/DELEGATED",
+          "engine_steps": 384,
+          "hp": 12,
+          "max_hp": 66,
+          "gold": 54,
+          "floor": 33,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "death_boundary_unknown"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "7e2d038d756679266f8893002a0fab56f12cf1c277ea42137eaa25e58abae198"
+        }
+      }
+    },
+    {
+      "index": 1052,
+      "frames": 9,
+      "commands": 8,
+      "positions": 26,
+      "available_potions": [
+        "SteroidPotion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 253,
+      "identical_prefix": 253,
+      "end": "unsupported",
+      "floor": 30,
+      "clean": false,
+      "first_issue": {
+        "step": 601,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 518,
+          "hp": 2,
+          "max_hp": 33,
+          "gold": 74,
+          "floor": 30,
+          "act": 2,
+          "event": "AUGMENTER",
+          "legal": [
+            110,
+            111,
+            112
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "4b3428309bf8643dac22149d9dbabfb2349f5a042adfddd4b96b1cacfd08065a"
+        },
+        "after": {
+          "page": "GRID_UNVERIFIED",
+          "scene": "act2/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+          "engine_steps": 519,
+          "hp": 2,
+          "max_hp": 33,
+          "gold": 74,
+          "floor": 30,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "permanent_grid_task_origin_or_occurrence_binding_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "61ab1091926646d9de24b96a9a7f0615ec1d2793b257fc4228253f74d4d88e00"
+        }
+      }
+    },
+    {
+      "index": 1091,
+      "frames": 9,
+      "commands": 8,
+      "positions": 13,
+      "available_potions": [
+        "SneckoOil",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 58,
+      "identical_prefix": 58,
+      "end": "loss",
+      "floor": 7,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 1148,
+      "frames": 9,
+      "commands": 8,
+      "positions": 15,
+      "available_potions": [
+        "Block Potion",
+        "Fire Potion"
+      ],
+      "upgraded": 3,
+      "old_prefix": 156,
+      "identical_prefix": 156,
+      "end": "loss",
+      "floor": 11,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 1355,
+      "frames": 9,
+      "commands": 8,
+      "positions": 13,
+      "available_potions": [
+        "CunningPotion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 90,
+      "identical_prefix": 90,
+      "end": "loss",
+      "floor": 7,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 2020,
+      "frames": 8,
+      "commands": 7,
+      "positions": 11,
+      "available_potions": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "upgraded": 4,
+      "old_prefix": 107,
+      "identical_prefix": 107,
+      "end": "loss",
+      "floor": 16,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 3499,
+      "frames": 9,
+      "commands": 8,
+      "positions": 16,
+      "available_potions": [
+        "SneckoOil",
+        "EssenceOfSteel"
+      ],
+      "upgraded": 3,
+      "old_prefix": 170,
+      "identical_prefix": 170,
+      "end": "loss",
+      "floor": 16,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 3504,
+      "frames": 8,
+      "commands": 7,
+      "positions": 13,
+      "available_potions": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 153,
+      "identical_prefix": 153,
+      "end": "loss",
+      "floor": 7,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 4009,
+      "frames": 9,
+      "commands": 8,
+      "positions": 19,
+      "available_potions": [
+        "EssenceOfSteel",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 173,
+      "identical_prefix": 173,
+      "end": "loss",
+      "floor": 8,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 4078,
+      "frames": 9,
+      "commands": 8,
+      "positions": 15,
+      "available_potions": [
+        "SmokeBomb",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 135,
+      "identical_prefix": 135,
+      "end": "loss",
+      "floor": 14,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 4245,
+      "frames": 9,
+      "commands": 8,
+      "positions": 18,
+      "available_potions": [
+        "Explosive Potion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 374,
+      "identical_prefix": 374,
+      "end": "loss",
+      "floor": 33,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 4806,
+      "frames": 9,
+      "commands": 8,
+      "positions": 23,
+      "available_potions": [
+        "Block Potion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 233,
+      "identical_prefix": 233,
+      "end": "unsupported",
+      "floor": 19,
+      "clean": false,
+      "first_issue": {
+        "step": 336,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 292,
+          "hp": 55,
+          "max_hp": 66,
+          "gold": 205,
+          "floor": 19,
+          "act": 2,
+          "event": "THE_LIBRARY",
+          "legal": [
+            110,
+            111
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "0d17922eb71b666565fc203792085c867c221494f299f5f9b8abc90fd36f0cdc"
+        },
+        "after": {
+          "page": "GRID_UNVERIFIED",
+          "scene": "act2/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+          "engine_steps": 293,
+          "hp": 55,
+          "max_hp": 66,
+          "gold": 205,
+          "floor": 19,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "permanent_grid_task_origin_or_occurrence_binding_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "9eca9272fdcb5717ff42a9366746ee4ec069471795001353c86e37e42699b61c"
+        }
+      }
+    },
+    {
+      "index": 4865,
+      "frames": 9,
+      "commands": 8,
+      "positions": 8,
+      "available_potions": [
+        "Poison Potion",
+        "Potion Slot"
+      ],
+      "upgraded": 16,
+      "old_prefix": 289,
+      "identical_prefix": 289,
+      "end": "unsupported",
+      "floor": 28,
+      "clean": false,
+      "first_issue": {
+        "step": 401,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 355,
+          "hp": 28,
+          "max_hp": 71,
+          "gold": 247,
+          "floor": 28,
+          "act": 2,
+          "event": "DUPLICATOR",
+          "legal": [
+            110,
+            111
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "b9d76ca45a5593ab8d0218b384886410c4d3195e980128a86e570b5c218770af"
+        },
+        "after": {
+          "page": "GRID_UNVERIFIED",
+          "scene": "act2/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+          "engine_steps": 356,
+          "hp": 28,
+          "max_hp": 71,
+          "gold": 247,
+          "floor": 28,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "permanent_grid_task_origin_or_occurrence_binding_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "3c16e0b4ea94817c467024934e7481307279973f2808c011168047276970c101"
+        }
+      }
+    },
+    {
+      "index": 4980,
+      "frames": 9,
+      "commands": 8,
+      "positions": 17,
+      "available_potions": [
+        "Weak Potion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 170,
+      "identical_prefix": 170,
+      "end": "loss",
+      "floor": 16,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 5159,
+      "frames": 9,
+      "commands": 8,
+      "positions": 12,
+      "available_potions": [
+        "Ancient Potion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 70,
+      "identical_prefix": 70,
+      "end": "unsupported",
+      "floor": 13,
+      "clean": false,
+      "first_issue": {
+        "step": 196,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 179,
+          "hp": 11,
+          "max_hp": 66,
+          "gold": 143,
+          "floor": 13,
+          "act": 1,
+          "event": "WING_STATUE",
+          "legal": [
+            105,
+            110,
+            111,
+            112
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "e96c153e665e3141db6067c16ffb632123bae4f9c7d643f29d982e58a9e08169"
+        },
+        "after": {
+          "page": "GRID_UNVERIFIED",
+          "scene": "act1/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+          "engine_steps": 180,
+          "hp": 5,
+          "max_hp": 66,
+          "gold": 143,
+          "floor": 13,
+          "act": 1,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "permanent_grid_task_origin_or_occurrence_binding_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "4c46ef08fa21242ef6438c311795edf538430ac72de7e161fc9e86ec7bdd4311"
+        }
+      }
+    },
+    {
+      "index": 5496,
+      "frames": 9,
+      "commands": 8,
+      "positions": 12,
+      "available_potions": [
+        "SkillPotion",
+        "Potion Slot"
+      ],
+      "upgraded": 4,
+      "old_prefix": 150,
+      "identical_prefix": 150,
+      "end": "loss",
+      "floor": 13,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 6314,
+      "frames": 9,
+      "commands": 8,
+      "positions": 12,
+      "available_potions": [
+        "BlessingOfTheForge",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 168,
+      "identical_prefix": 168,
+      "end": "loss",
+      "floor": 13,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 6805,
+      "frames": 9,
+      "commands": 8,
+      "positions": 18,
+      "available_potions": [
+        "ColorlessPotion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 157,
+      "identical_prefix": 157,
+      "end": "loss",
+      "floor": 16,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 6831,
+      "frames": 9,
+      "commands": 8,
+      "positions": 22,
+      "available_potions": [
+        "Fire Potion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 509,
+      "identical_prefix": 509,
+      "end": "unsupported",
+      "floor": 28,
+      "clean": false,
+      "first_issue": {
+        "step": 514,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 459,
+          "hp": 11,
+          "max_hp": 46,
+          "gold": 256,
+          "floor": 28,
+          "act": 2,
+          "event": "OMINOUS_FORGE",
+          "legal": [
+            105,
+            110,
+            111,
+            112
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "f9412c4bc684495d662274be191532f260abc9051eb225c6c5935ddfeb6d5489"
+        },
+        "after": {
+          "page": "GRID_UNVERIFIED",
+          "scene": "act2/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+          "engine_steps": 460,
+          "hp": 11,
+          "max_hp": 46,
+          "gold": 256,
+          "floor": 28,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "permanent_grid_task_origin_or_occurrence_binding_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "0f5e077d9f31a8da88ae4f6b745c2b169f17e04d6042efeaee0d6d0a266715bf"
+        }
+      }
+    },
+    {
+      "index": 7142,
+      "frames": 8,
+      "commands": 7,
+      "positions": 12,
+      "available_potions": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 123,
+      "identical_prefix": 123,
+      "end": "loss",
+      "floor": 7,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 7197,
+      "frames": 9,
+      "commands": 8,
+      "positions": 15,
+      "available_potions": [
+        "Fire Potion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 128,
+      "identical_prefix": 128,
+      "end": "loss",
+      "floor": 16,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 7844,
+      "frames": 9,
+      "commands": 8,
+      "positions": 16,
+      "available_potions": [
+        "Explosive Potion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 221,
+      "identical_prefix": 221,
+      "end": "loss",
+      "floor": 16,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 8077,
+      "frames": 9,
+      "commands": 8,
+      "positions": 18,
+      "available_potions": [
+        "Block Potion",
+        "Potion Slot",
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 207,
+      "identical_prefix": 207,
+      "end": "unsupported",
+      "floor": 13,
+      "clean": false,
+      "first_issue": {
+        "step": 211,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/REST/MAP_SCREEN/DELEGATED",
+          "engine_steps": 187,
+          "hp": 28,
+          "max_hp": 60,
+          "gold": 142,
+          "floor": 12,
+          "act": 1,
+          "event": null,
+          "legal": [
+            105,
+            110,
+            111,
+            112
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "562f6da32f67787a957a89c07dbc3a752d8196f659a32235ab3d74554461f98e"
+        },
+        "after": {
+          "page": "DELEGATED",
+          "scene": "act1/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 188,
+          "hp": 28,
+          "max_hp": 60,
+          "gold": 142,
+          "floor": 13,
+          "act": 1,
+          "event": "MATCH_AND_KEEP",
+          "legal": [
+            105
+          ],
+          "gaps": [
+            "unresolved_choice_boundary:Env.matchSeen.public_grid",
+            "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "3f7954ca5cf0639352454fcbe05f9289cbe15b3810462b2d029ce70e74d293a0"
+        }
+      }
+    },
+    {
+      "index": 8766,
+      "frames": 9,
+      "commands": 8,
+      "positions": 12,
+      "available_potions": [
+        "CultistPotion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 257,
+      "identical_prefix": 257,
+      "end": "loss",
+      "floor": 16,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 8829,
+      "frames": 9,
+      "commands": 8,
+      "positions": 16,
+      "available_potions": [
+        "SteroidPotion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 294,
+      "identical_prefix": 294,
+      "end": "unsupported",
+      "floor": 27,
+      "clean": false,
+      "first_issue": {
+        "step": 366,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 322,
+          "hp": 29,
+          "max_hp": 46,
+          "gold": 0,
+          "floor": 27,
+          "act": 2,
+          "event": "PURIFIER",
+          "legal": [
+            105,
+            110,
+            111
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "eaf742c092676ab439bab6bba626b290b08f36bcb8348e1294b43eb4e1ff5db0"
+        },
+        "after": {
+          "page": "GRID_UNVERIFIED",
+          "scene": "act2/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+          "engine_steps": 323,
+          "hp": 29,
+          "max_hp": 46,
+          "gold": 0,
+          "floor": 27,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "permanent_grid_task_origin_or_occurrence_binding_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "1ffb1a2169d2aacf80e614c15a409c1bdb33ec99338c5d8c8fa5749db6b5f28d"
+        }
+      }
+    },
+    {
+      "index": 9143,
+      "frames": 9,
+      "commands": 8,
+      "positions": 21,
+      "available_potions": [
+        "Poison Potion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 391,
+      "identical_prefix": 391,
+      "end": "loss",
+      "floor": 24,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 9396,
+      "frames": 9,
+      "commands": 8,
+      "positions": 18,
+      "available_potions": [
+        "CunningPotion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 173,
+      "identical_prefix": 173,
+      "end": "loss",
+      "floor": 13,
+      "clean": true,
+      "first_issue": null
+    },
+    {
+      "index": 9639,
+      "frames": 9,
+      "commands": 8,
+      "positions": 13,
+      "available_potions": [
+        "Fire Potion",
+        "Potion Slot"
+      ],
+      "upgraded": 3,
+      "old_prefix": 111,
+      "identical_prefix": 111,
+      "end": "loss",
+      "floor": 7,
+      "clean": true,
+      "first_issue": null
+    }
+  ],
+  "fruit_return_signature": "8991438ffab3e86c58ff377bae736209e3427dff2ad6dd13d83678aa3297cdf1",
+  "fruit_native": "f13ce4c9b1c0a241de23192f20ffc478e3ef1b1f76708990bb999db8ba32c9d9"
+}

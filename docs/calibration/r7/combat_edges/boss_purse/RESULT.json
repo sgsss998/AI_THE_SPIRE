@@ -1,0 +1,224 @@
+{
+  "binding": {
+    "seed": 54072728,
+    "returned": 60,
+    "original": {
+      "rewards": [
+        {
+          "gold": 60,
+          "reward_type": "STOLEN_GOLD"
+        },
+        {
+          "gold": 19,
+          "reward_type": "GOLD"
+        },
+        {
+          "potion": {
+            "can_discard": true,
+            "can_use": false,
+            "id": "Ancient Potion",
+            "is_thrown": false,
+            "name": "先古药水",
+            "native_target_required": false,
+            "requires_target": false
+          },
+          "reward_type": "POTION"
+        },
+        {
+          "reward_type": "CARD"
+        }
+      ]
+    },
+    "receipts": [
+      {
+        "sequence": 775,
+        "action": 11,
+        "command": "play 2 0",
+        "before_hash": "17eb55c8bc2f2f026768a7b4de5a069297e35184fd55b1c04f6028fab7e8c21e",
+        "after_hash": "c0fa7eba5aea3428e1c8096945be85d1a27b95c6a5b3d96cbfeb6c3e99ffb287",
+        "receipt_sha256": "51328da5adba7cd219c2bb7034d0c0bf95dfa3730ea62df1868cbff65611801c",
+        "request_id": "da1308f8-bbfe-40c5-9614-b3f86b20a3a7"
+      },
+      {
+        "sequence": 776,
+        "action": 110,
+        "command": "choose 0",
+        "before_hash": "c0fa7eba5aea3428e1c8096945be85d1a27b95c6a5b3d96cbfeb6c3e99ffb287",
+        "after_hash": "ad71a582fcaefa2e37bf9db8c02e69ffc2f63c190f6bdef2c5dae8d4d34ed048",
+        "receipt_sha256": "5a79626992f32e49b80c6dd77af535235b06ef47fc3589e351bf5333dc4f8725",
+        "request_id": "125028e3-1da2-48ff-be8f-d2f007c337f1"
+      },
+      {
+        "sequence": 777,
+        "action": 110,
+        "command": "choose 0",
+        "before_hash": "ad71a582fcaefa2e37bf9db8c02e69ffc2f63c190f6bdef2c5dae8d4d34ed048",
+        "after_hash": "97a571eac512a488cc66a8d56bd984079edd8573a1912fb44b9cfdc7db85b164",
+        "receipt_sha256": "2fc066c45a8fba11ca1fdfddfbcfd500390bb286bb10ffabce0b26a657fffec7",
+        "request_id": "8b4ff14d-a268-4f20-84af-62da69f49e73"
+      },
+      {
+        "sequence": 778,
+        "action": 110,
+        "command": "choose 0",
+        "before_hash": "97a571eac512a488cc66a8d56bd984079edd8573a1912fb44b9cfdc7db85b164",
+        "after_hash": "9760d33e28c81bca418d93be1022f95ca6e402f033171c2cef816844069b13b2",
+        "receipt_sha256": "0b32d499e1f9d61c11b7633ecc6f7fcb51a9d09f8de9a9bbd382ad26dcc061df",
+        "request_id": "5a182f97-66a7-40a4-9f63-e31188fb40bc"
+      },
+      {
+        "sequence": 779,
+        "action": 110,
+        "command": "choose 0",
+        "before_hash": "9760d33e28c81bca418d93be1022f95ca6e402f033171c2cef816844069b13b2",
+        "after_hash": "618604e4ce45ceb8143f13e1f7ae61bf97fae6757915158532325f8088a23d7b",
+        "receipt_sha256": "58a0b99271aab625f5aca56c689959c3d0dcbf5dc22fca4fdc66afced00ee9f1",
+        "request_id": "63c7309c-4146-4ce2-a2de-e5cd972045c0"
+      },
+      {
+        "sequence": 780,
+        "action": 110,
+        "command": "choose 0",
+        "before_hash": "618604e4ce45ceb8143f13e1f7ae61bf97fae6757915158532325f8088a23d7b",
+        "after_hash": "43b432c65ca79cf50413a732b7fdd574561f30fcd14b0cb832c258683e2d9630",
+        "receipt_sha256": "b04b6d4c7202f6e7bcdb0a439fb51dacbd251c9faa1ba9ff2ba2497533696e38",
+        "request_id": "177327fd-3a05-41ba-8f5e-00c3057af977"
+      },
+      {
+        "sequence": 782,
+        "action": 171,
+        "command": "proceed",
+        "before_hash": "6e09f34c50eceddce5a3f7cd34e5fa4d5dc25451a84519d756890b824b3a0b00",
+        "after_hash": "fbd989002c2ee2b2c0c6a0308cdf8158bbffded9644f9c89b8a603d25a444c5a",
+        "receipt_sha256": "0058ba87f7d7b252bd49b5ad9389093a298ae810149c2eba92f4f1d7411cc42a",
+        "request_id": "7a1b3e3e-6dae-4944-b68a-ac04686210a1"
+      }
+    ]
+  },
+  "gold": [
+    {
+      "first": 110,
+      "wallets": [
+        144,
+        204,
+        223
+      ],
+      "remaining_gold": [
+        4,
+        19.0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "first": 111,
+      "wallets": [
+        144,
+        163,
+        223
+      ],
+      "remaining_gold": [
+        4,
+        60,
+        1,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "action": 105,
+      "after_page": "COMBAT_REWARD",
+      "options": [
+        110,
+        111,
+        112,
+        113,
+        171
+      ],
+      "potions": [
+        0.0,
+        0.0
+      ],
+      "wallet": 144
+    },
+    {
+      "action": 112,
+      "after_page": "COMBAT_REWARD",
+      "options": [
+        105,
+        106,
+        110,
+        111,
+        112,
+        171
+      ],
+      "potions": [
+        6.0,
+        4.0
+      ],
+      "wallet": 144
+    },
+    {
+      "action": 113,
+      "after_page": "CARD_REWARD",
+      "options": [
+        105,
+        110,
+        111,
+        112,
+        177
+      ],
+      "potions": [
+        6.0,
+        0.0
+      ],
+      "wallet": 144
+    },
+    {
+      "action": 171,
+      "after_page": "DELEGATED",
+      "options": [
+        105,
+        110,
+        111
+      ],
+      "potions": [
+        6.0,
+        0.0
+      ],
+      "wallet": 144
+    }
+  ],
+  "interface": {
+    "state_version": "silent-compact-neow-black-star-v7+settled-neow-curse-and-all-gold-purge-v1+candidate-chest-flex-discard-v1+golden-wing-instance-removal-v1+neow-potion-reward-v1+settled-ordinary-acid-slime-v1+ordinary-zero-power-death-v1+ordinary-death-settlement-and-discard-v1+spore-public-history-and-terminal-v1+ordinary-death-targets-v1+settled-poisoned-ordinary-target-v1+r3-spore-receipts-v1+neow-direct-results-v1+neow-transform-two-grid-v1+neow-free-maxhp-leave-v1+neow-common-relic-leave-v1+permanent-removals-v1+opening-map-visible-choice-count-v1+first-fight-public-turn-counters-v1+ordinary-reward-source-v1+shining-light-ordinary-survivable-v1+public-paid-event-receipts-v1+public-hand-cost-icons-v1+neow-checked-direct-rules-v1+ordinary-reward-inventory-v1+ordinary-map-route-count-v1+ordinary-shop-affordable-rows-v1+visible-map-exits-v1+targeted-gold-row-v1+ending-map-visible-route-v1+neow-paid-250-gold-v1+public-permanent-upgrade-v1+neow-paid-rare-cards-v1+visible-match-board-v1+resource-events-shining-and-passive-boss-swap-v1+boss-combat-loot-and-wrist-discard-v1+linked-treasure-rewards-v1+r2-event-quotes-v1+public-hand-cost-icons-v1+privileged-draw-top-v1+tea-pending-v1+silent-a20-round4-v1+silent-a20-round5-v1+silent-a20-round6-v1+silent-a20-round7-v1+r7-combat-events-rewards-v2+r7-opening-shop-potions-v3+r7-casualties-hand-pandora-v4+r7-opening-thief-rewards-v5+privileged-thief-purses-v1+event-defeat-v1+r7-events-and-grids-v6+r7-native-choices-v7+r7-opening-inventory-v8+r7-gifts-and-combat-v9+r7-shrine-choices-v10+r7-physical-rewards-v11+single-looter-purse-with-tea",
+    "state_sha256": "cb0c9a2cbdefb6510aee941c0c7fd60818bc7a793fb69984c4f9a323a5573e0f",
+    "card_registry_sha256": "cc7dd2446135675ad273bbdc09914909f8ab1c0aca854a8c00dd3d8b6f91a26a",
+    "action_version": "silent-canonical-row-a193-v1",
+    "action_adapter_version": "canonical-row-choice64-v1+frontier-settled+compact-decisions-v2+public-transitions-v1+ordinary-events-rewards-v1+shop-reward-discard-gold-and-death-settlement-v1+ending-route-paid-neow-permanent-upgrade-cancel-and-complete-card-masks-v2+ordinary-targets-and-victory-loot-v1+match-poison-and-idol-v1+resource-events-shining-and-passive-boss-swap-v1+boss-combat-loot-and-wrist-discard-v1+settled-neow-and-linked-chest-rewards-v1+round1-flex-chest-v1+round2-v1+round3-calibration-v1+silent-a20-round4-v1+silent-a20-round5-v1+silent-a20-round6-v1+silent-a20-round7-v1+r7-combat-events-rewards-v2+r7-opening-shop-potions-v3+r7-casualties-hand-pandora-v4+r7-opening-thief-rewards-v5+r7-events-and-grids-v6+r7-native-choices-v7+r7-opening-inventory-v8+r7-gifts-and-combat-v9+r7-shrine-choices-v10+r7-physical-rewards-v11+single-looter-purse-with-tea",
+    "action_contract_sha256": "0ae8ba53dfdde48ad0f4a4ae03cfd045fc2677ac50df3cae9a6ed7558962b78e",
+    "action_coordinates": "observation_monster_row",
+    "action_source_sha256": "197ad6f4b027bc6c5a109f29cbfae0398cb76cb9aa90e7b4e004842094a52488",
+    "state_decoder_sha256": "1d7fdd4d28f208385f7e253bd12d4f555aa36470a0f434d6705ff6cc0f240542",
+    "backend_build_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+    "backend_commit": "482b3ef29c93746ada7d6fd0fd16885d7cc30b1f",
+    "backend_observation_version": 4,
+    "backend_observation_dimension": 1761,
+    "backend_actions": 146,
+    "observation_dimension": 3127,
+    "actions": 193
+  },
+  "routes_sha256": "07365b4e9a911d92ea11db3636386933207e76014e4212ce3392e2d3700cdb63",
+  "source_sha256": {
+    "session.py": "e1df8a4a961c2cb715a397c75a47269f7e04b095378bc5f1cc32e088e3e014b6",
+    "candidate.py": "5ab39e93d2b3f28f6786d390ba64c273bf752335aa036795d09a09904df88c59",
+    "verify.py": "345a38b70bb402cd99258c47779e8cdaa57505136f80a2a767cedc14ab237265",
+    "expanded.py": "43f73ed172d7cc0d845a61baa3a832e6a627773a1eb65ada4c26cbd6a2ecd88d",
+    "test_purse.py": "623493596f1bd10597414984fd677e8f8cabc64c9681ab81ba587b5ae6cf9661",
+    "routes.py": "ee236834221899c3225865d21fd28107b78b1099f62a02da11cebc95d36c323e"
+  }
+}

@@ -1,0 +1,703 @@
+{
+  "interface": {
+    "state_version": "silent-compact-neow-black-star-v7+settled-neow-curse-and-all-gold-purge-v1+candidate-chest-flex-discard-v1+golden-wing-instance-removal-v1+neow-potion-reward-v1+settled-ordinary-acid-slime-v1+ordinary-zero-power-death-v1+ordinary-death-settlement-and-discard-v1+spore-public-history-and-terminal-v1+ordinary-death-targets-v1+settled-poisoned-ordinary-target-v1+r3-spore-receipts-v1+neow-direct-results-v1+neow-transform-two-grid-v1+neow-free-maxhp-leave-v1+neow-common-relic-leave-v1+permanent-removals-v1+opening-map-visible-choice-count-v1+first-fight-public-turn-counters-v1+ordinary-reward-source-v1+shining-light-ordinary-survivable-v1+public-paid-event-receipts-v1+public-hand-cost-icons-v1+neow-checked-direct-rules-v1+ordinary-reward-inventory-v1+ordinary-map-route-count-v1+ordinary-shop-affordable-rows-v1+visible-map-exits-v1+targeted-gold-row-v1+ending-map-visible-route-v1+neow-paid-250-gold-v1+public-permanent-upgrade-v1+neow-paid-rare-cards-v1+visible-match-board-v1+resource-events-shining-and-passive-boss-swap-v1+boss-combat-loot-and-wrist-discard-v1+linked-treasure-rewards-v1+r2-event-quotes-v1+public-hand-cost-icons-v1+privileged-draw-top-v1+tea-pending-v1+silent-a20-round4-v1+silent-a20-round5-v1+silent-a20-round6-v1+silent-a20-round7-v1+r7-combat-events-rewards-v2+r7-opening-shop-potions-v3+r7-casualties-hand-pandora-v4+r7-opening-thief-rewards-v5+privileged-thief-purses-v1+event-defeat-v1+r7-events-and-grids-v6+r7-native-choices-v7+r7-opening-inventory-v8+r7-gifts-and-combat-v9+r7-shrine-choices-v10+r7-physical-rewards-v11+r7-board-and-campfire-v12+r7-physical-board-and-facing-v13+r7-guardian-and-slime-boss-v14+r7-reward-recovery-v15+r7-boss-passage-v16+r7-linked-treasures-v17+r7-boss-astrolabe-v18+r7-combat-instances-v19+r7-original-relic-pickups-v20+r7-shops-and-purses-v21+r7-physical-selections-v22+r7-city-rewards-v23+r7-physical-draw-and-shop-v24+r7-belt-and-hand-v25+r7-grid-and-treasure-v26+r7-boxes-and-discovery-v27+r7-elite-and-campfire-v28+r7-bronze-orb-cards-v29+r7-city-claims-v30+r7-bonfire-offerings-v31+r7-combat-and-opening-v32+r7-books-and-gifts-v33+r7-combat-targets-and-loot-v34+r7-hidden-enemy-moves-v35+r7-city-and-shrines-v36+r7-followup-routes-v37+r7-full-treasures-v38+r7-city-inventory-v39+r7-card-screen-inventory-v40+r7-physical-city-choices-v41+r7-queued-hand-effects-v42+r7-hand-potions-and-rewards-v43+r7-writing-and-card-potions-v44+r7-skull-decisions-v45+r7-targeted-hand-and-cage-v46+r7-living-relics-v47+r7-event-relic-balances-v48+r7-sources-and-offers-v49+r7-terminal-sentries-v51+r7-city-and-endgame-v52+r7-exhausted-and-bottled-v53+r7-shop-and-shrine-v54+r7-merchant-and-matches-v55+r7-boss-and-prices-v56+r7-library-and-designer-v57+r7-shop-gifts-and-pickers-v58+r7-physical-fires-and-loot-v59+r7-reward-changes-and-payment-v60+r7-split-and-forge-v61+r7-split-ending-v62+r7-smoke-and-boss-v63+double-split-seven-v1+hand-escape-clock-v1+reptomancer-seven-positions-v1+secret-and-discard-controls-v1+nested-colorless-power-potion-v1+smith-fear-discard-v1+augmenter-two-physical-cards-v1+r7-combined-matching-relics-v65+physical-hand-after-casualties-v1+r7-ordinary-casualties-and-burner-v66+r7-horn-split-and-supplies-v67+wheel-physical-relic-v1+r7-wheel-exit-and-ceramic-boss-cards-v68+r7-physical-cards-and-bronze-rewards-v69+r7-courier-character-and-process-v1",
+    "state_sha256": "880cc0d55e47ed897e3783603ee8c67b621f7c349d3cfe3f3d44e6f2785dbae7",
+    "card_registry_sha256": "cc7dd2446135675ad273bbdc09914909f8ab1c0aca854a8c00dd3d8b6f91a26a",
+    "action_version": "silent-canonical-row-a193-v1+double-split-seven-v1+hand-escape-clock-v1+reptomancer-seven-positions-v1+r7-courier-character-and-process-v1",
+    "action_adapter_version": "canonical-row-choice64-v1+frontier-settled+compact-decisions-v2+public-transitions-v1+ordinary-events-rewards-v1+shop-reward-discard-gold-and-death-settlement-v1+ending-route-paid-neow-permanent-upgrade-cancel-and-complete-card-masks-v2+ordinary-targets-and-victory-loot-v1+match-poison-and-idol-v1+resource-events-shining-and-passive-boss-swap-v1+boss-combat-loot-and-wrist-discard-v1+settled-neow-and-linked-chest-rewards-v1+round1-flex-chest-v1+round2-v1+round3-calibration-v1+silent-a20-round4-v1+silent-a20-round5-v1+silent-a20-round6-v1+silent-a20-round7-v1+r7-combat-events-rewards-v2+r7-opening-shop-potions-v3+r7-casualties-hand-pandora-v4+r7-opening-thief-rewards-v5+r7-events-and-grids-v6+r7-native-choices-v7+r7-opening-inventory-v8+r7-gifts-and-combat-v9+r7-shrine-choices-v10+r7-physical-rewards-v11+r7-board-and-campfire-v12+r7-guardian-and-slime-boss-v14+r7-reward-recovery-v15+r7-boss-passage-v16+r7-linked-treasures-v17+r7-boss-astrolabe-v18+r7-combat-instances-v19+r7-original-relic-pickups-v20+r7-shops-and-purses-v21+r7-physical-selections-v22+r7-city-rewards-v23+r7-physical-draw-and-shop-v24+r7-belt-and-hand-v25+r7-grid-and-treasure-v26+r7-boxes-and-discovery-v27+r7-elite-and-campfire-v28+r7-city-claims-v30+r7-bonfire-offerings-v31+r7-combat-and-opening-v32+r7-books-and-gifts-v33+r7-combat-targets-and-loot-v34+r7-city-and-shrines-v36+r7-followup-routes-v37+r7-full-treasures-v38+r7-city-inventory-v39+r7-card-screen-inventory-v40+r7-physical-city-choices-v41+r7-queued-hand-effects-v42+r7-hand-potions-and-rewards-v43+r7-writing-and-card-potions-v44+r7-skull-decisions-v45+r7-targeted-hand-and-cage-v46+r7-living-relics-v47+r7-event-relic-balances-v48+r7-sources-and-offers-v49+r7-terminal-sentries-v51+r7-city-and-endgame-v52+r7-exhausted-and-bottled-v53+r7-shop-and-shrine-v54+r7-merchant-and-matches-v55+r7-boss-and-prices-v56+r7-library-and-designer-v57+r7-shop-gifts-and-pickers-v58+r7-physical-fires-and-loot-v59+r7-reward-changes-and-payment-v60+r7-split-and-forge-v61+r7-split-ending-v62+r7-smoke-and-boss-v63+double-split-seven-v1+hand-escape-clock-v1+reptomancer-seven-positions-v1+secret-and-discard-controls-v1+nested-colorless-power-potion-v1+smith-fear-discard-v1+augmenter-two-physical-cards-v1+r7-combined-matching-relics-v65+physical-hand-after-casualties-v1+r7-ordinary-casualties-and-burner-v66+r7-horn-split-and-supplies-v67+wheel-physical-relic-v1+r7-wheel-exit-and-ceramic-boss-cards-v68+r7-physical-cards-and-bronze-rewards-v69+r7-courier-character-and-process-v1",
+    "action_contract_sha256": "96346b125d783ffc8ea7eeedfb9c93c0d0e1e81b856a2ffb3f603a335c4ef9c2",
+    "action_coordinates": "observation_monster_row+double-split-seven-v1+hand-escape-clock-v1+reptomancer-seven-positions-v1+r7-courier-character-and-process-v1",
+    "action_source_sha256": "c58d4863eba271e41094c0ad283ceff35c64b1effa49822131f2800293598e65",
+    "state_decoder_sha256": "9aa367abe140a89dbfc1838fe6ee42f6a17d2e475c3a9a42122301774942ef48",
+    "backend_build_sha256": "5f81347346994e460ceaa8e500ff3f08637a33f2eb4a220cff467fc8f6105fa5",
+    "backend_commit": "482b3ef29c93746ada7d6fd0fd16885d7cc30b1f",
+    "backend_observation_version": 4,
+    "backend_observation_dimension": 1761,
+    "backend_actions": 146,
+    "observation_dimension": 3439,
+    "actions": 224
+  },
+  "original_archive_sha256": "278aab324726067c37874a28f2352979a923c7cb4b953caf84cb9ab9b48769e4",
+  "process_registration_sha256": "35d045dddb21a7079059fb19d86eb5e92476a16628b54a1e450588c105b982a7",
+  "naturally_completed": 11,
+  "cases": [
+    {
+      "seed": 1000062,
+      "index": 123,
+      "old_actions": 300,
+      "old_floor": 13,
+      "new_actions": 318,
+      "new_floor": 13,
+      "outcome": "loss",
+      "page": "DELEGATED",
+      "remaining_actions": [
+        0,
+        12,
+        11,
+        11,
+        170,
+        11,
+        13,
+        2,
+        111,
+        172,
+        0,
+        170,
+        13,
+        3,
+        1,
+        0,
+        10,
+        170
+      ],
+      "final_action_sha256": "a954c564adc68338f1b12a6550a550372286fe44b043e36dbf5336b208bed6de",
+      "matched_original_prefix_frames": 301,
+      "original_prefix_trace_sha256": "2c152a0e4d90ef84285c366874cff6beaa006bd7d69511e71950289f9e67914c",
+      "final_frame_count": 319,
+      "final_frame_trace_sha256": "b1f854758b28fad15190c9889412ecf09763ef278f9ad2c5c4c3e9198d4ba957",
+      "process_rng": {
+        "game_seed": 1000062,
+        "source": "synthetic_process",
+        "process_initial_words": [
+          4538199116255068789,
+          9376993502025494202
+        ],
+        "audible_purchase": true,
+        "seed_only_exact_original": false,
+        "purchases": [],
+        "fixture_unknown": false
+      },
+      "repeat": {
+        "matched": true,
+        "process_initial_words": [
+          4538199116255068789,
+          9376993502025494202
+        ],
+        "trace_sha256": "b1f854758b28fad15190c9889412ecf09763ef278f9ad2c5c4c3e9198d4ba957"
+      },
+      "incomplete_action_sets": 0
+    },
+    {
+      "seed": 2000003,
+      "index": 128,
+      "old_actions": 300,
+      "old_floor": 16,
+      "new_actions": 310,
+      "new_floor": 16,
+      "outcome": "loss",
+      "page": "DELEGATED",
+      "remaining_actions": [
+        111,
+        179,
+        111,
+        172,
+        0,
+        170,
+        12,
+        0,
+        10,
+        170
+      ],
+      "final_action_sha256": "ec8dec860ea89bfafbf0eae2031dfebb5d1f530af7a322b2fa78182047c43d9c",
+      "matched_original_prefix_frames": 301,
+      "original_prefix_trace_sha256": "a2301782b55f019c19249f853d6b67bd70a9864456e692d86e5eccb6f1c2d846",
+      "final_frame_count": 311,
+      "final_frame_trace_sha256": "14bef13d7ce300b8de03b363982bab5f817aeefbcde72fd322b033f7dd8ece9c",
+      "process_rng": {
+        "game_seed": 2000003,
+        "source": "synthetic_process",
+        "process_initial_words": [
+          7180326008761417114,
+          11195382664365790786
+        ],
+        "audible_purchase": true,
+        "seed_only_exact_original": false,
+        "purchases": [],
+        "fixture_unknown": false
+      },
+      "repeat": {
+        "matched": true,
+        "process_initial_words": [
+          7180326008761417114,
+          11195382664365790786
+        ],
+        "trace_sha256": "14bef13d7ce300b8de03b363982bab5f817aeefbcde72fd322b033f7dd8ece9c"
+      },
+      "incomplete_action_sets": 0
+    },
+    {
+      "seed": 2000034,
+      "index": 159,
+      "old_actions": 300,
+      "old_floor": 11,
+      "new_actions": 327,
+      "new_floor": 12,
+      "outcome": "loss",
+      "page": "DELEGATED",
+      "remaining_actions": [
+        172,
+        2,
+        111,
+        110,
+        111,
+        179,
+        110,
+        179,
+        111,
+        172,
+        170,
+        14,
+        3,
+        12,
+        21,
+        112,
+        110,
+        111,
+        110,
+        171,
+        110,
+        20,
+        20,
+        21,
+        1,
+        70,
+        170
+      ],
+      "final_action_sha256": "2d501c52a5ae6a2bf2313ee94db104e8791602d9fc1437c5c5736a0035e9301b",
+      "matched_original_prefix_frames": 301,
+      "original_prefix_trace_sha256": "08f795df95e11de69228eb78050a568f89ccf44c94adc267b17d37eccc938d81",
+      "final_frame_count": 328,
+      "final_frame_trace_sha256": "6861a55636c6783f08e7c1ecd089a4d8aa07b7b19a06b8338764933703aa9624",
+      "process_rng": {
+        "game_seed": 2000034,
+        "source": "synthetic_process",
+        "process_initial_words": [
+          14054316938656384555,
+          11668166146924756235
+        ],
+        "audible_purchase": true,
+        "seed_only_exact_original": false,
+        "purchases": [],
+        "fixture_unknown": false
+      },
+      "repeat": {
+        "matched": true,
+        "process_initial_words": [
+          14054316938656384555,
+          11668166146924756235
+        ],
+        "trace_sha256": "6861a55636c6783f08e7c1ecd089a4d8aa07b7b19a06b8338764933703aa9624"
+      },
+      "incomplete_action_sets": 0
+    },
+    {
+      "seed": 2000066,
+      "index": 191,
+      "old_actions": 300,
+      "old_floor": 16,
+      "new_actions": 308,
+      "new_floor": 16,
+      "outcome": "loss",
+      "page": "DELEGATED",
+      "remaining_actions": [
+        1,
+        0,
+        170,
+        1,
+        13,
+        1,
+        0,
+        170
+      ],
+      "final_action_sha256": "a919c47aed77b34ff13f962f7986adfe5e955d8076c0e1ad8e282bbde8f24d5f",
+      "matched_original_prefix_frames": 301,
+      "original_prefix_trace_sha256": "cee3e01073740e7b2e2c36ae85e03dca7f98c8f4c4139e88bc5a4cdb14a418de",
+      "final_frame_count": 309,
+      "final_frame_trace_sha256": "df41b3a776b2efaf33a6267ead510839d25755a822f1e7c7fe94b46b53afde96",
+      "process_rng": {
+        "game_seed": 2000066,
+        "source": "synthetic_process",
+        "process_initial_words": [
+          13660806673884587137,
+          4678687755354642550
+        ],
+        "audible_purchase": true,
+        "seed_only_exact_original": false,
+        "purchases": [],
+        "fixture_unknown": false
+      },
+      "repeat": {
+        "matched": true,
+        "process_initial_words": [
+          13660806673884587137,
+          4678687755354642550
+        ],
+        "trace_sha256": "df41b3a776b2efaf33a6267ead510839d25755a822f1e7c7fe94b46b53afde96"
+      },
+      "incomplete_action_sets": 0
+    },
+    {
+      "seed": 3000044,
+      "index": 233,
+      "old_actions": 300,
+      "old_floor": 12,
+      "new_actions": 335,
+      "new_floor": 13,
+      "outcome": "loss",
+      "page": "DELEGATED",
+      "remaining_actions": [
+        170,
+        33,
+        0,
+        110,
+        111,
+        179,
+        112,
+        172,
+        170,
+        20,
+        111,
+        110,
+        110,
+        110,
+        171,
+        110,
+        11,
+        111,
+        111,
+        113,
+        172,
+        2,
+        110,
+        172,
+        22,
+        0,
+        0,
+        170,
+        10,
+        1,
+        22,
+        2,
+        21,
+        20,
+        170
+      ],
+      "final_action_sha256": "3abb394a0c33848a189f1125290dcce5c40023a71036e54370adcebf478702f4",
+      "matched_original_prefix_frames": 301,
+      "original_prefix_trace_sha256": "c77efce2a5362bbac52d897572cf64302fa0e33975176b4119c86cdb750e131d",
+      "final_frame_count": 336,
+      "final_frame_trace_sha256": "cecb4282d73705851d19c0bb6061f6766eb3ef17330338c9fb602f4d5bd15a01",
+      "process_rng": {
+        "game_seed": 3000044,
+        "source": "synthetic_process",
+        "process_initial_words": [
+          6101210115887628264,
+          14045557075937689586
+        ],
+        "audible_purchase": true,
+        "seed_only_exact_original": false,
+        "purchases": [],
+        "fixture_unknown": false
+      },
+      "repeat": {
+        "matched": true,
+        "process_initial_words": [
+          6101210115887628264,
+          14045557075937689586
+        ],
+        "trace_sha256": "cecb4282d73705851d19c0bb6061f6766eb3ef17330338c9fb602f4d5bd15a01"
+      },
+      "incomplete_action_sets": 0
+    },
+    {
+      "seed": 3000051,
+      "index": 240,
+      "old_actions": 300,
+      "old_floor": 8,
+      "new_actions": 331,
+      "new_floor": 11,
+      "outcome": "loss",
+      "page": "DELEGATED",
+      "remaining_actions": [
+        110,
+        179,
+        111,
+        179,
+        110,
+        179,
+        112,
+        110,
+        110,
+        110,
+        172,
+        31,
+        111,
+        112,
+        110,
+        171,
+        110,
+        171,
+        110,
+        110,
+        178,
+        171,
+        110,
+        6,
+        15,
+        22,
+        170,
+        21,
+        0,
+        20,
+        170
+      ],
+      "final_action_sha256": "4c9682e0d7c1edb1717d5a5b7c306b61f9be952b4fdcec8e0137abee1d75c614",
+      "matched_original_prefix_frames": 301,
+      "original_prefix_trace_sha256": "65d766392e79ee468b2962bb036af19eae9e46e06976af68efad6bb33bd87873",
+      "final_frame_count": 332,
+      "final_frame_trace_sha256": "f1abcc390bdda965372533007701c79aba8666337e598cced9ee53738ca7b418",
+      "process_rng": {
+        "game_seed": 3000051,
+        "source": "synthetic_process",
+        "process_initial_words": [
+          10355402231448347574,
+          15741119839721909383
+        ],
+        "audible_purchase": true,
+        "seed_only_exact_original": false,
+        "purchases": [],
+        "fixture_unknown": false
+      },
+      "repeat": {
+        "matched": true,
+        "process_initial_words": [
+          10355402231448347574,
+          15741119839721909383
+        ],
+        "trace_sha256": "f1abcc390bdda965372533007701c79aba8666337e598cced9ee53738ca7b418"
+      },
+      "incomplete_action_sets": 0
+    },
+    {
+      "seed": 5000030,
+      "index": 347,
+      "old_actions": 300,
+      "old_floor": 4,
+      "new_actions": 323,
+      "new_floor": 5,
+      "outcome": "loss",
+      "page": "DELEGATED",
+      "remaining_actions": [
+        170,
+        114,
+        112,
+        172,
+        12,
+        2,
+        11,
+        170,
+        171,
+        110,
+        11,
+        5,
+        11,
+        10,
+        170,
+        4,
+        1,
+        111,
+        111,
+        110,
+        172,
+        1,
+        170
+      ],
+      "final_action_sha256": "32b7cd0b6639cf386a818e0e266e12eb5af0eb10b4ad094a57060f7f66d3120c",
+      "matched_original_prefix_frames": 301,
+      "original_prefix_trace_sha256": "01128d2baddd185b39d6ed6398a7a91dbca755129edc16c538d015dcb99a2f1e",
+      "final_frame_count": 324,
+      "final_frame_trace_sha256": "6be0b9f3fa7f135b3f3829d820a5bb7d67ffcb2cc8a0ddd263e8e8ab42f4ef28",
+      "process_rng": {
+        "game_seed": 5000030,
+        "source": "synthetic_process",
+        "process_initial_words": [
+          5459708780746507117,
+          6446922002317410586
+        ],
+        "audible_purchase": true,
+        "seed_only_exact_original": false,
+        "purchases": [],
+        "fixture_unknown": false
+      },
+      "repeat": {
+        "matched": true,
+        "process_initial_words": [
+          5459708780746507117,
+          6446922002317410586
+        ],
+        "trace_sha256": "6be0b9f3fa7f135b3f3829d820a5bb7d67ffcb2cc8a0ddd263e8e8ab42f4ef28"
+      },
+      "incomplete_action_sets": 0
+    },
+    {
+      "seed": 6000014,
+      "index": 395,
+      "old_actions": 300,
+      "old_floor": 10,
+      "new_actions": 311,
+      "new_floor": 10,
+      "outcome": "loss",
+      "page": "DELEGATED",
+      "remaining_actions": [
+        110,
+        179,
+        111,
+        172,
+        170,
+        0,
+        170,
+        21,
+        11,
+        0,
+        170
+      ],
+      "final_action_sha256": "bf55d264420d6e8bea38d36e88b422b6918ee950aedec137e5682ffff4d33a94",
+      "matched_original_prefix_frames": 301,
+      "original_prefix_trace_sha256": "f1d8fd32d2f3213a10bcdf5968e1a73d555730d377fc81e90a617c0a2a352150",
+      "final_frame_count": 312,
+      "final_frame_trace_sha256": "3a723fb47df94c65501fd2212f82db0e7e7de5fe36f3ae02d19beb6f0672cd30",
+      "process_rng": {
+        "game_seed": 6000014,
+        "source": "synthetic_process",
+        "process_initial_words": [
+          8290773973680244652,
+          18347645713245349379
+        ],
+        "audible_purchase": true,
+        "seed_only_exact_original": false,
+        "purchases": [],
+        "fixture_unknown": false
+      },
+      "repeat": {
+        "matched": true,
+        "process_initial_words": [
+          8290773973680244652,
+          18347645713245349379
+        ],
+        "trace_sha256": "3a723fb47df94c65501fd2212f82db0e7e7de5fe36f3ae02d19beb6f0672cd30"
+      },
+      "incomplete_action_sets": 0
+    },
+    {
+      "seed": 6000024,
+      "index": 405,
+      "old_actions": 300,
+      "old_floor": 11,
+      "new_actions": 339,
+      "new_floor": 11,
+      "outcome": "loss",
+      "page": "DELEGATED",
+      "remaining_actions": [
+        111,
+        172,
+        12,
+        10,
+        0,
+        170,
+        2,
+        31,
+        113,
+        110,
+        172,
+        2,
+        1,
+        170,
+        34,
+        114,
+        113,
+        172,
+        12,
+        10,
+        170,
+        1,
+        1,
+        112,
+        111,
+        110,
+        172,
+        31,
+        30,
+        170,
+        3,
+        2,
+        2,
+        0,
+        170,
+        4,
+        2,
+        2,
+        170
+      ],
+      "final_action_sha256": "889acccc70be7b6ca2f3a7e0cd816ec7d35ba8498c7f3f41ed2362e5b84ab9bd",
+      "matched_original_prefix_frames": 301,
+      "original_prefix_trace_sha256": "f2a36312252a1bd18a0de780565e0ca0c5c1257c18dbce4514c056e4e29f048b",
+      "final_frame_count": 340,
+      "final_frame_trace_sha256": "13bf83d37b00ae95f4f73ab928937198653ec39598a055192f9a161de119ff98",
+      "process_rng": {
+        "game_seed": 6000024,
+        "source": "synthetic_process",
+        "process_initial_words": [
+          7075982073188152141,
+          2863295678158159980
+        ],
+        "audible_purchase": true,
+        "seed_only_exact_original": false,
+        "purchases": [],
+        "fixture_unknown": false
+      },
+      "repeat": {
+        "matched": true,
+        "process_initial_words": [
+          7075982073188152141,
+          2863295678158159980
+        ],
+        "trace_sha256": "13bf83d37b00ae95f4f73ab928937198653ec39598a055192f9a161de119ff98"
+      },
+      "incomplete_action_sets": 0
+    },
+    {
+      "seed": 9000032,
+      "index": 605,
+      "old_actions": 300,
+      "old_floor": 13,
+      "new_actions": 343,
+      "new_floor": 16,
+      "outcome": "loss",
+      "page": "DELEGATED",
+      "remaining_actions": [
+        111,
+        110,
+        172,
+        170,
+        13,
+        12,
+        171,
+        111,
+        171,
+        110,
+        110,
+        110,
+        10,
+        11,
+        2,
+        170,
+        10,
+        1,
+        12,
+        1,
+        170,
+        2,
+        113,
+        110,
+        110,
+        111,
+        172,
+        11,
+        10,
+        170,
+        1,
+        0,
+        2,
+        170,
+        1,
+        3,
+        0,
+        170,
+        4,
+        11,
+        1,
+        0,
+        170
+      ],
+      "final_action_sha256": "1005a3257c1980948166266832013959d43141656f17d36c1cd3f44eb15d4409",
+      "matched_original_prefix_frames": 301,
+      "original_prefix_trace_sha256": "ac62cf18ba7e834979990e11a17d46e99d3d267e11f4991ffed6fd5665fdaaa3",
+      "final_frame_count": 344,
+      "final_frame_trace_sha256": "b534449118bc2bbecc4de692982bf9011460ef349a57f31b702cac969bda862a",
+      "process_rng": {
+        "game_seed": 9000032,
+        "source": "synthetic_process",
+        "process_initial_words": [
+          2680722539395630702,
+          5886226571386417860
+        ],
+        "audible_purchase": true,
+        "seed_only_exact_original": false,
+        "purchases": [],
+        "fixture_unknown": false
+      },
+      "repeat": {
+        "matched": true,
+        "process_initial_words": [
+          2680722539395630702,
+          5886226571386417860
+        ],
+        "trace_sha256": "b534449118bc2bbecc4de692982bf9011460ef349a57f31b702cac969bda862a"
+      },
+      "incomplete_action_sets": 0
+    },
+    {
+      "seed": 17000049,
+      "index": 686,
+      "old_actions": 300,
+      "old_floor": 11,
+      "new_actions": 315,
+      "new_floor": 11,
+      "outcome": "loss",
+      "page": "DELEGATED",
+      "remaining_actions": [
+        114,
+        110,
+        179,
+        115,
+        110,
+        112,
+        112,
+        114,
+        113,
+        111,
+        110,
+        172,
+        170,
+        112,
+        172
+      ],
+      "final_action_sha256": "ec898d499d77c43e85eea053d5825e015d048a61147d95feb75d6440503647a8",
+      "matched_original_prefix_frames": 301,
+      "original_prefix_trace_sha256": "ec46d32333c138e0ea41bb653c37af38703c9a98b7adc2686b965264b334120a",
+      "final_frame_count": 316,
+      "final_frame_trace_sha256": "224eefcd02eaf12d63c5bd32f71b6c65a099c69e55af2b3147ad2ed87fffa0ff",
+      "process_rng": {
+        "game_seed": 17000049,
+        "source": "synthetic_process",
+        "process_initial_words": [
+          10009281000965141741,
+          9709305119961645602
+        ],
+        "audible_purchase": true,
+        "seed_only_exact_original": false,
+        "purchases": [],
+        "fixture_unknown": false
+      },
+      "repeat": {
+        "matched": true,
+        "process_initial_words": [
+          10009281000965141741,
+          9709305119961645602
+        ],
+        "trace_sha256": "224eefcd02eaf12d63c5bd32f71b6c65a099c69e55af2b3147ad2ed87fffa0ff"
+      },
+      "incomplete_action_sets": 0
+    }
+  ]
+}

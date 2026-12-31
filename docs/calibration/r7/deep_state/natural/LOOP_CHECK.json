@@ -1,0 +1,42 @@
+[
+  {
+    "seed": 35,
+    "edition": "experiments.sa_calibration_round7.stores_and_purses",
+    "old": {
+      "path": "development24/35-poison.json",
+      "policy": "poison",
+      "steps": 1500,
+      "reason": "cap",
+      "floor": 6
+    },
+    "new": {
+      "path": "development8/loop-35.json",
+      "policy": "poison_commit",
+      "steps": 132,
+      "reason": "loss",
+      "floor": 6
+    },
+    "zero_prefix": true,
+    "with_replay": true
+  },
+  {
+    "seed": 5014834162515420337,
+    "edition": "experiments.sa_calibration_round7.stores_and_purses",
+    "old": {
+      "path": "development8/5014834162515420337.json",
+      "policy": "safe_route",
+      "steps": 1500,
+      "reason": "cap",
+      "floor": 7
+    },
+    "new": {
+      "path": "development8/loop-5014834162515420337.json",
+      "policy": "safe_route_commit",
+      "steps": 220,
+      "reason": "loss",
+      "floor": 16
+    },
+    "zero_prefix": true,
+    "with_replay": true
+  }
+]

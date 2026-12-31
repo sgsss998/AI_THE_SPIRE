@@ -1,0 +1,215 @@
+{
+  "signature": "25002f6da76bd0c80de0b19dadcf2c8f23abfe358a31e09f1151979cec3df325",
+  "seed": 2216956353112528563,
+  "inputs": 290,
+  "field_groups": 5225,
+  "archive": "1ace2228c5db9caf905b57614d4aae10351d85e1fbdbac7142b3de2ed44b0a79",
+  "raw": "cf3edaa241be78f7dc44cb9e56d46653229603eb93f1679e60e03024add377cd",
+  "grounded": "62d69fd126b241b45721f083a01e04e6578c45cf2c4a395cb6265f23adde38df",
+  "wait": {
+    "original": "615ade66cd2114d2a772043a79c60f2c8d93c8a3a34daa4977a75c290f2e0356",
+    "before": "68f53e949b33caffb3f5069dd9d7297a17dea73359daabb76a737315771a2211",
+    "after": "f77ed4b1d92feaa48b5685ba51ca6bd185ec6577698e0ea92f4f2c7aca469369",
+    "model": "3d140797406a9116ad3a094b30d670084a8ea53420bc41c31c0afa5fdc81a4d4"
+  },
+  "branches": {
+    "lethal": {
+      "original": "1ace2228c5db9caf905b57614d4aae10351d85e1fbdbac7142b3de2ed44b0a79",
+      "model": "a142b238fcb682ec43a83ff9b28f32d178fd51bf5db598e2ded4f6448303748b",
+      "physical_target": 3,
+      "negative": [
+        "wrong input",
+        "wrong initial count",
+        "first hit already lethal",
+        "different first intent",
+        "terminal marked living",
+        "different physical order",
+        "stale engine step"
+      ],
+      "hp_control": {
+        "delta": 0,
+        "original": "3d9d762d145f6643d3f53da12788023e96a70c243bcb660ef7d2cd62d286e1d5",
+        "model": "a142b238fcb682ec43a83ff9b28f32d178fd51bf5db598e2ded4f6448303748b",
+        "end_hp": 0.0
+      }
+    },
+    "target0": {
+      "original": "a9d3e83e61a7401471afd891c2bb053fba649d6bac26ef09baf34365076c67e5",
+      "model": "6b789900896de2f1e5dad75112536d39720005b09ffc7c90491d4e84ba3e23d7",
+      "physical_target": 0,
+      "negative": [
+        "wrong input",
+        "wrong initial count",
+        "first hit already lethal",
+        "different first intent",
+        "terminal marked living",
+        "different physical order",
+        "stale engine step"
+      ]
+    },
+    "target6": {
+      "original": "615ade66cd2114d2a772043a79c60f2c8d93c8a3a34daa4977a75c290f2e0356",
+      "model": "3d140797406a9116ad3a094b30d670084a8ea53420bc41c31c0afa5fdc81a4d4",
+      "physical_target": 6,
+      "negative": [
+        "wrong input",
+        "wrong initial count",
+        "first hit already lethal",
+        "different first intent",
+        "terminal marked living",
+        "different physical order",
+        "stale engine step"
+      ]
+    },
+    "surviving": {
+      "hp_control": {
+        "delta": 14,
+        "original": "ea57205b233f1a7ceae84151fa8274b2d3cc9626b69ba6325e24bc1ab2896832",
+        "model": "e751bdb92f118befa6fc707fe98d3827527d363842b3d9bdf22345eb38950ba2",
+        "end_hp": 8.0
+      }
+    }
+  },
+  "channels": {
+    "raw_state": 12,
+    "raw_action_findings": 4,
+    "raw_rights": [
+      {
+        "index": 46,
+        "kind": "missing",
+        "evidence": [
+          {
+            "retail_action": 111,
+            "model_action": 111,
+            "evidence": {
+              "binding": "same displayed slot on matching page",
+              "native_choice": [
+                "neutralize"
+              ]
+            }
+          },
+          {
+            "retail_action": 112,
+            "model_action": 112,
+            "evidence": {
+              "binding": "same displayed slot on matching page",
+              "native_choice": [
+                "card4"
+              ]
+            }
+          },
+          {
+            "retail_action": 113,
+            "model_action": 113,
+            "evidence": {
+              "binding": "same displayed slot on matching page",
+              "native_choice": [
+                "card5"
+              ]
+            }
+          },
+          {
+            "retail_action": 114,
+            "model_action": 114,
+            "evidence": {
+              "binding": "same displayed slot on matching page",
+              "native_choice": [
+                "card6"
+              ]
+            }
+          },
+          {
+            "retail_action": 115,
+            "model_action": 115,
+            "evidence": {
+              "binding": "same displayed slot on matching page",
+              "native_choice": [
+                "card7"
+              ]
+            }
+          },
+          {
+            "retail_action": 116,
+            "model_action": 116,
+            "evidence": {
+              "binding": "same displayed slot on matching page",
+              "native_choice": [
+                "card8"
+              ]
+            }
+          },
+          {
+            "retail_action": 117,
+            "model_action": 117,
+            "evidence": {
+              "binding": "same displayed slot on matching page",
+              "native_choice": [
+                "card9"
+              ]
+            }
+          },
+          {
+            "retail_action": 118,
+            "model_action": 118,
+            "evidence": {
+              "binding": "same displayed slot on matching page",
+              "native_choice": [
+                "card10"
+              ]
+            }
+          },
+          {
+            "retail_action": 119,
+            "model_action": 119,
+            "evidence": {
+              "binding": "same displayed slot on matching page",
+              "native_choice": [
+                "card11"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "index": 47,
+        "kind": "unbound",
+        "evidence": [
+          {
+            "retail_action": 110,
+            "evidence": {
+              "reason": "different page",
+              "native": "EVENT",
+              "model": 5
+            }
+          }
+        ]
+      },
+      {
+        "index": 47,
+        "kind": "unmatched_model_actions",
+        "evidence": [
+          110,
+          111
+        ]
+      },
+      {
+        "index": 283,
+        "kind": "unmatched_model_actions",
+        "evidence": [
+          223
+        ]
+      }
+    ],
+    "combined_before_review": {
+      "state": 12,
+      "actions": 2,
+      "other": 0
+    },
+    "remaining": {
+      "state": 0,
+      "actions": 0,
+      "other": 0
+    },
+    "all_checks_pass": true
+  }
+}

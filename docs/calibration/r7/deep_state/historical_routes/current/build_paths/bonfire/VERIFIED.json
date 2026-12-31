@@ -1,0 +1,693 @@
+{
+  "source_sha256": "30a8030eb5bfdeea7f590e8a56f9bcbbeaa0624caf3e194d98372446aa45fc92",
+  "original_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "original_methods": {
+    "events.shrines.Bonfire#buttonEffect": "cab0bd5da6a8bc76879dd1eca1f3ade48e787e9805ac3e684d8724f96d9fd9b6",
+    "events.shrines.Bonfire#setReward": "e925288f06415109fb1422b0a76b3d9d3dd4c5cd9ed5e9eb4c5cd31e723b2576",
+    "events.shrines.Bonfire#update": "84629033d451216eddb414a8a5c4f6fd216491772e9027875d6872fa0ede5990",
+    "cards.CardGroup#getPurgeableCards": "8c4f9ebf6bbf774cd565e85a452c5608a05f380597c296c6932877376ad806be",
+    "cards.CardGroup#getGroupWithoutBottledCards": "bb3c3b331699ef159c008e69014a82f34ac038f4dde939b3e4a5d3c2c27a214b",
+    "relics.DuVuDoll#onMasterDeckChange": "5a4ecd9a552297b5928cb5feca9034b4c9691bd0c140bbcd90f812533218081e"
+  },
+  "compared": 35,
+  "all_original_choices": [
+    {
+      "index": 0,
+      "position": 1,
+      "card": "Survivor",
+      "hp": 70,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 2,
+      "card": "Neutralize",
+      "hp": 70,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 3,
+      "card": "Acrobatics",
+      "hp": 75,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 4,
+      "card": "Eviscerate",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 5,
+      "card": "Dagger Throw",
+      "hp": 75,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 6,
+      "card": "Injury",
+      "hp": 70,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": true,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 7,
+      "card": "Masterful Stab",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 8,
+      "card": "Acrobatics",
+      "hp": 75,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 9,
+      "card": "Terror",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 10,
+      "card": "Escape Plan",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 11,
+      "card": "Prepared",
+      "hp": 75,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 12,
+      "card": "Malaise",
+      "hp": 91,
+      "maximum": 91,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 13,
+      "card": "Calculated Gamble",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 14,
+      "card": "Night Terror",
+      "hp": 91,
+      "maximum": 91,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 15,
+      "card": "Sucker Punch",
+      "hp": 75,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 16,
+      "card": "Heel Hook",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 17,
+      "card": "Poisoned Stab",
+      "hp": 75,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 18,
+      "card": "Caltrops",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 19,
+      "card": "Doppelganger",
+      "hp": 91,
+      "maximum": 91,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 20,
+      "card": "Caltrops",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 21,
+      "card": "Accuracy",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 22,
+      "card": "Underhanded Strike",
+      "hp": 75,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 23,
+      "card": "Neutralize",
+      "hp": 70,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 24,
+      "card": "Backflip",
+      "hp": 75,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 25,
+      "card": "Storm of Steel",
+      "hp": 91,
+      "maximum": 91,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 26,
+      "card": "Expertise",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 27,
+      "card": "Escape Plan",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 28,
+      "card": "Backflip",
+      "hp": 75,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 29,
+      "card": "Wraith Form v2",
+      "hp": 91,
+      "maximum": 91,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 30,
+      "card": "Well Laid Plans",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 31,
+      "card": "Backstab",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 32,
+      "card": "Bandage Up",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 33,
+      "card": "Panache",
+      "hp": 91,
+      "maximum": 91,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 34,
+      "card": "Catalyst",
+      "hp": 81,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    },
+    {
+      "index": 0,
+      "position": 35,
+      "card": "Deadly Poison",
+      "hp": 75,
+      "maximum": 81,
+      "bottle_positions": [],
+      "spirit_poop": false,
+      "doll_counter": -1
+    }
+  ],
+  "all_simulator_choices": [
+    {
+      "position": 1,
+      "card_id": 326,
+      "hp": 70,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 2,
+      "card_id": 230,
+      "hp": 70,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 3,
+      "card_id": 3,
+      "hp": 75,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 4,
+      "card_id": 140,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 5,
+      "card_id": 92,
+      "hp": 75,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 6,
+      "card_id": 195,
+      "hp": 70,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": true,
+      "same_potions": true
+    },
+    {
+      "position": 7,
+      "card_id": 216,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 8,
+      "card_id": 3,
+      "hp": 75,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 9,
+      "card_id": 335,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 10,
+      "card_id": 137,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 11,
+      "card_id": 254,
+      "hp": 75,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 12,
+      "card_id": 215,
+      "hp": 91,
+      "maximum": 91,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 13,
+      "card_id": 55,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 14,
+      "card_id": 231,
+      "hp": 91,
+      "maximum": 91,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 15,
+      "card_id": 324,
+      "hp": 75,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 16,
+      "card_id": 183,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 17,
+      "card_id": 249,
+      "hp": 75,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 18,
+      "card_id": 56,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 19,
+      "card_id": 118,
+      "hp": 91,
+      "maximum": 91,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 20,
+      "card_id": 56,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 21,
+      "card_id": 2,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 22,
+      "card_id": 310,
+      "hp": 75,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 23,
+      "card_id": 230,
+      "hp": 70,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 24,
+      "card_id": 19,
+      "hp": 75,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 25,
+      "card_id": 317,
+      "hp": 91,
+      "maximum": 91,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 26,
+      "card_id": 143,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 27,
+      "card_id": 137,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 28,
+      "card_id": 19,
+      "hp": 75,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 29,
+      "card_id": 368,
+      "hp": 91,
+      "maximum": 91,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 30,
+      "card_id": 359,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 31,
+      "card_id": 20,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 32,
+      "card_id": 22,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 33,
+      "card_id": 242,
+      "hp": 91,
+      "maximum": 91,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 34,
+      "card_id": 60,
+      "hp": 81,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    },
+    {
+      "position": 35,
+      "card_id": 98,
+      "hp": 75,
+      "maximum": 81,
+      "gold": 61,
+      "spirit_poop": false,
+      "same_potions": true
+    }
+  ],
+  "public_curse_and_belt": {
+    "action": 115,
+    "resources": [
+      70.0,
+      81.0,
+      61.0
+    ],
+    "relic_count": 11.0,
+    "deck_count": 35.0
+  },
+  "original_scope": "Retails Bonfire, CardGroup and Du-Vu Doll; health callbacks and the graphical item spawn are recorded, no desktop rendering."
+}

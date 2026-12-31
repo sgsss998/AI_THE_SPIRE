@@ -1,0 +1,60 @@
+{
+  "signature": "93793fab03357da2978babe0df14a8dfe19d66996cb15543bff8ae47b201f606",
+  "seed": 6051314170203450659,
+  "comparison": "415a80e1dee78a3a8e205bdff00d6436f30aeeed112d9c159e346b8b3fd344df",
+  "hand_branches": "17ac1345b5b52c1ea793508990b04532c6c89ecf23fe19e3b9090e668a36775e",
+  "journal": "d499f0bd7fbe19ca18a76128e7520ebd0ae398dd8fea22d6d2d466f45ca3c9c5",
+  "callback_archive": "46d0ad99110c5f424687a49f1b36793938f2d130cecb09fd10c0423bb03454bb",
+  "raw_findings": [
+    {
+      "index": 119,
+      "kind": "additional_native_cast_needs_binding",
+      "callbacks": [
+        721
+      ],
+      "diagnosis": "Additional native callback needs physical binding."
+    }
+  ],
+  "explained": [
+    {
+      "index": 119,
+      "callback": 721,
+      "card": "59b3e7c5-0733-448a-a2f1-b650ef0478ab",
+      "rule": "fe980e324f3bcf65efdb56034914cc86a9e93152335c56aa7dd975b225be1c8c",
+      "effect": "ab36224c7e971a2d035412973b60b835ded55c1461a01de6a056181a2210dbe8",
+      "controls": [
+        {
+          "extra_health": 0,
+          "rows": 30,
+          "first_weak": 6,
+          "hp_before": 4,
+          "hp_after": 0,
+          "done": true,
+          "source": "1a2ad65573b89eaf0befe881301d8e9838c78bc7de15695fe19b3555dbc2afee",
+          "weak_at_surviving_next_turn": null
+        },
+        {
+          "extra_health": 8,
+          "rows": 47,
+          "first_weak": 6,
+          "hp_before": 12,
+          "hp_after": 5,
+          "done": false,
+          "source": "e4c5aba2ae144f5191f87c04ff510eab0d71d5e7c44acda6517568d8976fb37f",
+          "weak_at_surviving_next_turn": 1
+        }
+      ]
+    }
+  ],
+  "unresolved": [],
+  "inputs": 119,
+  "field_groups": 2303,
+  "terminal": {
+    "hp": 0,
+    "max_hp": 66,
+    "gold": 156,
+    "floor": 5,
+    "act": 1,
+    "won": false
+  }
+}

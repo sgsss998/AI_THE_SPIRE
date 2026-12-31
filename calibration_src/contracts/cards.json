@@ -1,0 +1,6209 @@
+{
+  "schema": "silent-card-registry-v1",
+  "registry_scope": "all_370_native_cards",
+  "training_character": "THE_SILENT",
+  "acquisition_policy": {
+    "prismatic_shard": "deferred_to_future_reward_discussion",
+    "changes_game_card_pools": false,
+    "hard_restrictions_implemented": false
+  },
+  "compact_id_contract": {
+    "first": 1,
+    "last": 370,
+    "padding_id": 0,
+    "padding_is_a_card": false,
+    "unknown_id": null,
+    "ordering": "ascending canonical native_id, Unicode code point; frozen for v1",
+    "backend_enum_ids_are_distinct": true
+  },
+  "sources": {
+    "native_runtime_registry": {
+      "reference": "20261115_SA验收/oracle_work/evidence/first_runtime_registry.json",
+      "sha256": "7ea7bf4b44260cf4e1a9db6ec0793e96b454e29beef17d8c76e65502a2d5cfab",
+      "json_pointer": "/card_library",
+      "count": 370
+    },
+    "legacy_table": {
+      "reference": "T7_Projects/AI_THE_SPIRE/configs/encoder_ids.yaml",
+      "sha256": "f427aa9d841b75fb86b67f1f5e1666e357bad94f78d25a618741928178012156",
+      "json_pointer": "/cards",
+      "count": 144
+    },
+    "native_card_names": {
+      "reference": "desktop-1.0.jar!localization/eng/cards.json",
+      "sha256": "864d2d024ebc423bc7722a4c8f704f26e995d8ea440d804148f1b5ed2398f2b1",
+      "container_sha256": "dd60a613a6178e08f1a57bcb8d5747e33c21fd49e743b88d76e9d74042803b2a"
+    }
+  },
+  "counts": {
+    "cards": 370,
+    "by_color": {
+      "BLUE": 75,
+      "COLORLESS": 56,
+      "CURSE": 14,
+      "GREEN": 75,
+      "PURPLE": 75,
+      "RED": 75
+    },
+    "by_category": {
+      "colorless": 51,
+      "curse": 14,
+      "other_class": 225,
+      "silent": 75,
+      "status": 5
+    },
+    "expected_silent_scope": 145,
+    "outside_expected_silent_scope": 225,
+    "legacy_entries": 144,
+    "legacy_resolved_entries": 140,
+    "legacy_unique_native_cards": 139,
+    "legacy_unresolved_entries": 3,
+    "legacy_reserved_entries": 1
+  },
+  "alias_policy": {
+    "normalization": "strip, lower, collapse whitespace and underscores to underscore; no fuzzy matching",
+    "display_names_are_not_automatically_aliases": true,
+    "reviewed_legacy_exception": {
+      "alias": "Thousand Cuts",
+      "native_id": "A Thousand Cuts",
+      "reason": "Explicit reviewed legacy omission of leading A; native English name is A Thousand Cuts."
+    }
+  },
+  "cards": [
+    {
+      "compact_id": 1,
+      "native_id": "A Thousand Cuts",
+      "display_name": "A Thousand Cuts",
+      "color": "GREEN",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.AThousandCuts",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [
+        "Thousand Cuts"
+      ],
+      "legacy_indices": [
+        79
+      ]
+    },
+    {
+      "compact_id": 2,
+      "native_id": "Accuracy",
+      "display_name": "Accuracy",
+      "color": "GREEN",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Accuracy",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 3,
+      "native_id": "Acrobatics",
+      "display_name": "Acrobatics",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Acrobatics",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        24
+      ]
+    },
+    {
+      "compact_id": 4,
+      "native_id": "Adaptation",
+      "display_name": "Rushdown",
+      "color": "PURPLE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Rushdown",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 5,
+      "native_id": "Adrenaline",
+      "display_name": "Adrenaline",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Adrenaline",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        91
+      ]
+    },
+    {
+      "compact_id": 6,
+      "native_id": "After Image",
+      "display_name": "After Image",
+      "color": "GREEN",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.AfterImage",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        83
+      ]
+    },
+    {
+      "compact_id": 7,
+      "native_id": "Aggregate",
+      "display_name": "Aggregate",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Aggregate",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 8,
+      "native_id": "All For One",
+      "display_name": "All for One",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.AllForOne",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 9,
+      "native_id": "All Out Attack",
+      "display_name": "All-Out Attack",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.AllOutAttack",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        92
+      ]
+    },
+    {
+      "compact_id": 10,
+      "native_id": "Alpha",
+      "display_name": "Alpha",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Alpha",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 11,
+      "native_id": "Amplify",
+      "display_name": "Amplify",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Amplify",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 12,
+      "native_id": "Anger",
+      "display_name": "Anger",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Anger",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 13,
+      "native_id": "Apotheosis",
+      "display_name": "Apotheosis",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Apotheosis",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        97
+      ]
+    },
+    {
+      "compact_id": 14,
+      "native_id": "Armaments",
+      "display_name": "Armaments",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Armaments",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 15,
+      "native_id": "AscendersBane",
+      "display_name": "Ascender's Bane",
+      "color": "CURSE",
+      "type": "CURSE",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.curses.AscendersBane",
+      "category": "curse",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        1
+      ]
+    },
+    {
+      "compact_id": 16,
+      "native_id": "Auto Shields",
+      "display_name": "Auto-Shields",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.AutoShields",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 17,
+      "native_id": "Backflip",
+      "display_name": "Backflip",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Backflip",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        25
+      ]
+    },
+    {
+      "compact_id": 18,
+      "native_id": "Backstab",
+      "display_name": "Backstab",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Backstab",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        64
+      ]
+    },
+    {
+      "compact_id": 19,
+      "native_id": "Ball Lightning",
+      "display_name": "Ball Lightning",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.BallLightning",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 20,
+      "native_id": "Bandage Up",
+      "display_name": "Bandage Up",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.BandageUp",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        115
+      ]
+    },
+    {
+      "compact_id": 21,
+      "native_id": "Bane",
+      "display_name": "Bane",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Bane",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        26
+      ]
+    },
+    {
+      "compact_id": 22,
+      "native_id": "Barrage",
+      "display_name": "Barrage",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Barrage",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 23,
+      "native_id": "Barricade",
+      "display_name": "Barricade",
+      "color": "RED",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Barricade",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 24,
+      "native_id": "Bash",
+      "display_name": "Bash",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Bash",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 25,
+      "native_id": "Battle Trance",
+      "display_name": "Battle Trance",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.BattleTrance",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 26,
+      "native_id": "BattleHymn",
+      "display_name": "Battle Hymn",
+      "color": "PURPLE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.BattleHymn",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 27,
+      "native_id": "Beam Cell",
+      "display_name": "Beam Cell",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.BeamCell",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 28,
+      "native_id": "BecomeAlmighty",
+      "display_name": "Become Almighty",
+      "color": "COLORLESS",
+      "type": "POWER",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.optionCards.BecomeAlmighty",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 29,
+      "native_id": "Berserk",
+      "display_name": "Berserk",
+      "color": "RED",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Berserk",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 30,
+      "native_id": "Beta",
+      "display_name": "Beta",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.tempCards.Beta",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        116
+      ]
+    },
+    {
+      "compact_id": 31,
+      "native_id": "Biased Cognition",
+      "display_name": "Biased Cognition",
+      "color": "BLUE",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.BiasedCognition",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 32,
+      "native_id": "Bite",
+      "display_name": "Bite",
+      "color": "COLORLESS",
+      "type": "ATTACK",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Bite",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        140
+      ]
+    },
+    {
+      "compact_id": 33,
+      "native_id": "Blade Dance",
+      "display_name": "Blade Dance",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.BladeDance",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        27
+      ]
+    },
+    {
+      "compact_id": 34,
+      "native_id": "Blasphemy",
+      "display_name": "Blasphemy",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Blasphemy",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 35,
+      "native_id": "Blind",
+      "display_name": "Blind",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Blind",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        117
+      ]
+    },
+    {
+      "compact_id": 36,
+      "native_id": "Blizzard",
+      "display_name": "Blizzard",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Blizzard",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 37,
+      "native_id": "Blood for Blood",
+      "display_name": "Blood for Blood",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.BloodForBlood",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 38,
+      "native_id": "Bloodletting",
+      "display_name": "Bloodletting",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Bloodletting",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 39,
+      "native_id": "Bludgeon",
+      "display_name": "Bludgeon",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Bludgeon",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 40,
+      "native_id": "Blur",
+      "display_name": "Blur",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Blur",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        65
+      ]
+    },
+    {
+      "compact_id": 41,
+      "native_id": "Body Slam",
+      "display_name": "Body Slam",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.BodySlam",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 42,
+      "native_id": "BootSequence",
+      "display_name": "Boot Sequence",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.BootSequence",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 43,
+      "native_id": "Bouncing Flask",
+      "display_name": "Bouncing Flask",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.BouncingFlask",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        28
+      ]
+    },
+    {
+      "compact_id": 44,
+      "native_id": "BowlingBash",
+      "display_name": "Bowling Bash",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.BowlingBash",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 45,
+      "native_id": "Brilliance",
+      "display_name": "Brilliance",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Brilliance",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 46,
+      "native_id": "Brutality",
+      "display_name": "Brutality",
+      "color": "RED",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Brutality",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 47,
+      "native_id": "Buffer",
+      "display_name": "Buffer",
+      "color": "BLUE",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Buffer",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 48,
+      "native_id": "Bullet Time",
+      "display_name": "Bullet Time",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.BulletTime",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        84
+      ]
+    },
+    {
+      "compact_id": 49,
+      "native_id": "Burn",
+      "display_name": "Burn",
+      "color": "COLORLESS",
+      "type": "STATUS",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.status.Burn",
+      "category": "status",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        15
+      ]
+    },
+    {
+      "compact_id": 50,
+      "native_id": "Burning Pact",
+      "display_name": "Burning Pact",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.BurningPact",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 51,
+      "native_id": "Burst",
+      "display_name": "Burst",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Burst",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        66
+      ]
+    },
+    {
+      "compact_id": 52,
+      "native_id": "Calculated Gamble",
+      "display_name": "Calculated Gamble",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.CalculatedGamble",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        29
+      ]
+    },
+    {
+      "compact_id": 53,
+      "native_id": "Caltrops",
+      "display_name": "Caltrops",
+      "color": "GREEN",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Caltrops",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        30
+      ]
+    },
+    {
+      "compact_id": 54,
+      "native_id": "Capacitor",
+      "display_name": "Capacitor",
+      "color": "BLUE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Capacitor",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 55,
+      "native_id": "Carnage",
+      "display_name": "Carnage",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Carnage",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 56,
+      "native_id": "CarveReality",
+      "display_name": "Carve Reality",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.CarveReality",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 57,
+      "native_id": "Catalyst",
+      "display_name": "Catalyst",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Catalyst",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        31
+      ]
+    },
+    {
+      "compact_id": 58,
+      "native_id": "Chaos",
+      "display_name": "Chaos",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Chaos",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 59,
+      "native_id": "Chill",
+      "display_name": "Chill",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Chill",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 60,
+      "native_id": "Choke",
+      "display_name": "Choke",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Choke",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        32
+      ]
+    },
+    {
+      "compact_id": 61,
+      "native_id": "Chrysalis",
+      "display_name": "Chrysalis",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Chrysalis",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        118
+      ]
+    },
+    {
+      "compact_id": 62,
+      "native_id": "Clash",
+      "display_name": "Clash",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Clash",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 63,
+      "native_id": "ClearTheMind",
+      "display_name": "Tranquility",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Tranquility",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 64,
+      "native_id": "Cleave",
+      "display_name": "Cleave",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Cleave",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 65,
+      "native_id": "Cloak And Dagger",
+      "display_name": "Cloak and Dagger",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.CloakAndDagger",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        33
+      ]
+    },
+    {
+      "compact_id": 66,
+      "native_id": "Clothesline",
+      "display_name": "Clothesline",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Clothesline",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 67,
+      "native_id": "Clumsy",
+      "display_name": "Clumsy",
+      "color": "CURSE",
+      "type": "CURSE",
+      "rarity": "CURSE",
+      "native_class": "com.megacrit.cardcrawl.cards.curses.Clumsy",
+      "category": "curse",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        2
+      ]
+    },
+    {
+      "compact_id": 68,
+      "native_id": "Cold Snap",
+      "display_name": "Cold Snap",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.ColdSnap",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 69,
+      "native_id": "Collect",
+      "display_name": "Collect",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Collect",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 70,
+      "native_id": "Combust",
+      "display_name": "Combust",
+      "color": "RED",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Combust",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 71,
+      "native_id": "Compile Driver",
+      "display_name": "Compile Driver",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.CompileDriver",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 72,
+      "native_id": "Concentrate",
+      "display_name": "Concentrate",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Concentrate",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        34
+      ]
+    },
+    {
+      "compact_id": 73,
+      "native_id": "Conclude",
+      "display_name": "Conclude",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Conclude",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 74,
+      "native_id": "ConjureBlade",
+      "display_name": "Conjure Blade",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.ConjureBlade",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 75,
+      "native_id": "Consecrate",
+      "display_name": "Consecrate",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Consecrate",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 76,
+      "native_id": "Conserve Battery",
+      "display_name": "Charge Battery",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.ConserveBattery",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 77,
+      "native_id": "Consume",
+      "display_name": "Consume",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Consume",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 78,
+      "native_id": "Coolheaded",
+      "display_name": "Coolheaded",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Coolheaded",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 79,
+      "native_id": "Core Surge",
+      "display_name": "Core Surge",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.CoreSurge",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 80,
+      "native_id": "Corpse Explosion",
+      "display_name": "Corpse Explosion",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.CorpseExplosion",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        67
+      ]
+    },
+    {
+      "compact_id": 81,
+      "native_id": "Corruption",
+      "display_name": "Corruption",
+      "color": "RED",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Corruption",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 82,
+      "native_id": "Creative AI",
+      "display_name": "Creative AI",
+      "color": "BLUE",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.CreativeAI",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 83,
+      "native_id": "Crescendo",
+      "display_name": "Crescendo",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Crescendo",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 84,
+      "native_id": "Crippling Poison",
+      "display_name": "Crippling Cloud",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.CripplingPoison",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [
+        "Crippling Cloud"
+      ],
+      "legacy_indices": [
+        35
+      ]
+    },
+    {
+      "compact_id": 85,
+      "native_id": "CrushJoints",
+      "display_name": "Crush Joints",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.CrushJoints",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 86,
+      "native_id": "CurseOfTheBell",
+      "display_name": "Curse of the Bell",
+      "color": "CURSE",
+      "type": "CURSE",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.curses.CurseOfTheBell",
+      "category": "curse",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        3
+      ]
+    },
+    {
+      "compact_id": 87,
+      "native_id": "CutThroughFate",
+      "display_name": "Cut Through Fate",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.CutThroughFate",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 88,
+      "native_id": "Dagger Spray",
+      "display_name": "Dagger Spray",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.DaggerSpray",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        93
+      ]
+    },
+    {
+      "compact_id": 89,
+      "native_id": "Dagger Throw",
+      "display_name": "Dagger Throw",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.DaggerThrow",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 90,
+      "native_id": "Dark Embrace",
+      "display_name": "Dark Embrace",
+      "color": "RED",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.DarkEmbrace",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 91,
+      "native_id": "Dark Shackles",
+      "display_name": "Dark Shackles",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.DarkShackles",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        119
+      ]
+    },
+    {
+      "compact_id": 92,
+      "native_id": "Darkness",
+      "display_name": "Darkness",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Darkness",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 93,
+      "native_id": "Dash",
+      "display_name": "Dash",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Dash",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        36
+      ]
+    },
+    {
+      "compact_id": 94,
+      "native_id": "Dazed",
+      "display_name": "Dazed",
+      "color": "COLORLESS",
+      "type": "STATUS",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.status.Dazed",
+      "category": "status",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        16
+      ]
+    },
+    {
+      "compact_id": 95,
+      "native_id": "Deadly Poison",
+      "display_name": "Deadly Poison",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.DeadlyPoison",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        37
+      ]
+    },
+    {
+      "compact_id": 96,
+      "native_id": "Decay",
+      "display_name": "Decay",
+      "color": "CURSE",
+      "type": "CURSE",
+      "rarity": "CURSE",
+      "native_class": "com.megacrit.cardcrawl.cards.curses.Decay",
+      "category": "curse",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        4
+      ]
+    },
+    {
+      "compact_id": 97,
+      "native_id": "DeceiveReality",
+      "display_name": "Deceive Reality",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.DeceiveReality",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 98,
+      "native_id": "Deep Breath",
+      "display_name": "Deep Breath",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.DeepBreath",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        120
+      ]
+    },
+    {
+      "compact_id": 99,
+      "native_id": "Defend_B",
+      "display_name": "Defend",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Defend_Blue",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 100,
+      "native_id": "Defend_G",
+      "display_name": "Defend",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Defend_Green",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        21
+      ]
+    },
+    {
+      "compact_id": 101,
+      "native_id": "Defend_P",
+      "display_name": "Defend",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Defend_Watcher",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 102,
+      "native_id": "Defend_R",
+      "display_name": "Defend",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Defend_Red",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 103,
+      "native_id": "Deflect",
+      "display_name": "Deflect",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Deflect",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        38
+      ]
+    },
+    {
+      "compact_id": 104,
+      "native_id": "Defragment",
+      "display_name": "Defragment",
+      "color": "BLUE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Defragment",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 105,
+      "native_id": "Demon Form",
+      "display_name": "Demon Form",
+      "color": "RED",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.DemonForm",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 106,
+      "native_id": "DeusExMachina",
+      "display_name": "Deus Ex Machina",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.DeusExMachina",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 107,
+      "native_id": "DevaForm",
+      "display_name": "Deva Form",
+      "color": "PURPLE",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.DevaForm",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 108,
+      "native_id": "Devotion",
+      "display_name": "Devotion",
+      "color": "PURPLE",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Devotion",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 109,
+      "native_id": "Die Die Die",
+      "display_name": "Die Die Die",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.DieDieDie",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        85
+      ]
+    },
+    {
+      "compact_id": 110,
+      "native_id": "Disarm",
+      "display_name": "Disarm",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Disarm",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 111,
+      "native_id": "Discovery",
+      "display_name": "Discovery",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Discovery",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        121
+      ]
+    },
+    {
+      "compact_id": 112,
+      "native_id": "Distraction",
+      "display_name": "Distraction",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Distraction",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        68
+      ]
+    },
+    {
+      "compact_id": 113,
+      "native_id": "Dodge and Roll",
+      "display_name": "Dodge and Roll",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.DodgeAndRoll",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        39
+      ]
+    },
+    {
+      "compact_id": 114,
+      "native_id": "Doom and Gloom",
+      "display_name": "Doom and Gloom",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.DoomAndGloom",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 115,
+      "native_id": "Doppelganger",
+      "display_name": "Doppelganger",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Doppelganger",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        86
+      ]
+    },
+    {
+      "compact_id": 116,
+      "native_id": "Double Energy",
+      "display_name": "Double Energy",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.DoubleEnergy",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 117,
+      "native_id": "Double Tap",
+      "display_name": "Double Tap",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.DoubleTap",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 118,
+      "native_id": "Doubt",
+      "display_name": "Doubt",
+      "color": "CURSE",
+      "type": "CURSE",
+      "rarity": "CURSE",
+      "native_class": "com.megacrit.cardcrawl.cards.curses.Doubt",
+      "category": "curse",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        5
+      ]
+    },
+    {
+      "compact_id": 119,
+      "native_id": "Dramatic Entrance",
+      "display_name": "Dramatic Entrance",
+      "color": "COLORLESS",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.DramaticEntrance",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        122
+      ]
+    },
+    {
+      "compact_id": 120,
+      "native_id": "Dropkick",
+      "display_name": "Dropkick",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Dropkick",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 121,
+      "native_id": "Dual Wield",
+      "display_name": "Dual Wield",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.DualWield",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 122,
+      "native_id": "Dualcast",
+      "display_name": "Dualcast",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Dualcast",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 123,
+      "native_id": "Echo Form",
+      "display_name": "Echo Form",
+      "color": "BLUE",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.EchoForm",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 124,
+      "native_id": "Electrodynamics",
+      "display_name": "Electrodynamics",
+      "color": "BLUE",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Electrodynamics",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 125,
+      "native_id": "EmptyBody",
+      "display_name": "Empty Body",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.EmptyBody",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 126,
+      "native_id": "EmptyFist",
+      "display_name": "Empty Fist",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.EmptyFist",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 127,
+      "native_id": "EmptyMind",
+      "display_name": "Empty Mind",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.EmptyMind",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 128,
+      "native_id": "Endless Agony",
+      "display_name": "Endless Agony",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.EndlessAgony",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        69
+      ]
+    },
+    {
+      "compact_id": 129,
+      "native_id": "Enlightenment",
+      "display_name": "Enlightenment",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Enlightenment",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        123
+      ]
+    },
+    {
+      "compact_id": 130,
+      "native_id": "Entrench",
+      "display_name": "Entrench",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Entrench",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 131,
+      "native_id": "Envenom",
+      "display_name": "Envenom",
+      "color": "GREEN",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Envenom",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        87
+      ]
+    },
+    {
+      "compact_id": 132,
+      "native_id": "Eruption",
+      "display_name": "Eruption",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Eruption",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 133,
+      "native_id": "Escape Plan",
+      "display_name": "Escape Plan",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.EscapePlan",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        40
+      ]
+    },
+    {
+      "compact_id": 134,
+      "native_id": "Establishment",
+      "display_name": "Establishment",
+      "color": "PURPLE",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Establishment",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 135,
+      "native_id": "Evaluate",
+      "display_name": "Evaluate",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Evaluate",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 136,
+      "native_id": "Eviscerate",
+      "display_name": "Eviscerate",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Eviscerate",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        70
+      ]
+    },
+    {
+      "compact_id": 137,
+      "native_id": "Evolve",
+      "display_name": "Evolve",
+      "color": "RED",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Evolve",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 138,
+      "native_id": "Exhume",
+      "display_name": "Exhume",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Exhume",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 139,
+      "native_id": "Expertise",
+      "display_name": "Expertise",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Expertise",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        41
+      ]
+    },
+    {
+      "compact_id": 140,
+      "native_id": "Expunger",
+      "display_name": "Expunger",
+      "color": "COLORLESS",
+      "type": "ATTACK",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.tempCards.Expunger",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        141
+      ]
+    },
+    {
+      "compact_id": 141,
+      "native_id": "FTL",
+      "display_name": "FTL",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.FTL",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 142,
+      "native_id": "FameAndFortune",
+      "display_name": "Fame and Fortune",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.optionCards.FameAndFortune",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 143,
+      "native_id": "Fasting2",
+      "display_name": "Fasting",
+      "color": "PURPLE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Fasting",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 144,
+      "native_id": "FearNoEvil",
+      "display_name": "Fear No Evil",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.FearNoEvil",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 145,
+      "native_id": "Feed",
+      "display_name": "Feed",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Feed",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 146,
+      "native_id": "Feel No Pain",
+      "display_name": "Feel No Pain",
+      "color": "RED",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.FeelNoPain",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 147,
+      "native_id": "Fiend Fire",
+      "display_name": "Fiend Fire",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.FiendFire",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 148,
+      "native_id": "Finesse",
+      "display_name": "Finesse",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Finesse",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        124
+      ]
+    },
+    {
+      "compact_id": 149,
+      "native_id": "Finisher",
+      "display_name": "Finisher",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Finisher",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        42
+      ]
+    },
+    {
+      "compact_id": 150,
+      "native_id": "Fire Breathing",
+      "display_name": "Fire Breathing",
+      "color": "RED",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.FireBreathing",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 151,
+      "native_id": "Fission",
+      "display_name": "Fission",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Fission",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 152,
+      "native_id": "Flame Barrier",
+      "display_name": "Flame Barrier",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.FlameBarrier",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 153,
+      "native_id": "Flash of Steel",
+      "display_name": "Flash of Steel",
+      "color": "COLORLESS",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.FlashOfSteel",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        125
+      ]
+    },
+    {
+      "compact_id": 154,
+      "native_id": "Flechettes",
+      "display_name": "Flechettes",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Flechettes",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        71
+      ]
+    },
+    {
+      "compact_id": 155,
+      "native_id": "Flex",
+      "display_name": "Flex",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Flex",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 156,
+      "native_id": "FlurryOfBlows",
+      "display_name": "Flurry of Blows",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.FlurryOfBlows",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 157,
+      "native_id": "Flying Knee",
+      "display_name": "Flying Knee",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.FlyingKnee",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        43
+      ]
+    },
+    {
+      "compact_id": 158,
+      "native_id": "FlyingSleeves",
+      "display_name": "Flying Sleeves",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.FlyingSleeves",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 159,
+      "native_id": "FollowUp",
+      "display_name": "Follow-Up",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.FollowUp",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 160,
+      "native_id": "Footwork",
+      "display_name": "Footwork",
+      "color": "GREEN",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Footwork",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        72
+      ]
+    },
+    {
+      "compact_id": 161,
+      "native_id": "Force Field",
+      "display_name": "Force Field",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.ForceField",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 162,
+      "native_id": "ForeignInfluence",
+      "display_name": "Foreign Influence",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.ForeignInfluence",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 163,
+      "native_id": "Forethought",
+      "display_name": "Forethought",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Forethought",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        126
+      ]
+    },
+    {
+      "compact_id": 164,
+      "native_id": "Fusion",
+      "display_name": "Fusion",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Fusion",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 165,
+      "native_id": "Gash",
+      "display_name": "Claw",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Claw",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 166,
+      "native_id": "Genetic Algorithm",
+      "display_name": "Genetic Algorithm",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.GeneticAlgorithm",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 167,
+      "native_id": "Ghostly",
+      "display_name": "Apparition",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Apparition",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [
+        "Apparition"
+      ],
+      "legacy_indices": [
+        114
+      ]
+    },
+    {
+      "compact_id": 168,
+      "native_id": "Ghostly Armor",
+      "display_name": "Ghostly Armor",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.GhostlyArmor",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 169,
+      "native_id": "Glacier",
+      "display_name": "Glacier",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Glacier",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 170,
+      "native_id": "Glass Knife",
+      "display_name": "Glass Knife",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.GlassKnife",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        88
+      ]
+    },
+    {
+      "compact_id": 171,
+      "native_id": "Go for the Eyes",
+      "display_name": "Go for the Eyes",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.GoForTheEyes",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 172,
+      "native_id": "Good Instincts",
+      "display_name": "Good Instincts",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.GoodInstincts",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        127
+      ]
+    },
+    {
+      "compact_id": 173,
+      "native_id": "Grand Finale",
+      "display_name": "Grand Finale",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.GrandFinale",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        89
+      ]
+    },
+    {
+      "compact_id": 174,
+      "native_id": "Halt",
+      "display_name": "Halt",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Halt",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 175,
+      "native_id": "HandOfGreed",
+      "display_name": "Hand of Greed",
+      "color": "COLORLESS",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.HandOfGreed",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        98
+      ]
+    },
+    {
+      "compact_id": 176,
+      "native_id": "Havoc",
+      "display_name": "Havoc",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Havoc",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 177,
+      "native_id": "Headbutt",
+      "display_name": "Headbutt",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Headbutt",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 178,
+      "native_id": "Heatsinks",
+      "display_name": "Heatsinks",
+      "color": "BLUE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Heatsinks",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 179,
+      "native_id": "Heavy Blade",
+      "display_name": "Heavy Blade",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.HeavyBlade",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 180,
+      "native_id": "Heel Hook",
+      "display_name": "Heel Hook",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.HeelHook",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        44
+      ]
+    },
+    {
+      "compact_id": 181,
+      "native_id": "Hello World",
+      "display_name": "Hello World",
+      "color": "BLUE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.HelloWorld",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 182,
+      "native_id": "Hemokinesis",
+      "display_name": "Hemokinesis",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Hemokinesis",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 183,
+      "native_id": "Hologram",
+      "display_name": "Hologram",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Hologram",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 184,
+      "native_id": "Hyperbeam",
+      "display_name": "Hyperbeam",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Hyperbeam",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 185,
+      "native_id": "Immolate",
+      "display_name": "Immolate",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Immolate",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 186,
+      "native_id": "Impatience",
+      "display_name": "Impatience",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Impatience",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        128
+      ]
+    },
+    {
+      "compact_id": 187,
+      "native_id": "Impervious",
+      "display_name": "Impervious",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Impervious",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 188,
+      "native_id": "Indignation",
+      "display_name": "Indignation",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Indignation",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 189,
+      "native_id": "Infernal Blade",
+      "display_name": "Infernal Blade",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.InfernalBlade",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 190,
+      "native_id": "Infinite Blades",
+      "display_name": "Infinite Blades",
+      "color": "GREEN",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.InfiniteBlades",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        45
+      ]
+    },
+    {
+      "compact_id": 191,
+      "native_id": "Inflame",
+      "display_name": "Inflame",
+      "color": "RED",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Inflame",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 192,
+      "native_id": "Injury",
+      "display_name": "Injury",
+      "color": "CURSE",
+      "type": "CURSE",
+      "rarity": "CURSE",
+      "native_class": "com.megacrit.cardcrawl.cards.curses.Injury",
+      "category": "curse",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        6
+      ]
+    },
+    {
+      "compact_id": 193,
+      "native_id": "InnerPeace",
+      "display_name": "Inner Peace",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.InnerPeace",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 194,
+      "native_id": "Insight",
+      "display_name": "Insight",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.tempCards.Insight",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        138
+      ]
+    },
+    {
+      "compact_id": 195,
+      "native_id": "Intimidate",
+      "display_name": "Intimidate",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Intimidate",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 196,
+      "native_id": "Iron Wave",
+      "display_name": "Iron Wave",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.IronWave",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 197,
+      "native_id": "J.A.X.",
+      "display_name": "J.A.X.",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.JAX",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        133
+      ]
+    },
+    {
+      "compact_id": 198,
+      "native_id": "Jack Of All Trades",
+      "display_name": "Jack of All Trades",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.JackOfAllTrades",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        129
+      ]
+    },
+    {
+      "compact_id": 199,
+      "native_id": "Judgement",
+      "display_name": "Judgment",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Judgement",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 200,
+      "native_id": "Juggernaut",
+      "display_name": "Juggernaut",
+      "color": "RED",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Juggernaut",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 201,
+      "native_id": "JustLucky",
+      "display_name": "Just Lucky",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.JustLucky",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 202,
+      "native_id": "Leap",
+      "display_name": "Leap",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Leap",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 203,
+      "native_id": "Leg Sweep",
+      "display_name": "Leg Sweep",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.LegSweep",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        46
+      ]
+    },
+    {
+      "compact_id": 204,
+      "native_id": "LessonLearned",
+      "display_name": "Lesson Learned",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.LessonLearned",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 205,
+      "native_id": "LikeWater",
+      "display_name": "Like Water",
+      "color": "PURPLE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.LikeWater",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 206,
+      "native_id": "Limit Break",
+      "display_name": "Limit Break",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.LimitBreak",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 207,
+      "native_id": "LiveForever",
+      "display_name": "Live Forever",
+      "color": "COLORLESS",
+      "type": "POWER",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.optionCards.LiveForever",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 208,
+      "native_id": "Lockon",
+      "display_name": "Bullseye",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.LockOn",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 209,
+      "native_id": "Loop",
+      "display_name": "Loop",
+      "color": "BLUE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Loop",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 210,
+      "native_id": "Machine Learning",
+      "display_name": "Machine Learning",
+      "color": "BLUE",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.MachineLearning",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 211,
+      "native_id": "Madness",
+      "display_name": "Madness",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Madness",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        130
+      ]
+    },
+    {
+      "compact_id": 212,
+      "native_id": "Magnetism",
+      "display_name": "Magnetism",
+      "color": "COLORLESS",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Magnetism",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        99
+      ]
+    },
+    {
+      "compact_id": 213,
+      "native_id": "Malaise",
+      "display_name": "Malaise",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Malaise",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        73
+      ]
+    },
+    {
+      "compact_id": 214,
+      "native_id": "Master of Strategy",
+      "display_name": "Master of Strategy",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.MasterOfStrategy",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        100
+      ]
+    },
+    {
+      "compact_id": 215,
+      "native_id": "MasterReality",
+      "display_name": "Master Reality",
+      "color": "PURPLE",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.MasterReality",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 216,
+      "native_id": "Masterful Stab",
+      "display_name": "Masterful Stab",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.MasterfulStab",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        47
+      ]
+    },
+    {
+      "compact_id": 217,
+      "native_id": "Mayhem",
+      "display_name": "Mayhem",
+      "color": "COLORLESS",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Mayhem",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        101
+      ]
+    },
+    {
+      "compact_id": 218,
+      "native_id": "Meditate",
+      "display_name": "Meditate",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Meditate",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 219,
+      "native_id": "Melter",
+      "display_name": "Melter",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Melter",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 220,
+      "native_id": "MentalFortress",
+      "display_name": "Mental Fortress",
+      "color": "PURPLE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.MentalFortress",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 221,
+      "native_id": "Metallicize",
+      "display_name": "Metallicize",
+      "color": "RED",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Metallicize",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 222,
+      "native_id": "Metamorphosis",
+      "display_name": "Metamorphosis",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Metamorphosis",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        102
+      ]
+    },
+    {
+      "compact_id": 223,
+      "native_id": "Meteor Strike",
+      "display_name": "Meteor Strike",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.MeteorStrike",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 224,
+      "native_id": "Mind Blast",
+      "display_name": "Mind Blast",
+      "color": "COLORLESS",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.MindBlast",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        131
+      ]
+    },
+    {
+      "compact_id": 225,
+      "native_id": "Miracle",
+      "display_name": "Miracle",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.tempCards.Miracle",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        134
+      ]
+    },
+    {
+      "compact_id": 226,
+      "native_id": "Multi-Cast",
+      "display_name": "Multi-Cast",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.MultiCast",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 227,
+      "native_id": "Necronomicurse",
+      "display_name": "Necronomicurse",
+      "color": "CURSE",
+      "type": "CURSE",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.curses.Necronomicurse",
+      "category": "curse",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        7
+      ]
+    },
+    {
+      "compact_id": 228,
+      "native_id": "Neutralize",
+      "display_name": "Neutralize",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Neutralize",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        22
+      ]
+    },
+    {
+      "compact_id": 229,
+      "native_id": "Night Terror",
+      "display_name": "Nightmare",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Nightmare",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [
+        "Nightmare"
+      ],
+      "legacy_indices": [
+        74
+      ]
+    },
+    {
+      "compact_id": 230,
+      "native_id": "Nirvana",
+      "display_name": "Nirvana",
+      "color": "PURPLE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Nirvana",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 231,
+      "native_id": "Normality",
+      "display_name": "Normality",
+      "color": "CURSE",
+      "type": "CURSE",
+      "rarity": "CURSE",
+      "native_class": "com.megacrit.cardcrawl.cards.curses.Normality",
+      "category": "curse",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        8
+      ]
+    },
+    {
+      "compact_id": 232,
+      "native_id": "Noxious Fumes",
+      "display_name": "Noxious Fumes",
+      "color": "GREEN",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.NoxiousFumes",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        48
+      ]
+    },
+    {
+      "compact_id": 233,
+      "native_id": "Offering",
+      "display_name": "Offering",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Offering",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 234,
+      "native_id": "Omega",
+      "display_name": "Omega",
+      "color": "COLORLESS",
+      "type": "POWER",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.tempCards.Omega",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        135
+      ]
+    },
+    {
+      "compact_id": 235,
+      "native_id": "Omniscience",
+      "display_name": "Omniscience",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Omniscience",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 236,
+      "native_id": "Outmaneuver",
+      "display_name": "Outmaneuver",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Outmaneuver",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        49
+      ]
+    },
+    {
+      "compact_id": 237,
+      "native_id": "Pain",
+      "display_name": "Pain",
+      "color": "CURSE",
+      "type": "CURSE",
+      "rarity": "CURSE",
+      "native_class": "com.megacrit.cardcrawl.cards.curses.Pain",
+      "category": "curse",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        9
+      ]
+    },
+    {
+      "compact_id": 238,
+      "native_id": "Panacea",
+      "display_name": "Panacea",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Panacea",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        103
+      ]
+    },
+    {
+      "compact_id": 239,
+      "native_id": "Panache",
+      "display_name": "Panache",
+      "color": "COLORLESS",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Panache",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        139
+      ]
+    },
+    {
+      "compact_id": 240,
+      "native_id": "PanicButton",
+      "display_name": "Panic Button",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.PanicButton",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [
+        "Panic Button"
+      ],
+      "legacy_indices": [
+        104
+      ]
+    },
+    {
+      "compact_id": 241,
+      "native_id": "Parasite",
+      "display_name": "Parasite",
+      "color": "CURSE",
+      "type": "CURSE",
+      "rarity": "CURSE",
+      "native_class": "com.megacrit.cardcrawl.cards.curses.Parasite",
+      "category": "curse",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        10
+      ]
+    },
+    {
+      "compact_id": 242,
+      "native_id": "PathToVictory",
+      "display_name": "Pressure Points",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.PressurePoints",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 243,
+      "native_id": "Perfected Strike",
+      "display_name": "Perfected Strike",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.PerfectedStrike",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 244,
+      "native_id": "Perseverance",
+      "display_name": "Perseverance",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Perseverance",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 245,
+      "native_id": "Phantasmal Killer",
+      "display_name": "Phantasmal Killer",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.PhantasmalKiller",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        75
+      ]
+    },
+    {
+      "compact_id": 246,
+      "native_id": "PiercingWail",
+      "display_name": "Piercing Wail",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.PiercingWail",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [
+        "Piercing Wail"
+      ],
+      "legacy_indices": [
+        76
+      ]
+    },
+    {
+      "compact_id": 247,
+      "native_id": "Poisoned Stab",
+      "display_name": "Poisoned Stab",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.PoisonedStab",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        50
+      ]
+    },
+    {
+      "compact_id": 248,
+      "native_id": "Pommel Strike",
+      "display_name": "Pommel Strike",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.PommelStrike",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 249,
+      "native_id": "Power Through",
+      "display_name": "Power Through",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.PowerThrough",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 250,
+      "native_id": "Pray",
+      "display_name": "Pray",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Pray",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 251,
+      "native_id": "Predator",
+      "display_name": "Predator",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Predator",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        51
+      ]
+    },
+    {
+      "compact_id": 252,
+      "native_id": "Prepared",
+      "display_name": "Prepared",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Prepared",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        52
+      ]
+    },
+    {
+      "compact_id": 253,
+      "native_id": "Pride",
+      "display_name": "Pride",
+      "color": "CURSE",
+      "type": "CURSE",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.curses.Pride",
+      "category": "curse",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        11
+      ]
+    },
+    {
+      "compact_id": 254,
+      "native_id": "Prostrate",
+      "display_name": "Prostrate",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Prostrate",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 255,
+      "native_id": "Protect",
+      "display_name": "Protect",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Protect",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 256,
+      "native_id": "Pummel",
+      "display_name": "Pummel",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Pummel",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 257,
+      "native_id": "Purity",
+      "display_name": "Purity",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Purity",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        105
+      ]
+    },
+    {
+      "compact_id": 258,
+      "native_id": "Quick Slash",
+      "display_name": "Quick Slash",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.QuickSlash",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        53
+      ]
+    },
+    {
+      "compact_id": 259,
+      "native_id": "Rage",
+      "display_name": "Rage",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Rage",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 260,
+      "native_id": "Ragnarok",
+      "display_name": "Ragnarok",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Ragnarok",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 261,
+      "native_id": "Rainbow",
+      "display_name": "Rainbow",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Rainbow",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 262,
+      "native_id": "Rampage",
+      "display_name": "Rampage",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Rampage",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 263,
+      "native_id": "ReachHeaven",
+      "display_name": "Reach Heaven",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.ReachHeaven",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 264,
+      "native_id": "Reaper",
+      "display_name": "Reaper",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Reaper",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 265,
+      "native_id": "Reboot",
+      "display_name": "Reboot",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Reboot",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 266,
+      "native_id": "Rebound",
+      "display_name": "Rebound",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Rebound",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 267,
+      "native_id": "Reckless Charge",
+      "display_name": "Reckless Charge",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.RecklessCharge",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 268,
+      "native_id": "Recycle",
+      "display_name": "Recycle",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Recycle",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 269,
+      "native_id": "Redo",
+      "display_name": "Recursion",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Recursion",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 270,
+      "native_id": "Reflex",
+      "display_name": "Reflex",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Reflex",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        77
+      ]
+    },
+    {
+      "compact_id": 271,
+      "native_id": "Regret",
+      "display_name": "Regret",
+      "color": "CURSE",
+      "type": "CURSE",
+      "rarity": "CURSE",
+      "native_class": "com.megacrit.cardcrawl.cards.curses.Regret",
+      "category": "curse",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        12
+      ]
+    },
+    {
+      "compact_id": 272,
+      "native_id": "Reinforced Body",
+      "display_name": "Reinforced Body",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.ReinforcedBody",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 273,
+      "native_id": "Reprogram",
+      "display_name": "Reprogram",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Reprogram",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 274,
+      "native_id": "Riddle With Holes",
+      "display_name": "Riddle with Holes",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.RiddleWithHoles",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        54
+      ]
+    },
+    {
+      "compact_id": 275,
+      "native_id": "Rip and Tear",
+      "display_name": "Rip and Tear",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.RipAndTear",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 276,
+      "native_id": "RitualDagger",
+      "display_name": "Ritual Dagger",
+      "color": "COLORLESS",
+      "type": "ATTACK",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.RitualDagger",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        136
+      ]
+    },
+    {
+      "compact_id": 277,
+      "native_id": "Rupture",
+      "display_name": "Rupture",
+      "color": "RED",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Rupture",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 278,
+      "native_id": "Sadistic Nature",
+      "display_name": "Sadistic Nature",
+      "color": "COLORLESS",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.SadisticNature",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        106
+      ]
+    },
+    {
+      "compact_id": 279,
+      "native_id": "Safety",
+      "display_name": "Safety",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.tempCards.Safety",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        137
+      ]
+    },
+    {
+      "compact_id": 280,
+      "native_id": "Sanctity",
+      "display_name": "Sanctity",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Sanctity",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 281,
+      "native_id": "SandsOfTime",
+      "display_name": "Sands of Time",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.SandsOfTime",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 282,
+      "native_id": "SashWhip",
+      "display_name": "Sash Whip",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.SashWhip",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 283,
+      "native_id": "Scrape",
+      "display_name": "Scrape",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Scrape",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 284,
+      "native_id": "Scrawl",
+      "display_name": "Scrawl",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Scrawl",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 285,
+      "native_id": "Searing Blow",
+      "display_name": "Searing Blow",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.SearingBlow",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 286,
+      "native_id": "Second Wind",
+      "display_name": "Second Wind",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.SecondWind",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 287,
+      "native_id": "Secret Technique",
+      "display_name": "Secret Technique",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.SecretTechnique",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        107
+      ]
+    },
+    {
+      "compact_id": 288,
+      "native_id": "Secret Weapon",
+      "display_name": "Secret Weapon",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.SecretWeapon",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        108
+      ]
+    },
+    {
+      "compact_id": 289,
+      "native_id": "Seeing Red",
+      "display_name": "Seeing Red",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.SeeingRed",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 290,
+      "native_id": "Seek",
+      "display_name": "Seek",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Seek",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 291,
+      "native_id": "Self Repair",
+      "display_name": "Self Repair",
+      "color": "BLUE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.SelfRepair",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 292,
+      "native_id": "Sentinel",
+      "display_name": "Sentinel",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Sentinel",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 293,
+      "native_id": "Setup",
+      "display_name": "Setup",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Setup",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        55
+      ]
+    },
+    {
+      "compact_id": 294,
+      "native_id": "Sever Soul",
+      "display_name": "Sever Soul",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.SeverSoul",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 295,
+      "native_id": "Shame",
+      "display_name": "Shame",
+      "color": "CURSE",
+      "type": "CURSE",
+      "rarity": "CURSE",
+      "native_class": "com.megacrit.cardcrawl.cards.curses.Shame",
+      "category": "curse",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        13
+      ]
+    },
+    {
+      "compact_id": 296,
+      "native_id": "Shiv",
+      "display_name": "Shiv",
+      "color": "COLORLESS",
+      "type": "ATTACK",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.tempCards.Shiv",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        56
+      ]
+    },
+    {
+      "compact_id": 297,
+      "native_id": "Shockwave",
+      "display_name": "Shockwave",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Shockwave",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 298,
+      "native_id": "Shrug It Off",
+      "display_name": "Shrug It Off",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.ShrugItOff",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 299,
+      "native_id": "SignatureMove",
+      "display_name": "Signature Move",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.SignatureMove",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 300,
+      "native_id": "Skewer",
+      "display_name": "Skewer",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Skewer",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        57
+      ]
+    },
+    {
+      "compact_id": 301,
+      "native_id": "Skim",
+      "display_name": "Skim",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Skim",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 302,
+      "native_id": "Slice",
+      "display_name": "Slice",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Slice",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        58
+      ]
+    },
+    {
+      "compact_id": 303,
+      "native_id": "Slimed",
+      "display_name": "Slimed",
+      "color": "COLORLESS",
+      "type": "STATUS",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.status.Slimed",
+      "category": "status",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        17
+      ]
+    },
+    {
+      "compact_id": 304,
+      "native_id": "Smite",
+      "display_name": "Smite",
+      "color": "COLORLESS",
+      "type": "ATTACK",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.tempCards.Smite",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        142
+      ]
+    },
+    {
+      "compact_id": 305,
+      "native_id": "SpiritShield",
+      "display_name": "Spirit Shield",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.SpiritShield",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 306,
+      "native_id": "Spot Weakness",
+      "display_name": "Spot Weakness",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.SpotWeakness",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 307,
+      "native_id": "Stack",
+      "display_name": "Stack",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Stack",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 308,
+      "native_id": "Static Discharge",
+      "display_name": "Static Discharge",
+      "color": "BLUE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.StaticDischarge",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 309,
+      "native_id": "Steam",
+      "display_name": "Steam Barrier",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.SteamBarrier",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 310,
+      "native_id": "Steam Power",
+      "display_name": "Overclock",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Overclock",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 311,
+      "native_id": "Storm",
+      "display_name": "Storm",
+      "color": "BLUE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Storm",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 312,
+      "native_id": "Storm of Steel",
+      "display_name": "Storm of Steel",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.StormOfSteel",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        90
+      ]
+    },
+    {
+      "compact_id": 313,
+      "native_id": "Streamline",
+      "display_name": "Streamline",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Streamline",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 314,
+      "native_id": "Strike_B",
+      "display_name": "Strike",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Strike_Blue",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 315,
+      "native_id": "Strike_G",
+      "display_name": "Strike",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Strike_Green",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        20
+      ]
+    },
+    {
+      "compact_id": 316,
+      "native_id": "Strike_P",
+      "display_name": "Strike",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Strike_Purple",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 317,
+      "native_id": "Strike_R",
+      "display_name": "Strike",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Strike_Red",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 318,
+      "native_id": "Study",
+      "display_name": "Study",
+      "color": "PURPLE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Study",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 319,
+      "native_id": "Sucker Punch",
+      "display_name": "Sucker Punch",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.SuckerPunch",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        60
+      ]
+    },
+    {
+      "compact_id": 320,
+      "native_id": "Sunder",
+      "display_name": "Sunder",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Sunder",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 321,
+      "native_id": "Survivor",
+      "display_name": "Survivor",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Survivor",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        23
+      ]
+    },
+    {
+      "compact_id": 322,
+      "native_id": "Sweeping Beam",
+      "display_name": "Sweeping Beam",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.SweepingBeam",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 323,
+      "native_id": "Swift Strike",
+      "display_name": "Swift Strike",
+      "color": "COLORLESS",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.SwiftStrike",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        132
+      ]
+    },
+    {
+      "compact_id": 324,
+      "native_id": "Swivel",
+      "display_name": "Swivel",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Swivel",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 325,
+      "native_id": "Sword Boomerang",
+      "display_name": "Sword Boomerang",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.SwordBoomerang",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 326,
+      "native_id": "Tactician",
+      "display_name": "Tactician",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Tactician",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        78
+      ]
+    },
+    {
+      "compact_id": 327,
+      "native_id": "TalkToTheHand",
+      "display_name": "Talk to the Hand",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.TalkToTheHand",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 328,
+      "native_id": "Tantrum",
+      "display_name": "Tantrum",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Tantrum",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 329,
+      "native_id": "Tempest",
+      "display_name": "Tempest",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Tempest",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 330,
+      "native_id": "Terror",
+      "display_name": "Terror",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Terror",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        61
+      ]
+    },
+    {
+      "compact_id": 331,
+      "native_id": "The Bomb",
+      "display_name": "The Bomb",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.TheBomb",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        109
+      ]
+    },
+    {
+      "compact_id": 332,
+      "native_id": "Thinking Ahead",
+      "display_name": "Thinking Ahead",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.ThinkingAhead",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        110
+      ]
+    },
+    {
+      "compact_id": 333,
+      "native_id": "ThirdEye",
+      "display_name": "Third Eye",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.ThirdEye",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 334,
+      "native_id": "ThroughViolence",
+      "display_name": "Through Violence",
+      "color": "COLORLESS",
+      "type": "ATTACK",
+      "rarity": "SPECIAL",
+      "native_class": "com.megacrit.cardcrawl.cards.tempCards.ThroughViolence",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [
+        "Through Violence"
+      ],
+      "legacy_indices": [
+        143
+      ]
+    },
+    {
+      "compact_id": 335,
+      "native_id": "Thunder Strike",
+      "display_name": "Thunder Strike",
+      "color": "BLUE",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.ThunderStrike",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 336,
+      "native_id": "Thunderclap",
+      "display_name": "Thunderclap",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.ThunderClap",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 337,
+      "native_id": "Tools of the Trade",
+      "display_name": "Tools of the Trade",
+      "color": "GREEN",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.ToolsOfTheTrade",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        80
+      ]
+    },
+    {
+      "compact_id": 338,
+      "native_id": "Transmutation",
+      "display_name": "Transmutation",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Transmutation",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        111
+      ]
+    },
+    {
+      "compact_id": 339,
+      "native_id": "Trip",
+      "display_name": "Trip",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Trip",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        112
+      ]
+    },
+    {
+      "compact_id": 340,
+      "native_id": "True Grit",
+      "display_name": "True Grit",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.TrueGrit",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 341,
+      "native_id": "Turbo",
+      "display_name": "TURBO",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Turbo",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 342,
+      "native_id": "Twin Strike",
+      "display_name": "Twin Strike",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.TwinStrike",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 343,
+      "native_id": "Underhanded Strike",
+      "display_name": "Sneaky Strike",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.SneakyStrike",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [
+        "Sneaky Strike"
+      ],
+      "legacy_indices": [
+        59,
+        62
+      ]
+    },
+    {
+      "compact_id": 344,
+      "native_id": "Undo",
+      "display_name": "Equilibrium",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Equilibrium",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 345,
+      "native_id": "Unload",
+      "display_name": "Unload",
+      "color": "GREEN",
+      "type": "ATTACK",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Unload",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        81
+      ]
+    },
+    {
+      "compact_id": 346,
+      "native_id": "Uppercut",
+      "display_name": "Uppercut",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Uppercut",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 347,
+      "native_id": "Vault",
+      "display_name": "Vault",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Vault",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 348,
+      "native_id": "Vengeance",
+      "display_name": "Simmering Fury",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.SimmeringFury",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 349,
+      "native_id": "Venomology",
+      "display_name": "Alchemize",
+      "color": "GREEN",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.Alchemize",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [
+        "Alchemize"
+      ],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 350,
+      "native_id": "Vigilance",
+      "display_name": "Vigilance",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Vigilance",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 351,
+      "native_id": "Violence",
+      "display_name": "Violence",
+      "color": "COLORLESS",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.colorless.Violence",
+      "category": "colorless",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        113
+      ]
+    },
+    {
+      "compact_id": 352,
+      "native_id": "Void",
+      "display_name": "Void",
+      "color": "COLORLESS",
+      "type": "STATUS",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.status.VoidCard",
+      "category": "status",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        18
+      ]
+    },
+    {
+      "compact_id": 353,
+      "native_id": "Wallop",
+      "display_name": "Wallop",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Wallop",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 354,
+      "native_id": "Warcry",
+      "display_name": "Warcry",
+      "color": "RED",
+      "type": "SKILL",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Warcry",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 355,
+      "native_id": "WaveOfTheHand",
+      "display_name": "Wave of the Hand",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.WaveOfTheHand",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 356,
+      "native_id": "Weave",
+      "display_name": "Weave",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Weave",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 357,
+      "native_id": "Well Laid Plans",
+      "display_name": "Well-Laid Plans",
+      "color": "GREEN",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.green.WellLaidPlans",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        63
+      ]
+    },
+    {
+      "compact_id": 358,
+      "native_id": "WheelKick",
+      "display_name": "Wheel Kick",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.WheelKick",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 359,
+      "native_id": "Whirlwind",
+      "display_name": "Whirlwind",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.Whirlwind",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 360,
+      "native_id": "White Noise",
+      "display_name": "White Noise",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.WhiteNoise",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 361,
+      "native_id": "Wild Strike",
+      "display_name": "Wild Strike",
+      "color": "RED",
+      "type": "ATTACK",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.red.WildStrike",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 362,
+      "native_id": "WindmillStrike",
+      "display_name": "Windmill Strike",
+      "color": "PURPLE",
+      "type": "ATTACK",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.WindmillStrike",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 363,
+      "native_id": "Wireheading",
+      "display_name": "Foresight",
+      "color": "PURPLE",
+      "type": "POWER",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Foresight",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 364,
+      "native_id": "Wish",
+      "display_name": "Wish",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Wish",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 365,
+      "native_id": "Worship",
+      "display_name": "Worship",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.Worship",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 366,
+      "native_id": "Wound",
+      "display_name": "Wound",
+      "color": "COLORLESS",
+      "type": "STATUS",
+      "rarity": "COMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.status.Wound",
+      "category": "status",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        19
+      ]
+    },
+    {
+      "compact_id": 367,
+      "native_id": "Wraith Form v2",
+      "display_name": "Wraith Form",
+      "color": "GREEN",
+      "type": "POWER",
+      "rarity": "RARE",
+      "native_class": "com.megacrit.cardcrawl.cards.green.WraithForm",
+      "category": "silent",
+      "expected_silent_scope": true,
+      "aliases": [
+        "Wraith Form"
+      ],
+      "legacy_indices": [
+        82
+      ]
+    },
+    {
+      "compact_id": 368,
+      "native_id": "WreathOfFlame",
+      "display_name": "Wreath of Flame",
+      "color": "PURPLE",
+      "type": "SKILL",
+      "rarity": "UNCOMMON",
+      "native_class": "com.megacrit.cardcrawl.cards.purple.WreathOfFlame",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    },
+    {
+      "compact_id": 369,
+      "native_id": "Writhe",
+      "display_name": "Writhe",
+      "color": "CURSE",
+      "type": "CURSE",
+      "rarity": "CURSE",
+      "native_class": "com.megacrit.cardcrawl.cards.curses.Writhe",
+      "category": "curse",
+      "expected_silent_scope": true,
+      "aliases": [],
+      "legacy_indices": [
+        14
+      ]
+    },
+    {
+      "compact_id": 370,
+      "native_id": "Zap",
+      "display_name": "Zap",
+      "color": "BLUE",
+      "type": "SKILL",
+      "rarity": "BASIC",
+      "native_class": "com.megacrit.cardcrawl.cards.blue.Zap",
+      "category": "other_class",
+      "expected_silent_scope": false,
+      "aliases": [],
+      "legacy_indices": []
+    }
+  ],
+  "legacy_entries": [
+    {
+      "old_index": 0,
+      "old_label": "UNKNOWN",
+      "status": "reserved_unknown",
+      "native_id": null,
+      "compact_id": null
+    },
+    {
+      "old_index": 1,
+      "old_label": "AscendersBane",
+      "status": "native",
+      "native_id": "AscendersBane",
+      "compact_id": 15
+    },
+    {
+      "old_index": 2,
+      "old_label": "Clumsy",
+      "status": "native",
+      "native_id": "Clumsy",
+      "compact_id": 67
+    },
+    {
+      "old_index": 3,
+      "old_label": "CurseOfTheBell",
+      "status": "native",
+      "native_id": "CurseOfTheBell",
+      "compact_id": 86
+    },
+    {
+      "old_index": 4,
+      "old_label": "Decay",
+      "status": "native",
+      "native_id": "Decay",
+      "compact_id": 96
+    },
+    {
+      "old_index": 5,
+      "old_label": "Doubt",
+      "status": "native",
+      "native_id": "Doubt",
+      "compact_id": 118
+    },
+    {
+      "old_index": 6,
+      "old_label": "Injury",
+      "status": "native",
+      "native_id": "Injury",
+      "compact_id": 192
+    },
+    {
+      "old_index": 7,
+      "old_label": "Necronomicurse",
+      "status": "native",
+      "native_id": "Necronomicurse",
+      "compact_id": 227
+    },
+    {
+      "old_index": 8,
+      "old_label": "Normality",
+      "status": "native",
+      "native_id": "Normality",
+      "compact_id": 231
+    },
+    {
+      "old_index": 9,
+      "old_label": "Pain",
+      "status": "native",
+      "native_id": "Pain",
+      "compact_id": 237
+    },
+    {
+      "old_index": 10,
+      "old_label": "Parasite",
+      "status": "native",
+      "native_id": "Parasite",
+      "compact_id": 241
+    },
+    {
+      "old_index": 11,
+      "old_label": "Pride",
+      "status": "native",
+      "native_id": "Pride",
+      "compact_id": 253
+    },
+    {
+      "old_index": 12,
+      "old_label": "Regret",
+      "status": "native",
+      "native_id": "Regret",
+      "compact_id": 271
+    },
+    {
+      "old_index": 13,
+      "old_label": "Shame",
+      "status": "native",
+      "native_id": "Shame",
+      "compact_id": 295
+    },
+    {
+      "old_index": 14,
+      "old_label": "Writhe",
+      "status": "native",
+      "native_id": "Writhe",
+      "compact_id": 369
+    },
+    {
+      "old_index": 15,
+      "old_label": "Burn",
+      "status": "native",
+      "native_id": "Burn",
+      "compact_id": 49
+    },
+    {
+      "old_index": 16,
+      "old_label": "Dazed",
+      "status": "native",
+      "native_id": "Dazed",
+      "compact_id": 94
+    },
+    {
+      "old_index": 17,
+      "old_label": "Slimed",
+      "status": "native",
+      "native_id": "Slimed",
+      "compact_id": 303
+    },
+    {
+      "old_index": 18,
+      "old_label": "Void",
+      "status": "native",
+      "native_id": "Void",
+      "compact_id": 352
+    },
+    {
+      "old_index": 19,
+      "old_label": "Wound",
+      "status": "native",
+      "native_id": "Wound",
+      "compact_id": 366
+    },
+    {
+      "old_index": 20,
+      "old_label": "Strike_G",
+      "status": "native",
+      "native_id": "Strike_G",
+      "compact_id": 315
+    },
+    {
+      "old_index": 21,
+      "old_label": "Defend_G",
+      "status": "native",
+      "native_id": "Defend_G",
+      "compact_id": 100
+    },
+    {
+      "old_index": 22,
+      "old_label": "Neutralize",
+      "status": "native",
+      "native_id": "Neutralize",
+      "compact_id": 228
+    },
+    {
+      "old_index": 23,
+      "old_label": "Survivor",
+      "status": "native",
+      "native_id": "Survivor",
+      "compact_id": 321
+    },
+    {
+      "old_index": 24,
+      "old_label": "Acrobatics",
+      "status": "native",
+      "native_id": "Acrobatics",
+      "compact_id": 3
+    },
+    {
+      "old_index": 25,
+      "old_label": "Backflip",
+      "status": "native",
+      "native_id": "Backflip",
+      "compact_id": 17
+    },
+    {
+      "old_index": 26,
+      "old_label": "Bane",
+      "status": "native",
+      "native_id": "Bane",
+      "compact_id": 21
+    },
+    {
+      "old_index": 27,
+      "old_label": "Blade Dance",
+      "status": "native",
+      "native_id": "Blade Dance",
+      "compact_id": 33
+    },
+    {
+      "old_index": 28,
+      "old_label": "Bouncing Flask",
+      "status": "native",
+      "native_id": "Bouncing Flask",
+      "compact_id": 43
+    },
+    {
+      "old_index": 29,
+      "old_label": "Calculated Gamble",
+      "status": "native",
+      "native_id": "Calculated Gamble",
+      "compact_id": 52
+    },
+    {
+      "old_index": 30,
+      "old_label": "Caltrops",
+      "status": "native",
+      "native_id": "Caltrops",
+      "compact_id": 53
+    },
+    {
+      "old_index": 31,
+      "old_label": "Catalyst",
+      "status": "native",
+      "native_id": "Catalyst",
+      "compact_id": 57
+    },
+    {
+      "old_index": 32,
+      "old_label": "Choke",
+      "status": "native",
+      "native_id": "Choke",
+      "compact_id": 60
+    },
+    {
+      "old_index": 33,
+      "old_label": "Cloak And Dagger",
+      "status": "native",
+      "native_id": "Cloak And Dagger",
+      "compact_id": 65
+    },
+    {
+      "old_index": 34,
+      "old_label": "Concentrate",
+      "status": "native",
+      "native_id": "Concentrate",
+      "compact_id": 72
+    },
+    {
+      "old_index": 35,
+      "old_label": "Crippling Cloud",
+      "status": "alias",
+      "native_id": "Crippling Poison",
+      "compact_id": 84
+    },
+    {
+      "old_index": 36,
+      "old_label": "Dash",
+      "status": "native",
+      "native_id": "Dash",
+      "compact_id": 93
+    },
+    {
+      "old_index": 37,
+      "old_label": "Deadly Poison",
+      "status": "native",
+      "native_id": "Deadly Poison",
+      "compact_id": 95
+    },
+    {
+      "old_index": 38,
+      "old_label": "Deflect",
+      "status": "native",
+      "native_id": "Deflect",
+      "compact_id": 103
+    },
+    {
+      "old_index": 39,
+      "old_label": "Dodge and Roll",
+      "status": "native",
+      "native_id": "Dodge and Roll",
+      "compact_id": 113
+    },
+    {
+      "old_index": 40,
+      "old_label": "Escape Plan",
+      "status": "native",
+      "native_id": "Escape Plan",
+      "compact_id": 133
+    },
+    {
+      "old_index": 41,
+      "old_label": "Expertise",
+      "status": "native",
+      "native_id": "Expertise",
+      "compact_id": 139
+    },
+    {
+      "old_index": 42,
+      "old_label": "Finisher",
+      "status": "native",
+      "native_id": "Finisher",
+      "compact_id": 149
+    },
+    {
+      "old_index": 43,
+      "old_label": "Flying Knee",
+      "status": "native",
+      "native_id": "Flying Knee",
+      "compact_id": 157
+    },
+    {
+      "old_index": 44,
+      "old_label": "Heel Hook",
+      "status": "native",
+      "native_id": "Heel Hook",
+      "compact_id": 180
+    },
+    {
+      "old_index": 45,
+      "old_label": "Infinite Blades",
+      "status": "native",
+      "native_id": "Infinite Blades",
+      "compact_id": 190
+    },
+    {
+      "old_index": 46,
+      "old_label": "Leg Sweep",
+      "status": "native",
+      "native_id": "Leg Sweep",
+      "compact_id": 203
+    },
+    {
+      "old_index": 47,
+      "old_label": "Masterful Stab",
+      "status": "native",
+      "native_id": "Masterful Stab",
+      "compact_id": 216
+    },
+    {
+      "old_index": 48,
+      "old_label": "Noxious Fumes",
+      "status": "native",
+      "native_id": "Noxious Fumes",
+      "compact_id": 232
+    },
+    {
+      "old_index": 49,
+      "old_label": "Outmaneuver",
+      "status": "native",
+      "native_id": "Outmaneuver",
+      "compact_id": 236
+    },
+    {
+      "old_index": 50,
+      "old_label": "Poisoned Stab",
+      "status": "native",
+      "native_id": "Poisoned Stab",
+      "compact_id": 247
+    },
+    {
+      "old_index": 51,
+      "old_label": "Predator",
+      "status": "native",
+      "native_id": "Predator",
+      "compact_id": 251
+    },
+    {
+      "old_index": 52,
+      "old_label": "Prepared",
+      "status": "native",
+      "native_id": "Prepared",
+      "compact_id": 252
+    },
+    {
+      "old_index": 53,
+      "old_label": "Quick Slash",
+      "status": "native",
+      "native_id": "Quick Slash",
+      "compact_id": 258
+    },
+    {
+      "old_index": 54,
+      "old_label": "Riddle With Holes",
+      "status": "native",
+      "native_id": "Riddle With Holes",
+      "compact_id": 274
+    },
+    {
+      "old_index": 55,
+      "old_label": "Setup",
+      "status": "native",
+      "native_id": "Setup",
+      "compact_id": 293
+    },
+    {
+      "old_index": 56,
+      "old_label": "Shiv",
+      "status": "native",
+      "native_id": "Shiv",
+      "compact_id": 296
+    },
+    {
+      "old_index": 57,
+      "old_label": "Skewer",
+      "status": "native",
+      "native_id": "Skewer",
+      "compact_id": 300
+    },
+    {
+      "old_index": 58,
+      "old_label": "Slice",
+      "status": "native",
+      "native_id": "Slice",
+      "compact_id": 302
+    },
+    {
+      "old_index": 59,
+      "old_label": "Sneaky Strike",
+      "status": "alias",
+      "native_id": "Underhanded Strike",
+      "compact_id": 343
+    },
+    {
+      "old_index": 60,
+      "old_label": "Sucker Punch",
+      "status": "native",
+      "native_id": "Sucker Punch",
+      "compact_id": 319
+    },
+    {
+      "old_index": 61,
+      "old_label": "Terror",
+      "status": "native",
+      "native_id": "Terror",
+      "compact_id": 330
+    },
+    {
+      "old_index": 62,
+      "old_label": "Underhanded Strike",
+      "status": "native",
+      "native_id": "Underhanded Strike",
+      "compact_id": 343
+    },
+    {
+      "old_index": 63,
+      "old_label": "Well Laid Plans",
+      "status": "native",
+      "native_id": "Well Laid Plans",
+      "compact_id": 357
+    },
+    {
+      "old_index": 64,
+      "old_label": "Backstab",
+      "status": "native",
+      "native_id": "Backstab",
+      "compact_id": 18
+    },
+    {
+      "old_index": 65,
+      "old_label": "Blur",
+      "status": "native",
+      "native_id": "Blur",
+      "compact_id": 40
+    },
+    {
+      "old_index": 66,
+      "old_label": "Burst",
+      "status": "native",
+      "native_id": "Burst",
+      "compact_id": 51
+    },
+    {
+      "old_index": 67,
+      "old_label": "Corpse Explosion",
+      "status": "native",
+      "native_id": "Corpse Explosion",
+      "compact_id": 80
+    },
+    {
+      "old_index": 68,
+      "old_label": "Distraction",
+      "status": "native",
+      "native_id": "Distraction",
+      "compact_id": 112
+    },
+    {
+      "old_index": 69,
+      "old_label": "Endless Agony",
+      "status": "native",
+      "native_id": "Endless Agony",
+      "compact_id": 128
+    },
+    {
+      "old_index": 70,
+      "old_label": "Eviscerate",
+      "status": "native",
+      "native_id": "Eviscerate",
+      "compact_id": 136
+    },
+    {
+      "old_index": 71,
+      "old_label": "Flechettes",
+      "status": "native",
+      "native_id": "Flechettes",
+      "compact_id": 154
+    },
+    {
+      "old_index": 72,
+      "old_label": "Footwork",
+      "status": "native",
+      "native_id": "Footwork",
+      "compact_id": 160
+    },
+    {
+      "old_index": 73,
+      "old_label": "Malaise",
+      "status": "native",
+      "native_id": "Malaise",
+      "compact_id": 213
+    },
+    {
+      "old_index": 74,
+      "old_label": "Nightmare",
+      "status": "alias",
+      "native_id": "Night Terror",
+      "compact_id": 229
+    },
+    {
+      "old_index": 75,
+      "old_label": "Phantasmal Killer",
+      "status": "native",
+      "native_id": "Phantasmal Killer",
+      "compact_id": 245
+    },
+    {
+      "old_index": 76,
+      "old_label": "Piercing Wail",
+      "status": "alias",
+      "native_id": "PiercingWail",
+      "compact_id": 246
+    },
+    {
+      "old_index": 77,
+      "old_label": "Reflex",
+      "status": "native",
+      "native_id": "Reflex",
+      "compact_id": 270
+    },
+    {
+      "old_index": 78,
+      "old_label": "Tactician",
+      "status": "native",
+      "native_id": "Tactician",
+      "compact_id": 326
+    },
+    {
+      "old_index": 79,
+      "old_label": "Thousand Cuts",
+      "status": "alias",
+      "native_id": "A Thousand Cuts",
+      "compact_id": 1
+    },
+    {
+      "old_index": 80,
+      "old_label": "Tools of the Trade",
+      "status": "native",
+      "native_id": "Tools of the Trade",
+      "compact_id": 337
+    },
+    {
+      "old_index": 81,
+      "old_label": "Unload",
+      "status": "native",
+      "native_id": "Unload",
+      "compact_id": 345
+    },
+    {
+      "old_index": 82,
+      "old_label": "Wraith Form",
+      "status": "alias",
+      "native_id": "Wraith Form v2",
+      "compact_id": 367
+    },
+    {
+      "old_index": 83,
+      "old_label": "After Image",
+      "status": "native",
+      "native_id": "After Image",
+      "compact_id": 6
+    },
+    {
+      "old_index": 84,
+      "old_label": "Bullet Time",
+      "status": "native",
+      "native_id": "Bullet Time",
+      "compact_id": 48
+    },
+    {
+      "old_index": 85,
+      "old_label": "Die Die Die",
+      "status": "native",
+      "native_id": "Die Die Die",
+      "compact_id": 109
+    },
+    {
+      "old_index": 86,
+      "old_label": "Doppelganger",
+      "status": "native",
+      "native_id": "Doppelganger",
+      "compact_id": 115
+    },
+    {
+      "old_index": 87,
+      "old_label": "Envenom",
+      "status": "native",
+      "native_id": "Envenom",
+      "compact_id": 131
+    },
+    {
+      "old_index": 88,
+      "old_label": "Glass Knife",
+      "status": "native",
+      "native_id": "Glass Knife",
+      "compact_id": 170
+    },
+    {
+      "old_index": 89,
+      "old_label": "Grand Finale",
+      "status": "native",
+      "native_id": "Grand Finale",
+      "compact_id": 173
+    },
+    {
+      "old_index": 90,
+      "old_label": "Storm of Steel",
+      "status": "native",
+      "native_id": "Storm of Steel",
+      "compact_id": 312
+    },
+    {
+      "old_index": 91,
+      "old_label": "Adrenaline",
+      "status": "native",
+      "native_id": "Adrenaline",
+      "compact_id": 5
+    },
+    {
+      "old_index": 92,
+      "old_label": "All Out Attack",
+      "status": "native",
+      "native_id": "All Out Attack",
+      "compact_id": 9
+    },
+    {
+      "old_index": 93,
+      "old_label": "Dagger Spray",
+      "status": "native",
+      "native_id": "Dagger Spray",
+      "compact_id": 88
+    },
+    {
+      "old_index": 94,
+      "old_label": "Precise Strike",
+      "status": "unresolved",
+      "native_id": null,
+      "compact_id": null
+    },
+    {
+      "old_index": 95,
+      "old_label": "Rapture",
+      "status": "unresolved",
+      "native_id": null,
+      "compact_id": null
+    },
+    {
+      "old_index": 96,
+      "old_label": "Throwing Knife",
+      "status": "unresolved",
+      "native_id": null,
+      "compact_id": null
+    },
+    {
+      "old_index": 97,
+      "old_label": "Apotheosis",
+      "status": "native",
+      "native_id": "Apotheosis",
+      "compact_id": 13
+    },
+    {
+      "old_index": 98,
+      "old_label": "HandOfGreed",
+      "status": "native",
+      "native_id": "HandOfGreed",
+      "compact_id": 175
+    },
+    {
+      "old_index": 99,
+      "old_label": "Magnetism",
+      "status": "native",
+      "native_id": "Magnetism",
+      "compact_id": 212
+    },
+    {
+      "old_index": 100,
+      "old_label": "Master of Strategy",
+      "status": "native",
+      "native_id": "Master of Strategy",
+      "compact_id": 214
+    },
+    {
+      "old_index": 101,
+      "old_label": "Mayhem",
+      "status": "native",
+      "native_id": "Mayhem",
+      "compact_id": 217
+    },
+    {
+      "old_index": 102,
+      "old_label": "Metamorphosis",
+      "status": "native",
+      "native_id": "Metamorphosis",
+      "compact_id": 222
+    },
+    {
+      "old_index": 103,
+      "old_label": "Panacea",
+      "status": "native",
+      "native_id": "Panacea",
+      "compact_id": 238
+    },
+    {
+      "old_index": 104,
+      "old_label": "Panic Button",
+      "status": "alias",
+      "native_id": "PanicButton",
+      "compact_id": 240
+    },
+    {
+      "old_index": 105,
+      "old_label": "Purity",
+      "status": "native",
+      "native_id": "Purity",
+      "compact_id": 257
+    },
+    {
+      "old_index": 106,
+      "old_label": "Sadistic Nature",
+      "status": "native",
+      "native_id": "Sadistic Nature",
+      "compact_id": 278
+    },
+    {
+      "old_index": 107,
+      "old_label": "Secret Technique",
+      "status": "native",
+      "native_id": "Secret Technique",
+      "compact_id": 287
+    },
+    {
+      "old_index": 108,
+      "old_label": "Secret Weapon",
+      "status": "native",
+      "native_id": "Secret Weapon",
+      "compact_id": 288
+    },
+    {
+      "old_index": 109,
+      "old_label": "The Bomb",
+      "status": "native",
+      "native_id": "The Bomb",
+      "compact_id": 331
+    },
+    {
+      "old_index": 110,
+      "old_label": "Thinking Ahead",
+      "status": "native",
+      "native_id": "Thinking Ahead",
+      "compact_id": 332
+    },
+    {
+      "old_index": 111,
+      "old_label": "Transmutation",
+      "status": "native",
+      "native_id": "Transmutation",
+      "compact_id": 338
+    },
+    {
+      "old_index": 112,
+      "old_label": "Trip",
+      "status": "native",
+      "native_id": "Trip",
+      "compact_id": 339
+    },
+    {
+      "old_index": 113,
+      "old_label": "Violence",
+      "status": "native",
+      "native_id": "Violence",
+      "compact_id": 351
+    },
+    {
+      "old_index": 114,
+      "old_label": "Apparition",
+      "status": "alias",
+      "native_id": "Ghostly",
+      "compact_id": 167
+    },
+    {
+      "old_index": 115,
+      "old_label": "Bandage Up",
+      "status": "native",
+      "native_id": "Bandage Up",
+      "compact_id": 20
+    },
+    {
+      "old_index": 116,
+      "old_label": "Beta",
+      "status": "native",
+      "native_id": "Beta",
+      "compact_id": 30
+    },
+    {
+      "old_index": 117,
+      "old_label": "Blind",
+      "status": "native",
+      "native_id": "Blind",
+      "compact_id": 35
+    },
+    {
+      "old_index": 118,
+      "old_label": "Chrysalis",
+      "status": "native",
+      "native_id": "Chrysalis",
+      "compact_id": 61
+    },
+    {
+      "old_index": 119,
+      "old_label": "Dark Shackles",
+      "status": "native",
+      "native_id": "Dark Shackles",
+      "compact_id": 91
+    },
+    {
+      "old_index": 120,
+      "old_label": "Deep Breath",
+      "status": "native",
+      "native_id": "Deep Breath",
+      "compact_id": 98
+    },
+    {
+      "old_index": 121,
+      "old_label": "Discovery",
+      "status": "native",
+      "native_id": "Discovery",
+      "compact_id": 111
+    },
+    {
+      "old_index": 122,
+      "old_label": "Dramatic Entrance",
+      "status": "native",
+      "native_id": "Dramatic Entrance",
+      "compact_id": 119
+    },
+    {
+      "old_index": 123,
+      "old_label": "Enlightenment",
+      "status": "native",
+      "native_id": "Enlightenment",
+      "compact_id": 129
+    },
+    {
+      "old_index": 124,
+      "old_label": "Finesse",
+      "status": "native",
+      "native_id": "Finesse",
+      "compact_id": 148
+    },
+    {
+      "old_index": 125,
+      "old_label": "Flash of Steel",
+      "status": "native",
+      "native_id": "Flash of Steel",
+      "compact_id": 153
+    },
+    {
+      "old_index": 126,
+      "old_label": "Forethought",
+      "status": "native",
+      "native_id": "Forethought",
+      "compact_id": 163
+    },
+    {
+      "old_index": 127,
+      "old_label": "Good Instincts",
+      "status": "native",
+      "native_id": "Good Instincts",
+      "compact_id": 172
+    },
+    {
+      "old_index": 128,
+      "old_label": "Impatience",
+      "status": "native",
+      "native_id": "Impatience",
+      "compact_id": 186
+    },
+    {
+      "old_index": 129,
+      "old_label": "Jack Of All Trades",
+      "status": "native",
+      "native_id": "Jack Of All Trades",
+      "compact_id": 198
+    },
+    {
+      "old_index": 130,
+      "old_label": "Madness",
+      "status": "native",
+      "native_id": "Madness",
+      "compact_id": 211
+    },
+    {
+      "old_index": 131,
+      "old_label": "Mind Blast",
+      "status": "native",
+      "native_id": "Mind Blast",
+      "compact_id": 224
+    },
+    {
+      "old_index": 132,
+      "old_label": "Swift Strike",
+      "status": "native",
+      "native_id": "Swift Strike",
+      "compact_id": 323
+    },
+    {
+      "old_index": 133,
+      "old_label": "J.A.X.",
+      "status": "native",
+      "native_id": "J.A.X.",
+      "compact_id": 197
+    },
+    {
+      "old_index": 134,
+      "old_label": "Miracle",
+      "status": "native",
+      "native_id": "Miracle",
+      "compact_id": 225
+    },
+    {
+      "old_index": 135,
+      "old_label": "Omega",
+      "status": "native",
+      "native_id": "Omega",
+      "compact_id": 234
+    },
+    {
+      "old_index": 136,
+      "old_label": "RitualDagger",
+      "status": "native",
+      "native_id": "RitualDagger",
+      "compact_id": 276
+    },
+    {
+      "old_index": 137,
+      "old_label": "Safety",
+      "status": "native",
+      "native_id": "Safety",
+      "compact_id": 279
+    },
+    {
+      "old_index": 138,
+      "old_label": "Insight",
+      "status": "native",
+      "native_id": "Insight",
+      "compact_id": 194
+    },
+    {
+      "old_index": 139,
+      "old_label": "Panache",
+      "status": "native",
+      "native_id": "Panache",
+      "compact_id": 239
+    },
+    {
+      "old_index": 140,
+      "old_label": "Bite",
+      "status": "native",
+      "native_id": "Bite",
+      "compact_id": 32
+    },
+    {
+      "old_index": 141,
+      "old_label": "Expunger",
+      "status": "native",
+      "native_id": "Expunger",
+      "compact_id": 140
+    },
+    {
+      "old_index": 142,
+      "old_label": "Smite",
+      "status": "native",
+      "native_id": "Smite",
+      "compact_id": 304
+    },
+    {
+      "old_index": 143,
+      "old_label": "Through Violence",
+      "status": "alias",
+      "native_id": "ThroughViolence",
+      "compact_id": 334
+    }
+  ],
+  "missing_from_legacy_expected_silent_scope": [
+    "Accuracy",
+    "BecomeAlmighty",
+    "Dagger Throw",
+    "FameAndFortune",
+    "LiveForever",
+    "Venomology"
+  ],
+  "limits": [
+    "Registry recognition does not certify gameplay implementation or reachability.",
+    "All native colors are retained; expected_silent_scope is diagnostic, not a rejection rule.",
+    "All 16 native SPECIAL colorless cards are retained pending source reachability review.",
+    "Old indices are migration data only, not current compact IDs.",
+    "UNKNOWN and unproved old labels are retained in legacy_entries and rejected on resolution.",
+    "No Prismatic Shard restriction, penalty or generation change is implemented; its policy is deferred."
+  ]
+}

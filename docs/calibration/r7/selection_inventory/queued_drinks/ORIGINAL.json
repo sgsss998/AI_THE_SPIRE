@@ -1,0 +1,1004 @@
+{
+  "source": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "old_unverified": 273,
+  "cases": {
+    "BLESSING_OF_THE_FORGE": {
+      "original_class": "potions.BlessingOfTheForge",
+      "appearances": 30,
+      "method_sha256": "e4f956654684eb738b974348a8f2bf784e9a90add46e49e77446b04c6c38b466",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "13: NEW com.megacrit.cardcrawl.actions.unique.ArmamentsAction"
+      ],
+      "append": [
+        "21: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.BlessingOfTheForge.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "3: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "6: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "9: IF_ACMPNE ->24",
+        "12: ALOAD_0",
+        "13: NEW com.megacrit.cardcrawl.actions.unique.ArmamentsAction",
+        "16: DUP",
+        "17: ICONST_1",
+        "18: INVOKESPECIAL com.megacrit.cardcrawl.actions.unique.ArmamentsAction.<init>(Z)V",
+        "21: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.BlessingOfTheForge.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "24: RETURN"
+      ]
+    },
+    "POWER_POTION": {
+      "original_class": "potions.PowerPotion",
+      "appearances": 23,
+      "method_sha256": "8a41c943fa6c3767b3fabf4a8ab4e8e84643f0c21e9e45288fe7e06ecdfea789",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "1: NEW com.megacrit.cardcrawl.actions.unique.DiscoveryAction"
+      ],
+      "append": [
+        "15: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.PowerPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: ALOAD_0",
+        "1: NEW com.megacrit.cardcrawl.actions.unique.DiscoveryAction",
+        "4: DUP",
+        "5: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.POWER:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "8: ALOAD_0",
+        "9: GETFIELD com.megacrit.cardcrawl.potions.PowerPotion.potency:I",
+        "12: INVOKESPECIAL com.megacrit.cardcrawl.actions.unique.DiscoveryAction.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;I)V",
+        "15: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.PowerPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "18: RETURN"
+      ]
+    },
+    "ATTACK_POTION": {
+      "original_class": "potions.AttackPotion",
+      "appearances": 22,
+      "method_sha256": "4c6902a9015c7d22e67306ea9fa5c3043eb97c443baee7f94fabe673de83c64d",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "1: NEW com.megacrit.cardcrawl.actions.unique.DiscoveryAction"
+      ],
+      "append": [
+        "15: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.AttackPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: ALOAD_0",
+        "1: NEW com.megacrit.cardcrawl.actions.unique.DiscoveryAction",
+        "4: DUP",
+        "5: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.ATTACK:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "8: ALOAD_0",
+        "9: GETFIELD com.megacrit.cardcrawl.potions.AttackPotion.potency:I",
+        "12: INVOKESPECIAL com.megacrit.cardcrawl.actions.unique.DiscoveryAction.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;I)V",
+        "15: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.AttackPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "18: RETURN"
+      ]
+    },
+    "WEAK_POTION": {
+      "original_class": "potions.WeakenPotion",
+      "appearances": 21,
+      "method_sha256": "1f005f9c2511d055c501355272b016dca30dca41134aa28aa3082c08e57ad2e6",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "1: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "9: NEW com.megacrit.cardcrawl.powers.WeakPower"
+      ],
+      "append": [
+        "29: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.WeakenPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: ALOAD_0",
+        "1: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "4: DUP",
+        "5: ALOAD_1",
+        "6: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "9: NEW com.megacrit.cardcrawl.powers.WeakPower",
+        "12: DUP",
+        "13: ALOAD_1",
+        "14: ALOAD_0",
+        "15: GETFIELD com.megacrit.cardcrawl.potions.WeakenPotion.potency:I",
+        "18: ICONST_0",
+        "19: INVOKESPECIAL com.megacrit.cardcrawl.powers.WeakPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;IZ)V",
+        "22: ALOAD_0",
+        "23: GETFIELD com.megacrit.cardcrawl.potions.WeakenPotion.potency:I",
+        "26: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "29: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.WeakenPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "32: RETURN"
+      ]
+    },
+    "FEAR_POTION": {
+      "original_class": "potions.FearPotion",
+      "appearances": 19,
+      "method_sha256": "3411b82c239d4ea7025d9f5290c0e2c0ef99eb122a63f39c9d89a64b7403b343",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "1: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "9: NEW com.megacrit.cardcrawl.powers.VulnerablePower"
+      ],
+      "append": [
+        "29: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.FearPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: ALOAD_0",
+        "1: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "4: DUP",
+        "5: ALOAD_1",
+        "6: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "9: NEW com.megacrit.cardcrawl.powers.VulnerablePower",
+        "12: DUP",
+        "13: ALOAD_1",
+        "14: ALOAD_0",
+        "15: GETFIELD com.megacrit.cardcrawl.potions.FearPotion.potency:I",
+        "18: ICONST_0",
+        "19: INVOKESPECIAL com.megacrit.cardcrawl.powers.VulnerablePower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;IZ)V",
+        "22: ALOAD_0",
+        "23: GETFIELD com.megacrit.cardcrawl.potions.FearPotion.potency:I",
+        "26: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "29: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.FearPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "32: RETURN"
+      ]
+    },
+    "BLOCK_POTION": {
+      "original_class": "potions.BlockPotion",
+      "appearances": 17,
+      "method_sha256": "a97fb7f11d48288d881b694aa921d8fb849eba758b49fd2ae8d419f45d11d8a6",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "1: NEW com.megacrit.cardcrawl.actions.common.GainBlockAction"
+      ],
+      "append": [
+        "18: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.BlockPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: ALOAD_0",
+        "1: NEW com.megacrit.cardcrawl.actions.common.GainBlockAction",
+        "4: DUP",
+        "5: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "8: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "11: ALOAD_0",
+        "12: GETFIELD com.megacrit.cardcrawl.potions.BlockPotion.potency:I",
+        "15: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.GainBlockAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "18: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.BlockPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "21: RETURN"
+      ]
+    },
+    "ANCIENT_POTION": {
+      "original_class": "potions.AncientPotion",
+      "appearances": 17,
+      "method_sha256": "c09b1e9ed3f812d355ddd1066f86cfffb55edab1caecfa379fba45e9a48dc47e",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "17: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "25: NEW com.megacrit.cardcrawl.powers.ArtifactPower"
+      ],
+      "append": [
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.AncientPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "3: ASTORE_1",
+        "4: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "7: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "10: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "13: IF_ACMPNE ->47",
+        "16: ALOAD_0",
+        "17: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "20: DUP",
+        "21: ALOAD_1",
+        "22: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "25: NEW com.megacrit.cardcrawl.powers.ArtifactPower",
+        "28: DUP",
+        "29: ALOAD_1",
+        "30: ALOAD_0",
+        "31: GETFIELD com.megacrit.cardcrawl.potions.AncientPotion.potency:I",
+        "34: INVOKESPECIAL com.megacrit.cardcrawl.powers.ArtifactPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "37: ALOAD_0",
+        "38: GETFIELD com.megacrit.cardcrawl.potions.AncientPotion.potency:I",
+        "41: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.AncientPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "47: RETURN"
+      ]
+    },
+    "FLEX_POTION": {
+      "original_class": "potions.SteroidPotion",
+      "appearances": 17,
+      "method_sha256": "a4db7661f3c48b9af5be26c0fe64afda115d8f8f0774f55646813142f9aafa2c",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "17: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "25: NEW com.megacrit.cardcrawl.powers.StrengthPower",
+        "48: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "56: NEW com.megacrit.cardcrawl.powers.LoseStrengthPower"
+      ],
+      "append": [
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SteroidPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "75: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SteroidPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "3: ASTORE_1",
+        "4: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "7: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "10: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "13: IF_ACMPNE ->78",
+        "16: ALOAD_0",
+        "17: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "20: DUP",
+        "21: ALOAD_1",
+        "22: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "25: NEW com.megacrit.cardcrawl.powers.StrengthPower",
+        "28: DUP",
+        "29: ALOAD_1",
+        "30: ALOAD_0",
+        "31: GETFIELD com.megacrit.cardcrawl.potions.SteroidPotion.potency:I",
+        "34: INVOKESPECIAL com.megacrit.cardcrawl.powers.StrengthPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "37: ALOAD_0",
+        "38: GETFIELD com.megacrit.cardcrawl.potions.SteroidPotion.potency:I",
+        "41: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SteroidPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "47: ALOAD_0",
+        "48: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "51: DUP",
+        "52: ALOAD_1",
+        "53: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "56: NEW com.megacrit.cardcrawl.powers.LoseStrengthPower",
+        "59: DUP",
+        "60: ALOAD_1",
+        "61: ALOAD_0",
+        "62: GETFIELD com.megacrit.cardcrawl.potions.SteroidPotion.potency:I",
+        "65: INVOKESPECIAL com.megacrit.cardcrawl.powers.LoseStrengthPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "68: ALOAD_0",
+        "69: GETFIELD com.megacrit.cardcrawl.potions.SteroidPotion.potency:I",
+        "72: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "75: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SteroidPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "78: RETURN"
+      ]
+    },
+    "DUPLICATION_POTION": {
+      "original_class": "potions.DuplicationPotion",
+      "appearances": 16,
+      "method_sha256": "f1f49dcdd92127085ec0e7aabdc5ae2cfbe72b40cb93d604cd724fe3109b9e01",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "13: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "23: NEW com.megacrit.cardcrawl.powers.DuplicationPower"
+      ],
+      "append": [
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.DuplicationPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "3: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "6: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "9: IF_ACMPNE ->47",
+        "12: ALOAD_0",
+        "13: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "16: DUP",
+        "17: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "20: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "23: NEW com.megacrit.cardcrawl.powers.DuplicationPower",
+        "26: DUP",
+        "27: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "30: ALOAD_0",
+        "31: GETFIELD com.megacrit.cardcrawl.potions.DuplicationPotion.potency:I",
+        "34: INVOKESPECIAL com.megacrit.cardcrawl.powers.DuplicationPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "37: ALOAD_0",
+        "38: GETFIELD com.megacrit.cardcrawl.potions.DuplicationPotion.potency:I",
+        "41: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.DuplicationPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "47: RETURN"
+      ]
+    },
+    "STRENGTH_POTION": {
+      "original_class": "potions.StrengthPotion",
+      "appearances": 13,
+      "method_sha256": "7239641e6e22faf17fdf7b9415b8b571d0cd52f0c2b255e6e7ba282fe20d5373",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "17: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "25: NEW com.megacrit.cardcrawl.powers.StrengthPower"
+      ],
+      "append": [
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.StrengthPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "3: ASTORE_1",
+        "4: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "7: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "10: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "13: IF_ACMPNE ->47",
+        "16: ALOAD_0",
+        "17: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "20: DUP",
+        "21: ALOAD_1",
+        "22: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "25: NEW com.megacrit.cardcrawl.powers.StrengthPower",
+        "28: DUP",
+        "29: ALOAD_1",
+        "30: ALOAD_0",
+        "31: GETFIELD com.megacrit.cardcrawl.potions.StrengthPotion.potency:I",
+        "34: INVOKESPECIAL com.megacrit.cardcrawl.powers.StrengthPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "37: ALOAD_0",
+        "38: GETFIELD com.megacrit.cardcrawl.potions.StrengthPotion.potency:I",
+        "41: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.StrengthPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "47: RETURN"
+      ]
+    },
+    "SWIFT_POTION": {
+      "original_class": "potions.SwiftPotion",
+      "appearances": 9,
+      "method_sha256": "2c6f0e3c83be22fc678a506d058a8263f9bdc2178877f48e837291a248636c48",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "1: NEW com.megacrit.cardcrawl.actions.common.DrawCardAction"
+      ],
+      "append": [
+        "15: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SwiftPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: ALOAD_0",
+        "1: NEW com.megacrit.cardcrawl.actions.common.DrawCardAction",
+        "4: DUP",
+        "5: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "8: ALOAD_0",
+        "9: GETFIELD com.megacrit.cardcrawl.potions.SwiftPotion.potency:I",
+        "12: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DrawCardAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "15: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SwiftPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "18: RETURN"
+      ]
+    },
+    "SKILL_POTION": {
+      "original_class": "potions.SkillPotion",
+      "appearances": 9,
+      "method_sha256": "bb3a5e044f50fa49b30261de11dc2ed1df1e7a9e9e039f1489c7e2d22a956a40",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "1: NEW com.megacrit.cardcrawl.actions.unique.DiscoveryAction"
+      ],
+      "append": [
+        "15: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SkillPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: ALOAD_0",
+        "1: NEW com.megacrit.cardcrawl.actions.unique.DiscoveryAction",
+        "4: DUP",
+        "5: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.SKILL:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "8: ALOAD_0",
+        "9: GETFIELD com.megacrit.cardcrawl.potions.SkillPotion.potency:I",
+        "12: INVOKESPECIAL com.megacrit.cardcrawl.actions.unique.DiscoveryAction.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;I)V",
+        "15: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SkillPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "18: RETURN"
+      ]
+    },
+    "ESSENCE_OF_STEEL": {
+      "original_class": "potions.EssenceOfSteel",
+      "appearances": 9,
+      "method_sha256": "d3a8da95b52babf71529464801e29c2e9c502415d2a3931d77b640ef44ab2c4a",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "17: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "25: NEW com.megacrit.cardcrawl.powers.PlatedArmorPower"
+      ],
+      "append": [
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.EssenceOfSteel.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "3: ASTORE_1",
+        "4: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "7: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "10: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "13: IF_ACMPNE ->47",
+        "16: ALOAD_0",
+        "17: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "20: DUP",
+        "21: ALOAD_1",
+        "22: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "25: NEW com.megacrit.cardcrawl.powers.PlatedArmorPower",
+        "28: DUP",
+        "29: ALOAD_1",
+        "30: ALOAD_0",
+        "31: GETFIELD com.megacrit.cardcrawl.potions.EssenceOfSteel.potency:I",
+        "34: INVOKESPECIAL com.megacrit.cardcrawl.powers.PlatedArmorPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "37: ALOAD_0",
+        "38: GETFIELD com.megacrit.cardcrawl.potions.EssenceOfSteel.potency:I",
+        "41: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.EssenceOfSteel.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "47: RETURN"
+      ]
+    },
+    "DEXTERITY_POTION": {
+      "original_class": "potions.DexterityPotion",
+      "appearances": 9,
+      "method_sha256": "d454329e0c6e322591b0ac29f155aad70474dd612c053e3d671e451c1fe0f613",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "7: NEW com.megacrit.cardcrawl.vfx.combat.FlashAtkImgEffect",
+        "36: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "44: NEW com.megacrit.cardcrawl.powers.DexterityPower"
+      ],
+      "append": [
+        "63: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.DexterityPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "3: ASTORE_1",
+        "4: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.effectList:Ljava/util/ArrayList;",
+        "7: NEW com.megacrit.cardcrawl.vfx.combat.FlashAtkImgEffect",
+        "10: DUP",
+        "11: ALOAD_1",
+        "12: GETFIELD com.megacrit.cardcrawl.core.AbstractCreature.hb:Lcom/megacrit/cardcrawl/helpers/Hitbox;",
+        "15: GETFIELD com.megacrit.cardcrawl.helpers.Hitbox.cX:F",
+        "18: ALOAD_1",
+        "19: GETFIELD com.megacrit.cardcrawl.core.AbstractCreature.hb:Lcom/megacrit/cardcrawl/helpers/Hitbox;",
+        "22: GETFIELD com.megacrit.cardcrawl.helpers.Hitbox.cY:F",
+        "25: GETSTATIC com.megacrit.cardcrawl.actions.AbstractGameAction$AttackEffect.SHIELD:Lcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;",
+        "28: INVOKESPECIAL com.megacrit.cardcrawl.vfx.combat.FlashAtkImgEffect.<init>(FFLcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;)V",
+        "31: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "34: POP",
+        "35: ALOAD_0",
+        "36: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "39: DUP",
+        "40: ALOAD_1",
+        "41: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "44: NEW com.megacrit.cardcrawl.powers.DexterityPower",
+        "47: DUP",
+        "48: ALOAD_1",
+        "49: ALOAD_0",
+        "50: GETFIELD com.megacrit.cardcrawl.potions.DexterityPotion.potency:I",
+        "53: INVOKESPECIAL com.megacrit.cardcrawl.powers.DexterityPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "56: ALOAD_0",
+        "57: GETFIELD com.megacrit.cardcrawl.potions.DexterityPotion.potency:I",
+        "60: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "63: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.DexterityPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "66: RETURN"
+      ]
+    },
+    "ENERGY_POTION": {
+      "original_class": "potions.EnergyPotion",
+      "appearances": 8,
+      "method_sha256": "d07a5665c881ec36fa963171320ebb8d23288b79d9007a9a78d1cf7751c5c948",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "1: NEW com.megacrit.cardcrawl.actions.common.GainEnergyAction"
+      ],
+      "append": [
+        "12: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.EnergyPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: ALOAD_0",
+        "1: NEW com.megacrit.cardcrawl.actions.common.GainEnergyAction",
+        "4: DUP",
+        "5: ALOAD_0",
+        "6: GETFIELD com.megacrit.cardcrawl.potions.EnergyPotion.potency:I",
+        "9: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.GainEnergyAction.<init>(I)V",
+        "12: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.EnergyPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "15: RETURN"
+      ]
+    },
+    "SMOKE_BOMB": {
+      "original_class": "potions.SmokeBomb",
+      "appearances": 8,
+      "method_sha256": "55c49056c825edb0d2269c1555493a9c7f30f0c5d760facebfa1db5f69c9cf47",
+      "custom_can_use": true,
+      "custom_can_discard": false,
+      "allocation": [
+        "24: NEW com.megacrit.cardcrawl.actions.animations.VFXAction",
+        "28: NEW com.megacrit.cardcrawl.vfx.combat.SmokeBombEffect"
+      ],
+      "append": [
+        "52: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SmokeBomb.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [
+        "58: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.hideHealthBar()V"
+      ],
+      "bytecode": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "3: ASTORE_1",
+        "4: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "7: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "10: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "13: IF_ACMPNE ->105",
+        "16: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "19: ICONST_1",
+        "20: PUTFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.smoked:Z",
+        "23: ALOAD_0",
+        "24: NEW com.megacrit.cardcrawl.actions.animations.VFXAction",
+        "27: DUP",
+        "28: NEW com.megacrit.cardcrawl.vfx.combat.SmokeBombEffect",
+        "31: DUP",
+        "32: ALOAD_1",
+        "33: GETFIELD com.megacrit.cardcrawl.core.AbstractCreature.hb:Lcom/megacrit/cardcrawl/helpers/Hitbox;",
+        "36: GETFIELD com.megacrit.cardcrawl.helpers.Hitbox.cX:F",
+        "39: ALOAD_1",
+        "40: GETFIELD com.megacrit.cardcrawl.core.AbstractCreature.hb:Lcom/megacrit/cardcrawl/helpers/Hitbox;",
+        "43: GETFIELD com.megacrit.cardcrawl.helpers.Hitbox.cY:F",
+        "46: INVOKESPECIAL com.megacrit.cardcrawl.vfx.combat.SmokeBombEffect.<init>(FF)V",
+        "49: INVOKESPECIAL com.megacrit.cardcrawl.actions.animations.VFXAction.<init>(Lcom/megacrit/cardcrawl/vfx/AbstractGameEffect;)V",
+        "52: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SmokeBomb.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "55: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "58: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.hideHealthBar()V",
+        "61: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "64: ICONST_1",
+        "65: PUTFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.isEscaping:Z",
+        "68: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "71: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "74: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.flipHorizontal:Z",
+        "77: IFNE ->84",
+        "80: ICONST_1",
+        "81: GOTO ->85",
+        "84: ICONST_0",
+        "85: PUTFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.flipHorizontal:Z",
+        "88: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.overlayMenu:Lcom/megacrit/cardcrawl/core/OverlayMenu;",
+        "91: GETFIELD com.megacrit.cardcrawl.core.OverlayMenu.endTurnButton:Lcom/megacrit/cardcrawl/ui/buttons/EndTurnButton;",
+        "94: INVOKEVIRTUAL com.megacrit.cardcrawl.ui.buttons.EndTurnButton.disable()V",
+        "97: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "100: LDC 2.5",
+        "102: PUTFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.escapeTimer:F",
+        "105: RETURN"
+      ]
+    },
+    "LIQUID_MEMORIES": {
+      "original_class": "potions.LiquidMemories",
+      "appearances": 6,
+      "method_sha256": "ac3647be572eac6b8cf9c2f70b5b3f3c42c4f4119895335fab7af3f418d79bac",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "1: NEW com.megacrit.cardcrawl.actions.common.BetterDiscardPileToHandAction"
+      ],
+      "append": [
+        "13: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.LiquidMemories.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: ALOAD_0",
+        "1: NEW com.megacrit.cardcrawl.actions.common.BetterDiscardPileToHandAction",
+        "4: DUP",
+        "5: ALOAD_0",
+        "6: GETFIELD com.megacrit.cardcrawl.potions.LiquidMemories.potency:I",
+        "9: ICONST_0",
+        "10: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.BetterDiscardPileToHandAction.<init>(II)V",
+        "13: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.LiquidMemories.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "16: RETURN"
+      ]
+    },
+    "GHOST_IN_A_JAR": {
+      "original_class": "potions.GhostInAJar",
+      "appearances": 4,
+      "method_sha256": "d8643d0ab643c65520f61fd8b364cda12377f42c5cad7722bb41e2206d6a8be0",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "17: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "25: NEW com.megacrit.cardcrawl.powers.IntangiblePlayerPower"
+      ],
+      "append": [
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.GhostInAJar.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "3: ASTORE_1",
+        "4: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "7: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "10: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "13: IF_ACMPNE ->47",
+        "16: ALOAD_0",
+        "17: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "20: DUP",
+        "21: ALOAD_1",
+        "22: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "25: NEW com.megacrit.cardcrawl.powers.IntangiblePlayerPower",
+        "28: DUP",
+        "29: ALOAD_1",
+        "30: ALOAD_0",
+        "31: GETFIELD com.megacrit.cardcrawl.potions.GhostInAJar.potency:I",
+        "34: INVOKESPECIAL com.megacrit.cardcrawl.powers.IntangiblePlayerPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "37: ALOAD_0",
+        "38: GETFIELD com.megacrit.cardcrawl.potions.GhostInAJar.potency:I",
+        "41: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.GhostInAJar.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "47: RETURN"
+      ]
+    },
+    "COLORLESS_POTION": {
+      "original_class": "potions.ColorlessPotion",
+      "appearances": 4,
+      "method_sha256": "cf91e097392739bb6bdbfd8d8c16ca894cb65ee91dc20524aec1beba4ed97887",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "1: NEW com.megacrit.cardcrawl.actions.unique.DiscoveryAction"
+      ],
+      "append": [
+        "13: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.ColorlessPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: ALOAD_0",
+        "1: NEW com.megacrit.cardcrawl.actions.unique.DiscoveryAction",
+        "4: DUP",
+        "5: ICONST_1",
+        "6: ALOAD_0",
+        "7: GETFIELD com.megacrit.cardcrawl.potions.ColorlessPotion.potency:I",
+        "10: INVOKESPECIAL com.megacrit.cardcrawl.actions.unique.DiscoveryAction.<init>(ZI)V",
+        "13: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.ColorlessPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "16: RETURN"
+      ]
+    },
+    "POISON_POTION": {
+      "original_class": "potions.PoisonPotion",
+      "appearances": 4,
+      "method_sha256": "1a693707e6e4824460c0e9be21e77c82a8feeeff9336c3ba107e0f2558f91548",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "1: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "9: NEW com.megacrit.cardcrawl.powers.PoisonPower"
+      ],
+      "append": [
+        "31: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.PoisonPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: ALOAD_0",
+        "1: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "4: DUP",
+        "5: ALOAD_1",
+        "6: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "9: NEW com.megacrit.cardcrawl.powers.PoisonPower",
+        "12: DUP",
+        "13: ALOAD_1",
+        "14: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "17: ALOAD_0",
+        "18: GETFIELD com.megacrit.cardcrawl.potions.PoisonPotion.potency:I",
+        "21: INVOKESPECIAL com.megacrit.cardcrawl.powers.PoisonPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "24: ALOAD_0",
+        "25: GETFIELD com.megacrit.cardcrawl.potions.PoisonPotion.potency:I",
+        "28: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "31: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.PoisonPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "34: RETURN"
+      ]
+    },
+    "CUNNING_POTION": {
+      "original_class": "potions.CunningPotion",
+      "appearances": 4,
+      "method_sha256": "2cbf50abb40deff087d4722b4b97048014a14ac855f397083aa2ee89eb04d9ad",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "0: NEW com.megacrit.cardcrawl.cards.tempCards.Shiv",
+        "25: NEW com.megacrit.cardcrawl.actions.common.MakeTempCardInHandAction"
+      ],
+      "append": [
+        "40: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.CunningPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: NEW com.megacrit.cardcrawl.cards.tempCards.Shiv",
+        "3: DUP",
+        "4: INVOKESPECIAL com.megacrit.cardcrawl.cards.tempCards.Shiv.<init>()V",
+        "7: ASTORE_2",
+        "8: ALOAD_2",
+        "9: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+        "12: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "15: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "18: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "21: IF_ACMPNE ->43",
+        "24: ALOAD_0",
+        "25: NEW com.megacrit.cardcrawl.actions.common.MakeTempCardInHandAction",
+        "28: DUP",
+        "29: ALOAD_2",
+        "30: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.makeStatEquivalentCopy()Lcom/megacrit/cardcrawl/cards/AbstractCard;",
+        "33: ALOAD_0",
+        "34: GETFIELD com.megacrit.cardcrawl.potions.CunningPotion.potency:I",
+        "37: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.MakeTempCardInHandAction.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;I)V",
+        "40: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.CunningPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "43: RETURN"
+      ]
+    },
+    "DISTILLED_CHAOS": {
+      "original_class": "potions.DistilledChaosPotion",
+      "appearances": 2,
+      "method_sha256": "aa453718e4d0e79aa1533cc1edf3f889a621109f0c4a628f1655d33fde1f81ff",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "11: NEW com.megacrit.cardcrawl.actions.common.PlayTopCardAction"
+      ],
+      "append": [
+        "33: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.DistilledChaosPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: ICONST_0",
+        "1: ISTORE_2",
+        "2: ILOAD_2",
+        "3: ALOAD_0",
+        "4: GETFIELD com.megacrit.cardcrawl.potions.DistilledChaosPotion.potency:I",
+        "7: IF_ICMPGE ->42",
+        "10: ALOAD_0",
+        "11: NEW com.megacrit.cardcrawl.actions.common.PlayTopCardAction",
+        "14: DUP",
+        "15: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "18: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.monsters:Lcom/megacrit/cardcrawl/monsters/MonsterGroup;",
+        "21: ACONST_NULL",
+        "22: ICONST_1",
+        "23: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.cardRandomRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "26: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.MonsterGroup.getRandomMonster(Lcom/megacrit/cardcrawl/monsters/AbstractMonster;ZLcom/megacrit/cardcrawl/random/Random;)Lcom/megacrit/cardcrawl/monsters/AbstractMonster;",
+        "29: ICONST_0",
+        "30: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.PlayTopCardAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Z)V",
+        "33: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.DistilledChaosPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "36: IINC local=2 delta=1",
+        "39: GOTO ->2",
+        "42: RETURN"
+      ]
+    },
+    "FRUIT_JUICE": {
+      "original_class": "potions.FruitJuice",
+      "appearances": 2,
+      "method_sha256": "e2ae25188566ea89cd1bf4eebb40fde03fb88a7940a7dbdfe3d12b2cac3af5af",
+      "custom_can_use": true,
+      "custom_can_discard": false,
+      "allocation": [],
+      "append": [],
+      "prepend": [],
+      "direct_player_calls": [
+        "8: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V"
+      ],
+      "bytecode": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "3: ALOAD_0",
+        "4: GETFIELD com.megacrit.cardcrawl.potions.FruitJuice.potency:I",
+        "7: ICONST_1",
+        "8: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+        "11: RETURN"
+      ]
+    },
+    "CULTIST_POTION": {
+      "original_class": "potions.CultistPotion",
+      "appearances": 2,
+      "method_sha256": "eae84b1e3d55b5ac32890414f66d581bbb7684a6cd99c0ab812fe04a925ab790",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "23: NEW com.megacrit.cardcrawl.actions.animations.TalkAction",
+        "44: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "52: NEW com.megacrit.cardcrawl.powers.RitualPower"
+      ],
+      "append": [
+        "72: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.CultistPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "3: ASTORE_1",
+        "4: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "7: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "10: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "13: IF_ACMPNE ->75",
+        "16: ALOAD_0",
+        "17: INVOKESPECIAL com.megacrit.cardcrawl.potions.CultistPotion.playSfx()V",
+        "20: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.actionManager:Lcom/megacrit/cardcrawl/actions/GameActionManager;",
+        "23: NEW com.megacrit.cardcrawl.actions.animations.TalkAction",
+        "26: DUP",
+        "27: ICONST_1",
+        "28: GETSTATIC com.megacrit.cardcrawl.monsters.city.Byrd.DIALOG:[Ljava/lang/String;",
+        "31: ICONST_0",
+        "32: AALOAD",
+        "33: LDC 1.2",
+        "35: LDC 1.2",
+        "37: INVOKESPECIAL com.megacrit.cardcrawl.actions.animations.TalkAction.<init>(ZLjava/lang/String;FF)V",
+        "40: INVOKEVIRTUAL com.megacrit.cardcrawl.actions.GameActionManager.addToBottom(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "43: ALOAD_0",
+        "44: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "47: DUP",
+        "48: ALOAD_1",
+        "49: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "52: NEW com.megacrit.cardcrawl.powers.RitualPower",
+        "55: DUP",
+        "56: ALOAD_1",
+        "57: ALOAD_0",
+        "58: GETFIELD com.megacrit.cardcrawl.potions.CultistPotion.potency:I",
+        "61: ICONST_1",
+        "62: INVOKESPECIAL com.megacrit.cardcrawl.powers.RitualPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;IZ)V",
+        "65: ALOAD_0",
+        "66: GETFIELD com.megacrit.cardcrawl.potions.CultistPotion.potency:I",
+        "69: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "72: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.CultistPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "75: RETURN"
+      ]
+    },
+    "FIRE_POTION": {
+      "original_class": "potions.FirePotion",
+      "appearances": 2,
+      "method_sha256": "b4c05d18caa7f4126ec3aa44a085319c7d320abb204a2d642267db1594d619ec",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "0: NEW com.megacrit.cardcrawl.cards.DamageInfo",
+        "24: NEW com.megacrit.cardcrawl.actions.common.DamageAction"
+      ],
+      "append": [
+        "36: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.FirePotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: NEW com.megacrit.cardcrawl.cards.DamageInfo",
+        "3: DUP",
+        "4: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "7: ALOAD_0",
+        "8: GETFIELD com.megacrit.cardcrawl.potions.FirePotion.potency:I",
+        "11: GETSTATIC com.megacrit.cardcrawl.cards.DamageInfo$DamageType.THORNS:Lcom/megacrit/cardcrawl/cards/DamageInfo$DamageType;",
+        "14: INVOKESPECIAL com.megacrit.cardcrawl.cards.DamageInfo.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;ILcom/megacrit/cardcrawl/cards/DamageInfo$DamageType;)V",
+        "17: ASTORE_2",
+        "18: ALOAD_2",
+        "19: ALOAD_1",
+        "20: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.DamageInfo.applyEnemyPowersOnly(Lcom/megacrit/cardcrawl/core/AbstractCreature;)V",
+        "23: ALOAD_0",
+        "24: NEW com.megacrit.cardcrawl.actions.common.DamageAction",
+        "27: DUP",
+        "28: ALOAD_1",
+        "29: ALOAD_2",
+        "30: GETSTATIC com.megacrit.cardcrawl.actions.AbstractGameAction$AttackEffect.FIRE:Lcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;",
+        "33: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DamageAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/cards/DamageInfo;Lcom/megacrit/cardcrawl/actions/AbstractGameAction$AttackEffect;)V",
+        "36: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.FirePotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "39: RETURN"
+      ]
+    },
+    "LIQUID_BRONZE": {
+      "original_class": "potions.LiquidBronze",
+      "appearances": 2,
+      "method_sha256": "5fa53e3f3ad3051bcbdb956681a4b2c12a3703a14de5a8841687553580d089a3",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "17: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "25: NEW com.megacrit.cardcrawl.powers.ThornsPower"
+      ],
+      "append": [
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.LiquidBronze.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "3: ASTORE_1",
+        "4: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "7: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "10: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "13: IF_ACMPNE ->47",
+        "16: ALOAD_0",
+        "17: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "20: DUP",
+        "21: ALOAD_1",
+        "22: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "25: NEW com.megacrit.cardcrawl.powers.ThornsPower",
+        "28: DUP",
+        "29: ALOAD_1",
+        "30: ALOAD_0",
+        "31: GETFIELD com.megacrit.cardcrawl.potions.LiquidBronze.potency:I",
+        "34: INVOKESPECIAL com.megacrit.cardcrawl.powers.ThornsPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "37: ALOAD_0",
+        "38: GETFIELD com.megacrit.cardcrawl.potions.LiquidBronze.potency:I",
+        "41: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.LiquidBronze.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "47: RETURN"
+      ]
+    },
+    "SPEED_POTION": {
+      "original_class": "potions.SpeedPotion",
+      "appearances": 2,
+      "method_sha256": "b19f44c957e4adb775681ec8892af7eef3b6923f8a39ac7aad34b7262da15964",
+      "custom_can_use": false,
+      "custom_can_discard": false,
+      "allocation": [
+        "17: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "25: NEW com.megacrit.cardcrawl.powers.DexterityPower",
+        "48: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "56: NEW com.megacrit.cardcrawl.powers.LoseDexterityPower"
+      ],
+      "append": [
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SpeedPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "75: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SpeedPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+      ],
+      "prepend": [],
+      "direct_player_calls": [],
+      "bytecode": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "3: ASTORE_1",
+        "4: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.getCurrRoom()Lcom/megacrit/cardcrawl/rooms/AbstractRoom;",
+        "7: GETFIELD com.megacrit.cardcrawl.rooms.AbstractRoom.phase:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "10: GETSTATIC com.megacrit.cardcrawl.rooms.AbstractRoom$RoomPhase.COMBAT:Lcom/megacrit/cardcrawl/rooms/AbstractRoom$RoomPhase;",
+        "13: IF_ACMPNE ->78",
+        "16: ALOAD_0",
+        "17: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "20: DUP",
+        "21: ALOAD_1",
+        "22: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "25: NEW com.megacrit.cardcrawl.powers.DexterityPower",
+        "28: DUP",
+        "29: ALOAD_1",
+        "30: ALOAD_0",
+        "31: GETFIELD com.megacrit.cardcrawl.potions.SpeedPotion.potency:I",
+        "34: INVOKESPECIAL com.megacrit.cardcrawl.powers.DexterityPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "37: ALOAD_0",
+        "38: GETFIELD com.megacrit.cardcrawl.potions.SpeedPotion.potency:I",
+        "41: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "44: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SpeedPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "47: ALOAD_0",
+        "48: NEW com.megacrit.cardcrawl.actions.common.ApplyPowerAction",
+        "51: DUP",
+        "52: ALOAD_1",
+        "53: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "56: NEW com.megacrit.cardcrawl.powers.LoseDexterityPower",
+        "59: DUP",
+        "60: ALOAD_1",
+        "61: ALOAD_0",
+        "62: GETFIELD com.megacrit.cardcrawl.potions.SpeedPotion.potency:I",
+        "65: INVOKESPECIAL com.megacrit.cardcrawl.powers.LoseDexterityPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+        "68: ALOAD_0",
+        "69: GETFIELD com.megacrit.cardcrawl.potions.SpeedPotion.potency:I",
+        "72: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.ApplyPowerAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/powers/AbstractPower;I)V",
+        "75: INVOKEVIRTUAL com.megacrit.cardcrawl.potions.SpeedPotion.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V",
+        "78: RETURN"
+      ]
+    }
+  }
+}

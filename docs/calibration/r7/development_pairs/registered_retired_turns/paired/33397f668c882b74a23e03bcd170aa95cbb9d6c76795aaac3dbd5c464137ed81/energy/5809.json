@@ -1,0 +1,544 @@
+{
+  "index": 5809,
+  "signature": "33397f668c882b74a23e03bcd170aa95cbb9d6c76795aaac3dbd5c464137ed81",
+  "source": "e4b351a49b80ed1cd3a7c0c886d6f81cc07d4c01c1b7dd0941f3e0e0f855ff73",
+  "route": "3093a3bfc577f2df363354213b4094f8d30377410a345aa3b05033432a6f2278",
+  "initial": "63cea03035d38f77238cb78952e14bfaf80c001781083805f6fbff6cdf53ddaa",
+  "status": "settled",
+  "expected": 17,
+  "original_decisions": 17,
+  "actual": 17,
+  "rows": [
+    {
+      "step": 347,
+      "command": "play 1 0",
+      "rights": [
+        2,
+        4,
+        10,
+        11,
+        13,
+        20,
+        21,
+        23,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 348,
+      "command": "play 3 1",
+      "rights": [
+        1,
+        3,
+        20,
+        22,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 349,
+      "command": "play 1 1",
+      "rights": [
+        1,
+        2,
+        20,
+        170
+      ],
+      "differences": {
+        "enemy_slots": {
+          "sim": [
+            [
+              "Cultist",
+              0.0,
+              50.0,
+              0.0,
+              false,
+              null,
+              0,
+              0,
+              {
+                "POISON": 4.0,
+                "RITUAL": 5.0
+              }
+            ],
+            [
+              "Chosen",
+              99.0,
+              102.0,
+              0.0,
+              true,
+              "DEBUFF",
+              0,
+              0,
+              {
+                "POISON": 4.0,
+                "VULNERABLE": 99.0
+              }
+            ]
+          ],
+          "original": [
+            [
+              "Cultist",
+              0,
+              50,
+              0,
+              false,
+              null,
+              0,
+              0,
+              {}
+            ],
+            [
+              "Chosen",
+              99,
+              102,
+              0,
+              true,
+              "DEBUFF",
+              0,
+              0,
+              {
+                "POISON": 4,
+                "VULNERABLE": 99
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "step": 350,
+      "command": "end",
+      "rights": [
+        0,
+        1,
+        170
+      ],
+      "differences": {
+        "enemy_slots": {
+          "sim": [
+            [
+              "Cultist",
+              0.0,
+              50.0,
+              0.0,
+              false,
+              null,
+              0,
+              0,
+              {
+                "POISON": 4.0,
+                "RITUAL": 5.0
+              }
+            ],
+            [
+              "Chosen",
+              90.0,
+              102.0,
+              0.0,
+              true,
+              "DEBUFF",
+              0,
+              0,
+              {
+                "POISON": 4.0,
+                "VULNERABLE": 99.0
+              }
+            ]
+          ],
+          "original": [
+            [
+              "Cultist",
+              0,
+              50,
+              0,
+              false,
+              null,
+              0,
+              0,
+              {}
+            ],
+            [
+              "Chosen",
+              90,
+              102,
+              0,
+              true,
+              "DEBUFF",
+              0,
+              0,
+              {
+                "POISON": 4,
+                "VULNERABLE": 99
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "step": 351,
+      "command": "play 2 1",
+      "rights": [
+        0,
+        4,
+        21,
+        22,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 352,
+      "command": "play 1",
+      "rights": [
+        0,
+        3,
+        21,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 353,
+      "command": "play 3",
+      "rights": [
+        2,
+        20,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 354,
+      "command": "play 1 1",
+      "rights": [
+        20,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 355,
+      "command": "end",
+      "rights": [
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 356,
+      "command": "play 6",
+      "rights": [
+        1,
+        4,
+        5,
+        20,
+        23,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 357,
+      "command": "play 4 1",
+      "rights": [
+        1,
+        4,
+        20,
+        23,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 358,
+      "command": "play 1 1",
+      "rights": [
+        1,
+        3,
+        20,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 359,
+      "command": "play 3",
+      "rights": [
+        0,
+        2,
+        170
+      ],
+      "differences": {}
+    },
+    {
+      "step": 360,
+      "command": "choose 0",
+      "rights": [
+        110,
+        111,
+        112
+      ],
+      "differences": {
+        "enemy_slots": {
+          "sim": [
+            [
+              "Cultist",
+              0.0,
+              50.0,
+              0.0,
+              false,
+              null,
+              0,
+              0,
+              {
+                "POISON": 4.0,
+                "RITUAL": 5.0
+              }
+            ],
+            [
+              "Chosen",
+              46.0,
+              102.0,
+              0.0,
+              true,
+              "ATTACK_DEBUFF",
+              9,
+              1,
+              {
+                "POISON": 2.0,
+                "SHACKLED": 6.0,
+                "STRENGTH": -3.0,
+                "VULNERABLE": 97.0
+              }
+            ]
+          ],
+          "original": [
+            [
+              "Cultist",
+              0,
+              50,
+              0,
+              false,
+              null,
+              0,
+              0,
+              {}
+            ],
+            [
+              "Chosen",
+              46,
+              102,
+              0,
+              true,
+              "ATTACK_DEBUFF",
+              9,
+              1,
+              {
+                "POISON": 2,
+                "VULNERABLE": 97,
+                "STRENGTH": -3,
+                "SHACKLED": 6
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "step": 361,
+      "command": "confirm",
+      "rights": [
+        110,
+        111,
+        172,
+        179
+      ],
+      "differences": {
+        "enemy_slots": {
+          "sim": [
+            [
+              "Cultist",
+              0.0,
+              50.0,
+              0.0,
+              false,
+              null,
+              0,
+              0,
+              {
+                "POISON": 4.0,
+                "RITUAL": 5.0
+              }
+            ],
+            [
+              "Chosen",
+              46.0,
+              102.0,
+              0.0,
+              true,
+              "ATTACK_DEBUFF",
+              9,
+              1,
+              {
+                "POISON": 2.0,
+                "SHACKLED": 6.0,
+                "STRENGTH": -3.0,
+                "VULNERABLE": 97.0
+              }
+            ]
+          ],
+          "original": [
+            [
+              "Cultist",
+              0,
+              50,
+              0,
+              false,
+              null,
+              0,
+              0,
+              {}
+            ],
+            [
+              "Chosen",
+              46,
+              102,
+              0,
+              true,
+              "ATTACK_DEBUFF",
+              9,
+              1,
+              {
+                "POISON": 2,
+                "VULNERABLE": 97,
+                "STRENGTH": -3,
+                "SHACKLED": 6
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "step": 362,
+      "command": "end",
+      "rights": [
+        170
+      ],
+      "differences": {
+        "enemy_slots": {
+          "sim": [
+            [
+              "Cultist",
+              0.0,
+              50.0,
+              0.0,
+              false,
+              null,
+              0,
+              0,
+              {
+                "POISON": 4.0,
+                "RITUAL": 5.0
+              }
+            ],
+            [
+              "Chosen",
+              46.0,
+              102.0,
+              0.0,
+              true,
+              "ATTACK_DEBUFF",
+              9,
+              1,
+              {
+                "POISON": 2.0,
+                "SHACKLED": 6.0,
+                "STRENGTH": -3.0,
+                "VULNERABLE": 97.0
+              }
+            ]
+          ],
+          "original": [
+            [
+              "Cultist",
+              0,
+              50,
+              0,
+              false,
+              null,
+              0,
+              0,
+              {}
+            ],
+            [
+              "Chosen",
+              46,
+              102,
+              0,
+              true,
+              "ATTACK_DEBUFF",
+              9,
+              1,
+              {
+                "POISON": 2,
+                "VULNERABLE": 97,
+                "STRENGTH": -3,
+                "SHACKLED": 6
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "step": 363,
+      "command": "stop",
+      "rights": [
+        0,
+        2,
+        4,
+        23,
+        170
+      ],
+      "differences": {}
+    }
+  ],
+  "instances": {
+    "8aed24e0-f0ed-445c-91f3-42ab26ecc51a": 2,
+    "2ba6cf4b-75fe-4076-a64c-87c05220a162": 1,
+    "26eafe89-2f42-49d1-9bd4-6ebbb5ff26b5": 9,
+    "4e6f74ad-734a-4029-8ef9-c9c482bf0c49": 21,
+    "c40c16b3-3200-4db5-a086-950ba77b49d9": 6,
+    "2c764493-c036-45aa-adc3-ab04109f9e2e": 14,
+    "71b2fa46-7ca0-4822-ac0f-e8a36b701c4b": 13,
+    "d50a8623-6e61-4a04-8b27-daa620d54862": 12,
+    "dc78373f-1f22-407b-83cb-74c14c73e4ae": 23,
+    "0c0686cf-3b96-456e-a672-c3fc94ca138b": 5,
+    "df74291d-e9dd-4653-ac7c-b7220ffa430b": 16,
+    "3ff98c3f-78da-4ab4-9ccd-20a8ad7c125b": 22,
+    "3c03d26f-0afa-4149-a437-008174eecfa5": 19,
+    "f6a644eb-ea88-49a8-b37b-e3bfa7775909": 8,
+    "27d78902-6e5c-4ac8-b09b-d449df91ea5b": 17,
+    "bbd173e8-4f75-4f00-83b5-8caced76a57e": 24,
+    "c6950d91-e5a5-4750-93c8-60f9afcf2bfd": 11,
+    "4fb666ba-674f-40a7-a4de-dba30b75aca5": 20,
+    "7a0de367-e54b-4830-8345-0e97e4e0e8be": 15,
+    "d091bd49-bf47-4b7e-a936-dc223e82efdb": 3,
+    "f025158c-1f85-436f-bffd-5664c9e2a339": 7,
+    "b2343598-b138-42bd-9e4e-bd7618615020": 0,
+    "0ae3cbfa-20ac-414d-8903-1c99b219aac9": 4,
+    "fe7849c4-93ac-4952-8429-5daf0e701b93": 25,
+    "5c4e7208-5011-421e-a084-4dc133942c30": 10,
+    "72f0fedc-5f04-48bf-910d-60a5a4bc9982": 18,
+    "096a801e-4768-4021-bdb0-e6ee0c3cd422": 26,
+    "c2f5759f-ecf9-4e72-a1d1-200345efaf03": 27,
+    "fb1801e9-799b-48fa-8343-b6e61b8c033d": 28,
+    "14b4e54c-930f-4a46-b2b7-adf8eca318f1": 29,
+    "2d33a0be-12d1-488e-93c3-ab7cf0251c5d": 30
+  }
+}

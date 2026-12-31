@@ -1,0 +1,45 @@
+"""Publish verified living targets when a card kills a Shape before it can explode."""
+from dataclasses import replace
+from ...death_family import session as family
+from ..city_parties.session import inspector
+from silent_env.interface import InterfaceMismatch
+NAMES=('REPULSOR','EXPLODER','EXPLODER','REPULSOR')
+IDS=tuple(family.MONSTERS[n]+1 for n in NAMES)
+inspect=inspector(NAMES,set(NAMES))
+
+def attach(owner):
+    layer=owner
+    while not isinstance(layer,family.r3.TransitionSession):
+        layer=next((vars(layer)[k] for k in ('delegate','base','owner') if k in vars(layer)),None)
+        if layer is None:raise InterfaceMismatch('Missing combat owner')
+    pages=layer.pages
+    if layer._frame is not None or getattr(pages,'_repulsor_exploder',False):raise InterfaceMismatch('Install once before reset')
+    old=pages._publish;settled=set()
+    def publish(f):
+        last=pages._source;aid=getattr(pages,'_last_action',None);result=old(f);v=f.state.vector
+        if f.done or v[4:9]!=(3,20,9,1,5) or tuple(v[i] for i in range(993,1201,52))!=IDS:
+            settled.clear();return result
+        if (last is None or f.page!='DELEGATED' or last.state.vector[3:8]!=v[3:8] or pages._source is not f
+                or f.action_gaps or f.policy_mask!=f.supported_actions):return result
+        e=pages._backing;raw=e._raw
+        if raw is not e._source._current or raw.engine_steps!=f.engine_steps or raw.raw_base[993:1253]!=v[993:1253]:return result
+        w=family.r3.ordinary.observer().inspect(e._source._env);pair=inspect(f,w)
+        if not pair or pair[1]:return result
+        dead=set(pair[0]);hand=w['input']==2 and raw.hand_order.active
+        if not (hand or (w['input']==1 and not w['queue'])) or not family.checked_bindings(f,raw,e._source._env,dead,hand):return result
+        for slot in dead-settled:
+            pos=993+52*slot
+            hp=int(last.state.vector[pos+1]);poison=int(last.state.vector[pos+family.STATUS['POISON']])
+            if hp>0 and ((isinstance(aid,int) and 0<=aid<60) or (aid==170 and hp<=poison)):
+                settled.add(slot)
+        if settled!=dead:return result
+        partial=hand and bool(raw.hand_order.selected);values=list(result.state.vector)
+        for slot in settled:
+            i=993+52*slot
+            if last.state.vector[i+1]==0:values[i+10:i+52]=[0]*42
+        pages.phase=family.r3.phase.CLEAR
+        pages._current=replace(result,state=replace(result.state,vector=tuple(values)),supported_actions=f.supported_actions,
+                               policy_mask=None if partial else f.supported_actions,action_gaps=('additional_hand_replacement_unverified',) if partial else ())
+        return pages._current
+    pages._publish=publish;pages._repulsor_exploder=True
+    return owner

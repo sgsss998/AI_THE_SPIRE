@@ -1,0 +1,36 @@
+{
+  "signature": "58451a9549d344d13db2b7edeeebaae4e10b7700aff2ca7bc75182ed5731fff4",
+  "rejected_commands": [
+    [
+      "past_end",
+      "UnverifiedSemanticsError"
+    ],
+    [
+      "end",
+      "UnverifiedSemanticsError"
+    ],
+    [
+      "pass",
+      "UnverifiedSemanticsError"
+    ],
+    [
+      "drop_empty",
+      "UnverifiedSemanticsError"
+    ],
+    [
+      "stale",
+      "StaleFrameError"
+    ],
+    [
+      "wrong_version",
+      "InterfaceMismatch"
+    ]
+  ],
+  "rejected_corrupt_states": [
+    "wrong_strike",
+    "paid_cost",
+    "missing_corpse",
+    "spore_again",
+    "discard_reorder"
+  ]
+}

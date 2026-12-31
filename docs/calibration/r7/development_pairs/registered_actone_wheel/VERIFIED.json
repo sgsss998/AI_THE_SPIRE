@@ -1,0 +1,97 @@
+{
+  "signature": "b1945e80705e019d62898c02f036dc953b04a4c7a1e92b4f753f8504dfe3a302",
+  "parent": "b4b93d1d308c128b8b8021654cd41e8c4f58c7b96582b9d8d4ac458e26204f28",
+  "wheel": "7e01e36012ab31a08ce7ddb0c77d119f7608f824364c8ab30da25115e6998f10",
+  "original": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "control": {
+    "signature": "b1945e80705e019d62898c02f036dc953b04a4c7a1e92b4f753f8504dfe3a302",
+    "old": "cff17abe850f28abe74d0790a37b43f6a85ec307216c2c4b9596625d1e155576",
+    "new": "5e5073853acf4ef3bb304f92c849a1442cfe97bf8eb0b03224b9298c8a5d8f5d",
+    "states": 464,
+    "inputs": 463,
+    "width": 3652,
+    "differences": []
+  },
+  "coverage": {
+    "3064": {
+      "states": 15,
+      "old": 229,
+      "steps": 301,
+      "floor": 6,
+      "gaps": 0,
+      "negative": 8,
+      "archive": "7bd24ca0a05f6bc761f10fbfced8a45aa779880fbb0b54de7898b7bc0e5944d5"
+    },
+    "2166": {
+      "states": 22,
+      "old": 342,
+      "steps": 463,
+      "floor": 24,
+      "gaps": 0,
+      "negative": 8,
+      "archive": "5e5073853acf4ef3bb304f92c849a1442cfe97bf8eb0b03224b9298c8a5d8f5d"
+    }
+  },
+  "branches": {
+    "act1_curse": {
+      "states": 9,
+      "removed": [
+        "Writhe",
+        0,
+        "d729484c-ca93-48a7-a93a-1adf94b1fd98"
+      ],
+      "original": "277d837f39b87ce81ced10332bec0226b5e9ef69f92a97eb13dacae2614c3f4b",
+      "end": [
+        30,
+        66,
+        74,
+        5,
+        1
+      ]
+    },
+    "act1_second": {
+      "states": 9,
+      "removed": [
+        "Strike_G",
+        0,
+        "90d37a1d-9152-4d15-a334-ee795b91c43e"
+      ],
+      "original": "1f3dfb0d895efb9cac0923b573f62206d2030dc6050586ef07f8cb985a75710e",
+      "end": [
+        30,
+        66,
+        74,
+        5,
+        1
+      ]
+    },
+    "act2_tail": {
+      "states": 9,
+      "removed": [
+        "Malaise",
+        0,
+        "c7ffc938-6b84-45db-ad93-e09a92931734"
+      ],
+      "original": "a9ead2438234ae7f87ab31bff3770f35d46e79d9662022975a83d8c25f1e43bd",
+      "end": [
+        47,
+        66,
+        421,
+        19,
+        2
+      ]
+    }
+  },
+  "native_states": 27,
+  "physical_positions": 37,
+  "rejection_checks": 23,
+  "scope": [
+    "another act",
+    "wrong event",
+    "wrong room",
+    "potions present",
+    "not A20",
+    "malformed row",
+    "stale physical packet"
+  ]
+}

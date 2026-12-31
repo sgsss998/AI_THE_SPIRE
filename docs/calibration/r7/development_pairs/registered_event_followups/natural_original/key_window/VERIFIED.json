@@ -1,0 +1,99 @@
+{
+  "first_raw": {
+    "native_input": 16,
+    "field": "hand",
+    "resolved": "Encoded row ranks and original UUID order match."
+  },
+  "first_observable_state_difference": {
+    "native_input": 163,
+    "model_input": 161,
+    "field": "keys.sapphire",
+    "original": false,
+    "model": true,
+    "source_capture": 710,
+    "source_early": 709,
+    "source_auto_settle": 711,
+    "source_first_map": 713,
+    "available_controls": [
+      [
+        105,
+        "potion discard 0"
+      ],
+      [
+        171,
+        "proceed"
+      ]
+    ],
+    "delay_after_capture_ms": 185,
+    "elapsed_from_grant_to_input_ms": 219,
+    "actual_mapping": {
+      "at": 1795975593.400827,
+      "sequence": 167,
+      "index": 163,
+      "command": "proceed"
+    }
+  },
+  "power_name": {
+    "native_input": 170,
+    "actual": {
+      "amount": 1,
+      "name": "Duplication",
+      "id": "DuplicationPower"
+    },
+    "encoded": "duplication",
+    "amount": 1
+  },
+  "terminal": {
+    "native_input": 188,
+    "prior_hp": 6,
+    "current_hp": 0,
+    "model_legal": [],
+    "original_screen": "GAME_OVER",
+    "different_fields": [
+      "enemy_intents",
+      "incoming"
+    ]
+  },
+  "controls": {
+    "leave": {
+      "sha256": "409cf91398e2425bf8379245fe5c894e414c05c3399c903005a2be34269ea6f7",
+      "original_command": "proceed",
+      "keys_at_command": false,
+      "sapphire_before_and_after": [
+        false,
+        true
+      ],
+      "resulting_screen": "MAP",
+      "resulting_belt": [
+        "DuplicationPotion",
+        "Potion Slot",
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "choices": [
+        "x=1",
+        "x=4"
+      ],
+      "interval_ms": 1252
+    },
+    "discard": {
+      "sha256": "8b6fd231ab5c64c5d27509567d07f82963727bc19ae670a61a7d81f5182fc2fd",
+      "original_command": "potion discard 0",
+      "keys_at_command": false,
+      "sapphire_before_and_after": [
+        false,
+        true
+      ],
+      "resulting_screen": "COMBAT_REWARD",
+      "resulting_belt": [
+        "Potion Slot",
+        "Potion Slot",
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "choices": [],
+      "interval_ms": 893
+    }
+  },
+  "first_outcome_change_on_registered_route": null
+}

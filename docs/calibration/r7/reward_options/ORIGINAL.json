@@ -1,0 +1,538 @@
+{
+  "game": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "opening": [
+    {
+      "index": 0,
+      "model_page": "NEOW_TALK",
+      "native_screen": "EVENT",
+      "potions": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "pending_rewards": [],
+      "available_commands": [
+        "choose",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "raw_sha256": "84817e176b0c1adb7e1385927ec01ce441e3c15ee9c5233d8feb92eda804e990",
+      "capture": "native_1795025684738_16588977607750:capture:3",
+      "engine_steps": 0
+    },
+    {
+      "index": 1,
+      "model_page": "NEOW_OFFERS",
+      "native_screen": "EVENT",
+      "potions": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "pending_rewards": [],
+      "available_commands": [
+        "choose",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "raw_sha256": "3f7b13ba38677132100be4fd10e68b1282af955f7c0f717981c765400e7a394c",
+      "capture": "native_1795025684738_16588977607750:capture:4",
+      "engine_steps": 0
+    },
+    {
+      "index": 2,
+      "model_page": "NEOW_POTION_REWARD",
+      "native_screen": "COMBAT_REWARD",
+      "potions": [
+        "Potion Slot",
+        "Potion Slot"
+      ],
+      "pending_rewards": [
+        "GhostInAJar",
+        "Fruit Juice",
+        "CunningPotion"
+      ],
+      "available_commands": [
+        "choose",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "raw_sha256": "b12bd204bff27df748b2e80c6b74a0fb34aa30fad01d46423d81c81806c64141",
+      "capture": "native_1795025684738_16588977607750:capture:5",
+      "engine_steps": 1
+    },
+    {
+      "index": 3,
+      "model_page": "NEOW_POTION_REWARD",
+      "native_screen": "COMBAT_REWARD",
+      "potions": [
+        "Fruit Juice",
+        "Potion Slot"
+      ],
+      "pending_rewards": [
+        "GhostInAJar",
+        "CunningPotion"
+      ],
+      "available_commands": [
+        "choose",
+        "potion",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "raw_sha256": "60b6ad03da289a1e836f672f0e85c64799fc89458aa5a639e382513507b2786d",
+      "capture": "native_1795025684738_16588977607750:capture:6",
+      "engine_steps": 2
+    },
+    {
+      "index": 4,
+      "model_page": "NEOW_POTION_REWARD",
+      "native_screen": "COMBAT_REWARD",
+      "potions": [
+        "Fruit Juice",
+        "GhostInAJar"
+      ],
+      "pending_rewards": [
+        "CunningPotion"
+      ],
+      "available_commands": [
+        "choose",
+        "potion",
+        "proceed",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "raw_sha256": "7a71f82276f7a015c3882538950a85d0f5657a85c3c4cc25fc50eb550e58caa7",
+      "capture": "native_1795025684738_16588977607750:capture:7",
+      "engine_steps": 3
+    },
+    {
+      "index": 5,
+      "model_page": "DELEGATED",
+      "native_screen": "MAP",
+      "potions": [
+        "Fruit Juice",
+        "GhostInAJar"
+      ],
+      "pending_rewards": [],
+      "available_commands": [
+        "choose",
+        "potion",
+        "return",
+        "key",
+        "click",
+        "wait",
+        "state"
+      ],
+      "raw_sha256": "62e6ea11b0f5958a886f25158caada0916c8f03a3cc9f2388c0d92ee1e3bc42f",
+      "capture": "native_1795025684738_16588977607750:capture:8",
+      "engine_steps": 4
+    }
+  ],
+  "exact_menu": [
+    {
+      "index": 2,
+      "original_hash": "b12bd204bff27df748b2e80c6b74a0fb34aa30fad01d46423d81c81806c64141",
+      "original_choices": [
+        "potion",
+        "potion",
+        "potion"
+      ],
+      "original_belt": [
+        {
+          "can_discard": false,
+          "can_use": false,
+          "id": "Potion Slot",
+          "name": "Potion Slot",
+          "requires_target": false
+        },
+        {
+          "can_discard": false,
+          "can_use": false,
+          "id": "Potion Slot",
+          "name": "Potion Slot",
+          "requires_target": false
+        }
+      ],
+      "checked": [
+        110,
+        111,
+        112,
+        171
+      ]
+    },
+    {
+      "index": 3,
+      "original_hash": "60b6ad03da289a1e836f672f0e85c64799fc89458aa5a639e382513507b2786d",
+      "original_choices": [
+        "potion",
+        "potion"
+      ],
+      "original_belt": [
+        {
+          "can_discard": true,
+          "can_use": true,
+          "id": "Fruit Juice",
+          "name": "Fruit Juice",
+          "requires_target": false
+        },
+        {
+          "can_discard": false,
+          "can_use": false,
+          "id": "Potion Slot",
+          "name": "Potion Slot",
+          "requires_target": false
+        }
+      ],
+      "checked": [
+        70,
+        105,
+        110,
+        111,
+        171
+      ]
+    },
+    {
+      "index": 4,
+      "original_hash": "7a71f82276f7a015c3882538950a85d0f5657a85c3c4cc25fc50eb550e58caa7",
+      "original_choices": [
+        "potion"
+      ],
+      "original_belt": [
+        {
+          "can_discard": true,
+          "can_use": true,
+          "id": "Fruit Juice",
+          "name": "Fruit Juice",
+          "requires_target": false
+        },
+        {
+          "can_discard": true,
+          "can_use": false,
+          "id": "GhostInAJar",
+          "name": "Ghost in a Jar",
+          "requires_target": false
+        }
+      ],
+      "checked": [
+        70,
+        105,
+        106,
+        110,
+        171
+      ]
+    }
+  ],
+  "original_potion_permissions": {
+    "cm_sha256": "12b99249eccfd5245ddb0b6b7575e1a1dfba0ce0ed6fad5bd5bbd4a303897ef5",
+    "jar_sha256": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+    "potion_classes": 44,
+    "use_overrides": [
+      "potions.BloodPotion",
+      "potions.EntropicBrew",
+      "potions.FairyPotion",
+      "potions.FruitJuice",
+      "potions.SmokeBomb"
+    ],
+    "discard_overrides": [],
+    "cm_method_sha256": {
+      "getAvailableCommands": "89a1f59e03b3f6b0e683b8e02ee2f7eb3af1ec21f76d0f5d99b8d204303fc51d",
+      "isPotionCommandAvailable": "d7d55aa5531f8467f7a0843f696b95654df54d09bb5cdd6ec5770350e8dd3d20",
+      "executePotionCommand": "b72096e8bff798beb038013fb404ae1e96f3bd521298fb734909859e4612ba8a",
+      "getCombatRewardScreenChoices": "c4e42ff80bea1ad7258146514e4565c3ea450fe1473805e0dd8fc8f4136d5832",
+      "makeCombatRewardChoice": "49532050a3bb9688c9c6c14eef97385ac153638db66e34db3ae965a0c528705a",
+      "getCardRewardScreenChoices": "9ebc5cc6a72f568be4632f495feaa89fa2d0e1770882fb40895065957e9b2678",
+      "makeCardRewardChoice": "3418fcc62baacd97155ae751634e90db1f0f2ac80327673041f7d154581b9b0c",
+      "isCardRewardSkipAvailable": "86f8b8972e553133320527e4197b767144da2b30000aecb3b2a441edbdc0193a"
+    }
+  },
+  "original_elite_receipts": "e937189c139972e4b40f533c362cf9006a47e515ae0054bbb9a70e2170ae679f",
+  "linked_blue_key": "675a434192f396a4e6b4e3bf0420d2314855dd7034748622725f0807a3ea146b",
+  "physical_full_belt": "96570e53f5239e6aef78f1014176fad287fc6fc40290fcf5de200e8f5a64280c",
+  "relic_rules": {
+    "relics.Whetstone": {
+      "equip": [
+        "0: NEW java.util.ArrayList",
+        "3: DUP",
+        "4: INVOKESPECIAL java.util.ArrayList.<init>()V",
+        "7: ASTORE_1",
+        "8: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "11: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.masterDeck:Lcom/megacrit/cardcrawl/cards/CardGroup;",
+        "14: GETFIELD com.megacrit.cardcrawl.cards.CardGroup.group:Ljava/util/ArrayList;",
+        "17: INVOKEVIRTUAL java.util.ArrayList.iterator()Ljava/util/Iterator;",
+        "20: ASTORE_2",
+        "21: ALOAD_2",
+        "22: INVOKEINTERFACE java.util.Iterator.hasNext()Z",
+        "27: IFEQ ->66",
+        "30: ALOAD_2",
+        "31: INVOKEINTERFACE java.util.Iterator.next()Ljava/lang/Object;",
+        "36: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+        "39: ASTORE_3",
+        "40: ALOAD_3",
+        "41: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.canUpgrade()Z",
+        "44: IFEQ ->63",
+        "47: ALOAD_3",
+        "48: GETFIELD com.megacrit.cardcrawl.cards.AbstractCard.type:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "51: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard$CardType.ATTACK:Lcom/megacrit/cardcrawl/cards/AbstractCard$CardType;",
+        "54: IF_ACMPNE ->63",
+        "57: ALOAD_1",
+        "58: ALOAD_3",
+        "59: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "62: POP",
+        "63: GOTO ->21",
+        "66: ALOAD_1",
+        "67: NEW java.util.Random",
+        "70: DUP",
+        "71: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.miscRng:Lcom/megacrit/cardcrawl/random/Random;",
+        "74: INVOKEVIRTUAL com.megacrit.cardcrawl.random.Random.randomLong()J",
+        "77: INVOKESPECIAL java.util.Random.<init>(J)V",
+        "80: INVOKESTATIC java.util.Collections.shuffle(Ljava/util/List;Ljava/util/Random;)V",
+        "83: ALOAD_1",
+        "84: INVOKEVIRTUAL java.util.ArrayList.isEmpty()Z",
+        "87: IFEQ ->93",
+        "90: GOTO ->356",
+        "93: ALOAD_1",
+        "94: INVOKEVIRTUAL java.util.ArrayList.size()I",
+        "97: ICONST_1",
+        "98: IF_ICMPNE ->180",
+        "101: ALOAD_1",
+        "102: ICONST_0",
+        "103: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+        "106: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+        "109: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+        "112: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "115: ALOAD_1",
+        "116: ICONST_0",
+        "117: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+        "120: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+        "123: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.bottledCardUpgradeCheck(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+        "126: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.topLevelEffects:Ljava/util/ArrayList;",
+        "129: NEW com.megacrit.cardcrawl.vfx.cardManip.ShowCardBrieflyEffect",
+        "132: DUP",
+        "133: ALOAD_1",
+        "134: ICONST_0",
+        "135: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+        "138: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+        "141: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.makeStatEquivalentCopy()Lcom/megacrit/cardcrawl/cards/AbstractCard;",
+        "144: INVOKESPECIAL com.megacrit.cardcrawl.vfx.cardManip.ShowCardBrieflyEffect.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+        "147: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "150: POP",
+        "151: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.topLevelEffects:Ljava/util/ArrayList;",
+        "154: NEW com.megacrit.cardcrawl.vfx.UpgradeShineEffect",
+        "157: DUP",
+        "158: GETSTATIC com.megacrit.cardcrawl.core.Settings.WIDTH:I",
+        "161: I2F",
+        "162: FCONST_2",
+        "163: FDIV",
+        "164: GETSTATIC com.megacrit.cardcrawl.core.Settings.HEIGHT:I",
+        "167: I2F",
+        "168: FCONST_2",
+        "169: FDIV",
+        "170: INVOKESPECIAL com.megacrit.cardcrawl.vfx.UpgradeShineEffect.<init>(FF)V",
+        "173: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "176: POP",
+        "177: GOTO ->356",
+        "180: ALOAD_1",
+        "181: ICONST_0",
+        "182: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+        "185: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+        "188: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+        "191: ALOAD_1",
+        "192: ICONST_1",
+        "193: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+        "196: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+        "199: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.upgrade()V",
+        "202: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "205: ALOAD_1",
+        "206: ICONST_0",
+        "207: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+        "210: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+        "213: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.bottledCardUpgradeCheck(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+        "216: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "219: ALOAD_1",
+        "220: ICONST_1",
+        "221: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+        "224: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+        "227: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.bottledCardUpgradeCheck(Lcom/megacrit/cardcrawl/cards/AbstractCard;)V",
+        "230: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.topLevelEffects:Ljava/util/ArrayList;",
+        "233: NEW com.megacrit.cardcrawl.vfx.cardManip.ShowCardBrieflyEffect",
+        "236: DUP",
+        "237: ALOAD_1",
+        "238: ICONST_0",
+        "239: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+        "242: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+        "245: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.makeStatEquivalentCopy()Lcom/megacrit/cardcrawl/cards/AbstractCard;",
+        "248: GETSTATIC com.megacrit.cardcrawl.core.Settings.WIDTH:I",
+        "251: I2F",
+        "252: FCONST_2",
+        "253: FDIV",
+        "254: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard.IMG_WIDTH:F",
+        "257: FCONST_2",
+        "258: FDIV",
+        "259: FSUB",
+        "260: LDC 20.0",
+        "262: GETSTATIC com.megacrit.cardcrawl.core.Settings.scale:F",
+        "265: FMUL",
+        "266: FSUB",
+        "267: GETSTATIC com.megacrit.cardcrawl.core.Settings.HEIGHT:I",
+        "270: I2F",
+        "271: FCONST_2",
+        "272: FDIV",
+        "273: INVOKESPECIAL com.megacrit.cardcrawl.vfx.cardManip.ShowCardBrieflyEffect.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;FF)V",
+        "276: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "279: POP",
+        "280: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.topLevelEffects:Ljava/util/ArrayList;",
+        "283: NEW com.megacrit.cardcrawl.vfx.cardManip.ShowCardBrieflyEffect",
+        "286: DUP",
+        "287: ALOAD_1",
+        "288: ICONST_1",
+        "289: INVOKEVIRTUAL java.util.ArrayList.get(I)Ljava/lang/Object;",
+        "292: CHECKCAST com.megacrit.cardcrawl.cards.AbstractCard",
+        "295: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.AbstractCard.makeStatEquivalentCopy()Lcom/megacrit/cardcrawl/cards/AbstractCard;",
+        "298: GETSTATIC com.megacrit.cardcrawl.core.Settings.WIDTH:I",
+        "301: I2F",
+        "302: FCONST_2",
+        "303: FDIV",
+        "304: GETSTATIC com.megacrit.cardcrawl.cards.AbstractCard.IMG_WIDTH:F",
+        "307: FCONST_2",
+        "308: FDIV",
+        "309: FADD",
+        "310: LDC 20.0",
+        "312: GETSTATIC com.megacrit.cardcrawl.core.Settings.scale:F",
+        "315: FMUL",
+        "316: FADD",
+        "317: GETSTATIC com.megacrit.cardcrawl.core.Settings.HEIGHT:I",
+        "320: I2F",
+        "321: FCONST_2",
+        "322: FDIV",
+        "323: INVOKESPECIAL com.megacrit.cardcrawl.vfx.cardManip.ShowCardBrieflyEffect.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;FF)V",
+        "326: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "329: POP",
+        "330: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.topLevelEffects:Ljava/util/ArrayList;",
+        "333: NEW com.megacrit.cardcrawl.vfx.UpgradeShineEffect",
+        "336: DUP",
+        "337: GETSTATIC com.megacrit.cardcrawl.core.Settings.WIDTH:I",
+        "340: I2F",
+        "341: FCONST_2",
+        "342: FDIV",
+        "343: GETSTATIC com.megacrit.cardcrawl.core.Settings.HEIGHT:I",
+        "346: I2F",
+        "347: FCONST_2",
+        "348: FDIV",
+        "349: INVOKESPECIAL com.megacrit.cardcrawl.vfx.UpgradeShineEffect.<init>(FF)V",
+        "352: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "355: POP",
+        "356: RETURN"
+      ],
+      "counter": []
+    },
+    "relics.Vajra": {
+      "equip": null,
+      "counter": []
+    },
+    "relics.InkBottle": {
+      "equip": null,
+      "counter": [
+        "16: PUTFIELD com.megacrit.cardcrawl.relics.InkBottle.counter:I"
+      ]
+    },
+    "relics.PotionBelt": {
+      "equip": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "3: DUP",
+        "4: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potionSlots:I",
+        "7: ICONST_2",
+        "8: IADD",
+        "9: PUTFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potionSlots:I",
+        "12: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "15: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potions:Ljava/util/ArrayList;",
+        "18: NEW com.megacrit.cardcrawl.potions.PotionSlot",
+        "21: DUP",
+        "22: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "25: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potionSlots:I",
+        "28: ICONST_2",
+        "29: ISUB",
+        "30: INVOKESPECIAL com.megacrit.cardcrawl.potions.PotionSlot.<init>(I)V",
+        "33: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "36: POP",
+        "37: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "40: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potions:Ljava/util/ArrayList;",
+        "43: NEW com.megacrit.cardcrawl.potions.PotionSlot",
+        "46: DUP",
+        "47: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "50: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potionSlots:I",
+        "53: ICONST_1",
+        "54: ISUB",
+        "55: INVOKESPECIAL com.megacrit.cardcrawl.potions.PotionSlot.<init>(I)V",
+        "58: INVOKEVIRTUAL java.util.ArrayList.add(Ljava/lang/Object;)Z",
+        "61: POP",
+        "62: RETURN"
+      ],
+      "counter": []
+    },
+    "relics.Matryoshka": {
+      "equip": null,
+      "counter": [
+        "16: PUTFIELD com.megacrit.cardcrawl.relics.Matryoshka.counter:I"
+      ]
+    },
+    "relics.Pear": {
+      "equip": [
+        "0: GETSTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.player:Lcom/megacrit/cardcrawl/characters/AbstractPlayer;",
+        "3: BIPUSH 10",
+        "5: ICONST_1",
+        "6: INVOKEVIRTUAL com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp(IZ)V",
+        "9: RETURN"
+      ],
+      "counter": []
+    },
+    "relics.CentennialPuzzle": {
+      "equip": null,
+      "counter": []
+    },
+    "relics.GremlinHorn": {
+      "equip": null,
+      "counter": []
+    },
+    "relics.OrnamentalFan": {
+      "equip": null,
+      "counter": []
+    },
+    "relics.HappyFlower": {
+      "equip": [
+        "0: ALOAD_0",
+        "1: ICONST_0",
+        "2: PUTFIELD com.megacrit.cardcrawl.relics.HappyFlower.counter:I",
+        "5: RETURN"
+      ],
+      "counter": []
+    },
+    "relics.OddlySmoothStone": {
+      "equip": null,
+      "counter": []
+    },
+    "relics.PenNib": {
+      "equip": null,
+      "counter": [
+        "16: PUTFIELD com.megacrit.cardcrawl.relics.PenNib.counter:I"
+      ]
+    },
+    "relics.BagOfMarbles": {
+      "equip": null,
+      "counter": []
+    },
+    "relics.WhiteBeast": {
+      "equip": null,
+      "counter": []
+    }
+  }
+}

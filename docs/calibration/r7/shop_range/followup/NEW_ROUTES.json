@@ -1,0 +1,8257 @@
+{
+  "module": "experiments.sa_calibration_round7.shop_range.candidate",
+  "shards": {
+    "shard-0000.jsonl.gz": "f06bf1ecbee5efe81ef2b1030ab3fdb108de8ef2be756dc3a10c3034ba3a8320",
+    "shard-0001.jsonl.gz": "43ad3a2b90366bf3c52d6861f1dc7b7fc86a16a48b25b0afaa561fc66be79820",
+    "shard-0002.jsonl.gz": "a85a77d13a0f0dba72226a7a4b060f2e14011514dfa62435e09d91a165f7b448",
+    "shard-0003.jsonl.gz": "3e7e0bf41629041d4f28b0f1bc1bb8284b1fc1f84ddf638aef051a80fc740670",
+    "shard-0004.jsonl.gz": "236690571e494e98402cb7dd10ed210aeafa373826fac9fbe2da2508b25da224",
+    "shard-0005.jsonl.gz": "0a8770b3373557e59a26929b51586579a57aefeb874a9efa340109cb24b58c43",
+    "shard-0006.jsonl.gz": "cbc59e525033ae86a5d768a2c01cd8eecbbe5c98a01526a9afb9f25d2a9bb30e",
+    "shard-0007.jsonl.gz": "d5839ed768c9d046429908c226a4b9b00bd82e9c7af9fdb049300b1865e300f3"
+  },
+  "cohort_episodes": 800,
+  "eligible": {
+    "survival": 55,
+    "fixed": 19,
+    "explore": 11
+  },
+  "selected": 43,
+  "selected_strategies": {
+    "explore": 11,
+    "fixed": 16,
+    "survival": 16
+  },
+  "games": [
+    {
+      "seed": 8102000584114149755,
+      "strategy": "explore",
+      "cases": [
+        {
+          "step": 54,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 55,
+          "action": 117,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 56,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 57,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 8934232650179453407,
+      "strategy": "explore",
+      "cases": [
+        {
+          "step": 61,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "PHILOSOPHERS_STONE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 62,
+          "action": 118,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "PHILOSOPHERS_STONE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 63,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "PHILOSOPHERS_STONE"
+          ],
+          "belt": [
+            "LIQUID_BRONZE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 64,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "PHILOSOPHERS_STONE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 65,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "PHILOSOPHERS_STONE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 3126083294492616011,
+      "strategy": "explore",
+      "cases": [
+        {
+          "step": 43,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 44,
+          "action": 117,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 45,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "GAMBLERS_BREW",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 46,
+          "action": 105,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "GAMBLERS_BREW",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 47,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 6312817255920327856,
+      "strategy": "explore",
+      "cases": [
+        {
+          "step": 69,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 70,
+          "action": 112,
+          "page": "SHOP_SCREEN",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            120,
+            121,
+            122,
+            123,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": [
+            [
+              119,
+              8,
+              2.0,
+              "DREAM_CATCHER",
+              167.0
+            ]
+          ]
+        },
+        {
+          "step": 71,
+          "action": 122,
+          "page": "SHOP_SCREEN",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            119,
+            120,
+            121,
+            122,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": [
+            [
+              118,
+              8,
+              2.0,
+              "DREAM_CATCHER",
+              167.0
+            ]
+          ]
+        },
+        {
+          "step": 72,
+          "action": 112,
+          "page": "SHOP_SCREEN",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            119,
+            120,
+            121,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": [
+            [
+              118,
+              8,
+              2.0,
+              "DREAM_CATCHER",
+              167.0
+            ]
+          ]
+        },
+        {
+          "step": 73,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": [
+            [
+              116,
+              8,
+              2.0,
+              "DREAM_CATCHER",
+              167.0
+            ]
+          ]
+        },
+        {
+          "step": 74,
+          "action": 119,
+          "page": "SHOP_GRID",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 75,
+          "action": 172,
+          "page": "SHOP_GRID_CONFIRM",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            172
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 76,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 77,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 78,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 79,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 81,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 6400104462047146091,
+      "strategy": "explore",
+      "cases": [
+        {
+          "step": 48,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 64,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 65,
+          "action": 112,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 66,
+          "action": 113,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 67,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "FEAR_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 68,
+          "action": 105,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "FEAR_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 69,
+          "action": 106,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "FEAR_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 70,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 7977541325444053689,
+      "strategy": "explore",
+      "cases": [
+        {
+          "step": 26,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "PHILOSOPHERS_STONE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 27,
+          "action": 118,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "PHILOSOPHERS_STONE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 28,
+          "action": 112,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            178
+          ],
+          "held": [
+            "PHILOSOPHERS_STONE"
+          ],
+          "belt": [
+            "BLOCK_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 29,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "PHILOSOPHERS_STONE"
+          ],
+          "belt": [
+            "BLOCK_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 30,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "PHILOSOPHERS_STONE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 31,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "PHILOSOPHERS_STONE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 1452518927454826387,
+      "strategy": "explore",
+      "cases": [
+        {
+          "step": 44,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 45,
+          "action": 117,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 46,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 47,
+          "action": 111,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 48,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 49,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 7834532194015650139,
+      "strategy": "explore",
+      "cases": [
+        {
+          "step": 54,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 112,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 113,
+          "action": 120,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 114,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "LIQUID_BRONZE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 115,
+          "action": 114,
+          "page": "SHOP_GRID",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "LIQUID_BRONZE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 116,
+          "action": 172,
+          "page": "SHOP_GRID_CONFIRM",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            172
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "LIQUID_BRONZE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 117,
+          "action": 112,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "LIQUID_BRONZE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 118,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "LIQUID_BRONZE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 119,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 120,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 121,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 122,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 4570187986554106547,
+      "strategy": "explore",
+      "cases": [
+        {
+          "step": 96,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 97,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 98,
+          "action": 115,
+          "page": "SHOP_GRID",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 99,
+          "action": 172,
+          "page": "SHOP_GRID_CONFIRM",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            172
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 100,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 101,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 4784820702182247385,
+      "strategy": "explore",
+      "cases": [
+        {
+          "step": 40,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "SWIFT_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 1265708792274137735,
+      "strategy": "explore",
+      "cases": [
+        {
+          "step": 45,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "MEAT_ON_THE_BONE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 46,
+          "action": 117,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "MEAT_ON_THE_BONE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 47,
+          "action": 114,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "MEAT_ON_THE_BONE"
+          ],
+          "belt": [
+            "ENERGY_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 48,
+          "action": 106,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "MEAT_ON_THE_BONE"
+          ],
+          "belt": [
+            "ENERGY_POTION",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 49,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "MEAT_ON_THE_BONE"
+          ],
+          "belt": [
+            "ENERGY_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 50,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "MEAT_ON_THE_BONE"
+          ],
+          "belt": [
+            "ENERGY_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 5049924155733480102,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 101,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "CURSED_KEY"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 102,
+          "action": 118,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "CURSED_KEY"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 103,
+          "action": 111,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            178
+          ],
+          "held": [
+            "CURSED_KEY"
+          ],
+          "belt": [
+            "CUNNING_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 104,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "CURSED_KEY"
+          ],
+          "belt": [
+            "CUNNING_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 105,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "CURSED_KEY"
+          ],
+          "belt": [
+            "CUNNING_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 4383204989574928277,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 30,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "COLORLESS_POTION",
+            "BLESSING_OF_THE_FORGE"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 256118999145353608,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 30,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "CUNNING_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 31,
+          "action": 112,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "CUNNING_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 32,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "CUNNING_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 33,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "CUNNING_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 34,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "CUNNING_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 35,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "CUNNING_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 4960686350156998058,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 65,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 66,
+          "action": 112,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 67,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 68,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 69,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 40708856434784424,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 51,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "PEN_NIB"
+          ],
+          "belt": [
+            "REGEN_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 52,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "PEN_NIB"
+          ],
+          "belt": [
+            "REGEN_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 53,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "PEN_NIB"
+          ],
+          "belt": [
+            "REGEN_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 54,
+          "action": 114,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "PEN_NIB"
+          ],
+          "belt": [
+            "REGEN_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 55,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "PEN_NIB"
+          ],
+          "belt": [
+            "REGEN_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 56,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "PEN_NIB"
+          ],
+          "belt": [
+            "REGEN_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 57,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "PEN_NIB"
+          ],
+          "belt": [
+            "REGEN_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 58,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "PEN_NIB"
+          ],
+          "belt": [
+            "REGEN_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 4647542960620864095,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 70,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 71,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 72,
+          "action": 113,
+          "page": "SHOP_GRID",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 73,
+          "action": 172,
+          "page": "SHOP_GRID_CONFIRM",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            172
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 74,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 75,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 76,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 77,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 78,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 79,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 80,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 81,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 82,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 2629672507233112664,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 65,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "WRIST_BLADE"
+          ],
+          "belt": [
+            "SMOKE_BOMB",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 66,
+          "action": 111,
+          "page": "SHOP_SCREEN",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            120,
+            121,
+            122,
+            178
+          ],
+          "held": [
+            "WRIST_BLADE"
+          ],
+          "belt": [
+            "SMOKE_BOMB",
+            "-"
+          ],
+          "missing_affordable": [
+            [
+              119,
+              9,
+              2.0,
+              "PRISMATIC_SHARD",
+              162.0
+            ]
+          ]
+        },
+        {
+          "step": 67,
+          "action": 117,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "WRIST_BLADE"
+          ],
+          "belt": [
+            "SMOKE_BOMB",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 68,
+          "action": 111,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            111,
+            178
+          ],
+          "held": [
+            "WRIST_BLADE"
+          ],
+          "belt": [
+            "SMOKE_BOMB",
+            "ATTACK_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 69,
+          "action": 111,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            111,
+            178
+          ],
+          "held": [
+            "WRIST_BLADE"
+          ],
+          "belt": [
+            "SMOKE_BOMB",
+            "ATTACK_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 70,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            111,
+            178
+          ],
+          "held": [
+            "WRIST_BLADE"
+          ],
+          "belt": [
+            "SMOKE_BOMB",
+            "ATTACK_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 71,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "WRIST_BLADE"
+          ],
+          "belt": [
+            "SMOKE_BOMB",
+            "ATTACK_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 72,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "WRIST_BLADE"
+          ],
+          "belt": [
+            "SMOKE_BOMB",
+            "ATTACK_POTION"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 5146137014305808729,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 56,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "SACRED_BARK"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 57,
+          "action": 118,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "SACRED_BARK"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 58,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "SACRED_BARK"
+          ],
+          "belt": [
+            "ESSENCE_OF_STEEL",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 59,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "SACRED_BARK"
+          ],
+          "belt": [
+            "ESSENCE_OF_STEEL",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 60,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "SACRED_BARK"
+          ],
+          "belt": [
+            "ESSENCE_OF_STEEL",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 61,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "SACRED_BARK"
+          ],
+          "belt": [
+            "ESSENCE_OF_STEEL",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 1321534663114706043,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 84,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "CUNNING_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 3769717303917340235,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 13,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT",
+            "GOLDEN_IDOL"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 14,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT",
+            "GOLDEN_IDOL"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 15,
+          "action": 120,
+          "page": "SHOP_GRID",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT",
+            "GOLDEN_IDOL"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 16,
+          "action": 172,
+          "page": "SHOP_GRID_CONFIRM",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            172
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT",
+            "GOLDEN_IDOL"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 17,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT",
+            "GOLDEN_IDOL"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 18,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT",
+            "GOLDEN_IDOL"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 1658733495191685457,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 30,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "SPEED_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 3981431279429567514,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 86,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "SKILL_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 87,
+          "action": 113,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "SKILL_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 88,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "SKILL_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 89,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "SKILL_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 90,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "SKILL_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 886589908650330683,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 158,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "WEAK_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 7414399837825809543,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 25,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 26,
+          "action": 118,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 27,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "ESSENCE_OF_STEEL"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 28,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "ESSENCE_OF_STEEL"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 29,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "ESSENCE_OF_STEEL"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 30,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "ESSENCE_OF_STEEL"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 31,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "ESSENCE_OF_STEEL"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 32,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "ESSENCE_OF_STEEL"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 33,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "ESSENCE_OF_STEEL"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 34,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "ESSENCE_OF_STEEL"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 530000301560504674,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 35,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 36,
+          "action": 122,
+          "page": "SHOP_SCREEN",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            119,
+            120,
+            121,
+            122,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": [
+            [
+              118,
+              8,
+              2.0,
+              "WAR_PAINT",
+              161.0
+            ]
+          ]
+        },
+        {
+          "step": 37,
+          "action": 118,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FEAR_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 38,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FEAR_POTION",
+            "LIQUID_MEMORIES"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 39,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FEAR_POTION",
+            "LIQUID_MEMORIES"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 1538546104115014743,
+      "strategy": "fixed",
+      "cases": [
+        {
+          "step": 144,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "ECTOPLASM"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 145,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "ECTOPLASM"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 146,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "ECTOPLASM"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 147,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "ECTOPLASM"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 148,
+          "action": 120,
+          "page": "SHOP_GRID",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123
+          ],
+          "held": [
+            "ECTOPLASM"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 149,
+          "action": 172,
+          "page": "SHOP_GRID_CONFIRM",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            172
+          ],
+          "held": [
+            "ECTOPLASM"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 150,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "ECTOPLASM"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 151,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "ECTOPLASM"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 4432927500564328171,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 70,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DUPLICATION_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 71,
+          "action": 119,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DUPLICATION_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 72,
+          "action": 113,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DUPLICATION_POTION",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 73,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DUPLICATION_POTION",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 74,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DUPLICATION_POTION",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 75,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DUPLICATION_POTION",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 76,
+          "action": 106,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DUPLICATION_POTION",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 77,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DUPLICATION_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 78,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DUPLICATION_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 79,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DUPLICATION_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 80,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 81,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 82,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 83,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 2799376336135462560,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 44,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "SNECKO_EYE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 45,
+          "action": 119,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "SNECKO_EYE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 46,
+          "action": 112,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            178
+          ],
+          "held": [
+            "SNECKO_EYE"
+          ],
+          "belt": [
+            "FLEX_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 47,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "SNECKO_EYE"
+          ],
+          "belt": [
+            "FLEX_POTION",
+            "POWER_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 48,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "SNECKO_EYE"
+          ],
+          "belt": [
+            "FLEX_POTION",
+            "POWER_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 49,
+          "action": 106,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "SNECKO_EYE"
+          ],
+          "belt": [
+            "FLEX_POTION",
+            "POWER_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 50,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "SNECKO_EYE"
+          ],
+          "belt": [
+            "FLEX_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 51,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "SNECKO_EYE"
+          ],
+          "belt": [
+            "FLEX_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 52,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "SNECKO_EYE"
+          ],
+          "belt": [
+            "FLEX_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 53,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "SNECKO_EYE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 54,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "SNECKO_EYE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 55,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "SNECKO_EYE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 56,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "SNECKO_EYE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 4692689510745030700,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 120,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "PANDORAS_BOX"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 121,
+          "action": 112,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "PANDORAS_BOX"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 122,
+          "action": 114,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            178
+          ],
+          "held": [
+            "PANDORAS_BOX"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 123,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "PANDORAS_BOX"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 124,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "PANDORAS_BOX"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 125,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "PANDORAS_BOX"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 126,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "PANDORAS_BOX"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 127,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "PANDORAS_BOX"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 128,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "PANDORAS_BOX"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 129,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "PANDORAS_BOX"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 7290638045552163914,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 37,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "AKABEKO"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 38,
+          "action": 111,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "AKABEKO"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 39,
+          "action": 113,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "AKABEKO"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 40,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "AKABEKO"
+          ],
+          "belt": [
+            "ENERGY_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 41,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "AKABEKO"
+          ],
+          "belt": [
+            "ENERGY_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 42,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "AKABEKO"
+          ],
+          "belt": [
+            "ENERGY_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 43,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "AKABEKO"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 44,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "AKABEKO"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 45,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "AKABEKO"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 46,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "AKABEKO"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 2478508873263586493,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 43,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "FUSION_HAMMER"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 44,
+          "action": 119,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "FUSION_HAMMER"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 45,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            178
+          ],
+          "held": [
+            "FUSION_HAMMER"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 46,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "FUSION_HAMMER"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 47,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "FUSION_HAMMER"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 48,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "FUSION_HAMMER"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 49,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "FUSION_HAMMER"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 50,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "FUSION_HAMMER"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 51,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "FUSION_HAMMER"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 52,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "FUSION_HAMMER"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 5319974366040279384,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 93,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 94,
+          "action": 113,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 95,
+          "action": 113,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 96,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 97,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 98,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 99,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 100,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 101,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 102,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 3135495689288199313,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 71,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "WAR_PAINT"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 72,
+          "action": 111,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "WAR_PAINT"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 73,
+          "action": 114,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "WAR_PAINT"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 74,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "WAR_PAINT"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "WEAK_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 75,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "WAR_PAINT"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "WEAK_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 76,
+          "action": 106,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "WAR_PAINT"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "WEAK_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 77,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "WAR_PAINT"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 78,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "WAR_PAINT"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 79,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "WAR_PAINT"
+          ],
+          "belt": [
+            "POISON_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 80,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "WAR_PAINT"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 81,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "WAR_PAINT"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 82,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "WAR_PAINT"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 83,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "WAR_PAINT"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 3786896517932787231,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 72,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 73,
+          "action": 118,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 74,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "ANCIENT_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 75,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "ANCIENT_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 76,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "ANCIENT_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 77,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 78,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 79,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 80,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 82,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 83,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 84,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 85,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 86,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 87,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 6248778793235389902,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 95,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 96,
+          "action": 115,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 97,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 98,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 99,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 100,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 101,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 102,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 103,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 104,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 5021321257384541273,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 30,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 31,
+          "action": 121,
+          "page": "SHOP_SCREEN",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            120,
+            121,
+            122,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": [
+            [
+              118,
+              8,
+              2.0,
+              "DREAM_CATCHER",
+              169.0
+            ],
+            [
+              119,
+              9,
+              2.0,
+              "MEDICAL_KIT",
+              166.0
+            ]
+          ]
+        },
+        {
+          "step": 32,
+          "action": 117,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 33,
+          "action": 117,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "ATTACK_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 34,
+          "action": 116,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "ATTACK_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 35,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "ATTACK_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 36,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "ATTACK_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 37,
+          "action": 106,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "ATTACK_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 38,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 39,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 40,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "BLESSING_OF_THE_FORGE",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 41,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 42,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 43,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 44,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 5014834162515420337,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 73,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POWER_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 74,
+          "action": 117,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POWER_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 75,
+          "action": 114,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POWER_POTION",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 76,
+          "action": 113,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POWER_POTION",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 77,
+          "action": 112,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            111,
+            112,
+            113,
+            114,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POWER_POTION",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 78,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POWER_POTION",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 79,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POWER_POTION",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 80,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "POWER_POTION",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 81,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 82,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 83,
+          "action": 106,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "POISON_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 84,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 85,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 86,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 87,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 145,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 146,
+          "action": 115,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 147,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FEAR_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 148,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FEAR_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 149,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FEAR_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 150,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 151,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 152,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 153,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 162,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 163,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 164,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 165,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 166,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 5611465025301809429,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 18,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "EXPLOSIVE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 19,
+          "action": 117,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "EXPLOSIVE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 20,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "EXPLOSIVE_POTION",
+            "DISTILLED_CHAOS"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 21,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "EXPLOSIVE_POTION",
+            "DISTILLED_CHAOS"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 22,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "EXPLOSIVE_POTION",
+            "DISTILLED_CHAOS"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 23,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "EXPLOSIVE_POTION",
+            "DISTILLED_CHAOS"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 24,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "-",
+            "DISTILLED_CHAOS"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 25,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "-",
+            "DISTILLED_CHAOS"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 26,
+          "action": 106,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "-",
+            "DISTILLED_CHAOS"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 27,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 28,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 29,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 30,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 2451491657749937254,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 53,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 54,
+          "action": 115,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 55,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 56,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 57,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 58,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 91,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 92,
+          "action": 113,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 93,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "FLEX_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 94,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "FLEX_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 95,
+          "action": 106,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "FLEX_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 96,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 97,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 98,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "DEXTERITY_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 99,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 100,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 101,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 102,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 7651877129119108626,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 184,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 185,
+          "action": 113,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 186,
+          "action": 118,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 187,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 188,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 189,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "FIRE_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 190,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 191,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 192,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 193,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 3287857607437478529,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 19,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "ANCIENT_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 20,
+          "action": 119,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "ANCIENT_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 21,
+          "action": 110,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "ANCIENT_POTION",
+            "CUNNING_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 22,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "ANCIENT_POTION",
+            "CUNNING_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 23,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "ANCIENT_POTION",
+            "CUNNING_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 24,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "ANCIENT_POTION",
+            "CUNNING_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 25,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "-",
+            "CUNNING_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 26,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            106,
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "-",
+            "CUNNING_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 27,
+          "action": 106,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            106,
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "-",
+            "CUNNING_POTION"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 28,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 29,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 30,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 31,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "RING_OF_THE_SNAKE",
+            "NEOWS_LAMENT"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    },
+    {
+      "seed": 6042616496947594942,
+      "strategy": "survival",
+      "cases": [
+        {
+          "step": 93,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "TINY_HOUSE"
+          ],
+          "belt": [
+            "SKILL_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 94,
+          "action": 111,
+          "page": "SHOP_SCREEN",
+          "complete": false,
+          "gaps": [
+            "shop_potions_relics_cancel_and_full_native_mask_unverified"
+          ],
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            119,
+            120,
+            121,
+            122,
+            123,
+            178
+          ],
+          "held": [
+            "TINY_HOUSE"
+          ],
+          "belt": [
+            "SKILL_POTION",
+            "-"
+          ],
+          "missing_affordable": [
+            [
+              118,
+              7,
+              2.0,
+              "DREAM_CATCHER",
+              171.0
+            ]
+          ]
+        },
+        {
+          "step": 95,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "TINY_HOUSE"
+          ],
+          "belt": [
+            "SKILL_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 96,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            110,
+            171
+          ],
+          "held": [
+            "TINY_HOUSE"
+          ],
+          "belt": [
+            "SKILL_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 97,
+          "action": 105,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            105,
+            178
+          ],
+          "held": [
+            "TINY_HOUSE"
+          ],
+          "belt": [
+            "SKILL_POTION",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 98,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "TINY_HOUSE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 99,
+          "action": 110,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "TINY_HOUSE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 100,
+          "action": 178,
+          "page": "SHOP_SCREEN",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            178
+          ],
+          "held": [
+            "TINY_HOUSE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        },
+        {
+          "step": 101,
+          "action": 171,
+          "page": "SHOP_ROOM",
+          "complete": true,
+          "gaps": [],
+          "legal": [
+            110,
+            171
+          ],
+          "held": [
+            "TINY_HOUSE"
+          ],
+          "belt": [
+            "-",
+            "-"
+          ],
+          "missing_affordable": []
+        }
+      ]
+    }
+  ]
+}

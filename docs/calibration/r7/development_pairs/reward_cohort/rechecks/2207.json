@@ -1,0 +1,72 @@
+{
+  "job": {
+    "index": 2207,
+    "seed": 8752699264045179602,
+    "strategy": "survival",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        10862563245177876007,
+        14839339928070477939
+      ],
+      "shop_pitch": true
+    }
+  },
+  "result": {
+    "seed": 8752699264045179602,
+    "strategy": "survival",
+    "reason": "unsupported",
+    "floor": 10,
+    "page": "SETUP_HAND",
+    "actions": 182,
+    "first_partial": {
+      "step": 182,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act1/ELITE/BATTLE/DELEGATED",
+        "engine_steps": 171,
+        "hp": 47,
+        "max_hp": 71,
+        "gold": 31,
+        "floor": 10,
+        "act": 1,
+        "event": null,
+        "legal": [
+          2,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "ad35bbcdef3382b7fb4c49c9ec8b5c8b36dd610b0a6f9ba5f623287e4f7b2c63"
+      },
+      "after": {
+        "page": "SETUP_HAND",
+        "scene": "act1/ELITE/BATTLE/SETUP_HAND",
+        "engine_steps": 172,
+        "hp": 47,
+        "max_hp": 71,
+        "gold": 31,
+        "floor": 10,
+        "act": 1,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "setup_optional_controls_outside_observed_scope",
+          "death_boundary_unknown"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "ba0c08ec55465fa21d9d0b35df0480a5bfc709768c37b2afcbbf048cc25710c5"
+      }
+    },
+    "first_semantic": null,
+    "flagged": true,
+    "trace": "2a8798115c82c625ce8343f013b60a40a73ec57e5f5afb178d0d200882974383",
+    "repeat": true,
+    "cause": [
+      "setup_optional_controls_outside_observed_scope",
+      "death_boundary_unknown"
+    ]
+  }
+}

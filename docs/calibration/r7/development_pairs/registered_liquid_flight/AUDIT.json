@@ -1,0 +1,224 @@
+{
+  "signature": "bb2bc4f51d0179df765d7fb09a46baa196947632e5f0c838b9dc19b8da60a377",
+  "manifest": "6056cf62d993a4c9499a874577d19a7dd577178722f4919a02d66e6b05e8d072",
+  "paired": [
+    {
+      "index": 1194,
+      "chosen": 0,
+      "states": 4,
+      "source": "797288e96abc20df235f33a7126618c35fdae899b03b6c58ca0677bc617657ee",
+      "comparison": "ac2260e5175c341609daf19e613d0ea5e5b76b3af7474766a75be9618287a7dc"
+    },
+    {
+      "index": 1301,
+      "chosen": 0,
+      "states": 4,
+      "source": "c02172fcc80cfaaacbf55e0bc1b855adde21e4b90e4179c1cbe2a24a369d081d",
+      "comparison": "f593ecd358a687f220b3d5891c076ec99184c8dfafd9ce2285b5cf7cdbb02b70"
+    },
+    {
+      "index": 1301,
+      "chosen": 3,
+      "states": 4,
+      "source": "a5d84cfcd92a908979d2be51695695a54e2c705ef30d9f88f22d49fa30ba4dc6",
+      "comparison": "6b038f0ace263738efee92de09d63d43e82dd62364505307049965a044bfdf08"
+    },
+    {
+      "index": 1301,
+      "chosen": 4,
+      "states": 4,
+      "source": "d5799b9bbfe87bd0f2e6bde3743f00d37565b64739ceff68fc0e7ba20ae76afa",
+      "comparison": "7038a593082ffd45e6072d4cd1d958f41e9aa8ea06f7d1fce20c401a6fb2179c"
+    },
+    {
+      "index": 1581,
+      "chosen": 3,
+      "states": 4,
+      "source": "25b800b4ecd12428301a652256d7f4ed86cde132b2add45901b752c88d802f67",
+      "comparison": "4d0c32b3348a55ace8d740d0ffa01e8a744940080665a32a21e3c1bb3c81feab"
+    },
+    {
+      "index": 2687,
+      "chosen": 0,
+      "states": 4,
+      "source": "49f1f32b558e770676468fbacff9b0c47d150331ffa92d5a05422ec802cc8fa1",
+      "comparison": "7396afb5d190f15ece49e3dff125b7b496fb5848800000529067d4952ab47b78"
+    },
+    {
+      "index": 3962,
+      "chosen": 0,
+      "states": 4,
+      "source": "bb1647abf31fc3464feca6d49edac9bd056d44cb7803f81cff803dbbbd402e4c",
+      "comparison": "f26285deb9fdd96cec4d6d40ff7696ad33e922b785f6d7f4061d70de59166467"
+    },
+    {
+      "index": 5798,
+      "chosen": -1,
+      "states": 3,
+      "source": "378dcf6ef4ce4cd0a0bd5000da146322af5c5275c585d6f7d0da89ed3ce96878",
+      "comparison": "70baee73e0d2f1581bdb2ea569b089ccd8d930676ef643dc83e94507962be2ad"
+    },
+    {
+      "index": 5798,
+      "chosen": 0,
+      "states": 4,
+      "source": "1d7113270f379d4328d43d5b1f027544feca859227292dbd7c6de55aadb7c38f",
+      "comparison": "fadfae2bc5da67d06988f69566d49eb7ba03566792c303257b33e8cc4d19b101"
+    },
+    {
+      "index": 5798,
+      "chosen": 1,
+      "states": 4,
+      "source": "506a71f771a2102c94a86376eb41e0d0118ba1a669e71d76896f6355ff8423f6",
+      "comparison": "5e0a6d8127806a26eb4bd4f075c68123a3588660f06e3f123171069e244623a9"
+    }
+  ],
+  "raw_corpse": [
+    {
+      "index": 2687,
+      "step": 107,
+      "difference": {
+        "slot": 0,
+        "original": {
+          "CURLUP": 9
+        },
+        "model": {}
+      }
+    },
+    {
+      "index": 2687,
+      "step": 108,
+      "difference": {
+        "slot": 0,
+        "original": {
+          "CURLUP": 9
+        },
+        "model": {}
+      }
+    }
+  ],
+  "wait_controls": [
+    {
+      "page": "DELEGATED",
+      "index": 0,
+      "action": 223,
+      "source": "fc0abfddf7f0e5856920ea239de8e5bb4ac4a4f031cefbb3300bcf192bf1f235",
+      "after": "c58042e76f2db4227d7e3e8f3034ac19c69515e8bacf79285a84bd1c493c1463",
+      "operation": "wait_discard_landing",
+      "pending": [
+        2
+      ],
+      "remaining": [],
+      "selected": -1
+    },
+    {
+      "page": "LIQUID_MEMORIES_DISCARD",
+      "index": 0,
+      "action": 223,
+      "source": "43c5ca36352cf56eba6d1b1c54d5b33473087f1cf089c3f132037cdaa5df1801",
+      "after": "36f25b98127daee970f2f70cd42f207a8bf26c13a8bbe6768af24fe86cfcb59d",
+      "operation": "wait_discard_landing",
+      "pending": [
+        2
+      ],
+      "remaining": [],
+      "selected": -1
+    }
+  ],
+  "outcomes": [
+    {
+      "index": 1194,
+      "old": 76,
+      "steps": 186,
+      "floor": 11,
+      "reason": "loss",
+      "cause": [],
+      "semantic": {},
+      "different_prefix": null,
+      "first_partial": null,
+      "first_semantic": null,
+      "waits": 0,
+      "receipt": "8cb89873f01cc1506387bfa8b286fee15e1b56ca66a5bbb84c88dd387f1fcde7",
+      "archive": "2874fb41282a6a39a48ff9227a145bf57f3090171293403078828f3d6d475e77"
+    },
+    {
+      "index": 1301,
+      "old": 90,
+      "steps": 106,
+      "floor": 4,
+      "reason": "loss",
+      "cause": [],
+      "semantic": {},
+      "different_prefix": null,
+      "first_partial": null,
+      "first_semantic": null,
+      "waits": 0,
+      "receipt": "fe4136fbd9b8558a86045f3e001c68a1b29318cb2336e1b4be61171ba92314fb",
+      "archive": "37f8be0765c3f2128959ecd66554311e720ad33c8e8b57cc3290faa3f7ecccd1"
+    },
+    {
+      "index": 1581,
+      "old": 81,
+      "steps": 99,
+      "floor": 4,
+      "reason": "loss",
+      "cause": [],
+      "semantic": {},
+      "different_prefix": null,
+      "first_partial": null,
+      "first_semantic": null,
+      "waits": 0,
+      "receipt": "19a6c2895372316211505cc4224e16e1018fbdc9421de2c0cb00da44d4d1cbb7",
+      "archive": "90146844f77f80474365a57fda41ccc5fe1a4d03c604e82c9bd45debc22af41f"
+    },
+    {
+      "index": 2687,
+      "old": 123,
+      "steps": 519,
+      "floor": 31,
+      "reason": "unsupported",
+      "cause": [
+        "permanent_grid_task_origin_or_occurrence_binding_unverified"
+      ],
+      "semantic": {},
+      "different_prefix": null,
+      "first_partial": 519,
+      "first_semantic": null,
+      "waits": 0,
+      "receipt": "4f8cdb7bfaa9db13d385960a2d490f7ee5e02ef0b12e92111a5aec381eaf2929",
+      "archive": "73f757d6e812fe5af8e0b4837ecb5088ceb9f5546435e950edef570b7e2808db"
+    },
+    {
+      "index": 3962,
+      "old": 118,
+      "steps": 388,
+      "floor": 16,
+      "reason": "unsupported",
+      "cause": [
+        "death_boundary_unknown"
+      ],
+      "semantic": {},
+      "different_prefix": null,
+      "first_partial": 388,
+      "first_semantic": null,
+      "waits": 0,
+      "receipt": "0b62b6a5f7fbdb36a5b26ac1055c66cc2ef24f58a509c8d55eacb320d3341189",
+      "archive": "5956acf23fc2315a8029d716c698aeb4e6ce6f52abc522a818b10f9d4c2ad4b1"
+    },
+    {
+      "index": 5798,
+      "old": 92,
+      "steps": 122,
+      "floor": 6,
+      "reason": "loss",
+      "cause": [],
+      "semantic": {},
+      "different_prefix": null,
+      "first_partial": null,
+      "first_semantic": null,
+      "waits": 0,
+      "receipt": "8f01174c2f1b24e77a77d99e4399f7a61821dc6fafb4fafaf7aaf5fd011ed6f3",
+      "archive": "922df4111e21137c018c13fb49bbf49ee75851c307c3a0705b914da15bafa35a"
+    }
+  ]
+}

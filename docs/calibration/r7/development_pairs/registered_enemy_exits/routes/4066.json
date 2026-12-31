@@ -1,0 +1,84 @@
+{
+  "index": 4066,
+  "signature": "c1b81a7528486bd2cb9337a09032ce39b035abb1cf6ee25244c2ba6f673f354c",
+  "job": {
+    "index": 4066,
+    "seed": 3775493508245427065,
+    "strategy": "survival",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        12285431315517789829,
+        15475974132115184409
+      ],
+      "shop_pitch": true
+    }
+  },
+  "previous": "bdc805932cc1ea00e4e663e5aba237c5c813c98b64b9a959e9624a8eb678af9f",
+  "old": 109,
+  "actions": 236,
+  "first_changed_input": null,
+  "continued": true,
+  "floor": 13,
+  "reason": "loss",
+  "page": "DELEGATED",
+  "cause": [],
+  "incomplete": 5,
+  "first_partial": {
+    "step": 218,
+    "before": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+      "engine_steps": 202,
+      "hp": 6,
+      "max_hp": 66,
+      "gold": 184,
+      "floor": 11,
+      "act": 1,
+      "event": null,
+      "legal": [
+        110,
+        111,
+        112,
+        171
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "3847ce996274fdcb9912a8a0138989fdd7527a0287a3d09bdba03e1490fe8a06"
+    },
+    "after": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+      "engine_steps": 203,
+      "hp": 6,
+      "max_hp": 66,
+      "gold": 184,
+      "floor": 11,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111,
+        171
+      ],
+      "gaps": [
+        "native_reward_legal_oracle_partial",
+        "inventory_or_claim_actions_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "af304bb4eea316c3041b912c2aa30a73347efd09e91ca36b6cc6ea6113b498d3"
+    }
+  },
+  "repeat": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "loss",
+    "repeat_trace_sha256": "2cf751da772e3e3b42b27798b7cc0a73335544763ad8183e78e7136d294ac3de"
+  },
+  "archive": "0cc9587b92963ea4aed0ae8395339f7a53799caec1bebe7953dbefbea835cc74"
+}

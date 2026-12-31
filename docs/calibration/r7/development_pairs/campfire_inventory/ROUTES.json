@@ -1,0 +1,720 @@
+{
+  "registered": [
+    886,
+    1008,
+    1052,
+    1091,
+    1148,
+    1355,
+    2020,
+    3499,
+    3504,
+    4009,
+    4078,
+    4245,
+    4806,
+    4865,
+    4980,
+    5159,
+    5496,
+    6314,
+    6805,
+    6831,
+    7142,
+    7197,
+    7844,
+    8077,
+    8766,
+    8829,
+    9143,
+    9396,
+    9639
+  ],
+  "signature": "c83d5bd6986e01b097307bafad352eec97a3fc33c08aed0db1c89d50395cf74f",
+  "completed": 29,
+  "cases": [
+    {
+      "index": 886,
+      "reason": "loss",
+      "floor": 27,
+      "actions": 566,
+      "clean": false,
+      "first_issue": {
+        "step": 436,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/REST/REST_ROOM/DELEGATED",
+          "engine_steps": 366,
+          "hp": 50,
+          "max_hp": 66,
+          "gold": 13,
+          "floor": 23,
+          "act": 2,
+          "event": null,
+          "legal": [
+            105,
+            110
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "f4e40746340b7f68a88b96b6da97a90906b433b03173ca2683eee439722c8536"
+        },
+        "after": {
+          "page": "PERMANENT_CARD_GRID",
+          "scene": "act2/REST/CARD_SELECT/PERMANENT_CARD_GRID",
+          "engine_steps": 367,
+          "hp": 50,
+          "max_hp": 66,
+          "gold": 13,
+          "floor": 23,
+          "act": 2,
+          "event": null,
+          "legal": [
+            105,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            173
+          ],
+          "gaps": [
+            "occupied_smith_inventory_controls_not_exhaustively_checked"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "5090dca6ea497d121c8dab5169e32f7d24dc3504d806699b3552058610132a23"
+        }
+      },
+      "checked": "d65fcc6f6abb9800799d7374029df0e8e326233f90107c2df0265ef19ddb3344",
+      "original": "8d959aec4709ac4353d1f7b7938979d9427951ceb858077685d7cb5bda4ca5fd"
+    },
+    {
+      "index": 1008,
+      "reason": "unsupported",
+      "floor": 33,
+      "actions": 445,
+      "clean": false,
+      "first_issue": {
+        "step": 445,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/BOSS/BATTLE/DELEGATED",
+          "engine_steps": 383,
+          "hp": 12,
+          "max_hp": 66,
+          "gold": 54,
+          "floor": 33,
+          "act": 2,
+          "event": null,
+          "legal": [
+            2,
+            3,
+            10,
+            11,
+            70,
+            105,
+            170
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "54b96b3c8035026a4821d870e5ab1de9ecdb35178061ad5970070d5b532a3eb1"
+        },
+        "after": {
+          "page": "DELEGATED",
+          "scene": "act2/BOSS/BATTLE/DELEGATED",
+          "engine_steps": 384,
+          "hp": 12,
+          "max_hp": 66,
+          "gold": 54,
+          "floor": 33,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "death_boundary_unknown"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "7e2d038d756679266f8893002a0fab56f12cf1c277ea42137eaa25e58abae198"
+        }
+      },
+      "checked": "531532e1b27abb3479f5066020be46db2c0dcedc4f479bdf20cb1c6125a4d909",
+      "original": "41b597d46e7a3852f17afa7f87d2563d793159b688fa75ca4aa999d2868b3f85"
+    },
+    {
+      "index": 1052,
+      "reason": "unsupported",
+      "floor": 30,
+      "actions": 601,
+      "clean": false,
+      "first_issue": {
+        "step": 601,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 518,
+          "hp": 2,
+          "max_hp": 33,
+          "gold": 74,
+          "floor": 30,
+          "act": 2,
+          "event": "AUGMENTER",
+          "legal": [
+            110,
+            111,
+            112
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "4b3428309bf8643dac22149d9dbabfb2349f5a042adfddd4b96b1cacfd08065a"
+        },
+        "after": {
+          "page": "GRID_UNVERIFIED",
+          "scene": "act2/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+          "engine_steps": 519,
+          "hp": 2,
+          "max_hp": 33,
+          "gold": 74,
+          "floor": 30,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "permanent_grid_task_origin_or_occurrence_binding_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "61ab1091926646d9de24b96a9a7f0615ec1d2793b257fc4228253f74d4d88e00"
+        }
+      },
+      "checked": "3ba63e245dfc5effd57c7899024ca66a9e8720fb5a9c4b1556b1904346912666",
+      "original": "707a528d7eec4f32246ecb3ffce19fe000f373900400bfe1039edb4d7153177b"
+    },
+    {
+      "index": 1091,
+      "reason": "loss",
+      "floor": 7,
+      "actions": 115,
+      "clean": true,
+      "first_issue": null,
+      "checked": "cc2d53bc0bbf8329eb40fc857ea738443e32be943208cc8f77995210df79ea4d",
+      "original": "6c3d6c52a3c581d8548858624f66fc83f559100890c9b7fa207d32cf987c34b3"
+    },
+    {
+      "index": 1148,
+      "reason": "loss",
+      "floor": 11,
+      "actions": 259,
+      "clean": true,
+      "first_issue": null,
+      "checked": "da556d337d9d27a8d5ea7f4c4f28d98ca890394b5aef3862ecedb0be7cb82052",
+      "original": "0178eddeb4619765490a53725a1f5eb1a1fed3c236609c685ed33ebff5769899"
+    },
+    {
+      "index": 1355,
+      "reason": "loss",
+      "floor": 7,
+      "actions": 112,
+      "clean": true,
+      "first_issue": null,
+      "checked": "32aaed8cd9ffcd114a7fe5cfccd292962209263fc66ff26a18fe3eecd3d4c42c",
+      "original": "e0ac0734f1ea90fc583fe7374b846c0e01c652f9f2f75fbd7f26abdc6b7d2c3b"
+    },
+    {
+      "index": 2020,
+      "reason": "loss",
+      "floor": 16,
+      "actions": 239,
+      "clean": true,
+      "first_issue": null,
+      "checked": "f1141e5dbb07aa291fa603d4d2a9601d85847f330b4b0394f67e8fdc107acb58",
+      "original": "03fc4b445f0edefa6056ff8b31db0d6aaa393f53e53c9fa8e640041cce3516a8"
+    },
+    {
+      "index": 3499,
+      "reason": "loss",
+      "floor": 16,
+      "actions": 305,
+      "clean": true,
+      "first_issue": null,
+      "checked": "e3fb1d52e46f4b20d3dd700208e6f95350bbe9d3d3385c49b39cf5c427c559f1",
+      "original": "5daa39a3db2906f0c6a2003e3d8989817477eeef34921300adea7908f95a57f1"
+    },
+    {
+      "index": 3504,
+      "reason": "loss",
+      "floor": 7,
+      "actions": 163,
+      "clean": true,
+      "first_issue": null,
+      "checked": "2bec0ea21d0d558bfc90e74042953b624f8af6ede07f6e45d6bde6c9d0814e03",
+      "original": "3261d20df81b8bf129f60857d1ac83c0ee1e52a217d75aae0bfe85c745031de6"
+    },
+    {
+      "index": 4009,
+      "reason": "loss",
+      "floor": 8,
+      "actions": 219,
+      "clean": true,
+      "first_issue": null,
+      "checked": "6fc0a2c83d5d2e0c17c7b1a0cc65352895c61abe2a7c86f29eb1dd8882696bfc",
+      "original": "9ae921ae974cf59c2708e16783607394a8e2ec28c3b0cb2488910f617e46b342"
+    },
+    {
+      "index": 4078,
+      "reason": "loss",
+      "floor": 14,
+      "actions": 279,
+      "clean": true,
+      "first_issue": null,
+      "checked": "a63c7616a447ea1b7237b6ccfbea9c8a8f8ec0265e03e583591152b824f302a3",
+      "original": "72cf2e37e5c44eef755b5602a6af57e1dc048b909de56ed180581d11a1177073"
+    },
+    {
+      "index": 4245,
+      "reason": "loss",
+      "floor": 33,
+      "actions": 500,
+      "clean": true,
+      "first_issue": null,
+      "checked": "56e411649db2962dc84cda9d631ad6e52fc95718fc8108d6f881ac9fc03911ef",
+      "original": "24a79ab4e70a1e278d15127ca820ad9cfdd787214dc6d375ed991acf2cbb3b2c"
+    },
+    {
+      "index": 4806,
+      "reason": "unsupported",
+      "floor": 19,
+      "actions": 336,
+      "clean": false,
+      "first_issue": {
+        "step": 336,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 292,
+          "hp": 55,
+          "max_hp": 66,
+          "gold": 205,
+          "floor": 19,
+          "act": 2,
+          "event": "THE_LIBRARY",
+          "legal": [
+            110,
+            111
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "0d17922eb71b666565fc203792085c867c221494f299f5f9b8abc90fd36f0cdc"
+        },
+        "after": {
+          "page": "GRID_UNVERIFIED",
+          "scene": "act2/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+          "engine_steps": 293,
+          "hp": 55,
+          "max_hp": 66,
+          "gold": 205,
+          "floor": 19,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "permanent_grid_task_origin_or_occurrence_binding_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "9eca9272fdcb5717ff42a9366746ee4ec069471795001353c86e37e42699b61c"
+        }
+      },
+      "checked": "3cdc3ffccc05577db5c493de9e7068331ff32aec2a77c16a969039750c3c3f92",
+      "original": "8ffafafb863cc00249150622d539c4bc1c0abecfe8da5a81cf3de4c252fd393e"
+    },
+    {
+      "index": 4865,
+      "reason": "unsupported",
+      "floor": 28,
+      "actions": 401,
+      "clean": false,
+      "first_issue": {
+        "step": 401,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 355,
+          "hp": 28,
+          "max_hp": 71,
+          "gold": 247,
+          "floor": 28,
+          "act": 2,
+          "event": "DUPLICATOR",
+          "legal": [
+            110,
+            111
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "b9d76ca45a5593ab8d0218b384886410c4d3195e980128a86e570b5c218770af"
+        },
+        "after": {
+          "page": "GRID_UNVERIFIED",
+          "scene": "act2/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+          "engine_steps": 356,
+          "hp": 28,
+          "max_hp": 71,
+          "gold": 247,
+          "floor": 28,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "permanent_grid_task_origin_or_occurrence_binding_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "3c16e0b4ea94817c467024934e7481307279973f2808c011168047276970c101"
+        }
+      },
+      "checked": "65db135010f6e0a20a53a4505016eca3c5b037a8dbef5e714d87d42d7d44bb29",
+      "original": "b88337ce435305d9f2bddf067da272978990a51af436bd69999666471233eabd"
+    },
+    {
+      "index": 4980,
+      "reason": "loss",
+      "floor": 16,
+      "actions": 397,
+      "clean": true,
+      "first_issue": null,
+      "checked": "df230dbb5e5e65b3ede37fde09712cf798dcf3243538959de5d7b59ad5f7a93d",
+      "original": "c79244c17f1d3698db62ae3b897ed8300c4ee2343c7804d1c6dfc7a2f1529aa9"
+    },
+    {
+      "index": 5159,
+      "reason": "unsupported",
+      "floor": 13,
+      "actions": 196,
+      "clean": false,
+      "first_issue": {
+        "step": 196,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 179,
+          "hp": 11,
+          "max_hp": 66,
+          "gold": 143,
+          "floor": 13,
+          "act": 1,
+          "event": "WING_STATUE",
+          "legal": [
+            105,
+            110,
+            111,
+            112
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "e96c153e665e3141db6067c16ffb632123bae4f9c7d643f29d982e58a9e08169"
+        },
+        "after": {
+          "page": "GRID_UNVERIFIED",
+          "scene": "act1/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+          "engine_steps": 180,
+          "hp": 5,
+          "max_hp": 66,
+          "gold": 143,
+          "floor": 13,
+          "act": 1,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "permanent_grid_task_origin_or_occurrence_binding_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "4c46ef08fa21242ef6438c311795edf538430ac72de7e161fc9e86ec7bdd4311"
+        }
+      },
+      "checked": "9ad620e12510042f4048335c631f661899fc50f9fca2ce9bafad869eaeaec454",
+      "original": "cce25ff5e233c4d6c5e48f7740a2218892df65a028a3d688df87e8208c14f530"
+    },
+    {
+      "index": 5496,
+      "reason": "loss",
+      "floor": 13,
+      "actions": 216,
+      "clean": true,
+      "first_issue": null,
+      "checked": "e0dcf91cce47798a5e6612b50e84ee35acc4a4748fcfec2c5ea6379f41f6878c",
+      "original": "75fce0b344a7c3836b5119bad9def2326be5d943f2a3036f5d5d40a91023409c"
+    },
+    {
+      "index": 6314,
+      "reason": "loss",
+      "floor": 13,
+      "actions": 214,
+      "clean": true,
+      "first_issue": null,
+      "checked": "d0a7b244f7b1a5b2bbee499b995aab53f4d1f25e03bd886522e68103eb3a382c",
+      "original": "f32668ab82ad7020a81fbf2936bc4f3f07262215fbf8c60fa593f3d3bcb415c7"
+    },
+    {
+      "index": 6805,
+      "reason": "loss",
+      "floor": 16,
+      "actions": 190,
+      "clean": true,
+      "first_issue": null,
+      "checked": "492ff9a7bc273f198a3f454f3491e6149f24d624f3c4a840ce2ee49af214ab36",
+      "original": "cfdd7df8f3e4e0e1a9361914106e42f126a6b370b3967f20fa53b146ec28fd06"
+    },
+    {
+      "index": 6831,
+      "reason": "unsupported",
+      "floor": 28,
+      "actions": 514,
+      "clean": false,
+      "first_issue": {
+        "step": 514,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 459,
+          "hp": 11,
+          "max_hp": 46,
+          "gold": 256,
+          "floor": 28,
+          "act": 2,
+          "event": "OMINOUS_FORGE",
+          "legal": [
+            105,
+            110,
+            111,
+            112
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "f9412c4bc684495d662274be191532f260abc9051eb225c6c5935ddfeb6d5489"
+        },
+        "after": {
+          "page": "GRID_UNVERIFIED",
+          "scene": "act2/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+          "engine_steps": 460,
+          "hp": 11,
+          "max_hp": 46,
+          "gold": 256,
+          "floor": 28,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "permanent_grid_task_origin_or_occurrence_binding_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "0f5e077d9f31a8da88ae4f6b745c2b169f17e04d6042efeaee0d6d0a266715bf"
+        }
+      },
+      "checked": "2dfac606aae7c7eb811fd68677e0419228d695c1483c7033ab672cadcf0b9fbc",
+      "original": "984ada35e74427f7f1a03fee6ad034c3e3633ebf07821ae89b4d4a45fbfd4688"
+    },
+    {
+      "index": 7142,
+      "reason": "loss",
+      "floor": 7,
+      "actions": 189,
+      "clean": true,
+      "first_issue": null,
+      "checked": "5de5a5c1e4506fbc7d521f3c2ef2479414c9495110a7e150bc593186800d3bda",
+      "original": "f552e671bc2197c0180f2196b838b90736b4c6e65b391b1a36ccb49483320477"
+    },
+    {
+      "index": 7197,
+      "reason": "loss",
+      "floor": 16,
+      "actions": 268,
+      "clean": true,
+      "first_issue": null,
+      "checked": "b15235b6c7272d4afc094ad7f8bd7ef53f48f136c59c4aeaeefec19e9b9cfa35",
+      "original": "5b7c8dd74341bad2cc5825f5294aadd0d5e528fca597b5ee90b93f3bdc6ccb55"
+    },
+    {
+      "index": 7844,
+      "reason": "loss",
+      "floor": 16,
+      "actions": 346,
+      "clean": true,
+      "first_issue": null,
+      "checked": "e0ccec6876cd099fe04e608e8e42c68e3d13453d789ff165bccd8584379766a5",
+      "original": "10cb40503113e4ba3c31fb695c5fdff8509f6d039b6a52a56568e1b447421663"
+    },
+    {
+      "index": 8077,
+      "reason": "unsupported",
+      "floor": 13,
+      "actions": 212,
+      "clean": false,
+      "first_issue": {
+        "step": 211,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/REST/MAP_SCREEN/DELEGATED",
+          "engine_steps": 187,
+          "hp": 28,
+          "max_hp": 60,
+          "gold": 142,
+          "floor": 12,
+          "act": 1,
+          "event": null,
+          "legal": [
+            105,
+            110,
+            111,
+            112
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "562f6da32f67787a957a89c07dbc3a752d8196f659a32235ab3d74554461f98e"
+        },
+        "after": {
+          "page": "DELEGATED",
+          "scene": "act1/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 188,
+          "hp": 28,
+          "max_hp": 60,
+          "gold": 142,
+          "floor": 13,
+          "act": 1,
+          "event": "MATCH_AND_KEEP",
+          "legal": [
+            105
+          ],
+          "gaps": [
+            "unresolved_choice_boundary:Env.matchSeen.public_grid",
+            "unmapped_simulator_ids:81,82,83,84,85,86,87,88,89,90,91,92"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "3f7954ca5cf0639352454fcbe05f9289cbe15b3810462b2d029ce70e74d293a0"
+        }
+      },
+      "checked": "5c03abbc85e0bdf43c4af06351dd1818c4b63c41dba96d2701192a4358698209",
+      "original": "4fcb3e06d08e6bc2eb799eba69b2c97861919b2b4f6ded6be3bcae2b9a62f2e4"
+    },
+    {
+      "index": 8766,
+      "reason": "loss",
+      "floor": 16,
+      "actions": 320,
+      "clean": true,
+      "first_issue": null,
+      "checked": "fa37ce5e0708309f4ec0657ae77df4efce1eb1feee1eb038232fff50a1691e37",
+      "original": "db0bfc0eacdaaeded525401f01390e31d0efabc40ed9dadf7e1abd8c04750dea"
+    },
+    {
+      "index": 8829,
+      "reason": "unsupported",
+      "floor": 27,
+      "actions": 366,
+      "clean": false,
+      "first_issue": {
+        "step": 366,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/EVENT/EVENT_SCREEN/DELEGATED",
+          "engine_steps": 322,
+          "hp": 29,
+          "max_hp": 46,
+          "gold": 0,
+          "floor": 27,
+          "act": 2,
+          "event": "PURIFIER",
+          "legal": [
+            105,
+            110,
+            111
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "eaf742c092676ab439bab6bba626b290b08f36bcb8348e1294b43eb4e1ff5db0"
+        },
+        "after": {
+          "page": "GRID_UNVERIFIED",
+          "scene": "act2/EVENT/CARD_SELECT/GRID_UNVERIFIED",
+          "engine_steps": 323,
+          "hp": 29,
+          "max_hp": 46,
+          "gold": 0,
+          "floor": 27,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "permanent_grid_task_origin_or_occurrence_binding_unverified"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "1ffb1a2169d2aacf80e614c15a409c1bdb33ec99338c5d8c8fa5749db6b5f28d"
+        }
+      },
+      "checked": "b2b82af7e58565554f2ae2b59b219a59182c3d617d2c98eec259300a927bd6b6",
+      "original": "bc16a26117a3640e29a8e9107b5e957d72b147bd47a93131078d4e99afa3b4fb"
+    },
+    {
+      "index": 9143,
+      "reason": "loss",
+      "floor": 24,
+      "actions": 416,
+      "clean": true,
+      "first_issue": null,
+      "checked": "78a6bc928e1c19e41c6b197f8559f58a14e61d433040783d1319d107d2375ec0",
+      "original": "c381d433fcb24b18f209d41dd6495a0a2c9299317f3ecab7af347a065976a46e"
+    },
+    {
+      "index": 9396,
+      "reason": "loss",
+      "floor": 13,
+      "actions": 249,
+      "clean": true,
+      "first_issue": null,
+      "checked": "340c9ddf71f58e5ff39f0f19bc325892ababc5bf834b2c96c75c6d2d7bfa2daf",
+      "original": "59c883631f5a5b2af8eca00d21b5b8877d97f5d068761140fc41de4d3b3fe053"
+    },
+    {
+      "index": 9639,
+      "reason": "loss",
+      "floor": 7,
+      "actions": 137,
+      "clean": true,
+      "first_issue": null,
+      "checked": "070224e1d8b0f778ffc8db200e607497915881208c2d8073ff28d8e041336b1c",
+      "original": "5208aff3eca2e5df5a82083aa1a727effb2316af9e65412ab407c1d125abb478"
+    }
+  ]
+}

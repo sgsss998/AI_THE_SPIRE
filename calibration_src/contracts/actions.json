@@ -1,0 +1,66 @@
+{
+  "schema": "silent-action-adapter-v1",
+  "status": "partial_semantic_adapter_offline",
+  "a189": {
+    "contract": "communicationmod-189-v3",
+    "size": 189,
+    "ranges": {
+      "play": [0, 69],
+      "potion_use_no_target": [70, 74],
+      "potion_use_targeted": [75, 104],
+      "potion_discard": [105, 109],
+      "choose": [110, 169],
+      "unchoose_selected_slot": [179, 188]
+    },
+    "controls": {
+      "end": 170, "proceed": 171, "confirm": 172, "cancel": 173,
+      "key_reserved": 174, "click_reserved": 175,
+      "return": 176, "skip": 177, "leave": 178
+    },
+    "reserved": [174, 175],
+    "capacities": {"hand": 10, "monster_targets": 6, "potions": 5, "choices": 60}
+  },
+  "sim146": {
+    "repo": "bpblakely/sts_lightspeed",
+    "commit": "482b3ef29c93746ada7d6fd0fd16885d7cc30b1f",
+    "size": 146,
+    "ranges": {"play": [0, 49], "potion_use": [50, 74], "potion_discard": [75, 79], "choose": [81, 144]},
+    "controls": {"end": 80, "confirm_combat_multi": 145},
+    "capacities": {"hand": 10, "monster_targets": 5, "potions": 5, "choices": 64},
+    "zero_target_meaning": "monster original slot 0 for targeted actions; canonical no-target position for untargeted actions"
+  },
+  "mapping": {
+    "play_no_target": "A=h; sim=5*h",
+    "play_targeted": "A=h+10*(t+1); sim=5*h+t; t is original monster slot 0..4",
+    "potion_no_target": "A=70+s; sim=50+5*s",
+    "potion_targeted": "A=75+s+5*t; sim=50+5*s+t; t is original monster slot 0..4",
+    "potion_discard": "A=105+s; sim=75+s",
+    "end": "A=170; sim=80",
+    "choose": "exact current-frame (operation,entity_type,entity_id,object_key) equality; local slots may differ",
+    "unchoose": "only explicit HAND_SELECT toggle context: A=179+current_selected_slot; sim=81+same_object_original_candidate_slot, operation unselect",
+    "confirm": "A172 <-> sim145 only with HAND_SELECT, selection_mode toggle, explicit hand_confirm_equivalent=true, and current game_mask[145]=true",
+    "proceed_skip_leave": "only explicit ControlBinding to current sim choice with matching proceed/skip/leave operation",
+    "cancel_return": "unsupported; no fallback or action macros"
+  },
+  "input_requirements": [
+    "exact current 146-bit simulator game mask; boolean or integer 0/1",
+    "actual requiresTarget flags, not potion animation/isThrown flags",
+    "original uncompressed hand/potion/monster slots, preserving empty potion slots as null",
+    "synchronized per-frame choice candidates with shared entity registry and unique occurrence keys",
+    "A189 remaining-choice order and selected order supplied separately from simulator original candidate order",
+    "explicit equivalence assertions for HAND confirmation and screen controls; no inference from screen name alone"
+  ],
+  "overflow_behavior": "raise; candidate lists greater than 60, hand greater than 10, potions greater than 5, or monster arrays greater than 5 are not truncated",
+  "sparse_sim_choice_slots": "a supplied candidate at sim slot 60..63 can map to an explicit current A189 slot below 60; more than 60 total candidates is rejected",
+  "mask_projection": "project_game_mask_to_a189 raises if any legal sim action is unmapped; reserved positions remain false; source game mask is unchanged",
+  "policy_restrictions": [],
+  "prismatic_shard": "no action exclusion, generation change, or reward modification; relic identity stays in candidates; future reward design is separate",
+  "does_not_certify": ["simulator-game rule equivalence", "cross-backend object identity or freshness", "complete candidate extraction", "all original-game actions", "whole-game rollout or training readiness"],
+  "complete_game_action_coverage_verified": false,
+  "source_references": [
+    "https://github.com/bpblakely/sts_lightspeed/blob/482b3ef29c93746ada7d6fd0fd16885d7cc30b1f/include/env/Env.h#L15-L23",
+    "https://github.com/bpblakely/sts_lightspeed/blob/482b3ef29c93746ada7d6fd0fd16885d7cc30b1f/src/env/Env.cpp#L390-L471",
+    "https://github.com/bpblakely/sts_lightspeed/blob/482b3ef29c93746ada7d6fd0fd16885d7cc30b1f/src/env/Env.cpp#L578-L609",
+    "https://github.com/bpblakely/sts_lightspeed/blob/482b3ef29c93746ada7d6fd0fd16885d7cc30b1f/src/sim/search/Action.cpp#L484-L525"
+  ]
+}

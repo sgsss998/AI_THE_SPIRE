@@ -1,0 +1,83 @@
+{
+  "signature": "6973d70891c8614b85ccb628649d287ca873cf83170478fbd3a24ce72fb34c2a",
+  "parent": "4b2ae2e3795fd931cddb8ddb27e09c33773d2e1b32debdb20762609aaf4fe926",
+  "source_case": "738b76b814338e0758f2ceefff726e00c561e82a82e44d2373f249bc0a0fd103",
+  "positive": "cf45d5890263f8f48dacd6e6d6abd909ed20f9f03c79e32dbefc31107b03349d",
+  "negative": "458cef4603c3ef068ebbf0698e1eb5ae0e1e9c4e124b553ecbee34b3dbe5de9c",
+  "guards": [
+    "has_horn",
+    "has_specimen",
+    "card_queue",
+    "queue",
+    "end_queued",
+    "turn_ended",
+    "over",
+    "escaping",
+    "half_dead",
+    "will_escape",
+    "POISON",
+    "CORPSE_EXPLOSION",
+    "same_turn"
+  ],
+  "comparison": "5a3defbc65280ae0dec1fe96bb1cfab14970d0c9483659a97e1e4def46488403",
+  "full_route": {
+    "index": 8112,
+    "old": 547,
+    "same_prefix": 547,
+    "actions": 687,
+    "floor": 45,
+    "reason": "unsupported",
+    "gaps": [
+      "death_boundary_unknown"
+    ],
+    "first_partial": {
+      "step": 687,
+      "before": {
+        "page": "DELEGATED",
+        "scene": "act3/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 609,
+        "hp": 59,
+        "max_hp": 66,
+        "gold": 44,
+        "floor": 45,
+        "act": 3,
+        "event": null,
+        "legal": [
+          10,
+          11,
+          20,
+          21,
+          30,
+          31,
+          40,
+          41,
+          170
+        ],
+        "gaps": [],
+        "complete": true,
+        "done": false,
+        "sha256": "342f40ba7a7818981dc484f1ae55b09289ea8fcb710b9d8a959504a9cae04da9"
+      },
+      "after": {
+        "page": "DELEGATED",
+        "scene": "act3/MONSTER/BATTLE/DELEGATED",
+        "engine_steps": 610,
+        "hp": 59,
+        "max_hp": 66,
+        "gold": 44,
+        "floor": 45,
+        "act": 3,
+        "event": null,
+        "legal": [],
+        "gaps": [
+          "death_boundary_unknown"
+        ],
+        "complete": false,
+        "done": false,
+        "sha256": "48716aaac2efc5844633b049e2075109c9d4f3ea95bb5e738f8189ba4c01e396"
+      }
+    },
+    "semantic": null,
+    "route": "3a68adc43a3a8ad0e57efcf79d69abadf677cddb2fa999324023b82ff80d96ec"
+  }
+}

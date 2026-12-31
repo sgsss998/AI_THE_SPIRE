@@ -1,0 +1,806 @@
+{
+  "job": {
+    "seed": 6000029,
+    "process_rng": {
+      "initial_words": [
+        12697883386687053205,
+        17350276910753594076
+      ],
+      "shop_pitch": true
+    }
+  },
+  "prefix": [
+    110,
+    110,
+    111,
+    110,
+    111,
+    14,
+    3,
+    110,
+    113,
+    172,
+    2,
+    11,
+    170,
+    21,
+    2,
+    1,
+    0,
+    170,
+    20,
+    2,
+    2,
+    11,
+    170,
+    0,
+    111,
+    111,
+    111,
+    110,
+    111,
+    110,
+    110,
+    112,
+    112,
+    111,
+    112,
+    172,
+    22,
+    20,
+    20,
+    170,
+    4,
+    2,
+    112,
+    111,
+    110,
+    172,
+    1,
+    0,
+    170,
+    21,
+    111,
+    171,
+    110,
+    171,
+    110,
+    24,
+    24,
+    22,
+    22,
+    1
+  ],
+  "frames": [
+    {
+      "index": 60,
+      "page": "R7_COMBAT_SINGLE_HAND",
+      "choices": [
+        110,
+        111
+      ],
+      "gaps": [
+        "combat_selection_inventory_unverified"
+      ],
+      "meta": {
+        "combat_select_active": true,
+        "multi_task": false,
+        "input_state": 2,
+        "task_enum": 8,
+        "task_name": "FORETHOUGHT",
+        "pick_count": 0,
+        "can_pick_zero": false,
+        "can_pick_any_number": false,
+        "out_of_combat_select_active": false
+      },
+      "hand_positions": "HandOrder(active=False, remaining=(0, 1), selected=())",
+      "backing": "Menu",
+      "objects": [
+        [
+          [
+            "Defend_G",
+            103,
+            8,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Survivor",
+            326,
+            11,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "Strike_G",
+            320,
+            4,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Strike_G",
+            320,
+            3,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Strike_G",
+            320,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Neutralize",
+            230,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "Strike_G",
+            320,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Strike_G",
+            320,
+            5,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Defend_G",
+            103,
+            10,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Defend_G",
+            103,
+            9,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Defend_G",
+            103,
+            6,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "AscendersBane",
+            16,
+            0,
+            0,
+            -3,
+            -3,
+            0,
+            0
+          ],
+          [
+            "Defend_G",
+            103,
+            7,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        []
+      ],
+      "layout": "Layout(remaining=(0, 1), selected=())",
+      "snapshot": {
+        "page": "R7_COMBAT_SINGLE_HAND",
+        "gaps": [
+          "combat_selection_inventory_unverified"
+        ],
+        "hp": [
+          51.0,
+          66.0,
+          99.0
+        ],
+        "floor": 3,
+        "act": 1,
+        "public_choices": [
+          110,
+          111
+        ],
+        "engine_steps": 67,
+        "raw_legal": [
+          81,
+          82
+        ],
+        "physical_engine_legal": [
+          81,
+          82
+        ],
+        "held": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ]
+        ],
+        "potions": [
+          "POISON_POTION",
+          null
+        ],
+        "monsters": {
+          "input": 2,
+          "queue": 1,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 67,
+          "alive": 2,
+          "turn": 0,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "RED_LOUSE",
+              "hp": 12,
+              "max": 12,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {
+                "CURL_UP": 10
+              }
+            },
+            {
+              "id": "GREEN_LOUSE",
+              "hp": 4,
+              "max": 16,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {
+                "WEAK": 1
+              }
+            }
+          ]
+        },
+        "storage_rows": [
+          [
+            38.0,
+            12.0,
+            12.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            5.0
+          ],
+          [
+            24.0,
+            4.0,
+            16.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            6.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "published_rows": [
+          [
+            38.0,
+            12.0,
+            12.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            5.0
+          ],
+          [
+            24.0,
+            4.0,
+            16.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            6.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "leader_position_is_in_scope": false
+      },
+      "indices": [
+        8.0,
+        1,
+        0
+      ],
+      "keys": [
+        "_r7_hand_belt_installed",
+        "_hand_potion_tags",
+        "_remaining_choice_frame",
+        "_remaining_menu"
+      ],
+      "next": 111
+    },
+    {
+      "index": 61,
+      "page": "R7_COMBAT_SINGLE_HAND",
+      "choices": [
+        110,
+        172,
+        179
+      ],
+      "gaps": [
+        "combat_selection_inventory_unverified"
+      ],
+      "meta": {
+        "combat_select_active": true,
+        "multi_task": false,
+        "input_state": 2,
+        "task_enum": 8,
+        "task_name": "FORETHOUGHT",
+        "pick_count": 0,
+        "can_pick_zero": false,
+        "can_pick_any_number": false,
+        "out_of_combat_select_active": false
+      },
+      "hand_positions": "HandOrder(active=False, remaining=(0, 1), selected=())",
+      "backing": "Menu",
+      "objects": [
+        [
+          [
+            "Defend_G",
+            103,
+            8,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Survivor",
+            326,
+            11,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "Strike_G",
+            320,
+            4,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Strike_G",
+            320,
+            3,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Strike_G",
+            320,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Neutralize",
+            230,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "Strike_G",
+            320,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Strike_G",
+            320,
+            5,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Defend_G",
+            103,
+            10,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Defend_G",
+            103,
+            9,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "Defend_G",
+            103,
+            6,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            "AscendersBane",
+            16,
+            0,
+            0,
+            -3,
+            -3,
+            0,
+            0
+          ],
+          [
+            "Defend_G",
+            103,
+            7,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        []
+      ],
+      "layout": "Layout(remaining=(0,), selected=(1,))",
+      "snapshot": {
+        "page": "R7_COMBAT_SINGLE_HAND",
+        "gaps": [
+          "combat_selection_inventory_unverified"
+        ],
+        "hp": [
+          51.0,
+          66.0,
+          99.0
+        ],
+        "floor": 3,
+        "act": 1,
+        "public_choices": [
+          110,
+          172,
+          179
+        ],
+        "engine_steps": 67,
+        "raw_legal": [
+          81,
+          82
+        ],
+        "physical_engine_legal": [
+          81,
+          82
+        ],
+        "held": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ]
+        ],
+        "potions": [
+          "POISON_POTION",
+          null
+        ],
+        "monsters": {
+          "input": 2,
+          "queue": 1,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 67,
+          "alive": 2,
+          "turn": 0,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "RED_LOUSE",
+              "hp": 12,
+              "max": 12,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {
+                "CURL_UP": 10
+              }
+            },
+            {
+              "id": "GREEN_LOUSE",
+              "hp": 4,
+              "max": 16,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {
+                "WEAK": 1
+              }
+            }
+          ]
+        },
+        "storage_rows": [
+          [
+            38.0,
+            12.0,
+            12.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            5.0
+          ],
+          [
+            24.0,
+            4.0,
+            16.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            6.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "published_rows": [
+          [
+            38.0,
+            12.0,
+            12.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            5.0
+          ],
+          [
+            24.0,
+            4.0,
+            16.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            6.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "leader_position_is_in_scope": false
+      },
+      "indices": [
+        8.0,
+        1,
+        1
+      ],
+      "keys": [
+        "_r7_hand_belt_installed",
+        "_hand_potion_tags",
+        "_remaining_choice_frame",
+        "_remaining_menu"
+      ],
+      "next": 172
+    }
+  ]
+}

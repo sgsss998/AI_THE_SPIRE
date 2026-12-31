@@ -1,0 +1,185 @@
+{
+  "signature": "84dec48000347151ccf84ed0d98443af55b213fc28788206cb731888661e301d",
+  "comparison_source": "0de0e587aac69091c805a12c851d846ee16c7e73b7f5afcace0f4addb7c9b7eb",
+  "journal": "40009c11a2eab1b477272a0be29f9fdeb9eb3275a91290e8c31373ac74870916",
+  "matched": [
+    {
+      "step": 46,
+      "controls": [
+        {
+          "action": 105,
+          "original_command": "potion discard 0",
+          "slot": 0,
+          "potion": "LiquidMemories",
+          "stage": 0,
+          "damage_quote": 0
+        },
+        {
+          "action": 110,
+          "original_command": "choose 0",
+          "label": "play",
+          "original_option": 0,
+          "native_text": "[Play]",
+          "damage_quote": 0,
+          "physical_phase": [
+            0,
+            -1
+          ],
+          "hp": 40,
+          "stage": 0
+        }
+      ]
+    },
+    {
+      "step": 47,
+      "controls": [
+        {
+          "action": 105,
+          "original_command": "potion discard 0",
+          "slot": 0,
+          "potion": "LiquidMemories",
+          "stage": 1,
+          "damage_quote": 0
+        },
+        {
+          "action": 110,
+          "original_command": "choose 0",
+          "label": "spin",
+          "original_option": 0,
+          "native_text": "spin",
+          "damage_quote": 0,
+          "physical_phase": [
+            0,
+            -1
+          ],
+          "hp": 40,
+          "stage": 1
+        }
+      ]
+    },
+    {
+      "step": 48,
+      "controls": [
+        {
+          "action": 105,
+          "original_command": "potion discard 0",
+          "slot": 0,
+          "potion": "LiquidMemories",
+          "stage": 2,
+          "damage_quote": 9
+        },
+        {
+          "action": 110,
+          "original_command": "choose 0",
+          "label": "prize?",
+          "original_option": 0,
+          "native_text": "[Prize?] Lose 9 HP.",
+          "damage_quote": 9,
+          "physical_phase": [
+            1,
+            5
+          ],
+          "hp": 40,
+          "stage": 2
+        }
+      ]
+    },
+    {
+      "step": 49,
+      "controls": [
+        {
+          "action": 105,
+          "original_command": "potion discard 0",
+          "slot": 0,
+          "potion": "LiquidMemories",
+          "stage": 3,
+          "damage_quote": 0
+        },
+        {
+          "action": 110,
+          "original_command": "choose 0",
+          "label": "leave",
+          "original_option": 0,
+          "native_text": "[Leave]",
+          "damage_quote": 0,
+          "physical_phase": [
+            -1,
+            -1
+          ],
+          "hp": 31,
+          "stage": 3
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    [
+      46,
+      "different native event"
+    ],
+    [
+      46,
+      "disabled option"
+    ],
+    [
+      46,
+      "different physical potion"
+    ],
+    [
+      46,
+      "wrong current HP"
+    ],
+    [
+      47,
+      "different native event"
+    ],
+    [
+      47,
+      "disabled option"
+    ],
+    [
+      47,
+      "different physical potion"
+    ],
+    [
+      47,
+      "wrong current HP"
+    ],
+    [
+      48,
+      "different native event"
+    ],
+    [
+      48,
+      "disabled option"
+    ],
+    [
+      48,
+      "different physical potion"
+    ],
+    [
+      48,
+      "wrong current HP"
+    ],
+    [
+      48,
+      "wrong original quote"
+    ],
+    [
+      49,
+      "different native event"
+    ],
+    [
+      49,
+      "disabled option"
+    ],
+    [
+      49,
+      "different physical potion"
+    ],
+    [
+      49,
+      "wrong current HP"
+    ]
+  ]
+}

@@ -1,0 +1,716 @@
+{
+  "edition": "bb83daf119c8da33a536e9892f82d3b3dd8a6efa6d852d0333caa253cfefa463",
+  "branches": {
+    "cycle": {
+      "original": "1e9c8404f66e1cb7c5f5423c39997a7ecc186e896dda748c6de6603cbebafbe9",
+      "frames": 9,
+      "transitions": [
+        {
+          "command": "key CARD_1",
+          "action": 110,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 0,
+            "physical_slot": 0,
+            "card": "Dazed",
+            "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+            "model_instance": 27
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        {
+          "command": "key CARD_5",
+          "action": 114,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 4,
+            "physical_slot": 5,
+            "card": "Strike_G",
+            "uuid": "da966f01-8d61-42ae-bda1-9ce1b9dd6851",
+            "model_instance": 2
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "command": "key CARD_2",
+          "action": 111,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 1,
+            "physical_slot": 2,
+            "card": "Strike_G",
+            "uuid": "5f2edd20-04fe-4c35-b7f2-33a5ca0f7dd3",
+            "model_instance": 3
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "command": "key CARD_1",
+          "action": 110,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 0,
+            "physical_slot": 1,
+            "card": "Dazed",
+            "uuid": "d4a64c84-68e7-4dff-9ac4-246a1d71e991",
+            "model_instance": 35
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "command": "key CARD_3",
+          "action": 112,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 2,
+            "physical_slot": 0,
+            "card": "Dazed",
+            "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+            "model_instance": 27
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "command": "key CARD_4",
+          "action": 113,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 3,
+            "physical_slot": 2,
+            "card": "Strike_G",
+            "uuid": "5f2edd20-04fe-4c35-b7f2-33a5ca0f7dd3",
+            "model_instance": 3
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "command": "key CONFIRM",
+          "action": 172,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "confirm",
+            "display_rank": 0,
+            "physical_slot": 2,
+            "card": "Strike_G",
+            "uuid": "5f2edd20-04fe-4c35-b7f2-33a5ca0f7dd3",
+            "model_instance": 3
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "bottom_uuid": "5f2edd20-04fe-4c35-b7f2-33a5ca0f7dd3",
+          "model_instance": 3,
+          "card": "Strike_G",
+          "free": true
+        }
+      ],
+      "negatives": [
+        "different card in play",
+        "empty selection cannot confirm",
+        "incorrect native choices",
+        "different screen delegates",
+        "swapped same-face UUIDs",
+        "wrong resources",
+        "menu missing first UUID binding",
+        "hitbox belongs to other object"
+      ]
+    },
+    "undo": {
+      "original": "d9d46b8c5e09d801edbac52c765995318459c364133aa541215f9da736c5fb04",
+      "frames": 4,
+      "transitions": [
+        {
+          "command": "key CARD_1",
+          "action": 110,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 0,
+            "physical_slot": 0,
+            "card": "Dazed",
+            "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+            "model_instance": 27
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        }
+      ],
+      "negatives": [
+        "key CANCEL"
+      ]
+    },
+    "mouse": {
+      "original": "b782607e78f6534c40b7acdf92832695c94e8db25956b263ee8f4698571701f8",
+      "frames": 6,
+      "transitions": [
+        {
+          "command": "key CARD_1",
+          "action": 110,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 0,
+            "physical_slot": 0,
+            "card": "Dazed",
+            "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+            "model_instance": 27
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        {
+          "command": "click left 960 380 1",
+          "action": 179,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "selected",
+            "display_rank": 0,
+            "physical_slot": 0,
+            "card": "Dazed",
+            "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+            "model_instance": 27
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "command": "key CARD_5",
+          "action": 114,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 4,
+            "physical_slot": 5,
+            "card": "Strike_G",
+            "uuid": "da966f01-8d61-42ae-bda1-9ce1b9dd6851",
+            "model_instance": 2
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        {
+          "command": "key CONFIRM",
+          "action": 172,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "confirm",
+            "display_rank": 0,
+            "physical_slot": 5,
+            "card": "Strike_G",
+            "uuid": "da966f01-8d61-42ae-bda1-9ce1b9dd6851",
+            "model_instance": 2
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "bottom_uuid": "da966f01-8d61-42ae-bda1-9ce1b9dd6851",
+          "model_instance": 2,
+          "card": "Strike_G",
+          "free": true
+        }
+      ],
+      "negatives": []
+    },
+    "past": {
+      "original": "32350d81aa75223c31c1ba81ad0780ca88acb203d76d7fb8f4f019144f560fd1",
+      "frames": 5,
+      "transitions": [
+        {
+          "command": "key CARD_1",
+          "action": 110,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 0,
+            "physical_slot": 0,
+            "card": "Dazed",
+            "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+            "model_instance": 27
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        {
+          "command": "key CONFIRM",
+          "action": 172,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "confirm",
+            "display_rank": 0,
+            "physical_slot": 0,
+            "card": "Dazed",
+            "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+            "model_instance": 27
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "bottom_uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+          "model_instance": 27,
+          "card": "Dazed",
+          "free": false
+        }
+      ],
+      "negatives": [
+        "key CARD_6"
+      ]
+    },
+    "strike1": {
+      "original": "da225422e5dbf60b69ba82c200f1aa2f021d796784443f928715b6b5c9ca7594",
+      "frames": 5,
+      "transitions": [
+        {
+          "command": "key CARD_1",
+          "action": 110,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 0,
+            "physical_slot": 0,
+            "card": "Dazed",
+            "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+            "model_instance": 27
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        {
+          "command": "key CARD_2",
+          "action": 111,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 1,
+            "physical_slot": 2,
+            "card": "Strike_G",
+            "uuid": "5f2edd20-04fe-4c35-b7f2-33a5ca0f7dd3",
+            "model_instance": 3
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "command": "key CONFIRM",
+          "action": 172,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "confirm",
+            "display_rank": 0,
+            "physical_slot": 2,
+            "card": "Strike_G",
+            "uuid": "5f2edd20-04fe-4c35-b7f2-33a5ca0f7dd3",
+            "model_instance": 3
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "bottom_uuid": "5f2edd20-04fe-4c35-b7f2-33a5ca0f7dd3",
+          "model_instance": 3,
+          "card": "Strike_G",
+          "free": true
+        }
+      ],
+      "negatives": []
+    },
+    "strike2": {
+      "original": "58abbb9d785922a9fca047369c40489da6083877be9754a3d40fd5f3a0ba9017",
+      "frames": 5,
+      "transitions": [
+        {
+          "command": "key CARD_1",
+          "action": 110,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 0,
+            "physical_slot": 0,
+            "card": "Dazed",
+            "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+            "model_instance": 27
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        {
+          "command": "key CARD_5",
+          "action": 114,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 4,
+            "physical_slot": 5,
+            "card": "Strike_G",
+            "uuid": "da966f01-8d61-42ae-bda1-9ce1b9dd6851",
+            "model_instance": 2
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "command": "key CONFIRM",
+          "action": 172,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "confirm",
+            "display_rank": 0,
+            "physical_slot": 5,
+            "card": "Strike_G",
+            "uuid": "da966f01-8d61-42ae-bda1-9ce1b9dd6851",
+            "model_instance": 2
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "bottom_uuid": "da966f01-8d61-42ae-bda1-9ce1b9dd6851",
+          "model_instance": 2,
+          "card": "Strike_G",
+          "free": true
+        }
+      ],
+      "negatives": []
+    },
+    "mouse_strike": {
+      "original": "ec616a3e699af718f2e983fed1c194d56308178d2fa6a5905863d612941ea0c1",
+      "frames": 7,
+      "transitions": [
+        {
+          "command": "key CARD_1",
+          "action": 110,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 0,
+            "physical_slot": 0,
+            "card": "Dazed",
+            "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+            "model_instance": 27
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        {
+          "command": "key CARD_5",
+          "action": 114,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 4,
+            "physical_slot": 5,
+            "card": "Strike_G",
+            "uuid": "da966f01-8d61-42ae-bda1-9ce1b9dd6851",
+            "model_instance": 2
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "command": "click left 960 380 1",
+          "action": 179,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "selected",
+            "display_rank": 0,
+            "physical_slot": 5,
+            "card": "Strike_G",
+            "uuid": "da966f01-8d61-42ae-bda1-9ce1b9dd6851",
+            "model_instance": 2
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "command": "key CARD_2",
+          "action": 111,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 1,
+            "physical_slot": 2,
+            "card": "Strike_G",
+            "uuid": "5f2edd20-04fe-4c35-b7f2-33a5ca0f7dd3",
+            "model_instance": 3
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        {
+          "command": "key CONFIRM",
+          "action": 172,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "confirm",
+            "display_rank": 0,
+            "physical_slot": 2,
+            "card": "Strike_G",
+            "uuid": "5f2edd20-04fe-4c35-b7f2-33a5ca0f7dd3",
+            "model_instance": 3
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "bottom_uuid": "5f2edd20-04fe-4c35-b7f2-33a5ca0f7dd3",
+          "model_instance": 3,
+          "card": "Strike_G",
+          "free": true
+        }
+      ],
+      "negatives": []
+    },
+    "early": {
+      "original": "c2638c07945d25f48172a3e478837e79086a6b0642dbc348f762c19d596e98c2",
+      "frames": 5,
+      "transitions": [
+        {
+          "command": "key CARD_1",
+          "action": 110,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "remaining",
+            "display_rank": 0,
+            "physical_slot": 0,
+            "card": "Dazed",
+            "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+            "model_instance": 27
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        {
+          "command": "key CONFIRM",
+          "action": 172,
+          "source": {
+            "binding": "Forethought original object and current hand rank",
+            "side": "confirm",
+            "display_rank": 0,
+            "physical_slot": 0,
+            "card": "Dazed",
+            "uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+            "model_instance": 27
+          },
+          "menu": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            172,
+            179
+          ]
+        },
+        {
+          "bottom_uuid": "e4956acb-7c5d-4074-a669-aaf870e3df46",
+          "model_instance": 27,
+          "card": "Dazed",
+          "free": false
+        }
+      ],
+      "negatives": [
+        "key CONFIRM"
+      ]
+    }
+  },
+  "original_inputs": 255,
+  "original_journal": "c3343086ff7699d35d7111290d977f7c6bd5a7c87baea2dc6940887d316214ed",
+  "gym_terminal": [
+    0.0,
+    66.0,
+    29.0,
+    14.0,
+    1.0
+  ],
+  "gym_seed": 13723491460199247126,
+  "gym_process": [
+    12807807464874228253,
+    14163257434257099771
+  ]
+}

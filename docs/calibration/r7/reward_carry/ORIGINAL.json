@@ -1,0 +1,76 @@
+{
+  "original": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "starting_persisted_seed": 6000014,
+  "simulator_steps_before": 253,
+  "pool": [
+    "Regret",
+    "Injury",
+    "Shame",
+    "Parasite",
+    "Normality",
+    "Doubt",
+    "Writhe",
+    "Pain",
+    "Decay",
+    "Clumsy"
+  ],
+  "start": [
+    16902948473665117178,
+    4727164494185867896,
+    45
+  ],
+  "native_result": [
+    "Parasite",
+    "4727164494185867896",
+    "11631566789297548850",
+    "46"
+  ],
+  "simulator_result": "Parasite",
+  "end": [
+    4727164494185867896,
+    11631566789297548850,
+    46
+  ],
+  "methods": {
+    "relics.CursedKey.onChestOpen(Z)V": [
+      "7: NEW com.megacrit.cardcrawl.vfx.cardManip.ShowCardAndObtainEffect",
+      "11: INVOKESTATIC com.megacrit.cardcrawl.dungeons.AbstractDungeon.returnRandomCurse()Lcom/megacrit/cardcrawl/cards/AbstractCard;",
+      "26: INVOKESPECIAL com.megacrit.cardcrawl.vfx.cardManip.ShowCardAndObtainEffect.<init>(Lcom/megacrit/cardcrawl/cards/AbstractCard;FF)V"
+    ],
+    "relics.BottledTornado.onEquip()V": [
+      "6: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+      "9: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPowers()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+      "68: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+      "71: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPowers()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+      "111: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.open(Lcom/megacrit/cardcrawl/cards/CardGroup;ILjava/lang/String;ZZZZ)V"
+    ],
+    "relics.BottledTornado.update()V": [
+      "14: GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+      "32: GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+      "50: PUTFIELD com.megacrit.cardcrawl.cards.AbstractCard.inBottleTornado:Z",
+      "65: GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;"
+    ],
+    "rooms.MonsterRoomElite.dropReward()V": [
+      "38: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.MonsterRoomElite.addRelicToRewards(Lcom/megacrit/cardcrawl/relics/AbstractRelic$RelicTier;)V",
+      "61: INVOKESPECIAL com.megacrit.cardcrawl.rooms.MonsterRoomElite.addEmeraldKey()V"
+    ],
+    "rewards.RewardItem.claimReward()Z": [
+      "400: NEW com.megacrit.cardcrawl.vfx.ObtainKeyEffect",
+      "404: GETSTATIC com.megacrit.cardcrawl.vfx.ObtainKeyEffect$KeyColor.BLUE:Lcom/megacrit/cardcrawl/vfx/ObtainKeyEffect$KeyColor;",
+      "407: INVOKESPECIAL com.megacrit.cardcrawl.vfx.ObtainKeyEffect.<init>(Lcom/megacrit/cardcrawl/vfx/ObtainKeyEffect$KeyColor;)V",
+      "449: NEW com.megacrit.cardcrawl.vfx.ObtainKeyEffect",
+      "453: GETSTATIC com.megacrit.cardcrawl.vfx.ObtainKeyEffect$KeyColor.GREEN:Lcom/megacrit/cardcrawl/vfx/ObtainKeyEffect$KeyColor;",
+      "456: INVOKESPECIAL com.megacrit.cardcrawl.vfx.ObtainKeyEffect.<init>(Lcom/megacrit/cardcrawl/vfx/ObtainKeyEffect$KeyColor;)V"
+    ],
+    "events.exordium.DeadAdventurer.buttonEffect(I)V": [
+      "139: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+      "158: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+      "280: INVOKEVIRTUAL com.megacrit.cardcrawl.rooms.AbstractRoom.addGoldToRewards(I)V",
+      "308: INVOKEVIRTUAL com.megacrit.cardcrawl.events.exordium.DeadAdventurer.enterCombat()V"
+    ],
+    "characters.AbstractPlayer.gainGold(I)V": [
+      "1: LDC_W Ectoplasm",
+      "11: LDC_W Ectoplasm"
+    ]
+  }
+}

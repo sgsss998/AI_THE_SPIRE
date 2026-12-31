@@ -1,0 +1,38 @@
+{
+  "edition": "experiments.sa_calibration_round7.timed_payment",
+  "seed": 16289822888592037007,
+  "generated_by_original": true,
+  "original_seed_set": false,
+  "floor": 16,
+  "hp": 0,
+  "gold": 106,
+  "native_steps": 318,
+  "paired": 138,
+  "field_checks": 2675,
+  "first_difference": {
+    "index": 44,
+    "kind": "unbound",
+    "evidence": [
+      {
+        "retail_action": 116,
+        "evidence": {
+          "reason": "shop selection lacks unique physical card",
+          "native_choice": "skill potion"
+        }
+      },
+      {
+        "retail_action": 117,
+        "evidence": {
+          "reason": "shop selection lacks unique physical card",
+          "native_choice": "skill potion"
+        }
+      }
+    ],
+    "diagnosis": "Native-to-model object binding lacks evidence."
+  },
+  "passed": false,
+  "comparison_sha256": "bb4277a08b20799d76525fd403d89a65e2431df20b1dc81aa6c17f79889b30b4",
+  "trace_sha256": "5f6ab95800c359802c790ed02be50ce42a0d4b693aea85aeda9c92eb92bb8285",
+  "official_holdout": false,
+  "original_seal_sha256": "9c4c8db46ab92731308264c9ae95a506646fa5e87a4c3bcca685bbc7ef45d984"
+}

@@ -1,0 +1,1273 @@
+{
+  "signature": "33397f668c882b74a23e03bcd170aa95cbb9d6c76795aaac3dbd5c464137ed81",
+  "previous": "a39a3a7311e009bc4fe09b96fc168d5f288ec381253d7a8c9fd67caf0c2925a7",
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "combined_physical": "5e50420e4e40e4324a70172787f8b910050394c11d2e0e163e219edd1cb85708",
+  "cases": [
+    {
+      "index": 4568,
+      "first_stop": 165,
+      "actions": 167,
+      "floor": 7,
+      "terminal": "unsupported",
+      "following_gap": {
+        "step": 167,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 150,
+          "hp": 14,
+          "max_hp": 71,
+          "gold": 27,
+          "floor": 7,
+          "act": 1,
+          "event": null,
+          "legal": [
+            0,
+            3,
+            21,
+            22,
+            31,
+            32,
+            170
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "419ce532479f5eff88ee2a7e96ae6259c5a42d84ae116b6a1c7b7baea45964c4"
+        },
+        "after": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 151,
+          "hp": 14,
+          "max_hp": 71,
+          "gold": 27,
+          "floor": 7,
+          "act": 1,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "death_boundary_unknown"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "14b53b9bd702456a03f26930a94957fe8c9a377efeabda31483bade8081ad17f"
+        }
+      },
+      "original": "ffa43748b8ea929ea161af11d0d44e1d38def45e3ed365626ad3523929444de7",
+      "original_rows": 11,
+      "original_cards": 20,
+      "paired": "1da0ccb3ff086414ee257a81878b431bcf16e873e5f33670ec73c0db8b718f6b",
+      "physical": "1acd1b67d9014f0ef40a36c63e633d6cdf4688eab1bc1e7416c288b9fefc591e",
+      "route": "03cd403f4a9bb8d45e579cb9eb1d64200a2f3b9c301efc1ba350a63415c9bfdb",
+      "target_matches": true,
+      "target_differences": {},
+      "other_frames_with_findings": 0,
+      "per_field": {},
+      "differences": []
+    },
+    {
+      "index": 5809,
+      "first_stop": 363,
+      "actions": 365,
+      "floor": 21,
+      "terminal": "unsupported",
+      "following_gap": {
+        "step": 365,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act2/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 330,
+          "hp": 23,
+          "max_hp": 66,
+          "gold": 96,
+          "floor": 21,
+          "act": 2,
+          "event": null,
+          "legal": [
+            0,
+            2,
+            23,
+            170
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "817e6910d5c669c770cc56511d71c6e95343b8654079417315e627e7cabb4987"
+        },
+        "after": {
+          "page": "DELEGATED",
+          "scene": "act2/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 331,
+          "hp": 23,
+          "max_hp": 66,
+          "gold": 96,
+          "floor": 21,
+          "act": 2,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "death_boundary_unknown"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "ad3e869a05a55ccbdfd9de3a7f28b474a6d2fc306c6be507da620f1570096a50"
+        }
+      },
+      "original": "e4b351a49b80ed1cd3a7c0c886d6f81cc07d4c01c1b7dd0941f3e0e0f855ff73",
+      "original_rows": 17,
+      "original_cards": 31,
+      "paired": "76e9848450bfc927deb2845bc08521c9ba6de74072f8672a72f6c668f86ecde3",
+      "physical": "3093a3bfc577f2df363354213b4094f8d30377410a345aa3b05033432a6f2278",
+      "route": "64bb2663b6d2f7dd5680c49e327445f844897e4c5e872d6db03b08741abfcb01",
+      "target_matches": true,
+      "target_differences": {},
+      "other_frames_with_findings": 5,
+      "per_field": {
+        "retired_actor_powers": 5
+      },
+      "differences": [
+        {
+          "step": 349,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 0,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "Cultist",
+                0.0,
+                50.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "POISON": 4.0,
+                  "RITUAL": 5.0
+                }
+              ],
+              "original": [
+                "Cultist",
+                0,
+                50,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 350,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 0,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "Cultist",
+                0.0,
+                50.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "POISON": 4.0,
+                  "RITUAL": 5.0
+                }
+              ],
+              "original": [
+                "Cultist",
+                0,
+                50,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 360,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 0,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "Cultist",
+                0.0,
+                50.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "POISON": 4.0,
+                  "RITUAL": 5.0
+                }
+              ],
+              "original": [
+                "Cultist",
+                0,
+                50,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 361,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 0,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "Cultist",
+                0.0,
+                50.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "POISON": 4.0,
+                  "RITUAL": 5.0
+                }
+              ],
+              "original": [
+                "Cultist",
+                0,
+                50,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 362,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 0,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "Cultist",
+                0.0,
+                50.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "POISON": 4.0,
+                  "RITUAL": 5.0
+                }
+              ],
+              "original": [
+                "Cultist",
+                0,
+                50,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5886,
+      "first_stop": 214,
+      "actions": 244,
+      "floor": 13,
+      "terminal": "unsupported",
+      "following_gap": {
+        "step": 244,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 228,
+          "hp": 18,
+          "max_hp": 76,
+          "gold": 45,
+          "floor": 13,
+          "act": 1,
+          "event": null,
+          "legal": [
+            110,
+            111,
+            112,
+            172,
+            179
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "1877b3f51391fff5a8bb156780ee972e3d8548f37348b4236c13cc8993930a9b"
+        },
+        "after": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 229,
+          "hp": 18,
+          "max_hp": 76,
+          "gold": 45,
+          "floor": 13,
+          "act": 1,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "death_boundary_unknown"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "7e87e756238223443dd58a168272aa3aa9c08626cc70279f00293b53dad83f4d"
+        }
+      },
+      "original": "b1500f9e6503a048238ba6340f1b0d796ace47a817fea47e0f6ef980c1d18c93",
+      "original_rows": 27,
+      "original_cards": 21,
+      "paired": "270da591c7c24d8c5010c1d091dd63f8a7b8acfde224a2b53277126233e73371",
+      "physical": "aaa37e5dfc3275771087d44cff308af97c7be05c2afcd565a3c01c92e59c723a",
+      "route": "5012af597f59bad092aa4ac96293d849139d58f464276a416daeaccd2b084920",
+      "target_matches": true,
+      "target_differences": {},
+      "other_frames_with_findings": 3,
+      "per_field": {
+        "retired_actor_powers": 3
+      },
+      "differences": [
+        {
+          "step": 211,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 2,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "GremlinFat",
+                0.0,
+                17.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "POISON": 3.0
+                }
+              ],
+              "original": [
+                "GremlinFat",
+                0,
+                17,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 212,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 2,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "GremlinFat",
+                0.0,
+                17.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "POISON": 3.0
+                }
+              ],
+              "original": [
+                "GremlinFat",
+                0,
+                17,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 213,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 2,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "GremlinFat",
+                0.0,
+                17.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "POISON": 3.0
+                }
+              ],
+              "original": [
+                "GremlinFat",
+                0,
+                17,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6058,
+      "first_stop": 148,
+      "actions": 152,
+      "floor": 8,
+      "terminal": "unsupported",
+      "following_gap": {
+        "step": 152,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 140,
+          "hp": 23,
+          "max_hp": 60,
+          "gold": 87,
+          "floor": 8,
+          "act": 1,
+          "event": null,
+          "legal": [
+            20,
+            21,
+            30,
+            31,
+            40,
+            41,
+            170
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "9dc899eb363f5c07c16ce5b74a14b39fa88f2cefe82ad53d034153eed97b9b4b"
+        },
+        "after": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 141,
+          "hp": 23,
+          "max_hp": 60,
+          "gold": 87,
+          "floor": 8,
+          "act": 1,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "death_boundary_unknown"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "14082b027a2a2b6f850b56eeb43a1a53c2a6e09589c8c9fb367e1db71d809226"
+        }
+      },
+      "original": "1c656006c63bfd6b28d545298fec4e6e1152af4407540d95ffdb89577f896b1a",
+      "original_rows": 8,
+      "original_cards": 17,
+      "paired": "07a60889c2fdb71225f6af00037126053c53c071a6a11983a2c821572762a0c3",
+      "physical": "9a6edec8b1d2a7409dfd998c014db1659fcc22a497b401628df43bdbe2ac8f7e",
+      "route": "bc2674e5333bbc964552026538fcea7d93cf5f994689b374b0423defe14a0909",
+      "target_matches": true,
+      "target_differences": {},
+      "other_frames_with_findings": 0,
+      "per_field": {},
+      "differences": []
+    },
+    {
+      "index": 6362,
+      "first_stop": 144,
+      "actions": 148,
+      "floor": 10,
+      "terminal": "unsupported",
+      "following_gap": {
+        "step": 148,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/EVENT/BATTLE/DELEGATED",
+          "engine_steps": 136,
+          "hp": 24,
+          "max_hp": 66,
+          "gold": 202,
+          "floor": 10,
+          "act": 1,
+          "event": null,
+          "legal": [
+            2,
+            3,
+            20,
+            21,
+            24,
+            30,
+            31,
+            34,
+            170
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "5105400dc17c9eae8e6f3737966f11a37aa24576e9da70f53ec63a0e08d58ab1"
+        },
+        "after": {
+          "page": "DELEGATED",
+          "scene": "act1/EVENT/BATTLE/DELEGATED",
+          "engine_steps": 137,
+          "hp": 24,
+          "max_hp": 66,
+          "gold": 202,
+          "floor": 10,
+          "act": 1,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "death_boundary_unknown"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "0e4385dec5f38c8d3d9065b8203d55e16f26ff5d88a3cd060a2b84dd56397e15"
+        }
+      },
+      "original": "ce35e1c114fc51b2bf88ce66a0d985934898ed386dec426066ac2a02397bfa4f",
+      "original_rows": 12,
+      "original_cards": 19,
+      "paired": "92511dd8bbe175e460abe7c02601736dd3d3520a8994d4a9ef1d33036e3ea51b",
+      "physical": "d047afc34911f2d472ff96b778de5b8cc286f5f545cbdb80ba22bf43ad476dfb",
+      "route": "660143b337c0546fee051e52ccde911e51ae9d81393c918f39fc9779d985654e",
+      "target_matches": true,
+      "target_differences": {},
+      "other_frames_with_findings": 6,
+      "per_field": {
+        "retired_actor_powers": 6
+      },
+      "differences": [
+        {
+          "step": 134,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 0,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "FungiBeast",
+                0.0,
+                27.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "STRENGTH": 1.0,
+                  "SPORECLOUD": 2.0
+                }
+              ],
+              "original": [
+                "FungiBeast",
+                0,
+                27,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 135,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 0,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "FungiBeast",
+                0.0,
+                27.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "STRENGTH": 1.0,
+                  "SPORECLOUD": 2.0
+                }
+              ],
+              "original": [
+                "FungiBeast",
+                0,
+                27,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 136,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 0,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "FungiBeast",
+                0.0,
+                27.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "STRENGTH": 1.0,
+                  "SPORECLOUD": 2.0
+                }
+              ],
+              "original": [
+                "FungiBeast",
+                0,
+                27,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 141,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 0,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "FungiBeast",
+                0.0,
+                27.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "STRENGTH": 1.0,
+                  "SPORECLOUD": 2.0
+                }
+              ],
+              "original": [
+                "FungiBeast",
+                0,
+                27,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 142,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 0,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "FungiBeast",
+                0.0,
+                27.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "STRENGTH": 1.0,
+                  "SPORECLOUD": 2.0
+                }
+              ],
+              "original": [
+                "FungiBeast",
+                0,
+                27,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 143,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 0,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "FungiBeast",
+                0.0,
+                27.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "STRENGTH": 1.0,
+                  "SPORECLOUD": 2.0
+                }
+              ],
+              "original": [
+                "FungiBeast",
+                0,
+                27,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6743,
+      "first_stop": 161,
+      "actions": 248,
+      "floor": 16,
+      "terminal": "loss",
+      "following_gap": null,
+      "original": "9c5109a6c2d77cbb29bba6998674fafe00f295a32f0adb9ba1d2d27c145acf0c",
+      "original_rows": 22,
+      "original_cards": 24,
+      "paired": "5870f72a8d549a943441a4348a49fde3babd4b18ae4326b4c0cc60d1e9344df6",
+      "physical": "322fea71e8888d8a3ccafd1736fbea415cfd4794cf44ea087e5d83b188e7e4b8",
+      "route": "6ea0cec3b9f69f9a04dfbff77b316f6be929baa135b60dcb56ea7bc45570d2e0",
+      "target_matches": true,
+      "target_differences": {},
+      "other_frames_with_findings": 5,
+      "per_field": {
+        "retired_actor_powers": 5
+      },
+      "differences": [
+        {
+          "step": 141,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 1,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "SpikeSlime_M",
+                0.0,
+                31.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "WEAK": 1.0
+                }
+              ],
+              "original": [
+                "SpikeSlime_M",
+                0,
+                31,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 142,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 1,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "SpikeSlime_M",
+                0.0,
+                31.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "WEAK": 1.0
+                }
+              ],
+              "original": [
+                "SpikeSlime_M",
+                0,
+                31,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 158,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 1,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "SpikeSlime_M",
+                0.0,
+                31.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "WEAK": 1.0
+                }
+              ],
+              "original": [
+                "SpikeSlime_M",
+                0,
+                31,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 159,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 1,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "SpikeSlime_M",
+                0.0,
+                31.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "WEAK": 1.0
+                }
+              ],
+              "original": [
+                "SpikeSlime_M",
+                0,
+                31,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 160,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 1,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "SpikeSlime_M",
+                0.0,
+                31.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "WEAK": 1.0
+                }
+              ],
+              "original": [
+                "SpikeSlime_M",
+                0,
+                31,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8853,
+      "first_stop": 164,
+      "actions": 168,
+      "floor": 14,
+      "terminal": "unsupported",
+      "following_gap": {
+        "step": 168,
+        "before": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 147,
+          "hp": 51,
+          "max_hp": 66,
+          "gold": 330,
+          "floor": 14,
+          "act": 1,
+          "event": null,
+          "legal": [
+            0,
+            1,
+            12,
+            13,
+            14,
+            22,
+            23,
+            24,
+            170
+          ],
+          "gaps": [],
+          "complete": true,
+          "done": false,
+          "sha256": "abb7bf47b7db1264661a86266dea517448bae159354f61694db27c0b412aa1a5"
+        },
+        "after": {
+          "page": "DELEGATED",
+          "scene": "act1/MONSTER/BATTLE/DELEGATED",
+          "engine_steps": 148,
+          "hp": 51,
+          "max_hp": 66,
+          "gold": 330,
+          "floor": 14,
+          "act": 1,
+          "event": null,
+          "legal": [],
+          "gaps": [
+            "death_boundary_unknown"
+          ],
+          "complete": false,
+          "done": false,
+          "sha256": "42e8477291869f03b29877d4c56e8a9e35216822d6d92178b8c0ef19e23a720f"
+        }
+      },
+      "original": "77dba598b9580aed7f8e7f4d76076d5848540166899c3a6f3592b6e92cbbeaa8",
+      "original_rows": 7,
+      "original_cards": 22,
+      "paired": "507267f35bc60461d06214d8574e0d317441611a3f49be4f78152f9da1c7e99b",
+      "physical": "12798fd288d8d71e2a751cc9e1e63aaa377330b9f27c41097a3f67a5638fc296",
+      "route": "52e6c81687a25e69112fa8f15000557081230a4e98126a59aff82950601842ae",
+      "target_matches": true,
+      "target_differences": {},
+      "other_frames_with_findings": 4,
+      "per_field": {
+        "retired_actor_powers": 4
+      },
+      "differences": [
+        {
+          "step": 160,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 2,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "FuzzyLouseNormal",
+                0.0,
+                13.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "STRENGTH": 4.0
+                }
+              ],
+              "original": [
+                "FuzzyLouseNormal",
+                0,
+                13,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 161,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 2,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "FuzzyLouseNormal",
+                0.0,
+                13.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "STRENGTH": 4.0
+                }
+              ],
+              "original": [
+                "FuzzyLouseNormal",
+                0,
+                13,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 162,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 2,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "FuzzyLouseNormal",
+                0.0,
+                13.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "STRENGTH": 4.0
+                }
+              ],
+              "original": [
+                "FuzzyLouseNormal",
+                0,
+                13,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "step": 163,
+          "entries": [
+            {
+              "cause": "retired_actor_powers",
+              "slot": 2,
+              "fields": [
+                8
+              ],
+              "sim": [
+                "FuzzyLouseNormal",
+                0.0,
+                13.0,
+                0.0,
+                false,
+                null,
+                0,
+                0,
+                {
+                  "STRENGTH": 4.0
+                }
+              ],
+              "original": [
+                "FuzzyLouseNormal",
+                0,
+                13,
+                0,
+                false,
+                null,
+                0,
+                0,
+                {}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "preexisting_findings": {
+    "retired_actor_powers": 23
+  },
+  "target_matches": 7,
+  "seven_natural_routes": 7,
+  "other_frames_with_findings": 23,
+  "sum_original_frames": 104,
+  "distinct_control": {
+    "index": 1826,
+    "input": "END_TURN",
+    "opens": "RETAIN",
+    "actual_turn_change": false,
+    "still_stopped": true,
+    "route": "6f44515318f63749c6ad4ea4a43ed379bf516dad0d6c81c2263f2fd8ccc95ebc"
+  }
+}

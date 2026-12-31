@@ -1,0 +1,40 @@
+{
+  "original_game": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "existing_headless_chest_and_key": "2095a92fa2040d8f0925832cfe5f959a8f5321ccfe24a91a638c769758e95088",
+  "original_thief_archive": "00fba9ee336c7cb3af1a31d03fa1ad377ed45e7bed619530d5c090295ecf76a8",
+  "bottle_eligible_and_grid": [
+    "6: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+    "9: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getAttacks()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+    "68: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getPurgeableCards()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+    "71: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.CardGroup.getAttacks()Lcom/megacrit/cardcrawl/cards/CardGroup;",
+    "111: INVOKEVIRTUAL com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.open(Lcom/megacrit/cardcrawl/cards/CardGroup;ILjava/lang/String;ZZZZ)V"
+  ],
+  "set_card_instance": [
+    "14: GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+    "32: GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;",
+    "50: PUTFIELD com.megacrit.cardcrawl.cards.AbstractCard.inBottleFlame:Z",
+    "65: GETFIELD com.megacrit.cardcrawl.screens.select.GridCardSelectScreen.selectedCards:Ljava/util/ArrayList;"
+  ],
+  "extra_slots": [
+    "4: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potionSlots:I",
+    "9: PUTFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potionSlots:I",
+    "25: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potionSlots:I",
+    "30: INVOKESPECIAL com.megacrit.cardcrawl.potions.PotionSlot.<init>(I)V",
+    "50: GETFIELD com.megacrit.cardcrawl.characters.AbstractPlayer.potionSlots:I",
+    "55: INVOKESPECIAL com.megacrit.cardcrawl.potions.PotionSlot.<init>(I)V"
+  ],
+  "original_relic_counters": {
+    "relics.InkBottle": [
+      "16: PUTFIELD com.megacrit.cardcrawl.relics.InkBottle.counter:I",
+      "2: GETFIELD com.megacrit.cardcrawl.relics.InkBottle.counter:I",
+      "7: PUTFIELD com.megacrit.cardcrawl.relics.InkBottle.counter:I",
+      "11: GETFIELD com.megacrit.cardcrawl.relics.InkBottle.counter:I"
+    ],
+    "relics.Sundial": [
+      "2: PUTFIELD com.megacrit.cardcrawl.relics.Sundial.counter:I",
+      "2: GETFIELD com.megacrit.cardcrawl.relics.Sundial.counter:I",
+      "7: PUTFIELD com.megacrit.cardcrawl.relics.Sundial.counter:I",
+      "11: GETFIELD com.megacrit.cardcrawl.relics.Sundial.counter:I"
+    ]
+  }
+}

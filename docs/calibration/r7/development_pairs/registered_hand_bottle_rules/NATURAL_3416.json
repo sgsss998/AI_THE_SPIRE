@@ -1,0 +1,97 @@
+{
+  "index": 3416,
+  "task": "DISCARD",
+  "before_gaps": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "first_menu_after": [
+    "hand_belt_effect_or_target_unverified"
+  ],
+  "original_route": "7766fba7aa850c453f6d0096f4b2688ee4d3bbb00f11ccdc4f2b2329a5dd0caa",
+  "old_decisions": 426,
+  "matching_prefix": 426,
+  "decisions": 426,
+  "stop": "loss",
+  "cause": [],
+  "floor": 21,
+  "first_partial": {
+    "step": 204,
+    "before": {
+      "page": "DELEGATED",
+      "scene": "act1/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 192,
+      "hp": 45,
+      "max_hp": 66,
+      "gold": 368,
+      "floor": 13,
+      "act": 1,
+      "event": null,
+      "legal": [
+        0,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        70,
+        105,
+        170
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "e1af1237383492e2931efd765ee2dd790979e2b118cb880660c55cfd3b4fd150"
+    },
+    "after": {
+      "page": "DELEGATED",
+      "scene": "act1/MONSTER/BATTLE/DELEGATED",
+      "engine_steps": 193,
+      "hp": 45,
+      "max_hp": 66,
+      "gold": 368,
+      "floor": 13,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117
+      ],
+      "gaps": [
+        "hand_belt_effect_or_target_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "ebd9668948b8879421a7102a68ee30556ba12c031c193ab6ffd684fd6594c7a3"
+    }
+  },
+  "first_semantic": null,
+  "counts": {},
+  "incomplete": 2,
+  "determinism": {
+    "checked": true,
+    "matched": true,
+    "first_different_frame": null,
+    "first_different_action": null,
+    "repeat_reason": "loss",
+    "repeat_trace_sha256": "e9fdc62a3392dd97feaf5469916472af92736efc1fc3b5d82dc9b33c1d664dc7"
+  },
+  "process_receipt": "7971fd169bfc0089968c8deea576ba15abd0edf70343ee499f6c5ce2b93f6ae8",
+  "signature": "cbc88a4689451af24e9ba90d6097d3867fd10287a7b1d847ab05cb2b2ea3042d",
+  "output_route": "6e9709602182922e6f1af2508c1db0b6fc6544865a21868298082e928bb85d5f"
+}

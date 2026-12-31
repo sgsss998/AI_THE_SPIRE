@@ -1,0 +1,501 @@
+{
+  "index": 7465,
+  "job": {
+    "index": 7465,
+    "seed": 8880675883905097142,
+    "strategy": "supplies",
+    "process_rng": {
+      "source": "synthetic_process",
+      "initial_words": [
+        9159715328526340530,
+        3590174243102754891
+      ],
+      "shop_pitch": true
+    }
+  },
+  "signature": "c8f81e15560d2755fc853012195cb64e05cae73132130c80d2460367bdff8315",
+  "source_trace": "fc115b706cf3c165cfb7a2fb6a1af401857e3f9a9c6650eb23178cac68693556",
+  "actions": [
+    110,
+    110,
+    110,
+    110,
+    111,
+    0,
+    1,
+    20,
+    170,
+    2,
+    21,
+    0,
+    110,
+    172,
+    170,
+    20,
+    20,
+    10,
+    170,
+    10,
+    12,
+    110,
+    110,
+    111,
+    171,
+    110,
+    112,
+    110,
+    110,
+    111,
+    110,
+    111,
+    111,
+    110,
+    110,
+    0,
+    1,
+    0,
+    14,
+    14,
+    14,
+    170,
+    10,
+    11,
+    11,
+    1,
+    170,
+    14,
+    0,
+    0,
+    110,
+    172,
+    170,
+    10,
+    10,
+    11,
+    110,
+    111,
+    110,
+    110,
+    171,
+    111,
+    111,
+    123,
+    172,
+    171,
+    110,
+    110,
+    113,
+    112,
+    178,
+    171,
+    111,
+    70,
+    110,
+    7,
+    71,
+    0,
+    16,
+    20,
+    22,
+    24,
+    24,
+    110,
+    110,
+    110,
+    171,
+    110,
+    110,
+    110,
+    171,
+    110,
+    171,
+    110,
+    110,
+    110,
+    171,
+    111,
+    2,
+    10,
+    4,
+    110,
+    172,
+    170,
+    2,
+    2,
+    0,
+    12,
+    12,
+    12,
+    12,
+    0,
+    170,
+    11,
+    11,
+    11,
+    170,
+    13,
+    110,
+    110,
+    111,
+    111,
+    110
+  ],
+  "source_status": "loss",
+  "previous_scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+  "original_problem": {
+    "step": 123,
+    "before": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+      "engine_steps": 110,
+      "hp": 60,
+      "max_hp": 76,
+      "gold": 54,
+      "floor": 12,
+      "act": 1,
+      "event": null,
+      "legal": [
+        110,
+        171
+      ],
+      "gaps": [],
+      "complete": true,
+      "done": false,
+      "sha256": "2171bf618cfe0976b0a76c908303a0c71152b8025c20554dc19224e397c87700"
+    },
+    "after": {
+      "page": "COMBAT_REWARD",
+      "scene": "act1/MONSTER/REWARDS/COMBAT_REWARD",
+      "engine_steps": 111,
+      "hp": 60,
+      "max_hp": 76,
+      "gold": 54,
+      "floor": 12,
+      "act": 1,
+      "event": null,
+      "legal": [
+        105,
+        171
+      ],
+      "gaps": [
+        "native_reward_legal_oracle_partial",
+        "inventory_or_claim_actions_unverified"
+      ],
+      "complete": false,
+      "done": false,
+      "sha256": "4bbc98dea8a2750aafca4d3992adcfdb3c4cef44aa95b83a5b84a05ac2ed1b2a"
+    }
+  },
+  "previous_page": "COMBAT_REWARD",
+  "page": "COMBAT_REWARD",
+  "before": {
+    "resources": [
+      60.0,
+      76.0,
+      54.0,
+      12.0,
+      1.0,
+      20.0
+    ],
+    "floor": 12.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      5.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        167,
+        0
+      ],
+      [
+        35,
+        1
+      ],
+      [
+        274,
+        0
+      ],
+      [
+        310,
+        0
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        249,
+        0
+      ],
+      [
+        234,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "RING_OF_THE_SNAKE",
+        0
+      ],
+      [
+        "BLUE_CANDLE",
+        0
+      ],
+      [
+        "PEAR",
+        0
+      ],
+      [
+        "BIRD_FACED_URN",
+        0
+      ]
+    ],
+    "belt": [
+      null,
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        3.0,
+        18.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 110,
+    "packet": "b20ca5b1d53278d97d1199177022c8d441528cf62bfc5d4641ee40a05939a8e7"
+  },
+  "after": {
+    "resources": [
+      60.0,
+      76.0,
+      54.0,
+      12.0,
+      1.0,
+      20.0
+    ],
+    "floor": 12.0,
+    "area": [
+      20.0,
+      2.0,
+      0.0,
+      5.0,
+      0.0
+    ],
+    "deck": [
+      [
+        16,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        320,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        103,
+        0
+      ],
+      [
+        326,
+        0
+      ],
+      [
+        230,
+        0
+      ],
+      [
+        167,
+        0
+      ],
+      [
+        35,
+        1
+      ],
+      [
+        274,
+        0
+      ],
+      [
+        310,
+        0
+      ],
+      [
+        35,
+        0
+      ],
+      [
+        249,
+        0
+      ],
+      [
+        234,
+        0
+      ]
+    ],
+    "relics": [
+      [
+        "RING_OF_THE_SNAKE",
+        0
+      ],
+      [
+        "BLUE_CANDLE",
+        0
+      ],
+      [
+        "PEAR",
+        0
+      ],
+      [
+        "BIRD_FACED_URN",
+        0
+      ]
+    ],
+    "belt": [
+      "ENTROPIC_BREW",
+      null
+    ],
+    "keys": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "physical_step": 111,
+    "packet": "661e2fcc6ca72a5bff4fa3eb8aaa88289904bdc641183dbdb215c72415bb9dab"
+  },
+  "owner": "experiments.sa_calibration_round7.reward_family.returned_gold.ReturnedGold",
+  "public_actions": [
+    105,
+    171
+  ],
+  "public_rewards": [],
+  "underlying": [
+    {
+      "slot": 0,
+      "kind": "SKIP",
+      "legal": true,
+      "attributes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "original_rights": [
+    50,
+    75,
+    81
+  ]
+}

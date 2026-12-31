@@ -1,0 +1,115 @@
+{
+  "seed": 54073952,
+  "edition": "experiments.sa_calibration_round7.first_act_bosses",
+  "signature": "505ff29a1ef5f93d746bb9169cc3d2aaa7dea66f34d1f59676b197488b2978a8",
+  "matched_inputs": 244,
+  "original_extra_confirmations": 4,
+  "boss_inputs": 36,
+  "termination": {
+    "seq": 654,
+    "matched": true,
+    "actual_screen": "GAME_OVER",
+    "hp": 0,
+    "gold": 204,
+    "model": {
+      "page": "DELEGATED",
+      "scene": "act1/BOSS/BATTLE/DELEGATED",
+      "engine_steps": 233,
+      "hp": 0,
+      "max_hp": 66,
+      "gold": 204,
+      "floor": 16,
+      "act": 1,
+      "event": null,
+      "legal": [],
+      "gaps": [],
+      "complete": true,
+      "done": true,
+      "sha256": "b24cd9aabfdb12325593b1becf58f910eb98aad73fc46e68849727806dab148e"
+    }
+  },
+  "stop": null,
+  "original_frames": 262,
+  "checks": 4776,
+  "unequal": 60,
+  "groups": {
+    "pre-action": {
+      "frames": 244,
+      "checks": 4515,
+      "different": {
+        "map_xy": 1,
+        "all_living_monster_powers": 36
+      }
+    },
+    "endpoint": {
+      "frames": 1,
+      "checks": 21,
+      "different": {
+        "all_living_monster_powers": 1
+      }
+    },
+    "original status query": {
+      "frames": 13,
+      "checks": 208,
+      "different": {
+        "enemy_intents": 7,
+        "incoming": 4,
+        "deck": 6,
+        "all_living_monster_powers": 1
+      }
+    },
+    "original confirmation": {
+      "frames": 4,
+      "checks": 32,
+      "different": {
+        "page": 4
+      }
+    },
+    "boss": {
+      "frames": 38,
+      "checks": 833,
+      "different": {
+        "enemy_intents": 1,
+        "all_living_monster_powers": 38
+      }
+    }
+  },
+  "decoded_unequal": 22,
+  "decoded_groups": {
+    "pre-action": {
+      "frames": 244,
+      "checks": 4515,
+      "different": {
+        "map_xy": 1
+      }
+    },
+    "endpoint": {
+      "frames": 1,
+      "checks": 21,
+      "different": {}
+    },
+    "original status query": {
+      "frames": 13,
+      "checks": 208,
+      "different": {
+        "enemy_intents": 7,
+        "incoming": 4,
+        "deck": 6
+      }
+    },
+    "original confirmation": {
+      "frames": 4,
+      "checks": 32,
+      "different": {
+        "page": 4
+      }
+    },
+    "boss": {
+      "frames": 38,
+      "checks": 833,
+      "different": {
+        "enemy_intents": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+p.energy.energyMaster=plan.get("base_energy").getAsInt();
+for(int j=0;j<actors.size();j++){
+    AbstractMonster monster=room.monsters.monsters.get(j);
+    JsonObject row=actors.get(j).getAsJsonObject();
+    if(!row.get("targetable").getAsBoolean())continue;
+    JsonArray moves=row.getAsJsonArray("prior_moves");
+    monster.moveHistory.clear();
+    for(JsonElement value:moves){
+        java.lang.reflect.Field field=monster.getClass().getDeclaredField(value.getAsString());
+        field.setAccessible(true);monster.moveHistory.add(field.getByte(null));
+    }
+    String name=row.get("id").getAsString();
+    if(name.equals("RED_LOUSE")||name.equals("GREEN_LOUSE")){
+        int damage=row.get("misc").getAsInt();
+        java.lang.reflect.Field base=monster.getClass().getDeclaredField("biteDamage");
+        base.setAccessible(true);base.setInt(monster,damage);monster.damage.get(0).base=damage;
+    }
+    if((name.equals("JAW_WORM")||name.equals("CULTIST")) && moves.size()>1){
+        java.lang.reflect.Field first=monster.getClass().getDeclaredField("firstMove");
+        first.setAccessible(true);first.setBoolean(monster,false);
+    }
+    if(name.equals("CHOSEN") && plan.get("has_hex").getAsBoolean()){
+        java.lang.reflect.Field hex=monster.getClass().getDeclaredField("usedHex");
+        hex.setAccessible(true);hex.setBoolean(monster,true);
+    }
+    java.util.Collections.sort(monster.powers);
+}
+java.util.Collections.sort(p.powers);

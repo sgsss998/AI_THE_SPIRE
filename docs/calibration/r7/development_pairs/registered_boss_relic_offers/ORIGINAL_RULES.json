@@ -1,0 +1,201 @@
+{
+  "retail": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "classes": {
+    "relics.CallingBell": {
+      "class_hash": "8256d21aba781e30a48d581f2b7c52e227aa29f718ce06166eca0dcbb764704d",
+      "hooks": {
+        "onEquip()V": {
+          "code_digest": "11bbb9fdab8f3235ee606fff0c443e937646496079a95ecb4cba8c2ac84ccff4",
+          "operations": 34,
+          "linked": []
+        },
+        "update()V": {
+          "code_digest": "1e9744d29c8851a122d02d67b1a4eb6b962f7ac859c12f308a05270f03b12157",
+          "operations": 70,
+          "linked": []
+        }
+      },
+      "overrides_on_equip": true
+    },
+    "screens.select.BossRelicSelectScreen": {
+      "class_hash": "6c2e00d26381fb4cf8e1efa2dec06ec46e8c0da89bb8f9841dc8f6985a593a54",
+      "hooks": {
+        "noPick()V": {
+          "code_digest": "6d2f97e2cf4a6a070bd2976a473e3318838f4b0d920d7b1cdc09eb5438c85d9c",
+          "operations": 36,
+          "linked": []
+        },
+        "open(Ljava/util/ArrayList;)V": {
+          "code_digest": "7f37756bd7ad27f05965ffe144fd1c4b93bf332b28fca6bcf7d24eeedcdad27a",
+          "operations": 123,
+          "linked": []
+        }
+      },
+      "overrides_on_equip": false
+    },
+    "rewards.RewardItem": {
+      "class_hash": "7f5abc79015ab6a6cb6781776fc1752a5e5143f47be61b4ee8bcf9cb057daf55",
+      "hooks": {
+        "claimReward()Z": {
+          "code_digest": "9a2f7ef718f3cb705d18e3de1c1a492a5e55f5fa9d9856b22ffa1b9d5e5f71b3",
+          "operations": 204,
+          "linked": [
+            "com.megacrit.cardcrawl.characters.AbstractPlayer.getRelic",
+            "com.megacrit.cardcrawl.characters.AbstractPlayer.obtainPotion",
+            "com.megacrit.cardcrawl.ui.FtueTip.<init>",
+            "com.megacrit.cardcrawl.characters.AbstractPlayer.getRelic",
+            "com.megacrit.cardcrawl.characters.AbstractPlayer.getRelic"
+          ]
+        }
+      },
+      "overrides_on_equip": false
+    },
+    "ui.buttons.ProceedButton": {
+      "class_hash": "e3be20a12a9f9466a81d44c2dcc895a5b6018709aa82d0da8a093b4ce0e8b8fd",
+      "hooks": {
+        "goToNextDungeon(Lcom/megacrit/cardcrawl/rooms/AbstractRoom;)V": {
+          "code_digest": "2c3b1f53fd88bab3a65fd22a78fea1a61ba192ca46ed0f17ae22e1c796610c4a",
+          "operations": 68,
+          "linked": [
+            "com.megacrit.cardcrawl.ui.FtueTip.<init>",
+            "com.megacrit.cardcrawl.audio.MusicMaster.fadeOutBGM",
+            "com.megacrit.cardcrawl.audio.MusicMaster.fadeOutTempBGM",
+            "com.megacrit.cardcrawl.dungeons.AbstractDungeon.fadeOut"
+          ]
+        }
+      },
+      "overrides_on_equip": false
+    },
+    "ui.FtueTip": {
+      "class_hash": "a4be206eee19341e78641f0144e73aceebd594aeb4740c9d0d4a17c09fa895a9",
+      "hooks": {
+        "openScreen(Ljava/lang/String;Ljava/lang/String;FF)V": {
+          "code_digest": "0d078ebdc86e9b407d334746e05feaabde11b387557a0a0cd3b3f475c75ce48d",
+          "operations": 43,
+          "linked": []
+        },
+        "update()V": {
+          "code_digest": "32dfd12c71339e077d32a02d8a5df65083621e6e7003445dfadaa3dff1111770",
+          "operations": 26,
+          "linked": [
+            "com.megacrit.cardcrawl.helpers.controller.CInputAction.isJustPressed",
+            "com.megacrit.cardcrawl.dungeons.AbstractDungeon.closeCurrentScreen"
+          ]
+        }
+      },
+      "overrides_on_equip": false
+    },
+    "ui.buttons.GotItButton": {
+      "class_hash": "0735216a083cb20457c885dacfc41c10b62f2af93915ecfdaa58813b8e7676c7",
+      "hooks": {
+        "update()V": {
+          "code_digest": "aa43c9044a7c8667b1bfc426142b8e07bca4c0e9f613c05bfa3a0210e4cb571a",
+          "operations": 22,
+          "linked": []
+        }
+      },
+      "overrides_on_equip": false
+    },
+    "relics.AbstractRelic": {
+      "class_hash": "1e1e29251d480d5bdeb5e02bcd3dc524b6a5e519a8e2f2c80dccc3e322bab46d",
+      "hooks": {
+        "onEquip()V": {
+          "code_digest": "f4f7dfa768551993c8880789f6a377e7d71ff51b5761a32278176e4406c15524",
+          "operations": 1,
+          "linked": []
+        }
+      },
+      "overrides_on_equip": true
+    },
+    "relics.Pear": {
+      "class_hash": "3c15c5aaf0452010857b147610ef8f6f00ace972b175cf5ca18ea1dc3570706a",
+      "hooks": {
+        "onEquip()V": {
+          "code_digest": "0549df1a99fc190d4c7213b63570c091d4adfe027c4f3be72fa40d144d8cba89",
+          "operations": 5,
+          "linked": [
+            "com.megacrit.cardcrawl.characters.AbstractPlayer.increaseMaxHp"
+          ]
+        }
+      },
+      "overrides_on_equip": true
+    },
+    "relics.Nunchaku": {
+      "class_hash": "fb30a058c35269c3773f665547ff9641a6945fd24793c420bc954c4990189d8b",
+      "hooks": {
+        "<init>()V": {
+          "code_digest": "dbd822328ce976d1f4a248385c5354d88d4d815f0e17b6bfea8b7ebd66f89e0d",
+          "operations": 10,
+          "linked": []
+        }
+      },
+      "overrides_on_equip": false
+    },
+    "relics.IncenseBurner": {
+      "class_hash": "9bb4bff822d960739057749f0ea7b01f7aaa707402bf5ad95578d6e90a43806c",
+      "hooks": {
+        "<init>()V": {
+          "code_digest": "21a402500e25ef4709abd371ca51166729fd1a9558a1b19e2879465e58c48705",
+          "operations": 7,
+          "linked": []
+        }
+      },
+      "overrides_on_equip": true
+    },
+    "relics.TinyChest": {
+      "class_hash": "7ffd079058782985fb1bdcfa3cbc30d4bc03dfc499ebc753c23d7a71009f683d",
+      "hooks": {
+        "<init>()V": {
+          "code_digest": "29f1e7c83546e59c88637cf4fde0d63b3c40ded15e450a1d655aea7b9525b7f5",
+          "operations": 10,
+          "linked": []
+        }
+      },
+      "overrides_on_equip": true
+    },
+    "relics.SingingBowl": {
+      "class_hash": "9680006da165b70752d04f27f90fbdf46743e4005ab7bb5370046645d98c371e",
+      "hooks": {
+        "<init>()V": {
+          "code_digest": "70949f4f78236d91d94309007204a329b13998937b4a6bb0b0eee3ca3e638ec8",
+          "operations": 7,
+          "linked": []
+        }
+      },
+      "overrides_on_equip": false
+    },
+    "relics.DeadBranch": {
+      "class_hash": "0dc2538e9787c178ef9c9b02c7861ad0e388d7402f92a71d20ce5ac000ddb529",
+      "hooks": {
+        "<init>()V": {
+          "code_digest": "bbea3f0bba0a3909825b14b012e6fc098107a29ada7e95cac32f4891346bb252",
+          "operations": 7,
+          "linked": []
+        }
+      },
+      "overrides_on_equip": false
+    },
+    "relics.Boot": {
+      "class_hash": "5a906081c28b4bdbf01cf98f1d5a37e27592250f622576c60ae3644ef0ea1c0f",
+      "hooks": {
+        "<init>()V": {
+          "code_digest": "be271ab34bd5cd55df600f73dba0e6508489e56717fd479872e639251ab6f754",
+          "operations": 7,
+          "linked": []
+        }
+      },
+      "overrides_on_equip": false
+    },
+    "relics.Turnip": {
+      "class_hash": "80b89ea5ca55957c8b1e6e612334105e2ec9a7c1a287f87ce5592c7565d23e23",
+      "hooks": {
+        "<init>()V": {
+          "code_digest": "ebd42419b20f79d6380c2d9baf76ba3dda13081239a2016c722834eb4c152213",
+          "operations": 7,
+          "linked": []
+        }
+      },
+      "overrides_on_equip": false
+    }
+  }
+}

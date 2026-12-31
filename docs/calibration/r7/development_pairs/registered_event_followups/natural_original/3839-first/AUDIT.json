@@ -1,0 +1,196 @@
+{
+  "original": "219abfeefe974cbf74906483ddfee8094aca9c770b13fd392d3cf44a61fe4537",
+  "signature": "2670ac4ee1a7b489da83da2348a7dcfc3cd57b96efc0d6b98a0112bb9e798ae5",
+  "original_inputs": 26,
+  "mapped_model_inputs": 26,
+  "natural": false,
+  "terminal_floor": 1,
+  "terminal_hp": 48,
+  "extra": [],
+  "physical_hand_changes": [
+    {
+      "native_input": 16,
+      "model_input": 16,
+      "type": "replace",
+      "target_uuid": "eca2c05f-9fec-401d-80dc-e98141628b6e",
+      "prior_physical_hand": [
+        "963b83de-b0bc-497f-87f9-872cf2152e79",
+        "eca2c05f-9fec-401d-80dc-e98141628b6e"
+      ],
+      "prior_selected": [
+        "bc371d90-77e6-453c-bf9f-ceac9af4bed6"
+      ],
+      "physical_hand": [
+        "963b83de-b0bc-497f-87f9-872cf2152e79",
+        "bc371d90-77e6-453c-bf9f-ceac9af4bed6"
+      ],
+      "selected": [
+        "eca2c05f-9fec-401d-80dc-e98141628b6e"
+      ],
+      "original_command": "r7hand replace 1 eca2c05f-9fec-401d-80dc-e98141628b6e"
+    }
+  ],
+  "checked_hand_decisions": 3,
+  "hand_order": [
+    {
+      "native_input": 15,
+      "model_input": 15,
+      "encoded_ranks": [
+        1,
+        2,
+        3
+      ],
+      "physical_hand": [
+        "bc371d90-77e6-453c-bf9f-ceac9af4bed6",
+        "963b83de-b0bc-497f-87f9-872cf2152e79",
+        "eca2c05f-9fec-401d-80dc-e98141628b6e"
+      ],
+      "physical_selected": [],
+      "remaining_positions": [
+        0,
+        1,
+        2
+      ],
+      "selected_positions": []
+    },
+    {
+      "native_input": 16,
+      "model_input": 16,
+      "encoded_ranks": [
+        -1,
+        1,
+        2
+      ],
+      "physical_hand": [
+        "963b83de-b0bc-497f-87f9-872cf2152e79",
+        "eca2c05f-9fec-401d-80dc-e98141628b6e"
+      ],
+      "physical_selected": [
+        "bc371d90-77e6-453c-bf9f-ceac9af4bed6"
+      ],
+      "remaining_positions": [
+        1,
+        2
+      ],
+      "selected_positions": [
+        0
+      ]
+    },
+    {
+      "native_input": 17,
+      "model_input": 17,
+      "encoded_ranks": [
+        2,
+        1,
+        -1
+      ],
+      "physical_hand": [
+        "963b83de-b0bc-497f-87f9-872cf2152e79",
+        "bc371d90-77e6-453c-bf9f-ceac9af4bed6"
+      ],
+      "physical_selected": [
+        "eca2c05f-9fec-401d-80dc-e98141628b6e"
+      ],
+      "remaining_positions": [
+        1,
+        0
+      ],
+      "selected_positions": [
+        2
+      ]
+    }
+  ],
+  "big_fish": [],
+  "smith": [],
+  "groups": {
+    "terminal": 27,
+    "page": 27,
+    "potions": 27,
+    "relics": 27,
+    "resources": 27,
+    "deck": 27,
+    "keys": 27,
+    "won": 27,
+    "next_x": 1,
+    "map_xy": 1,
+    "hand_cost_playable_target": 19,
+    "pile_counts": 19,
+    "incoming": 19,
+    "all_player_powers": 19,
+    "hand": 19,
+    "enemies": 19,
+    "draw_multiset": 19,
+    "discard_multiset": 19,
+    "selected_hand": 19,
+    "corpse_powers": 19,
+    "turn_energy_block": 19,
+    "all_living_monster_powers": 19,
+    "exhaust_multiset": 19,
+    "enemy_intents": 19,
+    "rewards": 2,
+    "offered_cards": 1
+  },
+  "total_groups": 487,
+  "raw_differences": [
+    {
+      "native_after": 16,
+      "model_after": 16,
+      "floor": 1,
+      "ui": "HAND_SELECT",
+      "fields": {
+        "hand": {
+          "model": [
+            [
+              "Acrobatics",
+              0
+            ],
+            [
+              "Infinite Blades",
+              0
+            ]
+          ],
+          "original": [
+            [
+              "Infinite Blades",
+              0
+            ],
+            [
+              "Acrobatics",
+              0
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "first_raw": {
+    "native_after": 16,
+    "model_after": 16,
+    "floor": 1,
+    "ui": "HAND_SELECT",
+    "fields": {
+      "hand": {
+        "model": [
+          [
+            "Acrobatics",
+            0
+          ],
+          [
+            "Infinite Blades",
+            0
+          ]
+        ],
+        "original": [
+          [
+            "Infinite Blades",
+            0
+          ],
+          [
+            "Acrobatics",
+            0
+          ]
+        ]
+      }
+    }
+  }
+}

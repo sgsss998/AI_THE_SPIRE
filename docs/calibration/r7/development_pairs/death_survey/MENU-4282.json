@@ -1,0 +1,145 @@
+[
+  {
+    "source_page": "DELEGATED",
+    "complete": true,
+    "gaps": [],
+    "src_legal": [
+      110,
+      111,
+      112,
+      177
+    ],
+    "out_page": "DELEGATED",
+    "out_gaps": [
+      "death_boundary_unknown"
+    ],
+    "out_legal": [],
+    "raw_inputs": [
+      81,
+      82,
+      83,
+      84
+    ],
+    "bindings": [
+      [
+        110,
+        81,
+        "select_offered_card",
+        0
+      ],
+      [
+        111,
+        82,
+        "select_offered_card",
+        1
+      ],
+      [
+        112,
+        83,
+        "select_offered_card",
+        2
+      ],
+      [
+        177,
+        84,
+        "skip_offers",
+        3
+      ]
+    ],
+    "selection": {
+      "combat_select_active": true,
+      "multi_task": false,
+      "input_state": 2,
+      "task_enum": 3,
+      "task_name": "DISCOVERY",
+      "pick_count": 1,
+      "can_pick_zero": false,
+      "can_pick_any_number": false,
+      "candidate_hand_display_order": [
+        0
+      ],
+      "selected_original_slots_in_order": [],
+      "out_of_combat_select_active": false
+    },
+    "hando": "HandOrder(active=False, remaining=(0,), selected=())",
+    "choices": [
+      {
+        "kind": "CARD",
+        "sim": 81,
+        "row": 0,
+        "name": {
+          "enum_id": 130,
+          "observation_id": 131,
+          "native_id": "Endless Agony"
+        },
+        "parameters": [
+          131.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 82,
+        "row": 1,
+        "name": {
+          "enum_id": 304,
+          "observation_id": 305,
+          "native_id": "Skewer"
+        },
+        "parameters": [
+          305.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "CARD",
+        "sim": 83,
+        "row": 2,
+        "name": {
+          "enum_id": 90,
+          "observation_id": 91,
+          "native_id": "Dagger Spray"
+        },
+        "parameters": [
+          91.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "SKIP",
+        "sim": 84,
+        "row": 3,
+        "name": null,
+        "parameters": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "menus": {
+      "_r7_hand_belt_installed": "True",
+      "_hand_potion_tags": "True",
+      "_hand_belt_card_controls": "('f602187e-ed39-4bb1-bb82-eb2c6cb91f31', 'DELEGATED', ModelFrame(frame_id='4a0f6079-905b-4c47-8397-2e32f89bf23e', state=Candidate(state_version='silent-compact-composed-setup-confi"
+    },
+    "v": [
+      3.0,
+      1.0,
+      0.0
+    ],
+    "outer": {
+      "page": "DELEGATED",
+      "legal": [],
+      "gaps": [
+        "death_boundary_unknown"
+      ]
+    }
+  }
+]

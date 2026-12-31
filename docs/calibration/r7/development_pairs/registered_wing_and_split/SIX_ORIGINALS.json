@@ -1,0 +1,168 @@
+{
+  "signature": "93793fab03357da2978babe0df14a8dfe19d66996cb15543bff8ae47b201f606",
+  "observation": 3657,
+  "actions": 224,
+  "source_games": 6,
+  "complete_replays": 6,
+  "clean": 4,
+  "inputs": 1078,
+  "checks": 20146,
+  "games": [
+    {
+      "original": 22,
+      "seed": 13723491460199247126,
+      "inputs": 255,
+      "field_group_checks": 4753,
+      "terminal": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 29,
+        "floor": 14,
+        "act": 1,
+        "won": false
+      },
+      "unresolved": {},
+      "first": null,
+      "raw": "c3343086ff7699d35d7111290d977f7c6bd5a7c87baea2dc6940887d316214ed",
+      "comparison": "b5b771f6aee41d4d137402546e0be6cd246853a5694dba9a1a5113d7005f84e3"
+    },
+    {
+      "original": 23,
+      "seed": 3827361769267720133,
+      "inputs": 132,
+      "field_group_checks": 2452,
+      "terminal": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 66,
+        "floor": 7,
+        "act": 1,
+        "won": false
+      },
+      "unresolved": {
+        "uncertain_corpse_powers": 3,
+        "unmatched_model_actions": 1
+      },
+      "first": {
+        "index": 92,
+        "phase": "after",
+        "kind": "uncertain_corpse_powers",
+        "evidence": {
+          "index": 92,
+          "phase": "after",
+          "floor": 5,
+          "actors": [
+            {
+              "id": "FuzzyLouseNormal",
+              "hp": 0,
+              "dying": true,
+              "dead": false,
+              "native": {
+                "poison": 3
+              },
+              "model": {}
+            }
+          ]
+        }
+      },
+      "raw": "40009c11a2eab1b477272a0be29f9fdeb9eb3275a91290e8c31373ac74870916",
+      "comparison": "1377573666d16b366613c4a4220e87703ee6547ac6d1c01885986099071af52c"
+    },
+    {
+      "original": 24,
+      "seed": 7597953956153175560,
+      "inputs": 77,
+      "field_group_checks": 1301,
+      "terminal": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 29,
+        "floor": 7,
+        "act": 1,
+        "won": false
+      },
+      "unresolved": {},
+      "first": null,
+      "raw": "abda5846f6a55d1ad86b0aebaea46004935ce95fc5284a8ea36ef01262b37f35",
+      "comparison": "e985b89728c1bb69af84baa04aebb3f1eb7e85e933749108bd8bd65c93d0048b"
+    },
+    {
+      "original": 25,
+      "seed": 4262438552824864888,
+      "inputs": 329,
+      "field_group_checks": 6278,
+      "terminal": {
+        "hp": 0,
+        "max_hp": 76,
+        "gold": 108,
+        "floor": 16,
+        "act": 1,
+        "won": false
+      },
+      "unresolved": {},
+      "first": null,
+      "raw": "f89c2d232c4113b7be966014d6c0f9ffc0b685c82264b1c941528e66b6f670a1",
+      "comparison": "2b3f19281f9f95ebe595302ddafa94c2aff9bcc5aa86dbd660d2dd3fd2b61f16"
+    },
+    {
+      "original": 26,
+      "seed": 18149459655551770053,
+      "inputs": 49,
+      "field_group_checks": 1029,
+      "terminal": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 99,
+        "floor": 1,
+        "act": 1,
+        "won": false
+      },
+      "unresolved": {},
+      "first": null,
+      "raw": "29b8ae7de0182a493d32e18831f77a0bea1ac99f4ea93ef98f9f4b504d1d00f2",
+      "comparison": "98d9e8a54c365b6149f460c7b869289c4a35984a077293bdd363b71fa53097f5"
+    },
+    {
+      "original": 27,
+      "seed": 12256274697689092926,
+      "inputs": 236,
+      "field_group_checks": 4333,
+      "terminal": {
+        "hp": 0,
+        "max_hp": 66,
+        "gold": 43,
+        "floor": 14,
+        "act": 1,
+        "won": false
+      },
+      "unresolved": {
+        "uncertain_corpse_powers": 6
+      },
+      "first": {
+        "index": 13,
+        "phase": "after",
+        "kind": "uncertain_corpse_powers",
+        "evidence": {
+          "index": 13,
+          "phase": "after",
+          "floor": 1,
+          "actors": [
+            {
+              "id": "FuzzyLouseDefensive",
+              "hp": 0,
+              "dying": true,
+              "dead": false,
+              "native": {
+                "weakened": 1
+              },
+              "model": {}
+            }
+          ]
+        }
+      },
+      "raw": "3b9b9a973fcb24d5fe1b1da28da53e55bd344b7abafa8a4bfc559af554614d7f",
+      "comparison": "4f319961904ce7075487c010346623035a17eea8ac6e702656841902e38c39b2"
+    }
+  ],
+  "fixed_heart": "f139cc176072c45055ada690f2435e005583327be4291afacb8d75890f1df088"
+}

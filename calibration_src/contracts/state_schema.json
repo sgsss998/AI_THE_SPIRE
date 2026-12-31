@@ -1,0 +1,3107 @@
+{
+  "schema": "silent-compact-state-v2-candidate",
+  "status": "candidate_not_accepted",
+  "upstream_commit": "482b3ef29c93746ada7d6fd0fd16885d7cc30b1f",
+  "base_obs_version": 4,
+  "base_dimension": 1761,
+  "extra_schema": "silent-compact-extras-v2-candidate",
+  "extra_dimension": 1357,
+  "candidate_dimension": 3118,
+  "training_scope": {
+    "character": "SILENT",
+    "retain_all_character_fields": true,
+    "retain_all_card_ids": true,
+    "prismatic_shard_disabled": false
+  },
+  "producer_implemented": false,
+  "native_equivalence_verified": false,
+  "availability": {
+    "unknown": 0,
+    "not_applicable": 1,
+    "observed": 2
+  },
+  "base_blocks": [
+    {
+      "name": "global",
+      "offset": 0,
+      "rows": 1,
+      "width": 32,
+      "fields": [
+        {
+          "name": "hp",
+          "kind": "int"
+        },
+        {
+          "name": "max_hp",
+          "kind": "int"
+        },
+        {
+          "name": "gold",
+          "kind": "int"
+        },
+        {
+          "name": "floor",
+          "kind": "int"
+        },
+        {
+          "name": "act",
+          "kind": "int"
+        },
+        {
+          "name": "ascension",
+          "kind": "int"
+        },
+        {
+          "name": "screen",
+          "kind": "enum",
+          "domain": "ScreenState"
+        },
+        {
+          "name": "in_battle",
+          "kind": "bool"
+        },
+        {
+          "name": "room",
+          "kind": "id_plus_one",
+          "domain": "Room"
+        },
+        {
+          "name": "event",
+          "kind": "id_plus_one",
+          "domain": "Event"
+        },
+        {
+          "name": "map_x",
+          "kind": "int"
+        },
+        {
+          "name": "map_y",
+          "kind": "int"
+        },
+        {
+          "name": "red_key",
+          "kind": "bool"
+        },
+        {
+          "name": "green_key",
+          "kind": "bool"
+        },
+        {
+          "name": "blue_key",
+          "kind": "bool"
+        },
+        {
+          "name": "boss",
+          "kind": "id_plus_one",
+          "domain": "MonsterEncounter"
+        },
+        {
+          "name": "potion_capacity",
+          "kind": "int"
+        },
+        {
+          "name": "potion_0",
+          "kind": "id_plus_one",
+          "domain": "Potion"
+        },
+        {
+          "name": "potion_1",
+          "kind": "id_plus_one",
+          "domain": "Potion"
+        },
+        {
+          "name": "potion_2",
+          "kind": "id_plus_one",
+          "domain": "Potion"
+        },
+        {
+          "name": "potion_3",
+          "kind": "id_plus_one",
+          "domain": "Potion"
+        },
+        {
+          "name": "potion_4",
+          "kind": "id_plus_one",
+          "domain": "Potion"
+        },
+        {
+          "name": "deck_count",
+          "kind": "int"
+        },
+        {
+          "name": "relic_count",
+          "kind": "int"
+        },
+        {
+          "name": "burning_elite_x",
+          "kind": "int"
+        },
+        {
+          "name": "burning_elite_y",
+          "kind": "int"
+        },
+        {
+          "name": "selection_task",
+          "kind": "int"
+        },
+        {
+          "name": "selection_required",
+          "kind": "int"
+        },
+        {
+          "name": "selection_count",
+          "kind": "int"
+        },
+        {
+          "name": "match_first",
+          "kind": "int"
+        },
+        {
+          "name": "chest_size_plus_one",
+          "kind": "int"
+        },
+        {
+          "name": "outcome",
+          "kind": "enum",
+          "domain": "GameOutcome"
+        }
+      ]
+    },
+    {
+      "name": "relics",
+      "offset": 32,
+      "rows": 40,
+      "width": 2,
+      "fields": [
+        {
+          "name": "id",
+          "kind": "id_plus_one",
+          "domain": "RelicId"
+        },
+        {
+          "name": "counter",
+          "kind": "counter_plus_one"
+        }
+      ]
+    },
+    {
+      "name": "map",
+      "offset": 112,
+      "rows": 105,
+      "width": 2,
+      "fields": [
+        {
+          "name": "room",
+          "kind": "id_plus_one",
+          "domain": "Room"
+        },
+        {
+          "name": "edges",
+          "kind": "int",
+          "minimum": 0,
+          "maximum": 7
+        }
+      ]
+    },
+    {
+      "name": "choices",
+      "offset": 322,
+      "rows": 64,
+      "width": 6,
+      "fields": [
+        {
+          "name": "kind",
+          "kind": "enum",
+          "domain": "ChoiceKind"
+        },
+        {
+          "name": "arg0",
+          "kind": "tagged"
+        },
+        {
+          "name": "arg1",
+          "kind": "tagged"
+        },
+        {
+          "name": "arg2",
+          "kind": "tagged"
+        },
+        {
+          "name": "arg3",
+          "kind": "tagged"
+        },
+        {
+          "name": "valid",
+          "kind": "bool"
+        }
+      ]
+    },
+    {
+      "name": "deck",
+      "offset": 706,
+      "rows": 96,
+      "width": 2,
+      "fields": [
+        {
+          "name": "id",
+          "kind": "id_plus_one",
+          "domain": "CardId"
+        },
+        {
+          "name": "upgraded",
+          "kind": "bool"
+        }
+      ]
+    },
+    {
+      "name": "player",
+      "offset": 898,
+      "rows": 1,
+      "width": 95,
+      "fields": [
+        {
+          "name": "hp",
+          "kind": "int"
+        },
+        {
+          "name": "max_hp",
+          "kind": "int"
+        },
+        {
+          "name": "block",
+          "kind": "int"
+        },
+        {
+          "name": "energy",
+          "kind": "int"
+        },
+        {
+          "name": "turn",
+          "kind": "int"
+        },
+        {
+          "name": "hand_count",
+          "kind": "int"
+        },
+        {
+          "name": "draw_count",
+          "kind": "int"
+        },
+        {
+          "name": "input_state",
+          "kind": "int"
+        },
+        {
+          "name": "status_invalid",
+          "kind": "int"
+        },
+        {
+          "name": "status_double_damage",
+          "kind": "int"
+        },
+        {
+          "name": "status_draw_reduction",
+          "kind": "int"
+        },
+        {
+          "name": "status_frail",
+          "kind": "int"
+        },
+        {
+          "name": "status_intangible",
+          "kind": "int"
+        },
+        {
+          "name": "status_vulnerable",
+          "kind": "int"
+        },
+        {
+          "name": "status_weak",
+          "kind": "int"
+        },
+        {
+          "name": "status_bias",
+          "kind": "int"
+        },
+        {
+          "name": "status_confused",
+          "kind": "int"
+        },
+        {
+          "name": "status_constricted",
+          "kind": "int"
+        },
+        {
+          "name": "status_entangled",
+          "kind": "int"
+        },
+        {
+          "name": "status_fasting",
+          "kind": "int"
+        },
+        {
+          "name": "status_hex",
+          "kind": "int"
+        },
+        {
+          "name": "status_lose_dexterity",
+          "kind": "int"
+        },
+        {
+          "name": "status_lose_strength",
+          "kind": "int"
+        },
+        {
+          "name": "status_no_block",
+          "kind": "int"
+        },
+        {
+          "name": "status_no_draw",
+          "kind": "int"
+        },
+        {
+          "name": "status_wraith_form",
+          "kind": "int"
+        },
+        {
+          "name": "status_barricade",
+          "kind": "int"
+        },
+        {
+          "name": "status_blasphemer",
+          "kind": "int"
+        },
+        {
+          "name": "status_corruption",
+          "kind": "int"
+        },
+        {
+          "name": "status_electro",
+          "kind": "int"
+        },
+        {
+          "name": "status_surrounded",
+          "kind": "int"
+        },
+        {
+          "name": "status_master_reality",
+          "kind": "int"
+        },
+        {
+          "name": "status_pen_nib",
+          "kind": "int"
+        },
+        {
+          "name": "status_wrath_next_turn",
+          "kind": "int"
+        },
+        {
+          "name": "status_amplify",
+          "kind": "int"
+        },
+        {
+          "name": "status_blur",
+          "kind": "int"
+        },
+        {
+          "name": "status_buffer",
+          "kind": "int"
+        },
+        {
+          "name": "status_collect",
+          "kind": "int"
+        },
+        {
+          "name": "status_double_tap",
+          "kind": "int"
+        },
+        {
+          "name": "status_duplication",
+          "kind": "int"
+        },
+        {
+          "name": "status_echo_form",
+          "kind": "int"
+        },
+        {
+          "name": "status_free_attack_power",
+          "kind": "int"
+        },
+        {
+          "name": "status_rebound",
+          "kind": "int"
+        },
+        {
+          "name": "status_mantra",
+          "kind": "int"
+        },
+        {
+          "name": "status_accuracy",
+          "kind": "int"
+        },
+        {
+          "name": "status_after_image",
+          "kind": "int"
+        },
+        {
+          "name": "status_battle_hymn",
+          "kind": "int"
+        },
+        {
+          "name": "status_brutality",
+          "kind": "int"
+        },
+        {
+          "name": "status_burst",
+          "kind": "int"
+        },
+        {
+          "name": "status_combust",
+          "kind": "int"
+        },
+        {
+          "name": "status_creative_ai",
+          "kind": "int"
+        },
+        {
+          "name": "status_dark_embrace",
+          "kind": "int"
+        },
+        {
+          "name": "status_demon_form",
+          "kind": "int"
+        },
+        {
+          "name": "status_deva",
+          "kind": "int"
+        },
+        {
+          "name": "status_devotion",
+          "kind": "int"
+        },
+        {
+          "name": "status_draw_card_next_turn",
+          "kind": "int"
+        },
+        {
+          "name": "status_energized",
+          "kind": "int"
+        },
+        {
+          "name": "status_envenom",
+          "kind": "int"
+        },
+        {
+          "name": "status_establishment",
+          "kind": "int"
+        },
+        {
+          "name": "status_evolve",
+          "kind": "int"
+        },
+        {
+          "name": "status_feel_no_pain",
+          "kind": "int"
+        },
+        {
+          "name": "status_fire_breathing",
+          "kind": "int"
+        },
+        {
+          "name": "status_flame_barrier",
+          "kind": "int"
+        },
+        {
+          "name": "status_focus",
+          "kind": "int"
+        },
+        {
+          "name": "status_foresight",
+          "kind": "int"
+        },
+        {
+          "name": "status_hello_world",
+          "kind": "int"
+        },
+        {
+          "name": "status_infinite_blades",
+          "kind": "int"
+        },
+        {
+          "name": "status_juggernaut",
+          "kind": "int"
+        },
+        {
+          "name": "status_like_water",
+          "kind": "int"
+        },
+        {
+          "name": "status_loop",
+          "kind": "int"
+        },
+        {
+          "name": "status_magnetism",
+          "kind": "int"
+        },
+        {
+          "name": "status_mayhem",
+          "kind": "int"
+        },
+        {
+          "name": "status_metallicize",
+          "kind": "int"
+        },
+        {
+          "name": "status_next_turn_block",
+          "kind": "int"
+        },
+        {
+          "name": "status_noxious_fumes",
+          "kind": "int"
+        },
+        {
+          "name": "status_omega",
+          "kind": "int"
+        },
+        {
+          "name": "status_panache",
+          "kind": "int"
+        },
+        {
+          "name": "status_phantasmal",
+          "kind": "int"
+        },
+        {
+          "name": "status_plated_armor",
+          "kind": "int"
+        },
+        {
+          "name": "status_rage",
+          "kind": "int"
+        },
+        {
+          "name": "status_regen",
+          "kind": "int"
+        },
+        {
+          "name": "status_ritual",
+          "kind": "int"
+        },
+        {
+          "name": "status_rupture",
+          "kind": "int"
+        },
+        {
+          "name": "status_sadistic",
+          "kind": "int"
+        },
+        {
+          "name": "status_static_discharge",
+          "kind": "int"
+        },
+        {
+          "name": "status_thorns",
+          "kind": "int"
+        },
+        {
+          "name": "status_thousand_cuts",
+          "kind": "int"
+        },
+        {
+          "name": "status_tools_of_the_trade",
+          "kind": "int"
+        },
+        {
+          "name": "status_vigor",
+          "kind": "int"
+        },
+        {
+          "name": "status_wave_of_the_hand",
+          "kind": "int"
+        },
+        {
+          "name": "status_equilibrium",
+          "kind": "int"
+        },
+        {
+          "name": "status_artifact",
+          "kind": "int"
+        },
+        {
+          "name": "status_dexterity",
+          "kind": "int"
+        },
+        {
+          "name": "status_strength",
+          "kind": "int"
+        },
+        {
+          "name": "status_the_bomb",
+          "kind": "int"
+        }
+      ]
+    },
+    {
+      "name": "monsters",
+      "offset": 993,
+      "rows": 5,
+      "width": 52,
+      "fields": [
+        {
+          "name": "id",
+          "kind": "id_plus_one",
+          "domain": "MonsterId"
+        },
+        {
+          "name": "hp",
+          "kind": "int"
+        },
+        {
+          "name": "max_hp",
+          "kind": "int"
+        },
+        {
+          "name": "block",
+          "kind": "int"
+        },
+        {
+          "name": "dead_or_escaped",
+          "kind": "bool"
+        },
+        {
+          "name": "half_dead",
+          "kind": "bool"
+        },
+        {
+          "name": "targetable",
+          "kind": "bool"
+        },
+        {
+          "name": "intent",
+          "kind": "id_plus_one",
+          "domain": "Intent"
+        },
+        {
+          "name": "intent_damage",
+          "kind": "int"
+        },
+        {
+          "name": "intent_hits",
+          "kind": "int"
+        },
+        {
+          "name": "status_artifact",
+          "kind": "int"
+        },
+        {
+          "name": "status_block_return",
+          "kind": "int"
+        },
+        {
+          "name": "status_choked",
+          "kind": "int"
+        },
+        {
+          "name": "status_corpse_explosion",
+          "kind": "int"
+        },
+        {
+          "name": "status_lock_on",
+          "kind": "int"
+        },
+        {
+          "name": "status_mark",
+          "kind": "int"
+        },
+        {
+          "name": "status_metallicize",
+          "kind": "int"
+        },
+        {
+          "name": "status_plated_armor",
+          "kind": "int"
+        },
+        {
+          "name": "status_poison",
+          "kind": "int"
+        },
+        {
+          "name": "status_regen",
+          "kind": "int"
+        },
+        {
+          "name": "status_shackled",
+          "kind": "int"
+        },
+        {
+          "name": "status_strength",
+          "kind": "int"
+        },
+        {
+          "name": "status_vulnerable",
+          "kind": "int"
+        },
+        {
+          "name": "status_weak",
+          "kind": "int"
+        },
+        {
+          "name": "status_angry",
+          "kind": "int"
+        },
+        {
+          "name": "status_beat_of_death",
+          "kind": "int"
+        },
+        {
+          "name": "status_curiosity",
+          "kind": "int"
+        },
+        {
+          "name": "status_curl_up",
+          "kind": "int"
+        },
+        {
+          "name": "status_enrage",
+          "kind": "int"
+        },
+        {
+          "name": "status_fading",
+          "kind": "int"
+        },
+        {
+          "name": "status_flight",
+          "kind": "int"
+        },
+        {
+          "name": "status_generic_strength_up",
+          "kind": "int"
+        },
+        {
+          "name": "status_intangible",
+          "kind": "int"
+        },
+        {
+          "name": "status_malleable",
+          "kind": "int"
+        },
+        {
+          "name": "status_mode_shift",
+          "kind": "int"
+        },
+        {
+          "name": "status_ritual",
+          "kind": "int"
+        },
+        {
+          "name": "status_slow",
+          "kind": "int"
+        },
+        {
+          "name": "status_spore_cloud",
+          "kind": "int"
+        },
+        {
+          "name": "status_thievery",
+          "kind": "int"
+        },
+        {
+          "name": "status_thorns",
+          "kind": "int"
+        },
+        {
+          "name": "status_time_warp",
+          "kind": "int"
+        },
+        {
+          "name": "status_invincible",
+          "kind": "int"
+        },
+        {
+          "name": "status_reactive",
+          "kind": "int"
+        },
+        {
+          "name": "status_sharp_hide",
+          "kind": "int"
+        },
+        {
+          "name": "status_asleep",
+          "kind": "int"
+        },
+        {
+          "name": "status_barricade",
+          "kind": "int"
+        },
+        {
+          "name": "status_minion",
+          "kind": "int"
+        },
+        {
+          "name": "status_minion_leader",
+          "kind": "int"
+        },
+        {
+          "name": "status_painful_stabs",
+          "kind": "int"
+        },
+        {
+          "name": "status_regrow",
+          "kind": "int"
+        },
+        {
+          "name": "status_shifting",
+          "kind": "int"
+        },
+        {
+          "name": "status_stasis",
+          "kind": "int"
+        }
+      ],
+      "order": "fixed simulator monster storage rows; dead rows remain until reused by summon/split; physical native target slots require same-frame gameSlot binding"
+    },
+    {
+      "name": "hand",
+      "offset": 1253,
+      "rows": 10,
+      "width": 6,
+      "fields": [
+        {
+          "name": "id",
+          "kind": "id_plus_one",
+          "domain": "CardId"
+        },
+        {
+          "name": "upgraded",
+          "kind": "bool"
+        },
+        {
+          "name": "cost_for_turn",
+          "kind": "int"
+        },
+        {
+          "name": "playable",
+          "kind": "bool"
+        },
+        {
+          "name": "requires_target",
+          "kind": "bool"
+        },
+        {
+          "name": "selected",
+          "kind": "bool"
+        }
+      ]
+    },
+    {
+      "name": "draw",
+      "offset": 1313,
+      "rows": 64,
+      "width": 2,
+      "fields": [
+        {
+          "name": "id",
+          "kind": "id_plus_one",
+          "domain": "CardId"
+        },
+        {
+          "name": "upgraded",
+          "kind": "bool"
+        }
+      ],
+      "order": "id/upgraded sorted multiset"
+    },
+    {
+      "name": "discard",
+      "offset": 1441,
+      "rows": 64,
+      "width": 2,
+      "fields": [
+        {
+          "name": "id",
+          "kind": "id_plus_one",
+          "domain": "CardId"
+        },
+        {
+          "name": "upgraded",
+          "kind": "bool"
+        }
+      ],
+      "order": "public pile order"
+    },
+    {
+      "name": "exhaust",
+      "offset": 1569,
+      "rows": 64,
+      "width": 2,
+      "fields": [
+        {
+          "name": "id",
+          "kind": "id_plus_one",
+          "domain": "CardId"
+        },
+        {
+          "name": "upgraded",
+          "kind": "bool"
+        }
+      ],
+      "order": "public pile order"
+    },
+    {
+      "name": "class",
+      "offset": 1697,
+      "rows": 1,
+      "width": 64,
+      "fields": [
+        {
+          "name": "character",
+          "kind": "id_plus_one",
+          "domain": "CharacterClass"
+        },
+        {
+          "name": "stance",
+          "kind": "int"
+        },
+        {
+          "name": "orb_slots",
+          "kind": "int"
+        },
+        {
+          "name": "orb_0_type_plus_one",
+          "kind": "int"
+        },
+        {
+          "name": "orb_0_passive",
+          "kind": "int"
+        },
+        {
+          "name": "orb_0_evoke",
+          "kind": "int"
+        },
+        {
+          "name": "orb_1_type_plus_one",
+          "kind": "int"
+        },
+        {
+          "name": "orb_1_passive",
+          "kind": "int"
+        },
+        {
+          "name": "orb_1_evoke",
+          "kind": "int"
+        },
+        {
+          "name": "orb_2_type_plus_one",
+          "kind": "int"
+        },
+        {
+          "name": "orb_2_passive",
+          "kind": "int"
+        },
+        {
+          "name": "orb_2_evoke",
+          "kind": "int"
+        },
+        {
+          "name": "orb_3_type_plus_one",
+          "kind": "int"
+        },
+        {
+          "name": "orb_3_passive",
+          "kind": "int"
+        },
+        {
+          "name": "orb_3_evoke",
+          "kind": "int"
+        },
+        {
+          "name": "orb_4_type_plus_one",
+          "kind": "int"
+        },
+        {
+          "name": "orb_4_passive",
+          "kind": "int"
+        },
+        {
+          "name": "orb_4_evoke",
+          "kind": "int"
+        },
+        {
+          "name": "orb_5_type_plus_one",
+          "kind": "int"
+        },
+        {
+          "name": "orb_5_passive",
+          "kind": "int"
+        },
+        {
+          "name": "orb_5_evoke",
+          "kind": "int"
+        },
+        {
+          "name": "orb_6_type_plus_one",
+          "kind": "int"
+        },
+        {
+          "name": "orb_6_passive",
+          "kind": "int"
+        },
+        {
+          "name": "orb_6_evoke",
+          "kind": "int"
+        },
+        {
+          "name": "orb_7_type_plus_one",
+          "kind": "int"
+        },
+        {
+          "name": "orb_7_passive",
+          "kind": "int"
+        },
+        {
+          "name": "orb_7_evoke",
+          "kind": "int"
+        },
+        {
+          "name": "orb_8_type_plus_one",
+          "kind": "int"
+        },
+        {
+          "name": "orb_8_passive",
+          "kind": "int"
+        },
+        {
+          "name": "orb_8_evoke",
+          "kind": "int"
+        },
+        {
+          "name": "orb_9_type_plus_one",
+          "kind": "int"
+        },
+        {
+          "name": "orb_9_passive",
+          "kind": "int"
+        },
+        {
+          "name": "orb_9_evoke",
+          "kind": "int"
+        },
+        {
+          "name": "hand_0_retain",
+          "kind": "bool"
+        },
+        {
+          "name": "hand_1_retain",
+          "kind": "bool"
+        },
+        {
+          "name": "hand_2_retain",
+          "kind": "bool"
+        },
+        {
+          "name": "hand_3_retain",
+          "kind": "bool"
+        },
+        {
+          "name": "hand_4_retain",
+          "kind": "bool"
+        },
+        {
+          "name": "hand_5_retain",
+          "kind": "bool"
+        },
+        {
+          "name": "hand_6_retain",
+          "kind": "bool"
+        },
+        {
+          "name": "hand_7_retain",
+          "kind": "bool"
+        },
+        {
+          "name": "hand_8_retain",
+          "kind": "bool"
+        },
+        {
+          "name": "hand_9_retain",
+          "kind": "bool"
+        },
+        {
+          "name": "retain_amount",
+          "kind": "int"
+        },
+        {
+          "name": "nightmare_0_id",
+          "kind": "id_plus_one",
+          "domain": "CardId"
+        },
+        {
+          "name": "nightmare_0_upgraded",
+          "kind": "bool"
+        },
+        {
+          "name": "nightmare_0_copies",
+          "kind": "int"
+        },
+        {
+          "name": "nightmare_1_id",
+          "kind": "id_plus_one",
+          "domain": "CardId"
+        },
+        {
+          "name": "nightmare_1_upgraded",
+          "kind": "bool"
+        },
+        {
+          "name": "nightmare_1_copies",
+          "kind": "int"
+        },
+        {
+          "name": "nightmare_2_id",
+          "kind": "id_plus_one",
+          "domain": "CardId"
+        },
+        {
+          "name": "nightmare_2_upgraded",
+          "kind": "bool"
+        },
+        {
+          "name": "nightmare_2_copies",
+          "kind": "int"
+        },
+        {
+          "name": "nightmare_3_id",
+          "kind": "id_plus_one",
+          "domain": "CardId"
+        },
+        {
+          "name": "nightmare_3_upgraded",
+          "kind": "bool"
+        },
+        {
+          "name": "nightmare_3_copies",
+          "kind": "int"
+        },
+        {
+          "name": "storm",
+          "kind": "int"
+        },
+        {
+          "name": "heatsinks",
+          "kind": "int"
+        },
+        {
+          "name": "machine_learning",
+          "kind": "int"
+        },
+        {
+          "name": "self_repair",
+          "kind": "int"
+        },
+        {
+          "name": "lightning_channeled",
+          "kind": "int"
+        },
+        {
+          "name": "frost_channeled",
+          "kind": "int"
+        },
+        {
+          "name": "mental_fortress",
+          "kind": "int"
+        },
+        {
+          "name": "rushdown",
+          "kind": "int"
+        }
+      ]
+    }
+  ],
+  "extra_blocks": [
+    {
+      "name": "counts",
+      "offset": 1761,
+      "size": 13,
+      "availability_width": 1,
+      "rows": 1,
+      "width": 12,
+      "scope": "always",
+      "fields": [
+        "relics",
+        "deck",
+        "hand",
+        "draw",
+        "discard",
+        "exhaust",
+        "nightmares",
+        "choices",
+        "monsters",
+        "potions",
+        "orbs",
+        "known_positions"
+      ],
+      "public_source": "Actual counts before truncation; no order or RNG."
+    },
+    {
+      "name": "hand_dynamics",
+      "offset": 1774,
+      "size": 41,
+      "availability_width": 1,
+      "rows": 10,
+      "width": 4,
+      "scope": "combat",
+      "fields": [
+        "combat_cost",
+        "cost_for_turn",
+        "special_data",
+        "free_once"
+      ],
+      "public_source": "Visible card or complete public history only. Draw rows sort by complete public tuple, never hidden order/uniqueId."
+    },
+    {
+      "name": "draw_dynamics",
+      "offset": 1815,
+      "size": 257,
+      "availability_width": 1,
+      "rows": 64,
+      "width": 4,
+      "scope": "combat",
+      "fields": [
+        "combat_cost",
+        "cost_for_turn",
+        "special_data",
+        "free_once"
+      ],
+      "public_source": "Visible card or complete public history only. Draw rows sort by complete public tuple, never hidden order/uniqueId."
+    },
+    {
+      "name": "discard_dynamics",
+      "offset": 2072,
+      "size": 257,
+      "availability_width": 1,
+      "rows": 64,
+      "width": 4,
+      "scope": "combat",
+      "fields": [
+        "combat_cost",
+        "cost_for_turn",
+        "special_data",
+        "free_once"
+      ],
+      "public_source": "Visible card or complete public history only. Draw rows sort by complete public tuple, never hidden order/uniqueId."
+    },
+    {
+      "name": "exhaust_dynamics",
+      "offset": 2329,
+      "size": 257,
+      "availability_width": 1,
+      "rows": 64,
+      "width": 4,
+      "scope": "combat",
+      "fields": [
+        "combat_cost",
+        "cost_for_turn",
+        "special_data",
+        "free_once"
+      ],
+      "public_source": "Visible card or complete public history only. Draw rows sort by complete public tuple, never hidden order/uniqueId."
+    },
+    {
+      "name": "deck_misc",
+      "offset": 2586,
+      "size": 97,
+      "availability_width": 1,
+      "rows": 96,
+      "width": 1,
+      "scope": "always",
+      "fields": [
+        "misc"
+      ],
+      "public_source": "Public permanent card modification; Searing Blow misc carries upgrade count."
+    },
+    {
+      "name": "choice_bindings",
+      "offset": 2683,
+      "size": 65,
+      "availability_width": 1,
+      "rows": 64,
+      "width": 1,
+      "scope": "always",
+      "fields": [
+        "public_card_reference"
+      ],
+      "public_source": "0=static offer;1..10=hand;11..74=draw;75..138=discard;139..202=exhaust;203..298=deck. References only public rows."
+    },
+    {
+      "name": "nightmare_dynamics",
+      "offset": 2748,
+      "size": 17,
+      "availability_width": 1,
+      "rows": 4,
+      "width": 4,
+      "scope": "combat",
+      "fields": [
+        "combat_cost",
+        "cost_for_turn",
+        "special_data",
+        "free_once"
+      ],
+      "public_source": "Previously publicly selected future copies, not future hidden draw order."
+    },
+    {
+      "name": "turn_counters",
+      "offset": 2765,
+      "size": 5,
+      "availability_width": 1,
+      "rows": 1,
+      "width": 4,
+      "scope": "combat",
+      "fields": [
+        "cards_played",
+        "attacks_played",
+        "skills_played",
+        "cards_discarded"
+      ],
+      "public_source": "Complete public play/discard history."
+    },
+    {
+      "name": "relic_flags",
+      "offset": 2770,
+      "size": 5,
+      "availability_width": 1,
+      "rows": 1,
+      "width": 4,
+      "scope": "always",
+      "fields": [
+        "lizard_tail_spent",
+        "maw_bank_active",
+        "necronomicon_used_this_turn",
+        "hovering_kite_triggered"
+      ],
+      "public_source": "Visible relic state or complete public history. Absent relic flags false."
+    },
+    {
+      "name": "known_positions",
+      "offset": 2775,
+      "size": 193,
+      "availability_width": 1,
+      "rows": 64,
+      "width": 3,
+      "scope": "combat",
+      "fields": [
+        "public_draw_index_plus_one",
+        "from_top",
+        "from_bottom"
+      ],
+      "public_source": "Only public place/draw/shuffle history or visible ordered view. No inference from internal drawPile order; no unique IDs."
+    },
+    {
+      "name": "event_values",
+      "offset": 2968,
+      "size": 146,
+      "availability_width": 1,
+      "rows": 1,
+      "width": 145,
+      "scope": "event",
+      "fields": [
+        "phase",
+        "option_0_known_bits",
+        "option_0_hp_loss",
+        "option_0_gold_cost",
+        "option_0_gold_gain",
+        "option_0_heal",
+        "option_0_max_hp_delta",
+        "option_0_damage_chance_percent",
+        "option_0_relic_chance_percent",
+        "option_0_card_count",
+        "option_1_known_bits",
+        "option_1_hp_loss",
+        "option_1_gold_cost",
+        "option_1_gold_gain",
+        "option_1_heal",
+        "option_1_max_hp_delta",
+        "option_1_damage_chance_percent",
+        "option_1_relic_chance_percent",
+        "option_1_card_count",
+        "option_2_known_bits",
+        "option_2_hp_loss",
+        "option_2_gold_cost",
+        "option_2_gold_gain",
+        "option_2_heal",
+        "option_2_max_hp_delta",
+        "option_2_damage_chance_percent",
+        "option_2_relic_chance_percent",
+        "option_2_card_count",
+        "option_3_known_bits",
+        "option_3_hp_loss",
+        "option_3_gold_cost",
+        "option_3_gold_gain",
+        "option_3_heal",
+        "option_3_max_hp_delta",
+        "option_3_damage_chance_percent",
+        "option_3_relic_chance_percent",
+        "option_3_card_count",
+        "option_4_known_bits",
+        "option_4_hp_loss",
+        "option_4_gold_cost",
+        "option_4_gold_gain",
+        "option_4_heal",
+        "option_4_max_hp_delta",
+        "option_4_damage_chance_percent",
+        "option_4_relic_chance_percent",
+        "option_4_card_count",
+        "option_5_known_bits",
+        "option_5_hp_loss",
+        "option_5_gold_cost",
+        "option_5_gold_gain",
+        "option_5_heal",
+        "option_5_max_hp_delta",
+        "option_5_damage_chance_percent",
+        "option_5_relic_chance_percent",
+        "option_5_card_count",
+        "option_6_known_bits",
+        "option_6_hp_loss",
+        "option_6_gold_cost",
+        "option_6_gold_gain",
+        "option_6_heal",
+        "option_6_max_hp_delta",
+        "option_6_damage_chance_percent",
+        "option_6_relic_chance_percent",
+        "option_6_card_count",
+        "option_7_known_bits",
+        "option_7_hp_loss",
+        "option_7_gold_cost",
+        "option_7_gold_gain",
+        "option_7_heal",
+        "option_7_max_hp_delta",
+        "option_7_damage_chance_percent",
+        "option_7_relic_chance_percent",
+        "option_7_card_count",
+        "option_8_known_bits",
+        "option_8_hp_loss",
+        "option_8_gold_cost",
+        "option_8_gold_gain",
+        "option_8_heal",
+        "option_8_max_hp_delta",
+        "option_8_damage_chance_percent",
+        "option_8_relic_chance_percent",
+        "option_8_card_count",
+        "option_9_known_bits",
+        "option_9_hp_loss",
+        "option_9_gold_cost",
+        "option_9_gold_gain",
+        "option_9_heal",
+        "option_9_max_hp_delta",
+        "option_9_damage_chance_percent",
+        "option_9_relic_chance_percent",
+        "option_9_card_count",
+        "option_10_known_bits",
+        "option_10_hp_loss",
+        "option_10_gold_cost",
+        "option_10_gold_gain",
+        "option_10_heal",
+        "option_10_max_hp_delta",
+        "option_10_damage_chance_percent",
+        "option_10_relic_chance_percent",
+        "option_10_card_count",
+        "option_11_known_bits",
+        "option_11_hp_loss",
+        "option_11_gold_cost",
+        "option_11_gold_gain",
+        "option_11_heal",
+        "option_11_max_hp_delta",
+        "option_11_damage_chance_percent",
+        "option_11_relic_chance_percent",
+        "option_11_card_count",
+        "option_12_known_bits",
+        "option_12_hp_loss",
+        "option_12_gold_cost",
+        "option_12_gold_gain",
+        "option_12_heal",
+        "option_12_max_hp_delta",
+        "option_12_damage_chance_percent",
+        "option_12_relic_chance_percent",
+        "option_12_card_count",
+        "option_13_known_bits",
+        "option_13_hp_loss",
+        "option_13_gold_cost",
+        "option_13_gold_gain",
+        "option_13_heal",
+        "option_13_max_hp_delta",
+        "option_13_damage_chance_percent",
+        "option_13_relic_chance_percent",
+        "option_13_card_count",
+        "option_14_known_bits",
+        "option_14_hp_loss",
+        "option_14_gold_cost",
+        "option_14_gold_gain",
+        "option_14_heal",
+        "option_14_max_hp_delta",
+        "option_14_damage_chance_percent",
+        "option_14_relic_chance_percent",
+        "option_14_card_count",
+        "option_15_known_bits",
+        "option_15_hp_loss",
+        "option_15_gold_cost",
+        "option_15_gold_gain",
+        "option_15_heal",
+        "option_15_max_hp_delta",
+        "option_15_damage_chance_percent",
+        "option_15_relic_chance_percent",
+        "option_15_card_count"
+      ],
+      "public_source": "Event-specific displayed numbers/current public phase only; never blind eventData or future random reward. known_bits marks applicable visible numbers; null is inapplicable, not unknown."
+    },
+    {
+      "name": "bottled_refs",
+      "offset": 3114,
+      "size": 4,
+      "availability_width": 1,
+      "rows": 1,
+      "width": 3,
+      "scope": "always",
+      "fields": [
+        "flame_deck_index_plus_one",
+        "lightning_deck_index_plus_one",
+        "tornado_deck_index_plus_one"
+      ],
+      "public_source": "Confirmed visible bottle-to-permanent-deck binding or complete public selection history. 0=confirmed no binding;1..actual deck count=public deck row. No UUID or hidden draw order. Missing source is unknown; absent corresponding relic requires 0."
+    }
+  ],
+  "capacity_limits": {
+    "relics": 40,
+    "deck": 96,
+    "hand": 10,
+    "draw": 64,
+    "discard": 64,
+    "exhaust": 64,
+    "nightmares": 4,
+    "choices": 64,
+    "monsters": 5,
+    "potions": 5,
+    "orbs": 10,
+    "known_positions": 64
+  },
+  "enums": {
+    "CardId": {
+      "INVALID": 0,
+      "ACCURACY": 1,
+      "ACROBATICS": 2,
+      "ADRENALINE": 3,
+      "AFTER_IMAGE": 4,
+      "AGGREGATE": 5,
+      "ALCHEMIZE": 6,
+      "ALL_FOR_ONE": 7,
+      "ALL_OUT_ATTACK": 8,
+      "ALPHA": 9,
+      "AMPLIFY": 10,
+      "ANGER": 11,
+      "APOTHEOSIS": 12,
+      "APPARITION": 13,
+      "ARMAMENTS": 14,
+      "ASCENDERS_BANE": 15,
+      "AUTO_SHIELDS": 16,
+      "A_THOUSAND_CUTS": 17,
+      "BACKFLIP": 18,
+      "BACKSTAB": 19,
+      "BALL_LIGHTNING": 20,
+      "BANDAGE_UP": 21,
+      "BANE": 22,
+      "BARRAGE": 23,
+      "BARRICADE": 24,
+      "BASH": 25,
+      "BATTLE_HYMN": 26,
+      "BATTLE_TRANCE": 27,
+      "BEAM_CELL": 28,
+      "BECOME_ALMIGHTY": 29,
+      "BERSERK": 30,
+      "BETA": 31,
+      "BIASED_COGNITION": 32,
+      "BITE": 33,
+      "BLADE_DANCE": 34,
+      "BLASPHEMY": 35,
+      "BLIND": 36,
+      "BLIZZARD": 37,
+      "BLOODLETTING": 38,
+      "BLOOD_FOR_BLOOD": 39,
+      "BLUDGEON": 40,
+      "BLUR": 41,
+      "BODY_SLAM": 42,
+      "BOOT_SEQUENCE": 43,
+      "BOUNCING_FLASK": 44,
+      "BOWLING_BASH": 45,
+      "BRILLIANCE": 46,
+      "BRUTALITY": 47,
+      "BUFFER": 48,
+      "BULLET_TIME": 49,
+      "BULLSEYE": 50,
+      "BURN": 51,
+      "BURNING_PACT": 52,
+      "BURST": 53,
+      "CALCULATED_GAMBLE": 54,
+      "CALTROPS": 55,
+      "CAPACITOR": 56,
+      "CARNAGE": 57,
+      "CARVE_REALITY": 58,
+      "CATALYST": 59,
+      "CHAOS": 60,
+      "CHARGE_BATTERY": 61,
+      "CHILL": 62,
+      "CHOKE": 63,
+      "CHRYSALIS": 64,
+      "CLASH": 65,
+      "CLAW": 66,
+      "CLEAVE": 67,
+      "CLOAK_AND_DAGGER": 68,
+      "CLOTHESLINE": 69,
+      "CLUMSY": 70,
+      "COLD_SNAP": 71,
+      "COLLECT": 72,
+      "COMBUST": 73,
+      "COMPILE_DRIVER": 74,
+      "CONCENTRATE": 75,
+      "CONCLUDE": 76,
+      "CONJURE_BLADE": 77,
+      "CONSECRATE": 78,
+      "CONSUME": 79,
+      "COOLHEADED": 80,
+      "CORE_SURGE": 81,
+      "CORPSE_EXPLOSION": 82,
+      "CORRUPTION": 83,
+      "CREATIVE_AI": 84,
+      "CRESCENDO": 85,
+      "CRIPPLING_CLOUD": 86,
+      "CRUSH_JOINTS": 87,
+      "CURSE_OF_THE_BELL": 88,
+      "CUT_THROUGH_FATE": 89,
+      "DAGGER_SPRAY": 90,
+      "DAGGER_THROW": 91,
+      "DARKNESS": 92,
+      "DARK_EMBRACE": 93,
+      "DARK_SHACKLES": 94,
+      "DASH": 95,
+      "DAZED": 96,
+      "DEADLY_POISON": 97,
+      "DECAY": 98,
+      "DECEIVE_REALITY": 99,
+      "DEEP_BREATH": 100,
+      "DEFEND_BLUE": 101,
+      "DEFEND_GREEN": 102,
+      "DEFEND_PURPLE": 103,
+      "DEFEND_RED": 104,
+      "DEFLECT": 105,
+      "DEFRAGMENT": 106,
+      "DEMON_FORM": 107,
+      "DEUS_EX_MACHINA": 108,
+      "DEVA_FORM": 109,
+      "DEVOTION": 110,
+      "DIE_DIE_DIE": 111,
+      "DISARM": 112,
+      "DISCOVERY": 113,
+      "DISTRACTION": 114,
+      "DODGE_AND_ROLL": 115,
+      "DOOM_AND_GLOOM": 116,
+      "DOPPELGANGER": 117,
+      "DOUBLE_ENERGY": 118,
+      "DOUBLE_TAP": 119,
+      "DOUBT": 120,
+      "DRAMATIC_ENTRANCE": 121,
+      "DROPKICK": 122,
+      "DUALCAST": 123,
+      "DUAL_WIELD": 124,
+      "ECHO_FORM": 125,
+      "ELECTRODYNAMICS": 126,
+      "EMPTY_BODY": 127,
+      "EMPTY_FIST": 128,
+      "EMPTY_MIND": 129,
+      "ENDLESS_AGONY": 130,
+      "ENLIGHTENMENT": 131,
+      "ENTRENCH": 132,
+      "ENVENOM": 133,
+      "EQUILIBRIUM": 134,
+      "ERUPTION": 135,
+      "ESCAPE_PLAN": 136,
+      "ESTABLISHMENT": 137,
+      "EVALUATE": 138,
+      "EVISCERATE": 139,
+      "EVOLVE": 140,
+      "EXHUME": 141,
+      "EXPERTISE": 142,
+      "EXPUNGER": 143,
+      "FAME_AND_FORTUNE": 144,
+      "FASTING": 145,
+      "FEAR_NO_EVIL": 146,
+      "FEED": 147,
+      "FEEL_NO_PAIN": 148,
+      "FIEND_FIRE": 149,
+      "FINESSE": 150,
+      "FINISHER": 151,
+      "FIRE_BREATHING": 152,
+      "FISSION": 153,
+      "FLAME_BARRIER": 154,
+      "FLASH_OF_STEEL": 155,
+      "FLECHETTES": 156,
+      "FLEX": 157,
+      "FLURRY_OF_BLOWS": 158,
+      "FLYING_KNEE": 159,
+      "FLYING_SLEEVES": 160,
+      "FOLLOW_UP": 161,
+      "FOOTWORK": 162,
+      "FORCE_FIELD": 163,
+      "FOREIGN_INFLUENCE": 164,
+      "FORESIGHT": 165,
+      "FORETHOUGHT": 166,
+      "FTL": 167,
+      "FUSION": 168,
+      "GENETIC_ALGORITHM": 169,
+      "GHOSTLY_ARMOR": 170,
+      "GLACIER": 171,
+      "GLASS_KNIFE": 172,
+      "GOOD_INSTINCTS": 173,
+      "GO_FOR_THE_EYES": 174,
+      "GRAND_FINALE": 175,
+      "HALT": 176,
+      "HAND_OF_GREED": 177,
+      "HAVOC": 178,
+      "HEADBUTT": 179,
+      "HEATSINKS": 180,
+      "HEAVY_BLADE": 181,
+      "HEEL_HOOK": 182,
+      "HELLO_WORLD": 183,
+      "HEMOKINESIS": 184,
+      "HOLOGRAM": 185,
+      "HYPERBEAM": 186,
+      "IMMOLATE": 187,
+      "IMPATIENCE": 188,
+      "IMPERVIOUS": 189,
+      "INDIGNATION": 190,
+      "INFERNAL_BLADE": 191,
+      "INFINITE_BLADES": 192,
+      "INFLAME": 193,
+      "INJURY": 194,
+      "INNER_PEACE": 195,
+      "INSIGHT": 196,
+      "INTIMIDATE": 197,
+      "IRON_WAVE": 198,
+      "JAX": 199,
+      "JACK_OF_ALL_TRADES": 200,
+      "JUDGMENT": 201,
+      "JUGGERNAUT": 202,
+      "JUST_LUCKY": 203,
+      "LEAP": 204,
+      "LEG_SWEEP": 205,
+      "LESSON_LEARNED": 206,
+      "LIKE_WATER": 207,
+      "LIMIT_BREAK": 208,
+      "LIVE_FOREVER": 209,
+      "LOOP": 210,
+      "MACHINE_LEARNING": 211,
+      "MADNESS": 212,
+      "MAGNETISM": 213,
+      "MALAISE": 214,
+      "MASTERFUL_STAB": 215,
+      "MASTER_OF_STRATEGY": 216,
+      "MASTER_REALITY": 217,
+      "MAYHEM": 218,
+      "MEDITATE": 219,
+      "MELTER": 220,
+      "MENTAL_FORTRESS": 221,
+      "METALLICIZE": 222,
+      "METAMORPHOSIS": 223,
+      "METEOR_STRIKE": 224,
+      "MIND_BLAST": 225,
+      "MIRACLE": 226,
+      "MULTI_CAST": 227,
+      "NECRONOMICURSE": 228,
+      "NEUTRALIZE": 229,
+      "NIGHTMARE": 230,
+      "NIRVANA": 231,
+      "NORMALITY": 232,
+      "NOXIOUS_FUMES": 233,
+      "OFFERING": 234,
+      "OMEGA": 235,
+      "OMNISCIENCE": 236,
+      "OUTMANEUVER": 237,
+      "OVERCLOCK": 238,
+      "PAIN": 239,
+      "PANACEA": 240,
+      "PANACHE": 241,
+      "PANIC_BUTTON": 242,
+      "PARASITE": 243,
+      "PERFECTED_STRIKE": 244,
+      "PERSEVERANCE": 245,
+      "PHANTASMAL_KILLER": 246,
+      "PIERCING_WAIL": 247,
+      "POISONED_STAB": 248,
+      "POMMEL_STRIKE": 249,
+      "POWER_THROUGH": 250,
+      "PRAY": 251,
+      "PREDATOR": 252,
+      "PREPARED": 253,
+      "PRESSURE_POINTS": 254,
+      "PRIDE": 255,
+      "PROSTRATE": 256,
+      "PROTECT": 257,
+      "PUMMEL": 258,
+      "PURITY": 259,
+      "QUICK_SLASH": 260,
+      "RAGE": 261,
+      "RAGNAROK": 262,
+      "RAINBOW": 263,
+      "RAMPAGE": 264,
+      "REACH_HEAVEN": 265,
+      "REAPER": 266,
+      "REBOOT": 267,
+      "REBOUND": 268,
+      "RECKLESS_CHARGE": 269,
+      "RECURSION": 270,
+      "RECYCLE": 271,
+      "REFLEX": 272,
+      "REGRET": 273,
+      "REINFORCED_BODY": 274,
+      "REPROGRAM": 275,
+      "RIDDLE_WITH_HOLES": 276,
+      "RIP_AND_TEAR": 277,
+      "RITUAL_DAGGER": 278,
+      "RUPTURE": 279,
+      "RUSHDOWN": 280,
+      "SADISTIC_NATURE": 281,
+      "SAFETY": 282,
+      "SANCTITY": 283,
+      "SANDS_OF_TIME": 284,
+      "SASH_WHIP": 285,
+      "SCRAPE": 286,
+      "SCRAWL": 287,
+      "SEARING_BLOW": 288,
+      "SECOND_WIND": 289,
+      "SECRET_TECHNIQUE": 290,
+      "SECRET_WEAPON": 291,
+      "SEEING_RED": 292,
+      "SEEK": 293,
+      "SELF_REPAIR": 294,
+      "SENTINEL": 295,
+      "SETUP": 296,
+      "SEVER_SOUL": 297,
+      "SHAME": 298,
+      "SHIV": 299,
+      "SHOCKWAVE": 300,
+      "SHRUG_IT_OFF": 301,
+      "SIGNATURE_MOVE": 302,
+      "SIMMERING_FURY": 303,
+      "SKEWER": 304,
+      "SKIM": 305,
+      "SLICE": 306,
+      "SLIMED": 307,
+      "SMITE": 308,
+      "SNEAKY_STRIKE": 309,
+      "SPIRIT_SHIELD": 310,
+      "SPOT_WEAKNESS": 311,
+      "STACK": 312,
+      "STATIC_DISCHARGE": 313,
+      "STEAM_BARRIER": 314,
+      "STORM": 315,
+      "STORM_OF_STEEL": 316,
+      "STREAMLINE": 317,
+      "STRIKE_BLUE": 318,
+      "STRIKE_GREEN": 319,
+      "STRIKE_PURPLE": 320,
+      "STRIKE_RED": 321,
+      "STUDY": 322,
+      "SUCKER_PUNCH": 323,
+      "SUNDER": 324,
+      "SURVIVOR": 325,
+      "SWEEPING_BEAM": 326,
+      "SWIFT_STRIKE": 327,
+      "SWIVEL": 328,
+      "SWORD_BOOMERANG": 329,
+      "TACTICIAN": 330,
+      "TALK_TO_THE_HAND": 331,
+      "TANTRUM": 332,
+      "TEMPEST": 333,
+      "TERROR": 334,
+      "THE_BOMB": 335,
+      "THINKING_AHEAD": 336,
+      "THIRD_EYE": 337,
+      "THROUGH_VIOLENCE": 338,
+      "THUNDERCLAP": 339,
+      "THUNDER_STRIKE": 340,
+      "TOOLS_OF_THE_TRADE": 341,
+      "TRANQUILITY": 342,
+      "TRANSMUTATION": 343,
+      "TRIP": 344,
+      "TRUE_GRIT": 345,
+      "TURBO": 346,
+      "TWIN_STRIKE": 347,
+      "UNLOAD": 348,
+      "UPPERCUT": 349,
+      "VAULT": 350,
+      "VIGILANCE": 351,
+      "VIOLENCE": 352,
+      "VOID": 353,
+      "WALLOP": 354,
+      "WARCRY": 355,
+      "WAVE_OF_THE_HAND": 356,
+      "WEAVE": 357,
+      "WELL_LAID_PLANS": 358,
+      "WHEEL_KICK": 359,
+      "WHIRLWIND": 360,
+      "WHITE_NOISE": 361,
+      "WILD_STRIKE": 362,
+      "WINDMILL_STRIKE": 363,
+      "WISH": 364,
+      "WORSHIP": 365,
+      "WOUND": 366,
+      "WRAITH_FORM": 367,
+      "WREATH_OF_FLAME": 368,
+      "WRITHE": 369,
+      "ZAP": 370
+    },
+    "RelicId": {
+      "AKABEKO": 0,
+      "ART_OF_WAR": 1,
+      "BIRD_FACED_URN": 2,
+      "BLOODY_IDOL": 3,
+      "BLUE_CANDLE": 4,
+      "BRIMSTONE": 5,
+      "CALIPERS": 6,
+      "CAPTAINS_WHEEL": 7,
+      "CENTENNIAL_PUZZLE": 8,
+      "CERAMIC_FISH": 9,
+      "CHAMPION_BELT": 10,
+      "CHARONS_ASHES": 11,
+      "CHEMICAL_X": 12,
+      "CLOAK_CLASP": 13,
+      "DARKSTONE_PERIAPT": 14,
+      "DEAD_BRANCH": 15,
+      "DUALITY": 16,
+      "ECTOPLASM": 17,
+      "EMOTION_CHIP": 18,
+      "FROZEN_CORE": 19,
+      "FROZEN_EYE": 20,
+      "GAMBLING_CHIP": 21,
+      "GINGER": 22,
+      "GOLDEN_EYE": 23,
+      "GREMLIN_HORN": 24,
+      "HAND_DRILL": 25,
+      "HAPPY_FLOWER": 26,
+      "HORN_CLEAT": 27,
+      "HOVERING_KITE": 28,
+      "ICE_CREAM": 29,
+      "INCENSE_BURNER": 30,
+      "INK_BOTTLE": 31,
+      "INSERTER": 32,
+      "KUNAI": 33,
+      "LETTER_OPENER": 34,
+      "LIZARD_TAIL": 35,
+      "MAGIC_FLOWER": 36,
+      "MARK_OF_THE_BLOOM": 37,
+      "MEDICAL_KIT": 38,
+      "MELANGE": 39,
+      "MERCURY_HOURGLASS": 40,
+      "MUMMIFIED_HAND": 41,
+      "NECRONOMICON": 42,
+      "NILRYS_CODEX": 43,
+      "NUNCHAKU": 44,
+      "ODD_MUSHROOM": 45,
+      "OMAMORI": 46,
+      "ORANGE_PELLETS": 47,
+      "ORICHALCUM": 48,
+      "ORNAMENTAL_FAN": 49,
+      "PAPER_KRANE": 50,
+      "PAPER_PHROG": 51,
+      "PEN_NIB": 52,
+      "PHILOSOPHERS_STONE": 53,
+      "POCKETWATCH": 54,
+      "RED_SKULL": 55,
+      "RUNIC_CUBE": 56,
+      "RUNIC_DOME": 57,
+      "RUNIC_PYRAMID": 58,
+      "SACRED_BARK": 59,
+      "SELF_FORMING_CLAY": 60,
+      "SHURIKEN": 61,
+      "SNECKO_EYE": 62,
+      "SNECKO_SKULL": 63,
+      "SOZU": 64,
+      "STONE_CALENDAR": 65,
+      "STRANGE_SPOON": 66,
+      "STRIKE_DUMMY": 67,
+      "SUNDIAL": 68,
+      "THE_ABACUS": 69,
+      "THE_BOOT": 70,
+      "THE_SPECIMEN": 71,
+      "TINGSHA": 72,
+      "TOOLBOX": 73,
+      "TORII": 74,
+      "TOUGH_BANDAGES": 75,
+      "TOY_ORNITHOPTER": 76,
+      "TUNGSTEN_ROD": 77,
+      "TURNIP": 78,
+      "TWISTED_FUNNEL": 79,
+      "UNCEASING_TOP": 80,
+      "VELVET_CHOKER": 81,
+      "VIOLET_LOTUS": 82,
+      "WARPED_TONGS": 83,
+      "WRIST_BLADE": 84,
+      "BLACK_BLOOD": 85,
+      "BURNING_BLOOD": 86,
+      "MEAT_ON_THE_BONE": 87,
+      "FACE_OF_CLERIC": 88,
+      "ANCHOR": 89,
+      "ANCIENT_TEA_SET": 90,
+      "BAG_OF_MARBLES": 91,
+      "BAG_OF_PREPARATION": 92,
+      "BLOOD_VIAL": 93,
+      "BOTTLED_FLAME": 94,
+      "BOTTLED_LIGHTNING": 95,
+      "BOTTLED_TORNADO": 96,
+      "BRONZE_SCALES": 97,
+      "BUSTED_CROWN": 98,
+      "CLOCKWORK_SOUVENIR": 99,
+      "COFFEE_DRIPPER": 100,
+      "CRACKED_CORE": 101,
+      "CURSED_KEY": 102,
+      "DAMARU": 103,
+      "DATA_DISK": 104,
+      "DU_VU_DOLL": 105,
+      "ENCHIRIDION": 106,
+      "FOSSILIZED_HELIX": 107,
+      "FUSION_HAMMER": 108,
+      "GIRYA": 109,
+      "GOLD_PLATED_CABLES": 110,
+      "GREMLIN_VISAGE": 111,
+      "HOLY_WATER": 112,
+      "LANTERN": 113,
+      "MARK_OF_PAIN": 114,
+      "MUTAGENIC_STRENGTH": 115,
+      "NEOWS_LAMENT": 116,
+      "NINJA_SCROLL": 117,
+      "NUCLEAR_BATTERY": 118,
+      "ODDLY_SMOOTH_STONE": 119,
+      "PANTOGRAPH": 120,
+      "PRESERVED_INSECT": 121,
+      "PURE_WATER": 122,
+      "RED_MASK": 123,
+      "RING_OF_THE_SERPENT": 124,
+      "RING_OF_THE_SNAKE": 125,
+      "RUNIC_CAPACITOR": 126,
+      "SLAVERS_COLLAR": 127,
+      "SLING_OF_COURAGE": 128,
+      "SYMBIOTIC_VIRUS": 129,
+      "TEARDROP_LOCKET": 130,
+      "THREAD_AND_NEEDLE": 131,
+      "VAJRA": 132,
+      "ASTROLABE": 133,
+      "BLACK_STAR": 134,
+      "CALLING_BELL": 135,
+      "CAULDRON": 136,
+      "CULTIST_HEADPIECE": 137,
+      "DOLLYS_MIRROR": 138,
+      "DREAM_CATCHER": 139,
+      "EMPTY_CAGE": 140,
+      "ETERNAL_FEATHER": 141,
+      "FROZEN_EGG": 142,
+      "GOLDEN_IDOL": 143,
+      "JUZU_BRACELET": 144,
+      "LEES_WAFFLE": 145,
+      "MANGO": 146,
+      "MATRYOSHKA": 147,
+      "MAW_BANK": 148,
+      "MEAL_TICKET": 149,
+      "MEMBERSHIP_CARD": 150,
+      "MOLTEN_EGG": 151,
+      "NLOTHS_GIFT": 152,
+      "NLOTHS_HUNGRY_FACE": 153,
+      "OLD_COIN": 154,
+      "ORRERY": 155,
+      "PANDORAS_BOX": 156,
+      "PEACE_PIPE": 157,
+      "PEAR": 158,
+      "POTION_BELT": 159,
+      "PRAYER_WHEEL": 160,
+      "PRISMATIC_SHARD": 161,
+      "QUESTION_CARD": 162,
+      "REGAL_PILLOW": 163,
+      "SSSERPENT_HEAD": 164,
+      "SHOVEL": 165,
+      "SINGING_BOWL": 166,
+      "SMILING_MASK": 167,
+      "SPIRIT_POOP": 168,
+      "STRAWBERRY": 169,
+      "THE_COURIER": 170,
+      "TINY_CHEST": 171,
+      "TINY_HOUSE": 172,
+      "TOXIC_EGG": 173,
+      "WAR_PAINT": 174,
+      "WHETSTONE": 175,
+      "WHITE_BEAST_STATUE": 176,
+      "WING_BOOTS": 177,
+      "CIRCLET": 178,
+      "RED_CIRCLET": 179,
+      "INVALID": 180
+    },
+    "Potion": {
+      "INVALID": 0,
+      "EMPTY_POTION_SLOT": 1,
+      "AMBROSIA": 2,
+      "ANCIENT_POTION": 3,
+      "ATTACK_POTION": 4,
+      "BLESSING_OF_THE_FORGE": 5,
+      "BLOCK_POTION": 6,
+      "BLOOD_POTION": 7,
+      "BOTTLED_MIRACLE": 8,
+      "COLORLESS_POTION": 9,
+      "CULTIST_POTION": 10,
+      "CUNNING_POTION": 11,
+      "DEXTERITY_POTION": 12,
+      "DISTILLED_CHAOS": 13,
+      "DUPLICATION_POTION": 14,
+      "ELIXIR_POTION": 15,
+      "ENERGY_POTION": 16,
+      "ENTROPIC_BREW": 17,
+      "ESSENCE_OF_DARKNESS": 18,
+      "ESSENCE_OF_STEEL": 19,
+      "EXPLOSIVE_POTION": 20,
+      "FAIRY_POTION": 21,
+      "FEAR_POTION": 22,
+      "FIRE_POTION": 23,
+      "FLEX_POTION": 24,
+      "FOCUS_POTION": 25,
+      "FRUIT_JUICE": 26,
+      "GAMBLERS_BREW": 27,
+      "GHOST_IN_A_JAR": 28,
+      "HEART_OF_IRON": 29,
+      "LIQUID_BRONZE": 30,
+      "LIQUID_MEMORIES": 31,
+      "POISON_POTION": 32,
+      "POTION_OF_CAPACITY": 33,
+      "POWER_POTION": 34,
+      "REGEN_POTION": 35,
+      "SKILL_POTION": 36,
+      "SMOKE_BOMB": 37,
+      "SNECKO_OIL": 38,
+      "SPEED_POTION": 39,
+      "STANCE_POTION": 40,
+      "STRENGTH_POTION": 41,
+      "SWIFT_POTION": 42,
+      "WEAK_POTION": 43
+    },
+    "MonsterId": {
+      "INVALID": 0,
+      "ACID_SLIME_L": 1,
+      "ACID_SLIME_M": 2,
+      "ACID_SLIME_S": 3,
+      "AWAKENED_ONE": 4,
+      "BEAR": 5,
+      "BLUE_SLAVER": 6,
+      "BOOK_OF_STABBING": 7,
+      "BRONZE_AUTOMATON": 8,
+      "BRONZE_ORB": 9,
+      "BYRD": 10,
+      "CENTURION": 11,
+      "CHOSEN": 12,
+      "CORRUPT_HEART": 13,
+      "CULTIST": 14,
+      "DAGGER": 15,
+      "DARKLING": 16,
+      "DECA": 17,
+      "DONU": 18,
+      "EXPLODER": 19,
+      "FAT_GREMLIN": 20,
+      "FUNGI_BEAST": 21,
+      "GIANT_HEAD": 22,
+      "GREEN_LOUSE": 23,
+      "GREMLIN_LEADER": 24,
+      "GREMLIN_NOB": 25,
+      "GREMLIN_WIZARD": 26,
+      "HEXAGHOST": 27,
+      "JAW_WORM": 28,
+      "LAGAVULIN": 29,
+      "LOOTER": 30,
+      "MAD_GREMLIN": 31,
+      "MUGGER": 32,
+      "MYSTIC": 33,
+      "NEMESIS": 34,
+      "ORB_WALKER": 35,
+      "POINTY": 36,
+      "RED_LOUSE": 37,
+      "RED_SLAVER": 38,
+      "REPTOMANCER": 39,
+      "REPULSOR": 40,
+      "ROMEO": 41,
+      "SENTRY": 42,
+      "SHELLED_PARASITE": 43,
+      "SHIELD_GREMLIN": 44,
+      "SLIME_BOSS": 45,
+      "SNAKE_PLANT": 46,
+      "SNEAKY_GREMLIN": 47,
+      "SNECKO": 48,
+      "SPHERIC_GUARDIAN": 49,
+      "SPIKER": 50,
+      "SPIKE_SLIME_L": 51,
+      "SPIKE_SLIME_M": 52,
+      "SPIKE_SLIME_S": 53,
+      "SPIRE_GROWTH": 54,
+      "SPIRE_SHIELD": 55,
+      "SPIRE_SPEAR": 56,
+      "TASKMASTER": 57,
+      "THE_CHAMP": 58,
+      "THE_COLLECTOR": 59,
+      "THE_GUARDIAN": 60,
+      "THE_MAW": 61,
+      "TIME_EATER": 62,
+      "TORCH_HEAD": 63,
+      "TRANSIENT": 64,
+      "WRITHING_MASS": 65
+    },
+    "CharacterClass": {
+      "IRONCLAD": 0,
+      "SILENT": 1,
+      "DEFECT": 2,
+      "WATCHER": 3,
+      "INVALID": 4
+    },
+    "PlayerStatus": {
+      "INVALID": 0,
+      "DOUBLE_DAMAGE": 1,
+      "DRAW_REDUCTION": 2,
+      "FRAIL": 3,
+      "INTANGIBLE": 4,
+      "VULNERABLE": 5,
+      "WEAK": 6,
+      "BIAS": 7,
+      "CONFUSED": 8,
+      "CONSTRICTED": 9,
+      "ENTANGLED": 10,
+      "FASTING": 11,
+      "HEX": 12,
+      "LOSE_DEXTERITY": 13,
+      "LOSE_STRENGTH": 14,
+      "NO_BLOCK": 15,
+      "NO_DRAW": 16,
+      "WRAITH_FORM": 17,
+      "BARRICADE": 18,
+      "BLASPHEMER": 19,
+      "CORRUPTION": 20,
+      "ELECTRO": 21,
+      "SURROUNDED": 22,
+      "MASTER_REALITY": 23,
+      "PEN_NIB": 24,
+      "WRATH_NEXT_TURN": 25,
+      "AMPLIFY": 26,
+      "BLUR": 27,
+      "BUFFER": 28,
+      "COLLECT": 29,
+      "DOUBLE_TAP": 30,
+      "DUPLICATION": 31,
+      "ECHO_FORM": 32,
+      "FREE_ATTACK_POWER": 33,
+      "REBOUND": 34,
+      "MANTRA": 35,
+      "ACCURACY": 36,
+      "AFTER_IMAGE": 37,
+      "BATTLE_HYMN": 38,
+      "BRUTALITY": 39,
+      "BURST": 40,
+      "COMBUST": 41,
+      "CREATIVE_AI": 42,
+      "DARK_EMBRACE": 43,
+      "DEMON_FORM": 44,
+      "DEVA": 45,
+      "DEVOTION": 46,
+      "DRAW_CARD_NEXT_TURN": 47,
+      "ENERGIZED": 48,
+      "ENVENOM": 49,
+      "ESTABLISHMENT": 50,
+      "EVOLVE": 51,
+      "FEEL_NO_PAIN": 52,
+      "FIRE_BREATHING": 53,
+      "FLAME_BARRIER": 54,
+      "FOCUS": 55,
+      "FORESIGHT": 56,
+      "HELLO_WORLD": 57,
+      "INFINITE_BLADES": 58,
+      "JUGGERNAUT": 59,
+      "LIKE_WATER": 60,
+      "LOOP": 61,
+      "MAGNETISM": 62,
+      "MAYHEM": 63,
+      "METALLICIZE": 64,
+      "NEXT_TURN_BLOCK": 65,
+      "NOXIOUS_FUMES": 66,
+      "OMEGA": 67,
+      "PANACHE": 68,
+      "PHANTASMAL": 69,
+      "PLATED_ARMOR": 70,
+      "RAGE": 71,
+      "REGEN": 72,
+      "RITUAL": 73,
+      "RUPTURE": 74,
+      "SADISTIC": 75,
+      "STATIC_DISCHARGE": 76,
+      "THORNS": 77,
+      "THOUSAND_CUTS": 78,
+      "TOOLS_OF_THE_TRADE": 79,
+      "VIGOR": 80,
+      "WAVE_OF_THE_HAND": 81,
+      "EQUILIBRIUM": 82,
+      "ARTIFACT": 83,
+      "DEXTERITY": 84,
+      "STRENGTH": 85,
+      "THE_BOMB": 86
+    },
+    "MonsterStatus": {
+      "ARTIFACT": 0,
+      "BLOCK_RETURN": 1,
+      "CHOKED": 2,
+      "CORPSE_EXPLOSION": 3,
+      "LOCK_ON": 4,
+      "MARK": 5,
+      "METALLICIZE": 6,
+      "PLATED_ARMOR": 7,
+      "POISON": 8,
+      "REGEN": 9,
+      "SHACKLED": 10,
+      "STRENGTH": 11,
+      "VULNERABLE": 12,
+      "WEAK": 13,
+      "ANGRY": 14,
+      "BEAT_OF_DEATH": 15,
+      "CURIOSITY": 16,
+      "CURL_UP": 17,
+      "ENRAGE": 18,
+      "FADING": 19,
+      "FLIGHT": 20,
+      "GENERIC_STRENGTH_UP": 21,
+      "INTANGIBLE": 22,
+      "MALLEABLE": 23,
+      "MODE_SHIFT": 24,
+      "RITUAL": 25,
+      "SLOW": 26,
+      "SPORE_CLOUD": 27,
+      "THIEVERY": 28,
+      "THORNS": 29,
+      "TIME_WARP": 30,
+      "INVINCIBLE": 31,
+      "REACTIVE": 32,
+      "SHARP_HIDE": 33,
+      "ASLEEP": 34,
+      "BARRICADE": 35,
+      "MINION": 36,
+      "MINION_LEADER": 37,
+      "PAINFUL_STABS": 38,
+      "REGROW": 39,
+      "SHIFTING": 40,
+      "STASIS": 41,
+      "INVALID": 42
+    },
+    "ScreenState": {
+      "INVALID": 0,
+      "EVENT_SCREEN": 1,
+      "REWARDS": 2,
+      "BOSS_RELIC_REWARDS": 3,
+      "CARD_SELECT": 4,
+      "MAP_SCREEN": 5,
+      "TREASURE_ROOM": 6,
+      "REST_ROOM": 7,
+      "SHOP_ROOM": 8,
+      "BATTLE": 9
+    },
+    "GameOutcome": {
+      "PLAYER_LOSS": 0,
+      "UNDECIDED": 1,
+      "PLAYER_VICTORY": 2
+    },
+    "Event": {
+      "INVALID": 0,
+      "MONSTER": 1,
+      "REST": 2,
+      "SHOP": 3,
+      "TREASURE": 4,
+      "NEOW": 5,
+      "OMINOUS_FORGE": 6,
+      "PLEADING_VAGRANT": 7,
+      "ANCIENT_WRITING": 8,
+      "OLD_BEGGAR": 9,
+      "BIG_FISH": 10,
+      "BONFIRE_SPIRITS": 11,
+      "COLOSSEUM": 12,
+      "CURSED_TOME": 13,
+      "DEAD_ADVENTURER": 14,
+      "DESIGNER_IN_SPIRE": 15,
+      "AUGMENTER": 16,
+      "DUPLICATOR": 17,
+      "FACE_TRADER": 18,
+      "FALLING": 19,
+      "FORGOTTEN_ALTAR": 20,
+      "THE_DIVINE_FOUNTAIN": 21,
+      "GHOSTS": 22,
+      "GOLDEN_IDOL": 23,
+      "GOLDEN_SHRINE": 24,
+      "WING_STATUE": 25,
+      "KNOWING_SKULL": 26,
+      "LAB": 27,
+      "THE_SSSSSERPENT": 28,
+      "LIVING_WALL": 29,
+      "MASKED_BANDITS": 30,
+      "MATCH_AND_KEEP": 31,
+      "MINDBLOOM": 32,
+      "HYPNOTIZING_COLORED_MUSHROOMS": 33,
+      "MYSTERIOUS_SPHERE": 34,
+      "THE_NEST": 35,
+      "NLOTH": 36,
+      "NOTE_FOR_YOURSELF": 37,
+      "PURIFIER": 38,
+      "SCRAP_OOZE": 39,
+      "SECRET_PORTAL": 40,
+      "SENSORY_STONE": 41,
+      "SHINING_LIGHT": 42,
+      "THE_CLERIC": 43,
+      "THE_JOUST": 44,
+      "THE_LIBRARY": 45,
+      "THE_MAUSOLEUM": 46,
+      "THE_MOAI_HEAD": 47,
+      "THE_WOMAN_IN_BLUE": 48,
+      "TOMB_OF_LORD_RED_MASK": 49,
+      "TRANSMORGRIFIER": 50,
+      "UPGRADE_SHRINE": 51,
+      "VAMPIRES": 52,
+      "WE_MEET_AGAIN": 53,
+      "WHEEL_OF_CHANGE": 54,
+      "WINDING_HALLS": 55,
+      "WORLD_OF_GOOP": 56
+    },
+    "Room": {
+      "SHOP": 0,
+      "REST": 1,
+      "EVENT": 2,
+      "ELITE": 3,
+      "MONSTER": 4,
+      "TREASURE": 5,
+      "BOSS": 6,
+      "BOSS_TREASURE": 7,
+      "NONE": 8,
+      "INVALID": 9
+    },
+    "Intent": {
+      "ATTACK": 0,
+      "ATTACK_BUFF": 1,
+      "ATTACK_DEBUFF": 2,
+      "ATTACK_DEFEND": 3,
+      "BUFF": 4,
+      "DEBUFF": 5,
+      "STRONG_DEBUFF": 6,
+      "DEBUG": 7,
+      "DEFEND": 8,
+      "DEFEND_DEBUFF": 9,
+      "DEFEND_BUFF": 10,
+      "ESCAPE": 11,
+      "MAGIC": 12,
+      "NONE": 13,
+      "SLEEP": 14,
+      "STUN": 15,
+      "UNKNOWN": 16
+    },
+    "MonsterEncounter": {
+      "INVALID": 0,
+      "CULTIST": 1,
+      "JAW_WORM": 2,
+      "TWO_LOUSE": 3,
+      "SMALL_SLIMES": 4,
+      "BLUE_SLAVER": 5,
+      "GREMLIN_GANG": 6,
+      "LOOTER": 7,
+      "LARGE_SLIME": 8,
+      "LOTS_OF_SLIMES": 9,
+      "EXORDIUM_THUGS": 10,
+      "EXORDIUM_WILDLIFE": 11,
+      "RED_SLAVER": 12,
+      "THREE_LOUSE": 13,
+      "TWO_FUNGI_BEASTS": 14,
+      "GREMLIN_NOB": 15,
+      "LAGAVULIN": 16,
+      "THREE_SENTRIES": 17,
+      "SLIME_BOSS": 18,
+      "THE_GUARDIAN": 19,
+      "HEXAGHOST": 20,
+      "SPHERIC_GUARDIAN": 21,
+      "CHOSEN": 22,
+      "SHELL_PARASITE": 23,
+      "THREE_BYRDS": 24,
+      "TWO_THIEVES": 25,
+      "CHOSEN_AND_BYRDS": 26,
+      "SENTRY_AND_SPHERE": 27,
+      "SNAKE_PLANT": 28,
+      "SNECKO": 29,
+      "CENTURION_AND_HEALER": 30,
+      "CULTIST_AND_CHOSEN": 31,
+      "THREE_CULTIST": 32,
+      "SHELLED_PARASITE_AND_FUNGI": 33,
+      "GREMLIN_LEADER": 34,
+      "SLAVERS": 35,
+      "BOOK_OF_STABBING": 36,
+      "AUTOMATON": 37,
+      "COLLECTOR": 38,
+      "CHAMP": 39,
+      "THREE_DARKLINGS": 40,
+      "ORB_WALKER": 41,
+      "THREE_SHAPES": 42,
+      "SPIRE_GROWTH": 43,
+      "TRANSIENT": 44,
+      "FOUR_SHAPES": 45,
+      "MAW": 46,
+      "SPHERE_AND_TWO_SHAPES": 47,
+      "JAW_WORM_HORDE": 48,
+      "WRITHING_MASS": 49,
+      "GIANT_HEAD": 50,
+      "NEMESIS": 51,
+      "REPTOMANCER": 52,
+      "AWAKENED_ONE": 53,
+      "TIME_EATER": 54,
+      "DONU_AND_DECA": 55,
+      "SHIELD_AND_SPEAR": 56,
+      "THE_HEART": 57,
+      "LAGAVULIN_EVENT": 58,
+      "COLOSSEUM_EVENT_SLAVERS": 59,
+      "COLOSSEUM_EVENT_NOBS": 60,
+      "MASKED_BANDITS_EVENT": 61,
+      "MUSHROOMS_EVENT": 62,
+      "MYSTERIOUS_SPHERE_EVENT": 63
+    },
+    "ChoiceKind": {
+      "NONE": 0,
+      "CARD": 1,
+      "RELIC": 2,
+      "POTION": 3,
+      "GOLD": 4,
+      "KEY": 5,
+      "SKIP": 6,
+      "MAP_NODE": 7,
+      "EVENT_OPTION": 8,
+      "NEOW_OPTION": 9,
+      "REST_OPTION": 10,
+      "CARD_REMOVE": 11,
+      "OPEN_CHEST": 12,
+      "MATCH_CARD": 13,
+      "SINGING_BOWL": 14
+    }
+  },
+  "event_number_fields": [
+    "hp_loss",
+    "gold_cost",
+    "gold_gain",
+    "heal",
+    "max_hp_delta",
+    "damage_chance_percent",
+    "relic_chance_percent",
+    "card_count"
+  ],
+  "invariants": [
+    "All original 1761 values remain unchanged; no clipping or deletion.",
+    "Unknown is not zero, padding, hidden, or inapplicable.",
+    "No RNG/seed/future outcome/UUID/unknown pile order in S.",
+    "Candidate training_eligible always false until producer and independent validation exist.",
+    "No capacity overflow may be silently truncated."
+  ],
+  "base_compatibility": {
+    "upstream_base_commit": "482b3ef29c93746ada7d6fd0fd16885d7cc30b1f",
+    "upstream_original_obs_version": 3,
+    "local_overlay": "map-top-row-boss-edge-v1",
+    "local_obs_version": 4,
+    "dimension_unchanged": 1761,
+    "reason": "Original top-row x5/x6 boss edge uses negative shift. Local fork encodes any top-row boss connection as bit1 (2).",
+    "map_top_row_edges_allowed": [
+      0,
+      2
+    ],
+    "map_other_rows_edges": "bits0/1/2 indicate x-1/x/x+1; allowed0..7",
+    "original_version_3_rejected": true,
+    "native_game_equivalence_verified": false
+  },
+  "upstream_source_files": {
+    "include/env/Env.h": "2beda3c77f8d4faab5a2c7d01f2244fa3f5bcb68b344a239b48255e072f36b26",
+    "src/env/Env.cpp": "562a71a9b90c1bfa4081a37108b6cee108c9e34660218e64e95a59fc521dd59a",
+    "include/combat/CardInstance.h": "56d4e4424eac0e3c09acb23e8411a4a70a5544a22997a0a5c457e943d9d66b53",
+    "include/combat/Player.h": "c89e8b7dc6bcabb95bdfc2e64af0f2fff6491b64d061f914ebf99664845d2c34",
+    "include/game/Card.h": "fd1bdd97b2efa40b69e5bc304220b1e27699baf7e9bbbeea2b336d73797f8872",
+    "include/constants/Cards.h": "5e8f919d88cee3272e5785f0f344496b8432f9e928ef0262a2e8e5ebde8e3923"
+  },
+  "choice_argument_contract": {
+    "NONE": "all arguments zero; valid false",
+    "CARD": [
+      "card_id_plus_one",
+      "upgraded_bool",
+      "context:price/reward_group/selected",
+      "context-specific"
+    ],
+    "RELIC": [
+      "relic_id_plus_one",
+      "unused",
+      "shop_price_or_zero",
+      "unused"
+    ],
+    "POTION": [
+      "potion_id_plus_one",
+      "unused",
+      "shop_price_or_zero",
+      "unused"
+    ],
+    "GOLD": [
+      "public_amount",
+      "unused",
+      "unused",
+      "unused"
+    ],
+    "KEY": [
+      "1_emerald_or_2_sapphire",
+      "unused",
+      "unused",
+      "unused"
+    ],
+    "SKIP": [
+      "unused",
+      "unused",
+      "unused",
+      "unused"
+    ],
+    "MAP_NODE": [
+      "x_or_zero_for_boss",
+      "room_plus_one",
+      "unused",
+      "unused"
+    ],
+    "EVENT_OPTION": [
+      "option_index_or_stance_plus_one",
+      "unused",
+      "unused",
+      "unused"
+    ],
+    "NEOW_OPTION": [
+      "reward_plus_one",
+      "drawback_plus_one",
+      "unused",
+      "unused"
+    ],
+    "REST_OPTION": [
+      "option_index",
+      "unused",
+      "unused",
+      "unused"
+    ],
+    "CARD_REMOVE": [
+      "unused",
+      "unused",
+      "price",
+      "unused"
+    ],
+    "OPEN_CHEST": [
+      "unused",
+      "unused",
+      "unused",
+      "unused"
+    ],
+    "MATCH_CARD": [
+      "seen_card_id_plus_one_or_zero_unknown",
+      "face_down_bool",
+      "currently_face_up_bool",
+      "unused"
+    ],
+    "SINGING_BOWL": [
+      "unused",
+      "unused",
+      "reward_group",
+      "unused"
+    ]
+  },
+  "native_card_types": {
+    "0": "INVALID",
+    "1": "POWER",
+    "2": "SKILL",
+    "3": "SKILL",
+    "4": "POWER",
+    "5": "SKILL",
+    "6": "SKILL",
+    "7": "ATTACK",
+    "8": "ATTACK",
+    "9": "SKILL",
+    "10": "SKILL",
+    "11": "ATTACK",
+    "12": "SKILL",
+    "13": "SKILL",
+    "14": "SKILL",
+    "15": "CURSE",
+    "16": "SKILL",
+    "17": "POWER",
+    "18": "SKILL",
+    "19": "ATTACK",
+    "20": "ATTACK",
+    "21": "SKILL",
+    "22": "ATTACK",
+    "23": "ATTACK",
+    "24": "POWER",
+    "25": "ATTACK",
+    "26": "POWER",
+    "27": "SKILL",
+    "28": "ATTACK",
+    "29": "POWER",
+    "30": "POWER",
+    "31": "SKILL",
+    "32": "POWER",
+    "33": "ATTACK",
+    "34": "SKILL",
+    "35": "SKILL",
+    "36": "SKILL",
+    "37": "ATTACK",
+    "38": "SKILL",
+    "39": "ATTACK",
+    "40": "ATTACK",
+    "41": "SKILL",
+    "42": "ATTACK",
+    "43": "SKILL",
+    "44": "SKILL",
+    "45": "ATTACK",
+    "46": "ATTACK",
+    "47": "POWER",
+    "48": "POWER",
+    "49": "SKILL",
+    "50": "ATTACK",
+    "51": "STATUS",
+    "52": "SKILL",
+    "53": "SKILL",
+    "54": "SKILL",
+    "55": "POWER",
+    "56": "POWER",
+    "57": "ATTACK",
+    "58": "ATTACK",
+    "59": "SKILL",
+    "60": "SKILL",
+    "61": "SKILL",
+    "62": "SKILL",
+    "63": "ATTACK",
+    "64": "SKILL",
+    "65": "ATTACK",
+    "66": "ATTACK",
+    "67": "ATTACK",
+    "68": "SKILL",
+    "69": "ATTACK",
+    "70": "CURSE",
+    "71": "ATTACK",
+    "72": "SKILL",
+    "73": "POWER",
+    "74": "ATTACK",
+    "75": "SKILL",
+    "76": "ATTACK",
+    "77": "SKILL",
+    "78": "ATTACK",
+    "79": "SKILL",
+    "80": "SKILL",
+    "81": "ATTACK",
+    "82": "SKILL",
+    "83": "POWER",
+    "84": "POWER",
+    "85": "SKILL",
+    "86": "SKILL",
+    "87": "ATTACK",
+    "88": "CURSE",
+    "89": "ATTACK",
+    "90": "ATTACK",
+    "91": "ATTACK",
+    "92": "SKILL",
+    "93": "POWER",
+    "94": "SKILL",
+    "95": "ATTACK",
+    "96": "STATUS",
+    "97": "SKILL",
+    "98": "CURSE",
+    "99": "SKILL",
+    "100": "SKILL",
+    "101": "SKILL",
+    "102": "SKILL",
+    "103": "SKILL",
+    "104": "SKILL",
+    "105": "SKILL",
+    "106": "POWER",
+    "107": "POWER",
+    "108": "SKILL",
+    "109": "POWER",
+    "110": "POWER",
+    "111": "ATTACK",
+    "112": "SKILL",
+    "113": "SKILL",
+    "114": "SKILL",
+    "115": "SKILL",
+    "116": "ATTACK",
+    "117": "SKILL",
+    "118": "SKILL",
+    "119": "SKILL",
+    "120": "CURSE",
+    "121": "ATTACK",
+    "122": "ATTACK",
+    "123": "SKILL",
+    "124": "SKILL",
+    "125": "POWER",
+    "126": "POWER",
+    "127": "SKILL",
+    "128": "ATTACK",
+    "129": "SKILL",
+    "130": "ATTACK",
+    "131": "SKILL",
+    "132": "SKILL",
+    "133": "POWER",
+    "134": "SKILL",
+    "135": "ATTACK",
+    "136": "SKILL",
+    "137": "POWER",
+    "138": "SKILL",
+    "139": "ATTACK",
+    "140": "POWER",
+    "141": "SKILL",
+    "142": "SKILL",
+    "143": "ATTACK",
+    "144": "SKILL",
+    "145": "POWER",
+    "146": "ATTACK",
+    "147": "ATTACK",
+    "148": "POWER",
+    "149": "ATTACK",
+    "150": "SKILL",
+    "151": "ATTACK",
+    "152": "POWER",
+    "153": "SKILL",
+    "154": "SKILL",
+    "155": "ATTACK",
+    "156": "ATTACK",
+    "157": "SKILL",
+    "158": "ATTACK",
+    "159": "ATTACK",
+    "160": "ATTACK",
+    "161": "ATTACK",
+    "162": "POWER",
+    "163": "SKILL",
+    "164": "SKILL",
+    "165": "POWER",
+    "166": "SKILL",
+    "167": "ATTACK",
+    "168": "SKILL",
+    "169": "SKILL",
+    "170": "SKILL",
+    "171": "SKILL",
+    "172": "ATTACK",
+    "173": "SKILL",
+    "174": "ATTACK",
+    "175": "ATTACK",
+    "176": "SKILL",
+    "177": "ATTACK",
+    "178": "SKILL",
+    "179": "ATTACK",
+    "180": "POWER",
+    "181": "ATTACK",
+    "182": "ATTACK",
+    "183": "POWER",
+    "184": "ATTACK",
+    "185": "SKILL",
+    "186": "ATTACK",
+    "187": "ATTACK",
+    "188": "SKILL",
+    "189": "SKILL",
+    "190": "SKILL",
+    "191": "SKILL",
+    "192": "POWER",
+    "193": "POWER",
+    "194": "CURSE",
+    "195": "SKILL",
+    "196": "SKILL",
+    "197": "SKILL",
+    "198": "ATTACK",
+    "199": "SKILL",
+    "200": "SKILL",
+    "201": "SKILL",
+    "202": "POWER",
+    "203": "ATTACK",
+    "204": "SKILL",
+    "205": "SKILL",
+    "206": "ATTACK",
+    "207": "POWER",
+    "208": "SKILL",
+    "209": "POWER",
+    "210": "POWER",
+    "211": "POWER",
+    "212": "SKILL",
+    "213": "POWER",
+    "214": "SKILL",
+    "215": "ATTACK",
+    "216": "SKILL",
+    "217": "POWER",
+    "218": "POWER",
+    "219": "SKILL",
+    "220": "ATTACK",
+    "221": "POWER",
+    "222": "POWER",
+    "223": "SKILL",
+    "224": "ATTACK",
+    "225": "ATTACK",
+    "226": "SKILL",
+    "227": "SKILL",
+    "228": "CURSE",
+    "229": "ATTACK",
+    "230": "SKILL",
+    "231": "POWER",
+    "232": "CURSE",
+    "233": "POWER",
+    "234": "SKILL",
+    "235": "POWER",
+    "236": "SKILL",
+    "237": "SKILL",
+    "238": "SKILL",
+    "239": "CURSE",
+    "240": "SKILL",
+    "241": "POWER",
+    "242": "SKILL",
+    "243": "CURSE",
+    "244": "ATTACK",
+    "245": "SKILL",
+    "246": "SKILL",
+    "247": "SKILL",
+    "248": "ATTACK",
+    "249": "ATTACK",
+    "250": "SKILL",
+    "251": "SKILL",
+    "252": "ATTACK",
+    "253": "SKILL",
+    "254": "SKILL",
+    "255": "CURSE",
+    "256": "SKILL",
+    "257": "SKILL",
+    "258": "ATTACK",
+    "259": "SKILL",
+    "260": "ATTACK",
+    "261": "SKILL",
+    "262": "ATTACK",
+    "263": "SKILL",
+    "264": "ATTACK",
+    "265": "ATTACK",
+    "266": "ATTACK",
+    "267": "SKILL",
+    "268": "ATTACK",
+    "269": "ATTACK",
+    "270": "SKILL",
+    "271": "SKILL",
+    "272": "SKILL",
+    "273": "CURSE",
+    "274": "SKILL",
+    "275": "SKILL",
+    "276": "ATTACK",
+    "277": "ATTACK",
+    "278": "ATTACK",
+    "279": "POWER",
+    "280": "POWER",
+    "281": "POWER",
+    "282": "SKILL",
+    "283": "SKILL",
+    "284": "ATTACK",
+    "285": "ATTACK",
+    "286": "ATTACK",
+    "287": "SKILL",
+    "288": "ATTACK",
+    "289": "SKILL",
+    "290": "SKILL",
+    "291": "SKILL",
+    "292": "SKILL",
+    "293": "SKILL",
+    "294": "POWER",
+    "295": "SKILL",
+    "296": "SKILL",
+    "297": "ATTACK",
+    "298": "CURSE",
+    "299": "ATTACK",
+    "300": "SKILL",
+    "301": "SKILL",
+    "302": "ATTACK",
+    "303": "SKILL",
+    "304": "ATTACK",
+    "305": "SKILL",
+    "306": "ATTACK",
+    "307": "STATUS",
+    "308": "ATTACK",
+    "309": "ATTACK",
+    "310": "SKILL",
+    "311": "SKILL",
+    "312": "SKILL",
+    "313": "POWER",
+    "314": "SKILL",
+    "315": "POWER",
+    "316": "SKILL",
+    "317": "ATTACK",
+    "318": "ATTACK",
+    "319": "ATTACK",
+    "320": "ATTACK",
+    "321": "ATTACK",
+    "322": "POWER",
+    "323": "ATTACK",
+    "324": "ATTACK",
+    "325": "SKILL",
+    "326": "ATTACK",
+    "327": "ATTACK",
+    "328": "SKILL",
+    "329": "ATTACK",
+    "330": "SKILL",
+    "331": "ATTACK",
+    "332": "ATTACK",
+    "333": "SKILL",
+    "334": "SKILL",
+    "335": "SKILL",
+    "336": "SKILL",
+    "337": "SKILL",
+    "338": "ATTACK",
+    "339": "ATTACK",
+    "340": "ATTACK",
+    "341": "POWER",
+    "342": "SKILL",
+    "343": "SKILL",
+    "344": "SKILL",
+    "345": "SKILL",
+    "346": "SKILL",
+    "347": "ATTACK",
+    "348": "ATTACK",
+    "349": "ATTACK",
+    "350": "SKILL",
+    "351": "SKILL",
+    "352": "SKILL",
+    "353": "STATUS",
+    "354": "ATTACK",
+    "355": "SKILL",
+    "356": "SKILL",
+    "357": "ATTACK",
+    "358": "POWER",
+    "359": "ATTACK",
+    "360": "ATTACK",
+    "361": "SKILL",
+    "362": "ATTACK",
+    "363": "ATTACK",
+    "364": "SKILL",
+    "365": "SKILL",
+    "366": "STATUS",
+    "367": "POWER",
+    "368": "SKILL",
+    "369": "CURSE",
+    "370": "SKILL"
+  },
+  "supplement_version_history": [
+    {
+      "schema": "silent-compact-state-v1-candidate",
+      "dimension": 3114,
+      "extra_dimension": 1353,
+      "status": "historical_rejected_by_v2_decoder"
+    },
+    {
+      "schema": "silent-compact-state-v2-candidate",
+      "dimension": 3118,
+      "extra_dimension": 1357,
+      "added_group": "bottled_refs",
+      "added_values": 3,
+      "added_availability": 1,
+      "total_added_dimensions": 4,
+      "all_prior_offsets_unchanged": true,
+      "base_1761_unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,6340 @@
+{
+  "signature": "e2c6ff825fd6820917699e0f4547f5a49464c742e2cb4eb10233ad6477d0f3a2",
+  "cases": [
+    {
+      "index": 603,
+      "source": "9a1817ebefb0b603967c2ca4c050141ea6b7dde444b55c1d21e059d135635019",
+      "job": {
+        "index": 603,
+        "seed": 4731576890696562202,
+        "strategy": "fixed",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            6282045874750834630,
+            11819222965834955150
+          ],
+          "shop_pitch": true
+        }
+      },
+      "prefix": [
+        110,
+        112,
+        110,
+        111,
+        3,
+        115,
+        112,
+        114,
+        112,
+        113,
+        179,
+        113,
+        113,
+        172,
+        4,
+        12,
+        10,
+        170,
+        13,
+        3,
+        12,
+        170,
+        13,
+        3,
+        12,
+        0,
+        170,
+        10,
+        12,
+        0,
+        170,
+        13,
+        1,
+        1,
+        170,
+        11,
+        13,
+        0,
+        170,
+        2,
+        10,
+        11,
+        110,
+        111,
+        112,
+        110,
+        171,
+        110,
+        13,
+        3,
+        14,
+        2,
+        70,
+        170,
+        20,
+        22,
+        1,
+        170,
+        11,
+        22,
+        21,
+        20,
+        170,
+        12,
+        112,
+        112,
+        110,
+        110,
+        171,
+        110,
+        14,
+        2,
+        112,
+        70,
+        112,
+        172
+      ],
+      "reached": 76,
+      "frame_actions": [],
+      "page": "DELEGATED",
+      "gaps": [
+        "death_boundary_unknown"
+      ],
+      "selection": {
+        "combat_select_active": true,
+        "multi_task": false,
+        "input_state": 2,
+        "task_enum": 3,
+        "task_name": "DISCOVERY",
+        "pick_count": 1,
+        "can_pick_zero": false,
+        "can_pick_any_number": false,
+        "candidate_hand_display_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "selected_original_slots_in_order": [],
+        "out_of_combat_select_active": false
+      },
+      "raw_choices": [
+        {
+          "slot": 0,
+          "sim_action": 81,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            56.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 0,
+            "base_offset": 322,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 55,
+            "observation_id": 56,
+            "native_id": "Caltrops"
+          }
+        },
+        {
+          "slot": 1,
+          "sim_action": 82,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            234.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 1,
+            "base_offset": 328,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 233,
+            "observation_id": 234,
+            "native_id": "Noxious Fumes"
+          }
+        },
+        {
+          "slot": 2,
+          "sim_action": 83,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            359.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 2,
+            "base_offset": 334,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 358,
+            "observation_id": 359,
+            "native_id": "Well Laid Plans"
+          }
+        },
+        {
+          "slot": 3,
+          "sim_action": 84,
+          "kind": 6,
+          "kind_name": "SKIP",
+          "described": true,
+          "parameters": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 3,
+            "base_offset": 340,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_skip"
+          }
+        }
+      ],
+      "input": 2,
+      "after": {
+        "cash_hp": [
+          33.0,
+          66.0,
+          381.0
+        ],
+        "resources": [
+          33.0,
+          66.0,
+          8.0,
+          1.0,
+          0.0,
+          4.0,
+          8.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "player": {
+          "hp": 33.0,
+          "max_hp": 66.0,
+          "block": 8.0,
+          "energy": 1.0,
+          "hand_count": 4.0,
+          "draw_count": 8.0,
+          "input_state": 2.0
+        },
+        "relics": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ]
+        ],
+        "belt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "piles": [
+          [
+            [
+              16,
+              0,
+              0,
+              -3,
+              -3,
+              0,
+              0
+            ],
+            [
+              103,
+              6,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              3,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              9,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              157,
+              14,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              2,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              326,
+              11,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              320,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              5,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              4,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              10,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              8,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              230,
+              12,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              103,
+              7,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              152,
+              13,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [],
+          []
+        ],
+        "rows": {
+          "input": 2,
+          "queue": 0,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 78,
+          "alive": 1,
+          "turn": 0,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "ACID_SLIME_S",
+              "hp": 0,
+              "max": 10,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {}
+            },
+            {
+              "id": "SPIKE_SLIME_M",
+              "hp": 33,
+              "max": 33,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {}
+            }
+          ]
+        },
+        "shuffle_words": [
+          14197587687676272160,
+          9845347510772676318,
+          1
+        ],
+        "public": [],
+        "raw_rows": [
+          [
+            4.0,
+            0.0,
+            10.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            53.0,
+            33.0,
+            33.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            3.0,
+            10.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "physical_actions": [
+        [
+          110,
+          81,
+          "select_offered_card"
+        ],
+        [
+          111,
+          82,
+          "select_offered_card"
+        ],
+        [
+          112,
+          83,
+          "select_offered_card"
+        ],
+        [
+          177,
+          84,
+          "skip_offers"
+        ]
+      ]
+    },
+    {
+      "index": 1008,
+      "source": "5973404f5416696d50b8e25d54bfcac6e30401d1194cff8979d4eb0099ba6dee",
+      "job": {
+        "index": 1008,
+        "seed": 7104525906955414594,
+        "strategy": "supplies",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            4680182294756419819,
+            3805010692049419472
+          ],
+          "shop_pitch": true
+        }
+      },
+      "prefix": [
+        110,
+        111,
+        110,
+        111,
+        10,
+        11,
+        13,
+        11,
+        170,
+        1,
+        12,
+        1,
+        170,
+        12,
+        11,
+        12,
+        0,
+        170,
+        11,
+        13,
+        110,
+        110,
+        110,
+        171,
+        111,
+        110,
+        121,
+        172,
+        110,
+        111,
+        110,
+        111,
+        178,
+        171,
+        110,
+        10,
+        11,
+        1,
+        110,
+        172,
+        10,
+        10,
+        170,
+        10,
+        170,
+        14,
+        11,
+        10,
+        10,
+        110,
+        111,
+        110,
+        110,
+        171,
+        110,
+        20,
+        11,
+        70,
+        170,
+        10,
+        110,
+        110,
+        110,
+        171,
+        110,
+        111,
+        117,
+        172,
+        171,
+        110,
+        12,
+        2,
+        14,
+        10,
+        11,
+        170,
+        13,
+        1,
+        110,
+        172,
+        10,
+        170,
+        14,
+        170,
+        110,
+        111,
+        111,
+        110,
+        171,
+        111,
+        110,
+        111,
+        178,
+        171,
+        110,
+        110,
+        110,
+        110,
+        171,
+        110,
+        110,
+        121,
+        172,
+        110,
+        111,
+        171,
+        111,
+        111,
+        125,
+        172,
+        171,
+        110,
+        14,
+        10,
+        20,
+        170,
+        23,
+        0,
+        2,
+        170,
+        24,
+        110,
+        110,
+        112,
+        171,
+        111,
+        10,
+        70,
+        27,
+        6,
+        1,
+        170,
+        24,
+        170,
+        24,
+        20,
+        20,
+        110,
+        110,
+        111,
+        111,
+        110,
+        171,
+        110,
+        111,
+        125,
+        172,
+        171,
+        110,
+        10,
+        70,
+        12,
+        12,
+        13,
+        170,
+        13,
+        13,
+        170,
+        11,
+        0,
+        1,
+        12,
+        12,
+        170,
+        4,
+        170,
+        14,
+        1,
+        170,
+        11,
+        12,
+        2,
+        12,
+        12,
+        12,
+        12,
+        170,
+        11,
+        12,
+        12,
+        170,
+        1,
+        13,
+        170,
+        2,
+        11,
+        170,
+        13,
+        3,
+        110,
+        172,
+        11,
+        170,
+        14,
+        10,
+        11,
+        170,
+        12,
+        10,
+        170,
+        0,
+        0,
+        11,
+        170,
+        170,
+        110,
+        110,
+        177,
+        110,
+        177,
+        110,
+        177,
+        110,
+        177,
+        110,
+        177,
+        110,
+        177,
+        171,
+        110,
+        112,
+        171,
+        111,
+        15,
+        10,
+        12,
+        13,
+        170,
+        11,
+        10,
+        11,
+        170,
+        13,
+        10,
+        10,
+        170,
+        170,
+        10,
+        110,
+        110,
+        111,
+        171,
+        110,
+        16,
+        10,
+        11,
+        0,
+        110,
+        172,
+        1,
+        11,
+        11,
+        11,
+        11,
+        170,
+        24,
+        23,
+        20,
+        21,
+        170,
+        21,
+        22,
+        170,
+        170,
+        110,
+        110,
+        110,
+        110,
+        171,
+        112,
+        110,
+        117,
+        178,
+        171,
+        110,
+        110,
+        110,
+        14,
+        12,
+        2,
+        10,
+        2,
+        12,
+        12,
+        12,
+        12,
+        170,
+        12,
+        2,
+        2,
+        170,
+        14,
+        2,
+        110,
+        172,
+        11,
+        10,
+        110,
+        110,
+        110,
+        171,
+        110,
+        110,
+        127,
+        172,
+        171,
+        111,
+        11,
+        10,
+        2,
+        10,
+        10,
+        10,
+        170,
+        13,
+        3,
+        2,
+        170,
+        14,
+        12,
+        10,
+        170,
+        22,
+        0,
+        11,
+        10,
+        0,
+        170,
+        13,
+        23,
+        170,
+        22,
+        23,
+        20,
+        20,
+        170,
+        23,
+        110,
+        111,
+        110,
+        110,
+        171,
+        110,
+        110,
+        127,
+        172,
+        171,
+        110,
+        110,
+        110,
+        110,
+        171,
+        110,
+        110,
+        111,
+        112,
+        110,
+        32,
+        30,
+        24,
+        2,
+        13,
+        13,
+        13,
+        13,
+        70,
+        170,
+        0,
+        1,
+        1,
+        1,
+        170,
+        21,
+        20,
+        12,
+        30,
+        0,
+        30,
+        20,
+        20,
+        20,
+        170,
+        170,
+        110,
+        110,
+        177,
+        110,
+        177,
+        110,
+        177,
+        110,
+        177,
+        110,
+        177,
+        110,
+        177,
+        171,
+        111,
+        2,
+        12,
+        10,
+        13,
+        170,
+        12,
+        1,
+        1,
+        11,
+        170,
+        12,
+        12,
+        170,
+        14,
+        110,
+        111,
+        112,
+        110,
+        171,
+        110,
+        70,
+        12,
+        10,
+        11,
+        11,
+        170,
+        11,
+        13,
+        110,
+        111,
+        110,
+        110,
+        171,
+        110,
+        110,
+        127,
+        172,
+        171,
+        110,
+        10,
+        14,
+        2,
+        14,
+        14,
+        14,
+        14,
+        70
+      ],
+      "reached": 445,
+      "frame_actions": [],
+      "page": "DELEGATED",
+      "gaps": [
+        "death_boundary_unknown"
+      ],
+      "selection": {
+        "combat_select_active": true,
+        "multi_task": false,
+        "input_state": 2,
+        "task_enum": 3,
+        "task_name": "DISCOVERY",
+        "pick_count": 1,
+        "can_pick_zero": false,
+        "can_pick_any_number": false,
+        "candidate_hand_display_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "selected_original_slots_in_order": [],
+        "out_of_combat_select_active": false
+      },
+      "raw_choices": [
+        {
+          "slot": 0,
+          "sim_action": 81,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            254.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 0,
+            "base_offset": 322,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 253,
+            "observation_id": 254,
+            "native_id": "Prepared"
+          }
+        },
+        {
+          "slot": 1,
+          "sim_action": 82,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            35.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 1,
+            "base_offset": 328,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 34,
+            "observation_id": 35,
+            "native_id": "Blade Dance"
+          }
+        },
+        {
+          "slot": 2,
+          "sim_action": 83,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            45.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 2,
+            "base_offset": 334,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 44,
+            "observation_id": 45,
+            "native_id": "Bouncing Flask"
+          }
+        },
+        {
+          "slot": 3,
+          "sim_action": 84,
+          "kind": 6,
+          "kind_name": "SKIP",
+          "described": true,
+          "parameters": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 3,
+            "base_offset": 340,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_skip"
+          }
+        }
+      ],
+      "input": 2,
+      "after": {
+        "cash_hp": [
+          12.0,
+          66.0,
+          54.0
+        ],
+        "resources": [
+          12.0,
+          66.0,
+          0.0,
+          2.0,
+          0.0,
+          4.0,
+          19.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "player": {
+          "hp": 12.0,
+          "max_hp": 66.0,
+          "energy": 2.0,
+          "hand_count": 4.0,
+          "draw_count": 19.0,
+          "input_state": 2.0,
+          "status_lose_strength": 3.0,
+          "status_energized": 1.0,
+          "status_thorns": 3.0,
+          "status_strength": 3.0
+        },
+        "relics": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ],
+          [
+            "REGAL_PILLOW",
+            0.0
+          ],
+          [
+            "HAPPY_FLOWER",
+            3.0
+          ],
+          [
+            "COFFEE_DRIPPER",
+            0.0
+          ],
+          [
+            "BRONZE_SCALES",
+            0.0
+          ],
+          [
+            "OMAMORI",
+            2.0
+          ],
+          [
+            "AKABEKO",
+            0.0
+          ],
+          [
+            "MUTAGENIC_STRENGTH",
+            0.0
+          ]
+        ],
+        "belt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "piles": [
+          [
+            [
+              98,
+              15,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              60,
+              14,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              10,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              326,
+              11,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              160,
+              12,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              35,
+              22,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              35,
+              18,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              6,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              16,
+              0,
+              0,
+              -3,
+              -3,
+              0,
+              0
+            ],
+            [
+              103,
+              7,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              2,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              35,
+              24,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              234,
+              23,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              8,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              310,
+              16,
+              0,
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              173,
+              19,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              9,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              4,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              249,
+              20,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              96,
+              21,
+              1,
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              320,
+              5,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              96,
+              17,
+              1,
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              320,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              69,
+              25,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              3,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [],
+          []
+        ],
+        "rows": {
+          "input": 2,
+          "queue": 0,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 384,
+          "alive": 1,
+          "turn": 0,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            1
+          ],
+          "rows": [
+            {
+              "id": "INVALID = 0",
+              "hp": 0,
+              "max": 0,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {}
+            },
+            {
+              "id": "BRONZE_AUTOMATON",
+              "hp": 259,
+              "max": 320,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {
+                "ARTIFACT": 3,
+                "MINION_LEADER": 1
+              }
+            },
+            {
+              "id": "INVALID = 0",
+              "hp": 0,
+              "max": 0,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {}
+            }
+          ]
+        },
+        "shuffle_words": [
+          11766390652289830409,
+          17483622766957272555,
+          1
+        ],
+        "public": [],
+        "raw_rows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            9.0,
+            259.0,
+            320.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            17.0,
+            0.0,
+            0.0,
+            3.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "physical_actions": [
+        [
+          110,
+          81,
+          "select_offered_card"
+        ],
+        [
+          111,
+          82,
+          "select_offered_card"
+        ],
+        [
+          112,
+          83,
+          "select_offered_card"
+        ],
+        [
+          177,
+          84,
+          "skip_offers"
+        ]
+      ]
+    },
+    {
+      "index": 1354,
+      "source": "be73adcbcf95d44aca10af8e26e3f7a974c9d09afdbcc5ccefb3b35ef0106042",
+      "job": {
+        "index": 1354,
+        "seed": 7637713872452768140,
+        "strategy": "fixed",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            13361170003316783383,
+            2589861778949650119
+          ],
+          "shop_pitch": true
+        }
+      },
+      "prefix": [
+        110,
+        111,
+        110,
+        110,
+        25,
+        13,
+        2,
+        21,
+        170,
+        1,
+        112,
+        112,
+        111,
+        179,
+        113,
+        172,
+        10,
+        1,
+        170,
+        23,
+        23,
+        1,
+        170,
+        4,
+        12,
+        0,
+        170,
+        12,
+        2,
+        112,
+        172,
+        10,
+        111,
+        111,
+        112,
+        171,
+        110,
+        15,
+        13,
+        0,
+        111,
+        70,
+        179,
+        113,
+        110,
+        179,
+        112,
+        179,
+        111,
+        172
+      ],
+      "reached": 50,
+      "frame_actions": [],
+      "page": "DELEGATED",
+      "gaps": [
+        "death_boundary_unknown"
+      ],
+      "selection": {
+        "combat_select_active": true,
+        "multi_task": false,
+        "input_state": 2,
+        "task_enum": 3,
+        "task_name": "DISCOVERY",
+        "pick_count": 1,
+        "can_pick_zero": false,
+        "can_pick_any_number": false,
+        "candidate_hand_display_order": [
+          0,
+          1,
+          2
+        ],
+        "selected_original_slots_in_order": [],
+        "out_of_combat_select_active": false
+      },
+      "raw_choices": [
+        {
+          "slot": 0,
+          "sim_action": 81,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            324.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 0,
+            "base_offset": 322,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 323,
+            "observation_id": 324,
+            "native_id": "Sucker Punch"
+          }
+        },
+        {
+          "slot": 1,
+          "sim_action": 82,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            9.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 1,
+            "base_offset": 328,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 8,
+            "observation_id": 9,
+            "native_id": "All Out Attack"
+          }
+        },
+        {
+          "slot": 2,
+          "sim_action": 83,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            160.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 2,
+            "base_offset": 334,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 159,
+            "observation_id": 160,
+            "native_id": "Flying Knee"
+          }
+        },
+        {
+          "slot": 3,
+          "sim_action": 84,
+          "kind": 6,
+          "kind_name": "SKIP",
+          "described": true,
+          "parameters": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 3,
+            "base_offset": 340,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_skip"
+          }
+        }
+      ],
+      "input": 2,
+      "after": {
+        "cash_hp": [
+          51.0,
+          66.0,
+          99.0
+        ],
+        "resources": [
+          51.0,
+          66.0,
+          11.0,
+          0.0,
+          0.0,
+          3.0,
+          7.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "player": {
+          "hp": 51.0,
+          "max_hp": 66.0,
+          "block": 11.0,
+          "hand_count": 3.0,
+          "draw_count": 7.0,
+          "input_state": 2.0
+        },
+        "relics": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ],
+          [
+            "WAR_PAINT",
+            0.0
+          ]
+        ],
+        "belt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "piles": [
+          [
+            [
+              16,
+              0,
+              0,
+              -3,
+              -3,
+              0,
+              0
+            ],
+            [
+              230,
+              12,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              103,
+              9,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              320,
+              5,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              3,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              6,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              326,
+              11,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              320,
+              2,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              8,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              4,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              324,
+              13,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              7,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              10,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [],
+          []
+        ],
+        "rows": {
+          "input": 2,
+          "queue": 0,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 50,
+          "alive": 1,
+          "turn": 0,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "SPIKE_SLIME_S",
+              "hp": 0,
+              "max": 12,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {}
+            },
+            {
+              "id": "ACID_SLIME_M",
+              "hp": 29,
+              "max": 29,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {}
+            }
+          ]
+        },
+        "shuffle_words": [
+          9439066729263345789,
+          6019621054907021834,
+          1
+        ],
+        "public": [],
+        "raw_rows": [
+          [
+            54.0,
+            0.0,
+            12.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            3.0,
+            29.0,
+            29.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            6.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "physical_actions": [
+        [
+          110,
+          81,
+          "select_offered_card"
+        ],
+        [
+          111,
+          82,
+          "select_offered_card"
+        ],
+        [
+          112,
+          83,
+          "select_offered_card"
+        ],
+        [
+          177,
+          84,
+          "skip_offers"
+        ]
+      ]
+    },
+    {
+      "index": 3058,
+      "source": "a8ec89b36b068d5792abd3b5bb1364307511161fc536162d33045fd66d55201d",
+      "job": {
+        "index": 3058,
+        "seed": 2953801558281458162,
+        "strategy": "fixed",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            15874374966338604446,
+            17293672968132568173
+          ],
+          "shop_pitch": true
+        }
+      },
+      "prefix": [
+        110,
+        111,
+        111,
+        171,
+        112,
+        2,
+        13,
+        23,
+        170,
+        10,
+        11,
+        1,
+        70,
+        110,
+        179,
+        111,
+        172
+      ],
+      "reached": 17,
+      "frame_actions": [],
+      "page": "DELEGATED",
+      "gaps": [
+        "death_boundary_unknown"
+      ],
+      "selection": {
+        "combat_select_active": true,
+        "multi_task": false,
+        "input_state": 2,
+        "task_enum": 3,
+        "task_name": "DISCOVERY",
+        "pick_count": 1,
+        "can_pick_zero": false,
+        "can_pick_any_number": false,
+        "candidate_hand_display_order": [
+          0
+        ],
+        "selected_original_slots_in_order": [],
+        "out_of_combat_select_active": false
+      },
+      "raw_choices": [
+        {
+          "slot": 0,
+          "sim_action": 81,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            35.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 0,
+            "base_offset": 322,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 34,
+            "observation_id": 35,
+            "native_id": "Blade Dance"
+          }
+        },
+        {
+          "slot": 1,
+          "sim_action": 82,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            297.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 1,
+            "base_offset": 328,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 296,
+            "observation_id": 297,
+            "native_id": "Setup"
+          }
+        },
+        {
+          "slot": 2,
+          "sim_action": 83,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            54.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 2,
+            "base_offset": 334,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 53,
+            "observation_id": 54,
+            "native_id": "Burst"
+          }
+        },
+        {
+          "slot": 3,
+          "sim_action": 84,
+          "kind": 6,
+          "kind_name": "SKIP",
+          "described": true,
+          "parameters": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 3,
+            "base_offset": 340,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_skip"
+          }
+        }
+      ],
+      "input": 2,
+      "after": {
+        "cash_hp": [
+          50.0,
+          66.0,
+          99.0
+        ],
+        "resources": [
+          50.0,
+          66.0,
+          8.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "player": {
+          "hp": 50.0,
+          "max_hp": 66.0,
+          "block": 8.0,
+          "turn": 1.0,
+          "hand_count": 1.0,
+          "draw_count": 1.0,
+          "input_state": 2.0
+        },
+        "relics": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ]
+        ],
+        "belt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "piles": [
+          [
+            [
+              16,
+              0,
+              0,
+              -3,
+              -3,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              103,
+              10,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              3,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              4,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              8,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              9,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              7,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              6,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              2,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              230,
+              12,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              326,
+              11,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              320,
+              5,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [],
+          []
+        ],
+        "rows": {
+          "input": 2,
+          "queue": 0,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 16,
+          "alive": 1,
+          "turn": 1,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "GREEN_LOUSE",
+              "hp": 0,
+              "max": 17,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {}
+            },
+            {
+              "id": "GREEN_LOUSE",
+              "hp": 7,
+              "max": 13,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {}
+            }
+          ]
+        },
+        "shuffle_words": [
+          15438322509477134202,
+          13374024327083539896,
+          1
+        ],
+        "public": [],
+        "raw_rows": [
+          [
+            24.0,
+            0.0,
+            17.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            24.0,
+            7.0,
+            13.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            6.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "physical_actions": [
+        [
+          110,
+          81,
+          "select_offered_card"
+        ],
+        [
+          111,
+          82,
+          "select_offered_card"
+        ],
+        [
+          112,
+          83,
+          "select_offered_card"
+        ],
+        [
+          177,
+          84,
+          "skip_offers"
+        ]
+      ]
+    },
+    {
+      "index": 3262,
+      "source": "9f2bfb11c777ee4799e63cfe8fc161581ba5d25d50493791ffd95e4464247728",
+      "job": {
+        "index": 3262,
+        "seed": 5859413587291085872,
+        "strategy": "fixed",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            18349891472229848508,
+            8541995333514677652
+          ],
+          "shop_pitch": true
+        }
+      },
+      "prefix": [
+        110,
+        112,
+        115,
+        112,
+        110,
+        112,
+        11,
+        25,
+        3,
+        170,
+        0,
+        3,
+        112,
+        172,
+        20,
+        10,
+        170,
+        23,
+        2,
+        11,
+        170,
+        3,
+        1,
+        1,
+        70,
+        110,
+        110,
+        172
+      ],
+      "reached": 28,
+      "frame_actions": [],
+      "page": "DELEGATED",
+      "gaps": [
+        "death_boundary_unknown"
+      ],
+      "selection": {
+        "combat_select_active": true,
+        "multi_task": false,
+        "input_state": 2,
+        "task_enum": 3,
+        "task_name": "DISCOVERY",
+        "pick_count": 1,
+        "can_pick_zero": false,
+        "can_pick_any_number": false,
+        "candidate_hand_display_order": [
+          0
+        ],
+        "selected_original_slots_in_order": [],
+        "out_of_combat_select_active": false
+      },
+      "raw_choices": [
+        {
+          "slot": 0,
+          "sim_action": 81,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            152.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 0,
+            "base_offset": 322,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 151,
+            "observation_id": 152,
+            "native_id": "Finisher"
+          }
+        },
+        {
+          "slot": 1,
+          "sim_action": 82,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            157.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 1,
+            "base_offset": 328,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 156,
+            "observation_id": 157,
+            "native_id": "Flechettes"
+          }
+        },
+        {
+          "slot": 2,
+          "sim_action": 83,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            64.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 2,
+            "base_offset": 334,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 63,
+            "observation_id": 64,
+            "native_id": "Choke"
+          }
+        },
+        {
+          "slot": 3,
+          "sim_action": 84,
+          "kind": 6,
+          "kind_name": "SKIP",
+          "described": true,
+          "parameters": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 3,
+            "base_offset": 340,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_skip"
+          }
+        }
+      ],
+      "input": 2,
+      "after": {
+        "cash_hp": [
+          35.0,
+          66.0,
+          99.0
+        ],
+        "resources": [
+          35.0,
+          66.0,
+          13.0,
+          0.0,
+          3.0,
+          1.0,
+          2.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "player": {
+          "hp": 35.0,
+          "max_hp": 66.0,
+          "block": 13.0,
+          "turn": 3.0,
+          "hand_count": 1.0,
+          "draw_count": 2.0,
+          "input_state": 2.0,
+          "status_weak": 2.0
+        },
+        "relics": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ]
+        ],
+        "belt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "piles": [
+          [
+            [
+              103,
+              6,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              320,
+              2,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              7,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              3,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              4,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              8,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              230,
+              10,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              326,
+              9,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              103,
+              5,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              253,
+              12,
+              0,
+              2,
+              2,
+              0,
+              0
+            ]
+          ],
+          [],
+          []
+        ],
+        "rows": {
+          "input": 2,
+          "queue": 0,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 27,
+          "alive": 1,
+          "turn": 3,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "GREEN_LOUSE",
+              "hp": 1,
+              "max": 16,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {}
+            },
+            {
+              "id": "GREEN_LOUSE",
+              "hp": 0,
+              "max": 17,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {}
+            }
+          ]
+        },
+        "shuffle_words": [
+          7821473426393194953,
+          3041094735564362207,
+          2
+        ],
+        "public": [],
+        "raw_rows": [
+          [
+            24.0,
+            1.0,
+            16.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            7.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            24.0,
+            0.0,
+            17.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "physical_actions": [
+        [
+          110,
+          81,
+          "select_offered_card"
+        ],
+        [
+          111,
+          82,
+          "select_offered_card"
+        ],
+        [
+          112,
+          83,
+          "select_offered_card"
+        ],
+        [
+          177,
+          84,
+          "skip_offers"
+        ]
+      ]
+    },
+    {
+      "index": 4282,
+      "source": "fa4850a0f4deff2db081ca0380aa3a6f0637119d8e61f777cd33d75d49bbf877",
+      "job": {
+        "index": 4282,
+        "seed": 1245566986186507693,
+        "strategy": "fixed",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            7373420256534271691,
+            11819219610425386914
+          ],
+          "shop_pitch": true
+        }
+      },
+      "prefix": [
+        110,
+        113,
+        110,
+        112,
+        14,
+        2,
+        21,
+        20,
+        170,
+        4,
+        110,
+        112,
+        111,
+        112,
+        172,
+        12,
+        21,
+        0,
+        170,
+        1,
+        11,
+        112,
+        177,
+        111,
+        111,
+        110,
+        171,
+        110,
+        112,
+        110,
+        110,
+        11,
+        1,
+        111,
+        111,
+        110,
+        172,
+        1,
+        0,
+        170,
+        12,
+        1,
+        2,
+        70,
+        111,
+        172
+      ],
+      "reached": 46,
+      "frame_actions": [],
+      "page": "DELEGATED",
+      "gaps": [
+        "death_boundary_unknown"
+      ],
+      "selection": {
+        "combat_select_active": true,
+        "multi_task": false,
+        "input_state": 2,
+        "task_enum": 3,
+        "task_name": "DISCOVERY",
+        "pick_count": 1,
+        "can_pick_zero": false,
+        "can_pick_any_number": false,
+        "candidate_hand_display_order": [
+          0
+        ],
+        "selected_original_slots_in_order": [],
+        "out_of_combat_select_active": false
+      },
+      "raw_choices": [
+        {
+          "slot": 0,
+          "sim_action": 81,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            131.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 0,
+            "base_offset": 322,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 130,
+            "observation_id": 131,
+            "native_id": "Endless Agony"
+          }
+        },
+        {
+          "slot": 1,
+          "sim_action": 82,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            305.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 1,
+            "base_offset": 328,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 304,
+            "observation_id": 305,
+            "native_id": "Skewer"
+          }
+        },
+        {
+          "slot": 2,
+          "sim_action": 83,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            91.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 2,
+            "base_offset": 334,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 90,
+            "observation_id": 91,
+            "native_id": "Dagger Spray"
+          }
+        },
+        {
+          "slot": 3,
+          "sim_action": 84,
+          "kind": 6,
+          "kind_name": "SKIP",
+          "described": true,
+          "parameters": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 3,
+            "base_offset": 340,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_skip"
+          }
+        }
+      ],
+      "input": 2,
+      "after": {
+        "cash_hp": [
+          43.0,
+          66.0,
+          99.0
+        ],
+        "resources": [
+          43.0,
+          66.0,
+          13.0,
+          1.0,
+          1.0,
+          1.0,
+          6.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "player": {
+          "hp": 43.0,
+          "max_hp": 66.0,
+          "block": 13.0,
+          "energy": 1.0,
+          "turn": 1.0,
+          "hand_count": 1.0,
+          "draw_count": 6.0,
+          "input_state": 2.0
+        },
+        "relics": [
+          [
+            "FUSION_HAMMER",
+            0.0
+          ],
+          [
+            "QUESTION_CARD",
+            0.0
+          ]
+        ],
+        "belt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "piles": [
+          [
+            [
+              274,
+              14,
+              0,
+              -3,
+              -3,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              320,
+              2,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              297,
+              13,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              10,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              7,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              4,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              9,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              6,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              326,
+              11,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              320,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              16,
+              0,
+              0,
+              -3,
+              -3,
+              0,
+              0
+            ],
+            [
+              103,
+              8,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              5,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              3,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              230,
+              12,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [],
+          []
+        ],
+        "rows": {
+          "input": 2,
+          "queue": 0,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 40,
+          "alive": 1,
+          "turn": 1,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "SPIKE_SLIME_S",
+              "hp": 0,
+              "max": 11,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {}
+            },
+            {
+              "id": "ACID_SLIME_M",
+              "hp": 31,
+              "max": 31,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {}
+            }
+          ]
+        },
+        "shuffle_words": [
+          12306745749363980151,
+          16803540931962823586,
+          1
+        ],
+        "public": [],
+        "raw_rows": [
+          [
+            54.0,
+            0.0,
+            11.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            3.0,
+            31.0,
+            31.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            12.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "physical_actions": [
+        [
+          110,
+          81,
+          "select_offered_card"
+        ],
+        [
+          111,
+          82,
+          "select_offered_card"
+        ],
+        [
+          112,
+          83,
+          "select_offered_card"
+        ],
+        [
+          177,
+          84,
+          "skip_offers"
+        ]
+      ]
+    },
+    {
+      "index": 4939,
+      "source": "9dc6df1663f6675981a2cf4a7151e7af5e0a9215c6b7f0f6bc72a7d6dd982a25",
+      "job": {
+        "index": 4939,
+        "seed": 5978837183291817967,
+        "strategy": "survival",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            5025585274138834976,
+            15479726570502712234
+          ],
+          "shop_pitch": true
+        }
+      },
+      "prefix": [
+        110,
+        111,
+        110,
+        112,
+        23,
+        3,
+        0,
+        13,
+        170,
+        2,
+        11,
+        10,
+        170,
+        22,
+        21,
+        110,
+        110,
+        110,
+        112,
+        171,
+        110,
+        16,
+        14,
+        12,
+        70
+      ],
+      "reached": 25,
+      "frame_actions": [],
+      "page": "DELEGATED",
+      "gaps": [
+        "death_boundary_unknown"
+      ],
+      "selection": {
+        "combat_select_active": true,
+        "multi_task": false,
+        "input_state": 2,
+        "task_enum": 3,
+        "task_name": "DISCOVERY",
+        "pick_count": 1,
+        "can_pick_zero": false,
+        "can_pick_any_number": false,
+        "candidate_hand_display_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "selected_original_slots_in_order": [],
+        "out_of_combat_select_active": false
+      },
+      "raw_choices": [
+        {
+          "slot": 0,
+          "sim_action": 81,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            231.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 0,
+            "base_offset": 322,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 230,
+            "observation_id": 231,
+            "native_id": "Night Terror"
+          }
+        },
+        {
+          "slot": 1,
+          "sim_action": 82,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            35.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 1,
+            "base_offset": 328,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 34,
+            "observation_id": 35,
+            "native_id": "Blade Dance"
+          }
+        },
+        {
+          "slot": 2,
+          "sim_action": 83,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            60.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 2,
+            "base_offset": 334,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 59,
+            "observation_id": 60,
+            "native_id": "Catalyst"
+          }
+        },
+        {
+          "slot": 3,
+          "sim_action": 84,
+          "kind": 6,
+          "kind_name": "SKIP",
+          "described": true,
+          "parameters": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 3,
+            "base_offset": 340,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_skip"
+          }
+        }
+      ],
+      "input": 2,
+      "after": {
+        "cash_hp": [
+          56.0,
+          66.0,
+          116.0
+        ],
+        "resources": [
+          56.0,
+          66.0,
+          0.0,
+          1.0,
+          0.0,
+          4.0,
+          7.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "player": {
+          "hp": 56.0,
+          "max_hp": 66.0,
+          "energy": 1.0,
+          "hand_count": 4.0,
+          "draw_count": 7.0,
+          "input_state": 2.0
+        },
+        "relics": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ],
+          [
+            "TOY_ORNITHOPTER",
+            0.0
+          ]
+        ],
+        "belt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "piles": [
+          [
+            [
+              103,
+              8,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              10,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              16,
+              0,
+              0,
+              -3,
+              -3,
+              0,
+              0
+            ],
+            [
+              103,
+              9,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              230,
+              12,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              320,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              4,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              320,
+              3,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              157,
+              13,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              6,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              2,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              5,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              326,
+              11,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              7,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [],
+          []
+        ],
+        "rows": {
+          "input": 2,
+          "queue": 1,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 22,
+          "alive": 1,
+          "turn": 0,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "ACID_SLIME_S",
+              "hp": 0,
+              "max": 10,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {
+                "WEAK": 1
+              }
+            },
+            {
+              "id": "SPIKE_SLIME_M",
+              "hp": 30,
+              "max": 30,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {}
+            }
+          ]
+        },
+        "shuffle_words": [
+          12564824484309823484,
+          13108345587909144044,
+          1
+        ],
+        "public": [],
+        "raw_rows": [
+          [
+            4.0,
+            0.0,
+            10.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            53.0,
+            30.0,
+            30.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            6.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "physical_actions": [
+        [
+          110,
+          81,
+          "select_offered_card"
+        ],
+        [
+          111,
+          82,
+          "select_offered_card"
+        ],
+        [
+          112,
+          83,
+          "select_offered_card"
+        ],
+        [
+          177,
+          84,
+          "skip_offers"
+        ]
+      ]
+    },
+    {
+      "index": 6830,
+      "source": "3a66ff86b3a720c8b8e6e1178e2537e8c12b1ffd3fb36efa87966cf4ecefcd9c",
+      "job": {
+        "index": 6830,
+        "seed": 2379595511313844025,
+        "strategy": "fixed",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            5277327585652142985,
+            12948670288867224664
+          ],
+          "shop_pitch": true
+        }
+      },
+      "prefix": [
+        110,
+        111,
+        110,
+        112,
+        12,
+        13,
+        20,
+        21,
+        170,
+        11,
+        2,
+        1,
+        170,
+        4,
+        3,
+        21,
+        170,
+        23,
+        0,
+        22,
+        170,
+        0,
+        21,
+        111,
+        111,
+        171,
+        110,
+        15,
+        15,
+        170,
+        0,
+        110,
+        111,
+        179,
+        110,
+        111,
+        179,
+        110,
+        179,
+        111,
+        112,
+        110,
+        110,
+        110,
+        179,
+        110,
+        179,
+        111,
+        111,
+        179,
+        112,
+        111,
+        172,
+        1,
+        1,
+        170,
+        1,
+        12,
+        12,
+        170,
+        4,
+        112,
+        112,
+        112,
+        111,
+        112,
+        110,
+        110,
+        112,
+        110,
+        112,
+        110,
+        110,
+        179,
+        113,
+        112,
+        179,
+        113,
+        110,
+        110,
+        172,
+        12,
+        1,
+        170,
+        14,
+        1,
+        12,
+        110,
+        110,
+        171,
+        110,
+        26,
+        170,
+        13,
+        2,
+        111,
+        70,
+        172
+      ],
+      "reached": 98,
+      "frame_actions": [],
+      "page": "DELEGATED",
+      "gaps": [
+        "death_boundary_unknown"
+      ],
+      "selection": {
+        "combat_select_active": true,
+        "multi_task": false,
+        "input_state": 2,
+        "task_enum": 3,
+        "task_name": "DISCOVERY",
+        "pick_count": 1,
+        "can_pick_zero": false,
+        "can_pick_any_number": false,
+        "candidate_hand_display_order": [
+          0,
+          1
+        ],
+        "selected_original_slots_in_order": [],
+        "out_of_combat_select_active": false
+      },
+      "raw_choices": [
+        {
+          "slot": 0,
+          "sim_action": 81,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            368.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 0,
+            "base_offset": 322,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 367,
+            "observation_id": 368,
+            "native_id": "Wraith Form v2"
+          }
+        },
+        {
+          "slot": 1,
+          "sim_action": 82,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            234.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 1,
+            "base_offset": 328,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 233,
+            "observation_id": 234,
+            "native_id": "Noxious Fumes"
+          }
+        },
+        {
+          "slot": 2,
+          "sim_action": 83,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            18.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 2,
+            "base_offset": 334,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 17,
+            "observation_id": 18,
+            "native_id": "A Thousand Cuts"
+          }
+        },
+        {
+          "slot": 3,
+          "sim_action": 84,
+          "kind": 6,
+          "kind_name": "SKIP",
+          "described": true,
+          "parameters": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 3,
+            "base_offset": 340,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_skip"
+          }
+        }
+      ],
+      "input": 2,
+      "after": {
+        "cash_hp": [
+          45.0,
+          72.0,
+          116.0
+        ],
+        "resources": [
+          45.0,
+          72.0,
+          8.0,
+          1.0,
+          1.0,
+          2.0,
+          2.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "player": {
+          "hp": 45.0,
+          "max_hp": 72.0,
+          "block": 8.0,
+          "energy": 1.0,
+          "turn": 1.0,
+          "hand_count": 2.0,
+          "draw_count": 2.0,
+          "input_state": 2.0
+        },
+        "relics": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ]
+        ],
+        "belt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "piles": [
+          [
+            [
+              230,
+              12,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              103,
+              6,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              140,
+              13,
+              0,
+              3,
+              2,
+              0,
+              0
+            ],
+            [
+              320,
+              4,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              2,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              8,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              5,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              9,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              7,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              3,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              326,
+              11,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              16,
+              0,
+              0,
+              -3,
+              -3,
+              0,
+              0
+            ],
+            [
+              103,
+              10,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [],
+          []
+        ],
+        "rows": {
+          "input": 2,
+          "queue": 0,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 117,
+          "alive": 1,
+          "turn": 1,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "RED_LOUSE",
+              "hp": 6,
+              "max": 12,
+              "block": 11,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {}
+            },
+            {
+              "id": "RED_LOUSE",
+              "hp": 0,
+              "max": 12,
+              "block": 11,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {}
+            }
+          ]
+        },
+        "shuffle_words": [
+          4435059994727195946,
+          11083206631859109717,
+          1
+        ],
+        "public": [],
+        "raw_rows": [
+          [
+            38.0,
+            6.0,
+            12.0,
+            11.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            7.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            38.0,
+            0.0,
+            12.0,
+            11.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "physical_actions": [
+        [
+          110,
+          81,
+          "select_offered_card"
+        ],
+        [
+          111,
+          82,
+          "select_offered_card"
+        ],
+        [
+          112,
+          83,
+          "select_offered_card"
+        ],
+        [
+          177,
+          84,
+          "skip_offers"
+        ]
+      ]
+    },
+    {
+      "index": 8989,
+      "source": "11122e461ce12f314e51af2706d27b0660f6edeee6db02762aa86d7a436d79c2",
+      "job": {
+        "index": 8989,
+        "seed": 7081105040181049828,
+        "strategy": "fixed",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            5527881923804467777,
+            13523097376116812941
+          ],
+          "shop_pitch": true
+        }
+      },
+      "prefix": [
+        110,
+        112,
+        110,
+        110,
+        1,
+        112,
+        179,
+        115,
+        113,
+        113,
+        110,
+        113,
+        114,
+        110,
+        112,
+        111,
+        110,
+        110,
+        112,
+        111,
+        110,
+        114,
+        111,
+        114,
+        111,
+        114,
+        179,
+        112,
+        114,
+        113,
+        110,
+        172,
+        12,
+        11,
+        170,
+        14,
+        3,
+        14,
+        13,
+        170,
+        2,
+        12,
+        12,
+        170,
+        6,
+        10,
+        2,
+        110,
+        110,
+        179,
+        110,
+        172,
+        10,
+        170,
+        14,
+        0,
+        10,
+        111,
+        111,
+        111,
+        171,
+        110,
+        10,
+        14,
+        3,
+        70,
+        110,
+        112,
+        110,
+        172
+      ],
+      "reached": 70,
+      "frame_actions": [],
+      "page": "DELEGATED",
+      "gaps": [
+        "death_boundary_unknown"
+      ],
+      "selection": {
+        "combat_select_active": true,
+        "multi_task": false,
+        "input_state": 2,
+        "task_enum": 3,
+        "task_name": "DISCOVERY",
+        "pick_count": 1,
+        "can_pick_zero": false,
+        "can_pick_any_number": false,
+        "candidate_hand_display_order": [
+          0,
+          1,
+          2
+        ],
+        "selected_original_slots_in_order": [],
+        "out_of_combat_select_active": false
+      },
+      "raw_choices": [
+        {
+          "slot": 0,
+          "sim_action": 81,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            2.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 0,
+            "base_offset": 322,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 1,
+            "observation_id": 2,
+            "native_id": "Accuracy"
+          }
+        },
+        {
+          "slot": 1,
+          "sim_action": 82,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            163.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 1,
+            "base_offset": 328,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 162,
+            "observation_id": 163,
+            "native_id": "Footwork"
+          }
+        },
+        {
+          "slot": 2,
+          "sim_action": 83,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            18.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 2,
+            "base_offset": 334,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 17,
+            "observation_id": 18,
+            "native_id": "A Thousand Cuts"
+          }
+        },
+        {
+          "slot": 3,
+          "sim_action": 84,
+          "kind": 6,
+          "kind_name": "SKIP",
+          "described": true,
+          "parameters": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 3,
+            "base_offset": 340,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_skip"
+          }
+        }
+      ],
+      "input": 2,
+      "after": {
+        "cash_hp": [
+          28.0,
+          66.0,
+          99.0
+        ],
+        "resources": [
+          28.0,
+          66.0,
+          8.0,
+          0.0,
+          0.0,
+          3.0,
+          7.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "player": {
+          "hp": 28.0,
+          "max_hp": 66.0,
+          "block": 8.0,
+          "hand_count": 3.0,
+          "draw_count": 7.0,
+          "input_state": 2.0
+        },
+        "relics": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ],
+          [
+            "POCKETWATCH",
+            4.0
+          ]
+        ],
+        "belt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "piles": [
+          [
+            [
+              320,
+              2,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              230,
+              12,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              103,
+              9,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              320,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              5,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              10,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              326,
+              11,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              103,
+              8,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              6,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              7,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              4,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              16,
+              0,
+              0,
+              -3,
+              -3,
+              0,
+              0
+            ],
+            [
+              310,
+              13,
+              0,
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              320,
+              3,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [],
+          []
+        ],
+        "rows": {
+          "input": 2,
+          "queue": 0,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 91,
+          "alive": 1,
+          "turn": 0,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1
+          ],
+          "rows": [
+            {
+              "id": "ACID_SLIME_S",
+              "hp": 0,
+              "max": 12,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {}
+            },
+            {
+              "id": "SPIKE_SLIME_M",
+              "hp": 30,
+              "max": 30,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {}
+            }
+          ]
+        },
+        "shuffle_words": [
+          13603663658206706958,
+          3136788026784689758,
+          1
+        ],
+        "public": [],
+        "raw_rows": [
+          [
+            4.0,
+            0.0,
+            12.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            53.0,
+            30.0,
+            30.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            6.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "physical_actions": [
+        [
+          110,
+          81,
+          "select_offered_card"
+        ],
+        [
+          111,
+          82,
+          "select_offered_card"
+        ],
+        [
+          112,
+          83,
+          "select_offered_card"
+        ],
+        [
+          177,
+          84,
+          "skip_offers"
+        ]
+      ]
+    },
+    {
+      "index": 9892,
+      "source": "49538f2828c89d6dfeef8198befc1b9d27a4595cfc317cd3d52b2ea6b5058f6c",
+      "job": {
+        "index": 9892,
+        "seed": 6228321475923870376,
+        "strategy": "fixed",
+        "process_rng": {
+          "source": "synthetic_process",
+          "initial_words": [
+            10351227952760043098,
+            9400552102318045341
+          ],
+          "shop_pitch": true
+        }
+      },
+      "prefix": [
+        110,
+        111,
+        111,
+        110,
+        110,
+        110,
+        171,
+        113,
+        14,
+        12,
+        22,
+        12,
+        70,
+        25,
+        13,
+        23,
+        170,
+        11,
+        3,
+        2,
+        170,
+        1,
+        22,
+        2,
+        81,
+        110,
+        171,
+        110,
+        11,
+        12,
+        4,
+        170,
+        13,
+        10,
+        2,
+        10,
+        170,
+        1,
+        11,
+        2,
+        0,
+        170,
+        10,
+        10,
+        11,
+        170,
+        2,
+        2,
+        2,
+        170,
+        13,
+        110,
+        110,
+        171,
+        110,
+        6,
+        4,
+        112,
+        172,
+        10,
+        70,
+        170,
+        10,
+        3,
+        11,
+        0,
+        170,
+        4,
+        113,
+        110,
+        110,
+        112,
+        179,
+        110,
+        172,
+        11,
+        0,
+        170,
+        12,
+        10,
+        0,
+        11,
+        170,
+        14,
+        13,
+        12,
+        1,
+        170,
+        10,
+        10,
+        111,
+        171,
+        110,
+        52,
+        15,
+        31,
+        32,
+        170,
+        1,
+        1,
+        1,
+        111,
+        110,
+        70,
+        172
+      ],
+      "reached": 105,
+      "frame_actions": [],
+      "page": "DELEGATED",
+      "gaps": [
+        "death_boundary_unknown"
+      ],
+      "selection": {
+        "combat_select_active": true,
+        "multi_task": false,
+        "input_state": 2,
+        "task_enum": 3,
+        "task_name": "DISCOVERY",
+        "pick_count": 1,
+        "can_pick_zero": false,
+        "can_pick_any_number": false,
+        "candidate_hand_display_order": [
+          0
+        ],
+        "selected_original_slots_in_order": [],
+        "out_of_combat_select_active": false
+      },
+      "raw_choices": [
+        {
+          "slot": 0,
+          "sim_action": 81,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            353.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 0,
+            "base_offset": 322,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 352,
+            "observation_id": 353,
+            "native_id": "Violence"
+          }
+        },
+        {
+          "slot": 1,
+          "sim_action": 82,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            95.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 1,
+            "base_offset": 328,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 94,
+            "observation_id": 95,
+            "native_id": "Dark Shackles"
+          }
+        },
+        {
+          "slot": 2,
+          "sim_action": 83,
+          "kind": 1,
+          "kind_name": "CARD",
+          "described": true,
+          "parameters": [
+            122.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "parameter_schema": "sts-env-choice-row-v4-context-dependent",
+          "legal": true,
+          "source_ref": {
+            "public_slot": 2,
+            "base_offset": 334,
+            "definition": "Env::observe/choice block",
+            "container": "displayed_card_offers"
+          },
+          "card_identity": {
+            "enum_id": 121,
+            "observation_id": 122,
+            "native_id": "Dramatic Entrance"
+          }
+        }
+      ],
+      "input": 2,
+      "after": {
+        "cash_hp": [
+          8.0,
+          66.0,
+          127.0
+        ],
+        "resources": [
+          8.0,
+          66.0,
+          18.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "player": {
+          "hp": 8.0,
+          "max_hp": 66.0,
+          "block": 18.0,
+          "turn": 1.0,
+          "hand_count": 1.0,
+          "draw_count": 1.0,
+          "input_state": 2.0,
+          "status_weak": 1.0
+        },
+        "relics": [
+          [
+            "RING_OF_THE_SNAKE",
+            0.0
+          ]
+        ],
+        "belt": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "piles": [
+          [
+            [
+              16,
+              0,
+              0,
+              -3,
+              -3,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              320,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              230,
+              12,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              320,
+              2,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              4,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              8,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              10,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              320,
+              5,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              7,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              6,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              103,
+              9,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              326,
+              11,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              320,
+              3,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [],
+          []
+        ],
+        "rows": {
+          "input": 2,
+          "queue": 0,
+          "card_queue": 0,
+          "turn_ended": false,
+          "end_queued": false,
+          "over": false,
+          "undecided": true,
+          "in_battle": true,
+          "steps": 106,
+          "alive": 4,
+          "turn": 1,
+          "has_horn": false,
+          "has_specimen": false,
+          "physical_order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "rows": [
+            {
+              "id": "SPIKE_SLIME_S",
+              "hp": 9,
+              "max": 12,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {}
+            },
+            {
+              "id": "ACID_SLIME_S",
+              "hp": 13,
+              "max": 13,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {}
+            },
+            {
+              "id": "ACID_SLIME_S",
+              "hp": 0,
+              "max": 9,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": false,
+              "powers": {}
+            },
+            {
+              "id": "SPIKE_SLIME_S",
+              "hp": 12,
+              "max": 12,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {}
+            },
+            {
+              "id": "SPIKE_SLIME_S",
+              "hp": 8,
+              "max": 14,
+              "block": 0,
+              "half_dead": false,
+              "escaping": false,
+              "will_escape": false,
+              "targetable": true,
+              "powers": {}
+            }
+          ]
+        },
+        "shuffle_words": [
+          17064451700310123131,
+          6424375966054497908,
+          1
+        ],
+        "public": [],
+        "raw_rows": [
+          [
+            54.0,
+            9.0,
+            12.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            6.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            13.0,
+            13.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            4.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            9.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            54.0,
+            12.0,
+            12.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            6.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            54.0,
+            8.0,
+            14.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            6.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "physical_actions": [
+        [
+          110,
+          81,
+          "select_offered_card"
+        ],
+        [
+          111,
+          82,
+          "select_offered_card"
+        ],
+        [
+          112,
+          83,
+          "select_offered_card"
+        ]
+      ]
+    }
+  ]
+}

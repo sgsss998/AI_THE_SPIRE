@@ -1,0 +1,114 @@
+{
+  "original": "880ca5646d02065a061bbbdf7cc106dc1443d5afc6b9560f512486b098fd627b",
+  "classes": {
+    "powers.WraithFormPower": {
+      "atEndOfTurn(Z)V": {
+        "sha256": "f28206b086ac5b78008bca5a9b329fa02d6892ea06eb13c2483ffc554d8ea7b6",
+        "effects": [
+          "11: NEW com.megacrit.cardcrawl.powers.DexterityPower",
+          "22: INVOKESPECIAL com.megacrit.cardcrawl.powers.DexterityPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V"
+        ]
+      }
+    },
+    "powers.RetainCardPower": {
+      "atEndOfTurn(Z)V": {
+        "sha256": "068139934735a3a5659df5980920b8c4ccef4561147a8b23a5ad47077e60e5f5",
+        "effects": [
+          "39: NEW com.megacrit.cardcrawl.actions.unique.RetainCardsAction",
+          "44: GETFIELD com.megacrit.cardcrawl.powers.RetainCardPower.owner:Lcom/megacrit/cardcrawl/core/AbstractCreature;",
+          "48: GETFIELD com.megacrit.cardcrawl.powers.RetainCardPower.amount:I",
+          "51: INVOKESPECIAL com.megacrit.cardcrawl.actions.unique.RetainCardsAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+          "54: INVOKEVIRTUAL com.megacrit.cardcrawl.powers.RetainCardPower.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+        ]
+      }
+    },
+    "cards.green.WraithForm": {
+      "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": {
+        "sha256": "ec53ec74b153c043077ecced916047f92070566065034f2a124d6819ef3d33ba",
+        "effects": [
+          "41: ICONST_M1",
+          "45: ICONST_M1"
+        ]
+      }
+    },
+    "cards.green.Nightmare": {
+      "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": {
+        "sha256": "b3d38ed389c3a464486f715f9f577e243c62cdfa336721718b42153a4e08b8aa",
+        "effects": [
+          "1: NEW com.megacrit.cardcrawl.actions.unique.NightmareAction",
+          "8: GETFIELD com.megacrit.cardcrawl.cards.green.Nightmare.magicNumber:I",
+          "11: INVOKESPECIAL com.megacrit.cardcrawl.actions.unique.NightmareAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V",
+          "14: INVOKEVIRTUAL com.megacrit.cardcrawl.cards.green.Nightmare.addToBot(Lcom/megacrit/cardcrawl/actions/AbstractGameAction;)V"
+        ]
+      }
+    },
+    "cards.green.Survivor": {
+      "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": {
+        "sha256": "8107f636018ff7cac71e9bb3ad590419b462402ac0207d787b5a2de957e7116f",
+        "effects": [
+          "18: NEW com.megacrit.cardcrawl.actions.common.DiscardAction",
+          "26: INVOKESPECIAL com.megacrit.cardcrawl.actions.common.DiscardAction.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;Lcom/megacrit/cardcrawl/core/AbstractCreature;IZ)V"
+        ]
+      }
+    },
+    "cards.green.SneakyStrike": {
+      "use(Lcom/megacrit/cardcrawl/characters/AbstractPlayer;Lcom/megacrit/cardcrawl/monsters/AbstractMonster;)V": {
+        "sha256": "87e5ac94ff05c238f88cb4afe34233e2543e43b9f5a11938749436e86c6895ce",
+        "effects": [
+          "32: NEW com.megacrit.cardcrawl.actions.unique.GainEnergyIfDiscardAction",
+          "37: INVOKESPECIAL com.megacrit.cardcrawl.actions.unique.GainEnergyIfDiscardAction.<init>(I)V"
+        ]
+      }
+    },
+    "potions.DexterityPotion": {
+      "use(Lcom/megacrit/cardcrawl/core/AbstractCreature;)V": {
+        "sha256": "1510013ed0360e8833d5e3fd36901df7b86090c8a97645fa94f8dec6f9fe1f50",
+        "effects": [
+          "44: NEW com.megacrit.cardcrawl.powers.DexterityPower",
+          "53: INVOKESPECIAL com.megacrit.cardcrawl.powers.DexterityPower.<init>(Lcom/megacrit/cardcrawl/core/AbstractCreature;I)V"
+        ]
+      }
+    },
+    "potions.FairyPotion": {
+      "canUse()Z": {
+        "sha256": "5d8ed82587c890b39ccf6d9512d23731c8b9f2951b9523a1f70a036d6873847d",
+        "effects": []
+      }
+    },
+    "monsters.AbstractMonster": {
+      "updateDeathAnimation()V": {
+        "sha256": "42a8b094a23f1b776254406aa2fe5b3eb8bed9cc969e22a898c84f8d18610afd",
+        "effects": [
+          "106: GETFIELD com.megacrit.cardcrawl.monsters.AbstractMonster.powers:Ljava/util/ArrayList;",
+          "109: INVOKEVIRTUAL java.util.ArrayList.clear()V"
+        ]
+      }
+    },
+    "monsters.exordium.Cultist": {
+      "getMove(I)V": {
+        "sha256": "3791db68ba9b7b05e3c58f2125541c30cb6a7f1c58e7d6cfb56dfa35b335786d",
+        "effects": [
+          "20: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.exordium.Cultist.setMove(Ljava/lang/String;BLcom/megacrit/cardcrawl/monsters/AbstractMonster$Intent;)V",
+          "43: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.exordium.Cultist.setMove(BLcom/megacrit/cardcrawl/monsters/AbstractMonster$Intent;I)V"
+        ]
+      }
+    },
+    "monsters.beyond.AwakenedOne": {
+      "getMove(I)V": {
+        "sha256": "eadb854691de6b202e27cef07e2f15a1018b6b8660c481ddb6c512fe5949013c",
+        "effects": [
+          "21: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.beyond.AwakenedOne.setMove(BLcom/megacrit/cardcrawl/monsters/AbstractMonster$Intent;I)V",
+          "56: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.beyond.AwakenedOne.setMove(Ljava/lang/String;BLcom/megacrit/cardcrawl/monsters/AbstractMonster$Intent;IIZ)V",
+          "69: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.beyond.AwakenedOne.setMove(BLcom/megacrit/cardcrawl/monsters/AbstractMonster$Intent;I)V",
+          "90: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.beyond.AwakenedOne.setMove(BLcom/megacrit/cardcrawl/monsters/AbstractMonster$Intent;I)V",
+          "108: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.beyond.AwakenedOne.setMove(Ljava/lang/String;BLcom/megacrit/cardcrawl/monsters/AbstractMonster$Intent;IIZ)V",
+          "131: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.beyond.AwakenedOne.setMove(Ljava/lang/String;BLcom/megacrit/cardcrawl/monsters/AbstractMonster$Intent;I)V",
+          "161: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.beyond.AwakenedOne.setMove(Ljava/lang/String;BLcom/megacrit/cardcrawl/monsters/AbstractMonster$Intent;I)V",
+          "177: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.beyond.AwakenedOne.setMove(BLcom/megacrit/cardcrawl/monsters/AbstractMonster$Intent;IIZ)V",
+          "202: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.beyond.AwakenedOne.setMove(BLcom/megacrit/cardcrawl/monsters/AbstractMonster$Intent;IIZ)V",
+          "219: INVOKEVIRTUAL com.megacrit.cardcrawl.monsters.beyond.AwakenedOne.setMove(Ljava/lang/String;BLcom/megacrit/cardcrawl/monsters/AbstractMonster$Intent;I)V"
+        ]
+      }
+    }
+  }
+}
